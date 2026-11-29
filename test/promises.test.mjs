@@ -78,6 +78,49 @@ test("the emphases: one running a week or more needs its notes in seven days; a 
   }
 });
 
+test("images: half the week's notebooks, experiments and analyses carry one, counted from when the promise began; claims and briefs don't count; an embedded claim isn't an image", () => {
+  const note = (body, kind = "notebook") => `---\nkind: ${kind}\n---\n\n**T**\n\nLead.\n\n${body}\n`;
+  const lab = scratch({
+    "published/lab-2026-11-29-before.md": note("No picture."),
+    "published/lab-2026-11-30-chart.md": note('![A chart](fig-rate.svg "Caption.")', "experiment"),
+    "published/lab-2026-11-30-embed.md": note("![[lab-2026-11-30-some-claim]]"),
+    "published/lab-2026-11-30-claim.md": note("A claim.", "claim"),
+  });
+  try {
+    assert.equal(CHECKS.images({ lab, date: "2026-11-29", lastShift: true }), null, "before it began");
+    assert.equal(CHECKS.images({ lab, date: "2026-11-30", lastShift: false }), null, "the day's, at its last shift");
+    assert.deepEqual(CHECKS.images({ lab, date: "2026-11-30", lastShift: true }), { outcome: "kept", detail: "1 of 2 with an image" });
+    writeFileSync(join(lab, "published/lab-2026-12-01-plain.md"), note("Words only.", "analysis"));
+    const missed = CHECKS.images({ lab, date: "2026-12-01", lastShift: true });
+    assert.equal(missed.detail, "1 of 3 with an image");
+    assert.match(missed.owed, /`change_note:`\): lab-2026-12-01-plain, lab-2026-11-30-embed\.$/);
+    assert.equal(CHECKS.images({ lab, date: "2026-12-07", lastShift: true }).detail, "0 of 1 with an image", "seven days, not eight");
+  } finally {
+    rmSync(lab, { recursive: true, force: true });
+  }
+});
+
+test("maths: two notes in seven days, as the site would draw it; a price or code isn't maths; not behind before a week has passed", () => {
+  const note = (body) => `---\nkind: notebook\n---\n\n**T**\n\n${body}\n`;
+  const lab = scratch({
+    "published/lab-2026-11-29-before.md": note("Energy $E = mc^2$."),
+    "published/lab-2026-11-30-price.md": note("It costs $5 and $10, and `$x$` in code."),
+    "published/lab-2026-11-30-inline.md": note("The bound is $k_B T \\ln 2$ per bit."),
+  });
+  try {
+    assert.equal(CHECKS.maths({ lab, date: "2026-11-29", lastShift: true }), null, "before it began");
+    assert.equal(CHECKS.maths({ lab, date: "2026-12-02", lastShift: true }), null, "one, but the week isn't out");
+    const missed = CHECKS.maths({ lab, date: "2026-12-06", lastShift: true });
+    assert.equal(missed.outcome, "missed");
+    assert.equal(missed.detail, "1 of 2 with maths");
+    assert.match(missed.owed, /1 more this week keeps the promise\./);
+    writeFileSync(join(lab, "published/lab-2026-12-01-display.md"), note("$$\\frac{a}{b}$$"));
+    assert.deepEqual(CHECKS.maths({ lab, date: "2026-12-01", lastShift: true }), { outcome: "kept", detail: "2 of 3 with maths" }, "kept as soon as it's met");
+  } finally {
+    rmSync(lab, { recursive: true, force: true });
+  }
+});
+
 test("the floor and the monthly visibility check", () => {
   assert.deepEqual(CHECKS["daily-floor"]({ lastShift: true, dayTotal: 3, floor: 5 }), { outcome: "missed", detail: "3 of 5" });
   assert.equal(CHECKS["daily-floor"]({ lastShift: true, dayTotal: 5, floor: 5 }).outcome, "kept");

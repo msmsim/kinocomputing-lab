@@ -145,7 +145,9 @@ What the lab owes, and how often (`tools/promises.mjs`): each paradigm
 looked at gets a search in the night's region; a paradigm pass uses every
 kind of looking; every paradigm is looked at within its cycle; each emphasis
 running a week or more gets two notes in any seven days; each day publishes
-its floor; the monthly visibility check is done in the month's first shift.
+its floor; at least half the notebooks, experiments and analyses in any
+seven days carry a figure or a plate, and at least two notes use maths; the
+monthly visibility check is done in the month's first shift.
 Settle checks each against the record (the search log, the paradigm list,
 what's published, `audits/`), never against what the shift says, and
 appends the result to `state/promises.jsonl`, append-only like the claims.

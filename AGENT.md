@@ -366,6 +366,9 @@ notebook and not a press release.
   say in words what it says, before or after: the reader may not read the
   notation. Never in a title. A formula the site can't draw refuses the
   note, with the reason. A price is safe: `$5` is never maths.
+  Most results and mechanisms have a quantity worth stating exactly — a
+  rate, a bound, an energy per operation, a scaling law — so reach for it:
+  the lab promises at least two notes using maths in any seven days.
 - **Images when they earn their place.** Read `config/house/STYLE.md`
   first. Two kinds: a *plate* (`plate-…`), a hand-drawn-feeling picture
   that carries one idea, usually straight after the lead, and a *figure*
@@ -378,8 +381,11 @@ notebook and not a press release.
   it shows to someone who can't see it, the caption what to see. At most
   three in a note, five in a long piece; none in a claim or a paradigm
   entry. An image that breaks the house rules refuses the note, with the
-  reason. Most notes need none: never draw one to decorate. The brief is
-  the exception: it always has one (below, "The day's picture").
+  reason. Most notebooks, experiments and analyses should have one: the
+  numbers as a chart, the mechanism as a diagram, the idea as a plate. The
+  lab promises at least half of them in any seven days carry one. Never
+  draw one only to decorate: if nothing would carry an idea, that note
+  goes without. The brief always has one (below, "The day's picture").
 - **Give numbers a scale.** "An error of 0.96, where 1.0 is what you'd get
   by always guessing the average" — not a bare 0.96.
 - **Vivid where it helps, exact always.** A good analogy or a concrete

@@ -88,6 +88,11 @@ const escapeAttr = (text) => text.replace(/&/g, "&amp;").replace(/"/g, "&quot;")
 // MathML by kinocomputing's own maths.mjs, so the two can't disagree.
 const MATH = /(?<!\\)\$\$([\s\S]+?)\$\$|(?<![\\$])\$(?=[^\s$])((?:[^$\n\\]|\\.)*?[^\s\\])\$(?!\d)/g;
 
+/** Whether a note's markdown has any maths, as the site would draw it (code left out). */
+export function hasMaths(markdown) {
+  return markdown.split(/(```[\s\S]*?```|`[^`\n]+`)/).some((part, i) => i % 2 === 0 && new RegExp(MATH.source).test(part));
+}
+
 export function withMathsSet(markdown, draw) {
   const drawn = [];
   // Code — fenced blocks and inline spans — is left as written.

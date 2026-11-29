@@ -11,9 +11,20 @@
 // To add one: a line in PROMISES, its check in CHECKS, and a test that
 // breaks it on purpose (test/promises.test.mjs).
 
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { coverage, currentOn, readEmphases, WEEKLY } from "./emphases.mjs";
+import { frontMatter } from "./lib.mjs";
+import { hasMaths } from "./render.mjs";
+
+/** The kinds of note a picture usually helps (claims, paradigm entries and the brief have their own rules). */
+export const ILLUSTRATED = ["notebook", "experiment", "analysis"];
+/** At least this share of the week's notebooks, experiments and analyses carry a figure or a plate. */
+export const IMAGE_SHARE = 0.5;
+/** At least this many of the week's notes use maths. */
+export const MATHS_WEEKLY = 2;
+/** Both began on this day: notes from before it don't count for or against them. */
+export const PICTURES_FROM = "2026-11-30";
 
 /** The kinds of looking a paradigm pass owes (AGENT.md, "Where to look"), each as how the search log shows it. */
 export const KINDS = {
@@ -30,11 +41,27 @@ export const PROMISES = [
   { id: "rotation", what: "every paradigm is looked at within its cycle", when: "daily" },
   { id: "emphases", what: `each emphasis running a week or more gets at least ${WEEKLY} notes in any seven days`, when: "daily" },
   { id: "daily-floor", what: "the day publishes at least its floor of notes", when: "daily" },
+  { id: "images", what: `at least ${IMAGE_SHARE * 100}% of the notebooks, experiments and analyses in any seven days carry a figure or a plate`, when: "daily" },
+  { id: "maths", what: `at least ${MATHS_WEEKLY} notes in any seven days put a quantity or a relation as maths`, when: "daily" },
   { id: "visibility-check", what: "the monthly visibility check is done in the month's first shift", when: "monthly" },
 ];
 export const WHAT = Object.fromEntries(PROMISES.map((p) => [p.id, p.what]));
 
 const days = (a, b) => Math.round((Date.parse(`${a}T00:00:00Z`) - Date.parse(`${b}T00:00:00Z`)) / 86_400_000);
+const IMAGE = /^!\[[^\]]*\]\(/m;
+
+/** The published notes of the seven days to `date`: { name, kind, day, body }. */
+export function weekNotes(lab, date, from = "") {
+  const dir = join(lab, "published");
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir).filter((f) => f.endsWith(".md")).flatMap((file) => {
+    const day = file.match(/^lab-(\d{4}-\d{2}-\d{2})-/)?.[1];
+    if (!day || day > date || day < from || days(date, day) >= 7) return [];
+    const { data, body } = frontMatter(readFileSync(join(dir, file), "utf8"));
+    return [{ name: file.replace(/\.md$/, ""), kind: data.kind, day, body }];
+  });
+}
+
 const list = (names, most = 8) => (names.length > most ? `${names.slice(0, most).join(", ")} and ${names.length - most} more` : names.join(", "));
 
 /**
@@ -85,6 +112,25 @@ export const CHECKS = {
     if (!lastShift || !floor) return null;
     const detail = `${dayTotal} of ${floor}`;
     return dayTotal >= floor ? { outcome: "kept", detail } : { outcome: "missed", detail };
+  },
+  images: ({ lab, date, lastShift }) => {
+    if (!lastShift) return null;
+    const notes = weekNotes(lab, date, PICTURES_FROM).filter((n) => ILLUSTRATED.includes(n.kind));
+    if (!notes.length) return null;
+    const without = notes.filter((n) => !IMAGE.test(n.body));
+    const detail = `${notes.length - without.length} of ${notes.length} with an image`;
+    if (notes.length - without.length >= IMAGE_SHARE * notes.length) return { outcome: "kept", detail };
+    return { outcome: "missed", detail, owed: `Images: tonight's notebooks, experiments and analyses each with a figure or a plate (AGENT.md, "Images"): a chart of the numbers, a diagram of the mechanism, a plate for the idea. This week's without one, any of which can take one in an update (\`change_note:\`): ${list(without.sort((a, b) => b.day.localeCompare(a.day)).map((n) => n.name))}.` };
+  },
+  maths: ({ lab, date, lastShift }) => {
+    if (!lastShift || date < PICTURES_FROM) return null;
+    const notes = weekNotes(lab, date, PICTURES_FROM);
+    const using = notes.filter((n) => hasMaths(n.body)).length;
+    const detail = `${using} of ${notes.length} with maths`;
+    if (using >= MATHS_WEEKLY) return { outcome: "kept", detail };
+    // A count over seven days can't be behind before it has had seven.
+    if (days(date, PICTURES_FROM) < 6) return null;
+    return { outcome: "missed", detail, owed: `Maths: tonight's notes, wherever a quantity, a rate, a bound or a relation is the point, put it as a formula (\`$…$\` inline, \`$$…$$\` displayed) and say in words what it says (AGENT.md, "Maths when it helps"). ${MATHS_WEEKLY - using} more this week keeps the promise.` };
   },
   "visibility-check": ({ lab, date, lastShift }) => {
     if (!lastShift) return null;

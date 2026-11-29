@@ -59,6 +59,11 @@
     "test": "claims are fragments, write-ups are threads that quote them and the PI, and a moved claim makes its write-up stale",
     "site": "9bb01ce23dc6"
   },
+  "a price counted as maths": {
+    "file": "test/promises.test.mjs",
+    "test": "maths: two notes in seven days, as the site would draw it; a price or code isn't maths; not behind before a week has passed",
+    "site": "93c866883a46"
+  },
   "a settled shift runs again": {
     "file": "test/unit.test.mjs",
     "test": "a failed settle still counts its shift as worked, says so in MORNING.md, and the run goes on to commit then turns red",
@@ -109,6 +114,11 @@
     "test": "emphases: in every briefing with how each has been served; the depth shift leads with the one served least recently; the brief counts the day's; the site gets current and past; one that isn't running counts for none",
     "site": "f338d77e704b"
   },
+  "an embedded claim counted as an image": {
+    "file": "test/promises.test.mjs",
+    "test": "images: half the week's notebooks, experiments and analyses carry one, counted from when the promise began; claims and briefs don't count; an embedded claim isn't an image",
+    "site": "10dfa86265f3"
+  },
   "an emphasis behind goes unsaid": {
     "file": "test/days.test.mjs",
     "test": "emphases: in every briefing with how each has been served; the depth shift leads with the one served least recently; the brief counts the day's; the site gets current and past; one that isn't running counts for none",
@@ -153,6 +163,11 @@
     "file": "test/claims.test.mjs",
     "test": "claims are fragments, write-ups are threads that quote them and the PI, and a moved claim makes its write-up stale",
     "site": "7ed2c7b0a97f"
+  },
+  "claims asked for pictures": {
+    "file": "test/promises.test.mjs",
+    "test": "images: half the week's notebooks, experiments and analyses carry one, counted from when the promise began; claims and briefs don't count; an embedded claim isn't an image",
+    "site": "bc44a0462503"
   },
   "claims don't count toward the daily limit": {
     "file": "test/days.test.mjs",
@@ -219,6 +234,11 @@
     "test": "replicate: a new result runs again on the next seed, once, with no secrets in its environment",
     "site": "321c7032b377"
   },
+  "images held to none": {
+    "file": "test/promises.test.mjs",
+    "test": "images: half the week's notebooks, experiments and analyses carry one, counted from when the promise began; claims and briefs don't count; an embedded claim isn't an image",
+    "site": "b35f67809aa9"
+  },
   "images inside paragraphs": {
     "file": "test/claims.test.mjs",
     "test": "images: drawn in the house style, checked, named by their contents, published beside their note; the house rules refuse what breaks them",
@@ -264,6 +284,11 @@
     "test": "three nights, end to end: takes handled or re-offered, claims kept, experiments replicated, notes published, versioned and pinned",
     "site": "c3c8832d8221"
   },
+  "maths behind before its first week": {
+    "file": "test/promises.test.mjs",
+    "test": "maths: two notes in seven days, as the site would draw it; a price or code isn't maths; not behind before a week has passed",
+    "site": "58bfec4787da"
+  },
   "Matt's order ignored": {
     "file": "test/unit.test.mjs",
     "test": "emphases: a malformed file is named, not used; Matt's order; the week is seven days; the lead is the one served longest ago",
@@ -308,6 +333,11 @@
     "file": "test/unit.test.mjs",
     "test": "render: a note opens with a lead, not a label, a list or nothing",
     "site": "18ea48e4cd74"
+  },
+  "old notes count for the new promises": {
+    "file": "test/promises.test.mjs",
+    "test": "images: half the week's notebooks, experiments and analyses carry one, counted from when the promise began; claims and briefs don't count; an embedded claim isn't an image",
+    "site": "b4a006dce930"
   },
   "owed work left out of the briefing": {
     "file": "test/promises.test.mjs",
