@@ -161,6 +161,7 @@ const MUTANTS = [
   ["the depth shift leads with any emphasis", "tools/emphases.mjs", "return [...current].sort((a, b) => (counts[a.id]?.last ?? \"\") .localeCompare(counts[b.id]?.last ?? \"\"))[0] ?? null;", "return current[0] ?? null;"],
   ["ended emphases still steer", "tools/emphases.mjs", "(!e.until || date <= e.until)", "true"],
   ["the week has no edge", "tools/emphases.mjs", "if (day > daysBefore(date, 7)) c.week += 1;", "c.week += 1;"],
+  ["a new emphasis is called neglected", "tools/prepare.mjs", "${e.from > week.since ? `new, from ${e.from}` : \"running\"}", "running"],
   ["an emphasis behind goes unsaid", "tools/emphases.mjs", "...(behind.length ? [", "...(false ? ["],
   ["Matt's order ignored", "tools/emphases.mjs", "all.sort((a, b) => a.order - b.order || a.id.localeCompare(b.id));", ""],
   ["a stray emphasis unreported", "tools/settle.mjs", "if (data.emphasis && !currentOn(emphasisList, run.date).some((e) => e.id === data.emphasis)) {", "if (false) {"],

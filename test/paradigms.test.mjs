@@ -119,6 +119,9 @@ test("a Sunday: the week in review first, then the deep dive or roundtable on th
       { date: "2026-11-25", shift: 2, asks: ["A login for the archive"], takes: 0, shares: 0 },
       { date: "2026-11-26", shift: 1, asks: [], takes: 0, shares: 1 },
     ].map((l) => JSON.stringify(l)).join("\n") + "\n");
+    mkdirSync(join(w.lab, "emphases"));
+    writeFileSync(join(w.lab, "emphases/weather.md"), "---\ntitle: The regimes of weather forecasting\nfrom: 2026-11-29\nuntil: 2027-01-10\n---\n\nWhy it matters.\n");
+    writeFileSync(join(w.lab, "emphases/seam.md"), "---\ntitle: The seam\nfrom: 2026-11-01\n---\n\nWhy it matters.\n");
     w.commit();
 
     w.node(w.lab, ["tools/prepare.mjs"], "2026-11-29T02:23:00Z");
@@ -135,6 +138,9 @@ test("a Sunday: the week in review first, then the deep dive or roundtable on th
       "the week's, not before");
     assert.match(first, /What changed in how the lab works[^\n]*\n\n- night\n- seed/, "people's commits to the lab");
     assert.match(first, /The second shift writes a deep dive in Bompa's voice/);
+    assert.match(first, /- The regimes of weather forecasting \(`weather`, new, from 2026-11-29, until 2027-01-10\): nothing yet, as it began this week: say it's new, not that it was neglected/,
+      "an emphasis begun this week is new, not neglected");
+    assert.match(first, /- The seam \(`seam`, running, until Matt ends it\): nothing this week/);
     assert.ok(!first.includes("## Tonight's paradigms\n\nThe rotation"), "no paradigms tonight");
 
     writeFileSync(join(w.lab, "outbox/lab-2026-11-29-the-week.md"), "---\nkind: notebook\n---\n\n**The week the converters won**\n\nThe week's lead.\n");

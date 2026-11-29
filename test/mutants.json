@@ -44,6 +44,11 @@
     "test": "settle checks its own work: a broken promise is reported in MORNING.md and fails the run",
     "site": "41b83ebf6417"
   },
+  "a new emphasis is called neglected": {
+    "file": "test/paradigms.test.mjs",
+    "test": "a Sunday: the week in review first, then the deep dive or roundtable on the deep model, with a longer clock, from the bank; a floor of two",
+    "site": "74cb277d9ec6"
+  },
   "a note's kind can change": {
     "file": "test/claims.test.mjs",
     "test": "claims are fragments, write-ups are threads that quote them and the PI, and a moved claim makes its write-up stale",

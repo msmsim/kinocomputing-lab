@@ -90,7 +90,7 @@ export async function weekInReview(lab, today, { siteRepo = null, fetchJson = nu
     paradigms,
     attention,
     // Each current emphasis, with the week's notes that served it.
-    emphases: currentOn(readEmphases(lab).all, today).map((e) => ({ id: e.id, title: e.title, until: e.until, notes: notes.filter((n) => n.emphasis === e.id).map((n) => n.title) })),
+    emphases: currentOn(readEmphases(lab).all, today).map((e) => ({ id: e.id, title: e.title, from: e.from, until: e.until, notes: notes.filter((n) => n.emphasis === e.id).map((n) => n.title) })),
     shipped: siteRepo && fetchJson ? await siteShipped(siteRepo, since, today, fetchJson) : [],
     changes: {
       lab: labChanges(lab, since),

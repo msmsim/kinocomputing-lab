@@ -258,7 +258,8 @@ const lines = [
     ...(week.emphases.length ? [
       "The emphases this week, each with the notes that served it:",
       "",
-      ...week.emphases.flatMap((e) => [`- ${e.title} (\`${e.id}\`, until ${e.until ?? "Matt ends it"}): ${e.notes.length ? e.notes.join("; ") : "nothing this week"}`]),
+      // One that began during the week has had less than a week: new, not neglected.
+      ...week.emphases.flatMap((e) => [`- ${e.title} (\`${e.id}\`, ${e.from > week.since ? `new, from ${e.from}` : "running"}, until ${e.until ?? "Matt ends it"}): ${e.notes.length ? e.notes.join("; ") : e.from > week.since ? "nothing yet, as it began this week: say it's new, not that it was neglected" : "nothing this week"}`]),
       "",
     ] : []),
     `Shipped on the roadmap this week (${config.kinocomputing.origin}roadmap), the headlines that moved to Done:`,
