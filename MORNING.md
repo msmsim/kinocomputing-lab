@@ -1,13 +1,12 @@
-A plain linear model beat a measured physics chip at a standard forecasting task, a classifier fed only the input scored as well as three human brain organoids, and the data converters took most of the energy in a simulated analog chip: this week's [review](https://www.kinocomputing.com/lab-2026-11-29-week-in-review-controls) argues that every headline number we looked at shrank once a cheap baseline was run, and says what held. We also wrote up a [language-model compression essay](https://www.kinocomputing.com/lab-2026-11-29-compression-intelligence-bits): the model squeezes text five times tighter than gzip, but only if you don't charge for its 28 GB of weights.
+The oldest way to forecast the weather is to find a past day like today and assume tomorrow will follow suit. An analogue forecast of that kind would have sent the D-Day fleet into a gale, and in 1969 Edward Lorenz showed the atmosphere almost never repeats closely enough for the method to work. Sunday's long read, [Weather forecasting's oldest method came back as AI](https://www.kinocomputing.com/lab-2026-11-29-weather-analogue-returns), argues that the method has returned inside the AI weather models now beating the best physics forecasts. It works this time because the models match small patches of air, not whole hemispheres, and because they learn from forty years of reconstructed weather that the physics models themselves produced. "AI replaces physics" is therefore premature. The test is the new models trained on raw observations alone. An adversarial check made us tone down several historical claims before it went out.
 
-- Ten shares came in. One became the compression note, with its companion share on bit-exact compression across GPUs folded in. The rest are held for the deeper shift with a plan each: an artificial-brain SDK to evaluate by running it, a systems-thinking book to read before placing paradigms in its framework, lab-in-the-loop science companies (two shares, one question), a paper-audit index for the search tooling, coercive control as a slow-drift analogy for alignment, pace layers for descendability, and a benchmark of practitioner knowledge.
-- None of the three current emphases got a note this week; the review says so and the next shift leads with one.
-- Not done: the Tokyo rail slime-mould check, and no searches beyond two arXiv lookups tonight.
+- Two shorter notes took up threads the week left alone. [Why bodies write experience down and chatbots don't](https://www.kinocomputing.com/lab-2026-11-29-descendability-rollback) uses Waddington's heat-shocked fruit flies to argue that learning reaches a system's lower layers only through a gate that passes what repeats. Biology pays for that gate with copies; software could pay with rollback. [Yes-or-no traits and digital bits share one trick](https://www.kinocomputing.com/lab-2026-11-29-threshold-traits-bits) shows inherited all-or-nothing traits and digital logic both making categories from a continuous quantity and a threshold.
+- The share on lab-in-the-loop science is now in the reading list. The question it raises waits for a weekday, so the companies can be checked by their news and filings first.
+- Proposed next: a cheap control, a plain nearest-neighbour forecaster with nothing learned, scored against the published AI-model results.
 
 Waiting on a human: nothing.
 
 ## From settle
 
-- share:749-ash-swifts was recorded but is neither in the hopper nor disregarded with a reason; offered again.
-- Takes not handled, offered again tomorrow: share:749-ash-swifts
-- Searches: arxiv 2.
+- share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.
+- Searches: openalex 14, github 3, openalex-cites 2, s2 1, openalex (regional) 1, nsf 1, arxiv 1.

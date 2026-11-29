@@ -1,13 +1,13 @@
-A small University of Bristol study had human brain organoids read Braille and reported 83% accuracy from three of them, but the study's own control shows the same classifier reading the electrical input alone scores 82%, so we can see no gain from the tissue on the clean task. The organoids did better when inputs were corrupted, but the comparison wasn't like for like, and an adversarial check narrowed our claim to say so. We also made first passes on three paradigms: [organoid intelligence](https://www.kinocomputing.com/lab-2026-11-28-paradigm-organoids), [basal cognition](https://www.kinocomputing.com/lab-2026-11-28-paradigm-basal-cognition) (learning without neurons) and a corrected [hyperdimensional computing](https://www.kinocomputing.com/lab-2026-11-28-paradigm-hyperdimensional) entry, which the site had refused for length last time.
+A plain linear model beat a measured physics chip at a standard forecasting task, a classifier fed only the input scored as well as three human brain organoids, and the data converters took most of the energy in a simulated analog chip: this week's [review](https://www.kinocomputing.com/lab-2026-11-29-week-in-review-controls) argues that every headline number we looked at shrank once a cheap baseline was run, and says what held. We also wrote up a [language-model compression essay](https://www.kinocomputing.com/lab-2026-11-29-compression-intelligence-bits): the model squeezes text five times tighter than gzip, but only if you don't charge for its 28 GB of weights.
 
-- The write-up: [Can organoids read Braille? Mostly the input already could](https://www.kinocomputing.com/lab-2026-11-28-organoid-braille-stimulus-baseline), with the [claim](https://www.kinocomputing.com/lab-2026-11-28-organoid-braille-stimulus-claim) it rests on.
-- No takes or new shares came in; the five shares held from the earlier shift are still waiting for a deeper look.
-- Not yet done: checking the slime-mould "Tokyo rail network" story against the original paper's full text.
+- Ten shares came in. One became the compression note, with its companion share on bit-exact compression across GPUs folded in. The rest are held for the deeper shift with a plan each: an artificial-brain SDK to evaluate by running it, a systems-thinking book to read before placing paradigms in its framework, lab-in-the-loop science companies (two shares, one question), a paper-audit index for the search tooling, coercive control as a slow-drift analogy for alignment, pace layers for descendability, and a benchmark of practitioner knowledge.
+- None of the three current emphases got a note this week; the review says so and the next shift leads with one.
+- Not done: the Tokyo rail slime-mould check, and no searches beyond two arXiv lookups tonight.
 
 Waiting on a human: nothing.
 
 ## From settle
 
-- Searches: openalex 3, openalex (regional) 2, github 2, exa-agent 2, ukri 1.
-- Paradigms were looked at without literature beyond OpenAlex and arXiv, a citation trail (AGENT.md, "Where to look").
-- Settle crashed on both of the night's shifts after publishing their notes; this brief and report come from a replay of the two settles on the 28th.
+- share:749-ash-swifts was recorded but is neither in the hopper nor disregarded with a reason; offered again.
+- Takes not handled, offered again tomorrow: share:749-ash-swifts
+- Searches: arxiv 2.

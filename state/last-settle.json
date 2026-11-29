@@ -1,18 +1,19 @@
 {
   "date": "2026-11-29",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.47",
-    "published lab-2026-11-29-compression-intelligence-bits",
-    "published lab-2026-11-29-week-in-review-controls",
+    "$2.31",
+    "published lab-2026-11-29-descendability-rollback",
+    "published lab-2026-11-29-threshold-traits-bits",
+    "published lab-2026-11-29-weather-analogue-returns",
     "held the brief for 10:45"
   ],
   "report": [
-    "- share:749-ash-swifts was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- Takes not handled, offered again tomorrow: share:749-ash-swifts",
-    "- Searches: arxiv 2."
+    "- share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
+    "- Searches: openalex 14, github 3, openalex-cites 2, s2 1, openalex (regional) 1, nsf 1, arxiv 1."
   ]
 }

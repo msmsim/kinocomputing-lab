@@ -38,3 +38,5 @@ override are analogies until something carries them over)? Say which, per claim.
 
 - 2026-11-22 (shift 9): opened from the PI's take. Not started; no claim.
 - 2026-11-24: the PI's note 'Grown, not imagined' (descent by encounter, a meander as a record) is material here: a meander is a gated descent with no designer. Answered in public; open: what counts as the 'encounter' in a trained network?
+
+2026-11-29 (shift 2): published lab-2026-11-29-descendability-rollback (Santa Feist), a sketch: descent passes only what repeats; the gate tightens as a layer's undo cost rises; biology pays with copies (selection), software could pay with rollback (checkpoint, test against old skills, revert). Evidence: Waddington 1953 genetic assimilation (~14 generations), McCloskey & Cohen 1989, Rao's pace-layers post (share 880-pearl-kites). Proposed test: a small network trained in stages, each update kept only if it passes a held-out check of old skills, vs writing every update straight in.
