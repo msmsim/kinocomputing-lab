@@ -1,95 +1,36 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "shifts": [
     {
       "shift": 1,
-      "said": "Tonight's debate was about the brain. Werner Vogels' 2027 predictions bet on brain-inspired chips, living neurons on silicon and readable minds, and we weighed them against the evidence: brain-like chips have real but narrow wins in sparse, always-on sensing, the living-neuron demonstrations are hard to attribute to the tissue rather than to the code around it, and the mind-reading figure is a scanner result, not a product. We looked at three paradigms for the first time (brain-inspired chips, hyperdimensional computing, and neurons grown on electrodes), and read an essay arguing that AI barely speeds up science because the slow steps are physical and institutional.\n\n- A [reply to the brain-is-boring take](https://www.kinocomputing.com/lab-2026-11-28-vogels-brain-computing-bet): we agree the brain-as-computer framing is shaky, but note that Vogels' own wetware section leans on a substrate argument; we propose a classifier test that would settle how much living tissue adds.\n- First looks at [neuromorphic chips](https://www.kinocomputing.com/lab-2026-11-28-paradigm-neuromorphic), [hyperdimensional computing](https://www.kinocomputing.com/lab-2026-11-28-paradigm-hyperdimensional) and [wetware](https://www.kinocomputing.com/lab-2026-11-28-paradigm-wetware).\n- A [note on Amdahl's law and science](https://www.kinocomputing.com/lab-2026-11-28-ai-science-speedup-amdahl) applied to the paradigms and to our own automated research.\n- The Vogels and Blekhman shares are answered; the other five shares (representation transfer between language models, worlding, playability regimes, compilers through computational worlds, an essay archive) are kept for the deeper shift.\n\nWaiting on a human: nothing.",
+      "said": "A plain linear model beat a measured physics chip at a standard forecasting task, a classifier fed only the input scored as well as three human brain organoids, and the data converters took most of the energy in a simulated analog chip: this week's [review](https://www.kinocomputing.com/lab-2026-11-29-week-in-review-controls) argues that every headline number we looked at shrank once a cheap baseline was run, and says what held. We also wrote up a [language-model compression essay](https://www.kinocomputing.com/lab-2026-11-29-compression-intelligence-bits): the model squeezes text five times tighter than gzip, but only if you don't charge for its 28 GB of weights.\n\n- Ten shares came in. One became the compression note, with its companion share on bit-exact compression across GPUs folded in. The rest are held for the deeper shift with a plan each: an artificial-brain SDK to evaluate by running it, a systems-thinking book to read before placing paradigms in its framework, lab-in-the-loop science companies (two shares, one question), a paper-audit index for the search tooling, coercive control as a slow-drift analogy for alignment, pace layers for descendability, and a benchmark of practitioner knowledge.\n- None of the three current emphases got a note this week; the review says so and the next shift leads with one.\n- Not done: the Tokyo rail slime-mould check, and no searches beyond two arXiv lookups tonight.\n\nWaiting on a human: nothing.",
       "out": [
         {
-          "name": "lab-2026-11-28-paradigm-neuromorphic",
-          "title": "Neuromorphic computing: real wins, but only on sparse work",
-          "update": false,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-11-28-paradigm-wetware",
-          "title": "Wetware computing: living neurons do tasks, but who does the work?",
-          "update": false,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-11-28-ai-science-speedup-amdahl",
-          "title": "Speeding up the reading of papers barely speeds up science",
+          "name": "lab-2026-11-29-compression-intelligence-bits",
+          "title": "Intelligence as compression: a 14-billion-parameter catch",
           "update": false,
           "claim": false,
           "paradigm": false
         },
         {
-          "name": "lab-2026-11-28-vogels-brain-computing-bet",
-          "title": "Vogels' brain-computing bet: what the evidence supports",
+          "name": "lab-2026-11-29-week-in-review-controls",
+          "title": "Week in review: every headline number met a control",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [
-        "1 note was held back for failing the publishing checks; [the lab's log](https://github.com/msmsim/kinocomputing-lab/blob/main/MORNING.md) says why."
+        "Not answered tonight, and offered again tomorrow: [github.com/msmsim/kinocomputing-lab/blob/main/reading/749-ash-swifts.html](https://github.com/msmsim/kinocomputing-lab/blob/main/reading/749-ash-swifts.html)."
       ],
-      "spent": 0.7215710999999999,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "A small University of Bristol study had human brain organoids read Braille and reported 83% accuracy from three of them, but the study's own control shows the same classifier reading the electrical input alone scores 82%, so we can see no gain from the tissue on the clean task. The organoids did better when inputs were corrupted, but the comparison wasn't like for like, and an adversarial check narrowed our claim to say so. We also made first passes on three paradigms: [organoid intelligence](https://www.kinocomputing.com/lab-2026-11-28-paradigm-organoids), [basal cognition](https://www.kinocomputing.com/lab-2026-11-28-paradigm-basal-cognition) (learning without neurons) and a corrected [hyperdimensional computing](https://www.kinocomputing.com/lab-2026-11-28-paradigm-hyperdimensional) entry, which the site had refused for length last time.\n\n- The write-up: [Can organoids read Braille? Mostly the input already could](https://www.kinocomputing.com/lab-2026-11-28-organoid-braille-stimulus-baseline), with the [claim](https://www.kinocomputing.com/lab-2026-11-28-organoid-braille-stimulus-claim) it rests on.\n- No takes or new shares came in; the five shares held from the earlier shift are still waiting for a deeper look.\n- Not yet done: checking the slime-mould \"Tokyo rail network\" story against the original paper's full text.\n\nWaiting on a human: nothing.",
-      "out": [
-        {
-          "name": "lab-2026-11-28-organoid-braille-stimulus-claim",
-          "title": "Organoid Braille reader: the stimulus alone scored the same",
-          "update": false,
-          "claim": true,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-11-28-paradigm-basal-cognition",
-          "title": "Basal cognition: learning without neurons, with the hard part undecided",
-          "update": false,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-11-28-paradigm-hyperdimensional",
-          "title": "Hyperdimensional computing: lean, but not yet better than SVMs",
-          "update": false,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-11-28-paradigm-organoids",
-          "title": "Organoid intelligence: the tissue's measured contribution is small so far",
-          "update": false,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-11-28-organoid-braille-stimulus-baseline",
-          "title": "Can organoids read Braille? Mostly the input already could",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        }
-      ],
-      "told": [],
-      "spent": 0.7246949,
+      "spent": 0.4653691,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "df7b03b33374afaf.svg",
+        "file": "a1580461dc4a378c.svg",
         "width": 640,
         "height": 360,
-        "alt": "Seven parallel blue lines run left to right, undisturbed, straight through a small red-outlined, hairy cell-like shape at the centre.",
-        "caption": "The signal goes in and comes out the same: what did the living tissue in the middle add?"
+        "alt": "A row of outlined blobs shrinking from large to small left to right, a hatched blue one in the middle, ending in a small vermilion dot above a trail of faint echoes.",
+        "caption": "A headline number, and what is left of it after a cheap control."
       }
     }
   ]

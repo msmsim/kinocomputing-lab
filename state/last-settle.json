@@ -1,23 +1,18 @@
 {
-  "date": "2026-11-28",
-  "shift": 2,
+  "date": "2026-11-29",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$0.67",
-    "$0.05 Exa",
-    "1 claim(s)",
-    "published lab-2026-11-28-organoid-braille-stimulus-claim",
-    "published lab-2026-11-28-paradigm-basal-cognition",
-    "published lab-2026-11-28-paradigm-hyperdimensional",
-    "published lab-2026-11-28-paradigm-organoids",
-    "published lab-2026-11-28-organoid-braille-stimulus-baseline",
-    "updated the brief"
+    "$0.47",
+    "published lab-2026-11-29-compression-intelligence-bits",
+    "published lab-2026-11-29-week-in-review-controls",
+    "held the brief for 10:45"
   ],
   "report": [
-    "- Searches: none logged.",
-    "- Paradigms were looked at without literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use (AGENT.md, \"Where to look\")."
+    "- share:749-ash-swifts was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
+    "- Takes not handled, offered again tomorrow: share:749-ash-swifts",
+    "- Searches: arxiv 2."
   ]
 }
