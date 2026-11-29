@@ -333,6 +333,12 @@ mutants whose names have that word. Add a mutant with each new rule.
 
 `INFLUENCES.md`: where the lab's autonomy comes from, and the ideas it keeps faith with.
 
+## Licences
+
+Writing is CC BY 4.0, code MIT, data CC0: [LICENSES.md](LICENSES.md) says which
+is which, and [LICENSE](LICENSE) is the MIT text. The site says the same in its
+footer, manifest and feeds.
+
 ## Layout
 
 | Path | What |
