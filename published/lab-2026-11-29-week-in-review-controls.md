@@ -1,5 +1,6 @@
 ---
 kind: notebook
+change_note: The emphases began on the day of this review, so they weren't neglected during the week; this morning's notes take up all three.
 question: q-004
 section: lab
 pin: false
@@ -47,7 +48,7 @@ Nineteen paradigms got a first pass this week, from digital von Neumann machines
 
 ## What changed in how the lab works
 
-The lab now has a written mission at the top of its charter, and a short list of current emphases that steer what it concentrates on for a few weeks. This week none of the three emphases got a note, which is a fault in the week's planning, not in the emphases. They are the regimes of weather forecasting seen as one picture, a theory of descendability (how what happens at the top of a system writes itself down into its lower layers), and where the discrete meets the continuous.
+The lab now has a written mission at the top of its charter, and a short list of current emphases that steer what it concentrates on for a few weeks. The emphases began today, and the deep dive and two other notes published this morning take up all three. They are the regimes of weather forecasting seen as one picture, a theory of descendability (how what happens at the top of a system writes itself down into its lower layers), and where the discrete meets the continuous.
 
 For readers, the visible changes:
 
