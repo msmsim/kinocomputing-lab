@@ -130,7 +130,7 @@ const MUTANTS = [
   ["settle doesn't check its own work", "tools/settle.mjs", "if (broken.length) {", "if (false) {"],
   ["a lost page passes settle's checks", "tools/settle.mjs", "  if (!notePath(n.name)) broken.push(", "  if (false) broken.push("],
   ["a lost claim passes settle's checks", "tools/settle.mjs", "if (committed.some((line, i) => claimsNow[i] !== line)) broken.push(", "if (false) broken.push("],
-  ["what a shift asked goes unrecorded", "tools/settle.mjs", "asks: asksIn(shiftSaid),", "asks: [],"],
+  ["what a shift asked goes unrecorded", "tools/settle.mjs", "asks: [...asksIn(shiftSaid), ...promiseAsks],", "asks: [...promiseAsks],"],
   ["the week counts the PI's attention from before it", "tools/week.mjs", 'readJsonl(join(lab, "state/attention.jsonl")).filter((a) => inWeek(a.date));', 'readJsonl(join(lab, "state/attention.jsonl"));'],
   ["the fast lane lets the mutant runner change", "tools/fast-lane.mjs", "/^test\\/[a-z0-9-]+\\.test\\.mjs$/,", '"test/",'],
   ["the fast lane lets tests be taken out", "tools/fast-lane.mjs", "if (testLinesRemoved) return", "if (false) return"],
@@ -161,6 +161,13 @@ const MUTANTS = [
   ["the depth shift leads with any emphasis", "tools/emphases.mjs", "return [...current].sort((a, b) => (counts[a.id]?.last ?? \"\") .localeCompare(counts[b.id]?.last ?? \"\"))[0] ?? null;", "return current[0] ?? null;"],
   ["ended emphases still steer", "tools/emphases.mjs", "(!e.until || date <= e.until)", "true"],
   ["the week has no edge", "tools/emphases.mjs", "if (day > daysBefore(date, 7)) c.week += 1;", "c.week += 1;"],
+  ["owed work left out of the briefing", "tools/prepare.mjs", "  ...owedSection(readLedger(LAB)),\n", ""],
+  ["the week's promises unsaid", "tools/prepare.mjs", "    ...(week.promises.length ? [", "    ...(false ? ["],
+  ["regional searches not counted", "tools/promises.mjs", "if (regional >= looked.length) return", "if (true) return"],
+  ["never escalated", "tools/promises.mjs", ".filter((p) => p.running >= 2);", ".filter((p) => p.running >= 3);"],
+  ["a shift may rewrite the ledger", "tools/settle.mjs", "writeFileSync(ledgerPath, [...ledgerCommitted,", "writeFileSync(ledgerPath, [...ledgerNow,"],
+  ["a new emphasis counted behind", "tools/promises.mjs", "filter((e) => days(date, e.from) >= 7)", "filter((e) => days(date, e.from) >= 0)"],
+  ["the unlooked-at late from the start", "tools/promises.mjs", "days(date, p.last_checked ?? dates[0]) > cycle", "days(date, p.last_checked ?? \"2000-01-01\") > cycle"],
   ["a new emphasis is called neglected", "tools/prepare.mjs", "${e.from > week.since ? `new, from ${e.from}` : \"running\"}", "running"],
   ["an emphasis behind goes unsaid", "tools/emphases.mjs", "...(behind.length ? [", "...(false ? ["],
   ["Matt's order ignored", "tools/emphases.mjs", "all.sort((a, b) => a.order - b.order || a.id.localeCompare(b.id));", ""],
@@ -242,7 +249,7 @@ if (since) {
 // What a copy of the lab needs to run its tests, and no more: the machinery,
 // the tests, and what they read. Not its history or state (the tests build
 // their own), nor caches; its packages linked, not copied.
-const NEEDED = ["tools", "test", "config", "voices", ".github", "AGENT.md", "CHARTER.md", "package.json", ".nvmrc", "reading/_note.html"];
+const NEEDED = ["tools", "test", "config", "voices", ".github", "AGENT.md", "CHARTER.md", "README.md", "LICENSE", "LICENSES.md", "package.json", ".nvmrc", "reading/_note.html"];
 function copyLab() {
   const root = mkdtempSync(join(tmpdir(), "mutant-"));
   for (const path of NEEDED) {

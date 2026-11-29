@@ -24,7 +24,7 @@ import { fileURLToPath } from "node:url";
  */
 export const JUDGES = {
   lab: [
-    ".github/", "tools/build.mjs", "tools/fast-lane.mjs", "tools/restore-machinery.sh",
+    ".github/", "tools/build.mjs", "tools/fast-lane.mjs", "tools/restore-machinery.sh", "tools/promises.mjs",
     "test/mutants.mjs", "test/mutants.json", "test/helpers.mjs",
     "CHARTER.md", "AGENT.md", "BUILD.md", "config/", "emphases/", "package.json", "package-lock.json", ".nvmrc",
     // The lab's record and its work: the research shifts' to write.

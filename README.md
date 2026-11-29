@@ -139,6 +139,25 @@ in review takes each in turn, and settle sends the list to the site
 (`notes/_emphases.json`), whose About page gives the current ones a nod
 and links here (`tools/emphases.mjs`).
 
+## Promises
+
+What the lab owes, and how often (`tools/promises.mjs`): each paradigm
+looked at gets a search in the night's region; a paradigm pass uses every
+kind of looking; every paradigm is looked at within its cycle; each emphasis
+running a week or more gets two notes in any seven days; each day publishes
+its floor; the monthly visibility check is done in the month's first shift.
+Settle checks each against the record (the search log, the paradigm list,
+what's published, `audits/`), never against what the shift says, and
+appends the result to `state/promises.jsonl`, append-only like the claims.
+
+A miss with work to make up opens the next briefing as **Owed**. A promise
+missed at two checks running goes to the PI: in the brief, and among the
+week's asks, since that usually means the promise or the machinery is wrong
+rather than the shift. The week in review counts each promise kept and
+missed. To add one: a line in `PROMISES`, its check in `CHECKS`, and a test
+that breaks it on purpose (`test/promises.test.mjs`). The build shift can't
+change the file (`tools/build.mjs`, JUDGES).
+
 ## Sundays
 
 No rotation. The first shift writes **the week in review**, which is held

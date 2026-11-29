@@ -14,6 +14,7 @@ import { LAB, allowance, dayOf, frontMatter, json, now, readJson, readJsonl, reg
 import { weekInReview } from "./week.mjs";
 import { briefingSection, coverage, currentOn, leading, readEmphases } from "./emphases.mjs";
 import { missionOf } from "./mission.mjs";
+import { owedSection, readLedger } from "./promises.mjs";
 import { searchMore } from "./sources.mjs";
 import { readingShares, takeSteers, staleThreads, fetchJson } from "./steers.mjs";
 import { search } from "./search.mjs";
@@ -222,6 +223,8 @@ const lines = [
   "",
   // The mission first: every shift works under it (CHARTER.md, "Mission").
   ...(mission ? ["## The mission", "", mission, ""] : []),
+  // Then what the lab owes from promises it missed (tools/promises.mjs).
+  ...owedSection(readLedger(LAB)),
   `Run kind: **${money.kind}**. Model ${model}, up to $${modelUsd.toFixed(2)}.` +
     (exaUsd ? ` Exa search up to $${exaUsd.toFixed(2)} (\`node tools/search.mjs exa "…"\`).` : " Exa search is off tonight; arXiv and OpenAlex are free.") +
     ` Bank $${money.bank.toFixed(2)}.`,
@@ -260,6 +263,12 @@ const lines = [
       "",
       // One that began during the week has had less than a week: new, not neglected.
       ...week.emphases.flatMap((e) => [`- ${e.title} (\`${e.id}\`, ${e.from > week.since ? `new, from ${e.from}` : "running"}, until ${e.until ?? "Matt ends it"}): ${e.notes.length ? e.notes.join("; ") : e.from > week.since ? "nothing yet, as it began this week: say it's new, not that it was neglected" : "nothing this week"}`]),
+      "",
+    ] : []),
+    ...(week.promises.length ? [
+      "The lab's promises this week (tools/promises.mjs), each checked at settle against the record: say plainly what was kept and what slipped.",
+      "",
+      ...week.promises.map((p) => `- ${p.what}: kept ${p.kept}, missed ${p.missed}`),
       "",
     ] : []),
     `Shipped on the roadmap this week (${config.kinocomputing.origin}roadmap), the headlines that moved to Done:`,

@@ -10,6 +10,7 @@ import { join } from "node:path";
 import { frontMatter, readJson, readJsonl } from "./lib.mjs";
 import { doneOn, itemsOf, shippedBetween } from "./shipped.mjs";
 import { currentOn, readEmphases } from "./emphases.mjs";
+import { readLedger, weekOf } from "./promises.mjs";
 
 // Commits that are the machinery running, not anyone changing it.
 const ROUTINE = /^(night shift |local shift |lab: |release: |build: |roadmap: |blyg: record state|motes: publish|subset: )/;
@@ -91,6 +92,8 @@ export async function weekInReview(lab, today, { siteRepo = null, fetchJson = nu
     attention,
     // Each current emphasis, with the week's notes that served it.
     emphases: currentOn(readEmphases(lab).all, today).map((e) => ({ id: e.id, title: e.title, from: e.from, until: e.until, notes: notes.filter((n) => n.emphasis === e.id).map((n) => n.title) })),
+    // Each promise checked this week: kept and missed.
+    promises: weekOf(readLedger(lab), since),
     shipped: siteRepo && fetchJson ? await siteShipped(siteRepo, since, today, fetchJson) : [],
     changes: {
       lab: labChanges(lab, since),

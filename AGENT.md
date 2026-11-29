@@ -72,7 +72,11 @@ says.
    default) or `deep` (a larger budget, for an analysis or a heavier
    experiment), and the time the shift is stopped at. A shift is stopped at
    that time whether it has finished or not, so plan to the clock as well
-   as the budget.
+   as the budget. If the briefing has an **Owed** section, that's a
+   promise the lab missed (a region not searched, a paradigm past its
+   cycle, an emphasis behind, the monthly check): make it up first, then
+   tonight's own work. Settle checks it again against the record, not
+   against what you say; `state/promises.jsonl` is settle's alone.
 
 2. **Handle every take.** For each of the PI's takes in the briefing, decide
    what it means: a new question, a change to a question's priority or

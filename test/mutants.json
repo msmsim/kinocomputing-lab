@@ -44,6 +44,11 @@
     "test": "settle checks its own work: a broken promise is reported in MORNING.md and fails the run",
     "site": "41b83ebf6417"
   },
+  "a new emphasis counted behind": {
+    "file": "test/promises.test.mjs",
+    "test": "the emphases: one running a week or more needs its notes in seven days; a new one isn't behind yet",
+    "site": "6da53768a129"
+  },
   "a new emphasis is called neglected": {
     "file": "test/paradigms.test.mjs",
     "test": "a Sunday: the week in review first, then the deep dive or roundtable on the deep model, with a longer clock, from the bank; a floor of two",
@@ -63,6 +68,11 @@
     "file": "test/nights.test.mjs",
     "test": "emphases are Matt's: a shift's edits to them are put back before settle, a new one taken out; a build's change to them goes to the PI",
     "site": "bd317a684000"
+  },
+  "a shift may rewrite the ledger": {
+    "file": "test/promises.test.mjs",
+    "test": "through the nights: a miss is owed first thing next shift; a shift's edit to the ledger is put back; two running reach the brief and the week's asks; kept clears it",
+    "site": "df6e31526d07"
   },
   "a shift with no cost report costs nothing": {
     "file": "test/nights.test.mjs",
@@ -259,6 +269,11 @@
     "test": "emphases: a malformed file is named, not used; Matt's order; the week is seven days; the lead is the one served longest ago",
     "site": "1d7ac84d5eed"
   },
+  "never escalated": {
+    "file": "test/promises.test.mjs",
+    "test": "the ledger: what's owed is each promise's latest miss; two running is for Matt; a kept one clears it; the week counts both",
+    "site": "3d51ba835df2"
+  },
   "no account of the day to lead": {
     "file": "test/shares.test.mjs",
     "test": "a short day is reported by its last shift, counting both",
@@ -294,6 +309,11 @@
     "test": "render: a note opens with a lead, not a label, a list or nothing",
     "site": "18ea48e4cd74"
   },
+  "owed work left out of the briefing": {
+    "file": "test/promises.test.mjs",
+    "test": "through the nights: a miss is owed first thing next shift; a shift's edit to the ledger is put back; two running reach the brief and the week's asks; kept clears it",
+    "site": "974b572c6a3b"
+  },
   "paradigm entries any length": {
     "file": "test/paradigms.test.mjs",
     "test": "paradigm rotation: tonight's paradigms in the briefing; entries publish as quotable fragments; the tracker quotes them; the rotation moves on only for those published",
@@ -308,6 +328,11 @@
     "file": "test/unit.test.mjs",
     "test": "search: the regional lens filters OpenAlex by country; patents go through Exa's Google Patents",
     "site": "9a2e7d5d6351"
+  },
+  "regional searches not counted": {
+    "file": "test/promises.test.mjs",
+    "test": "the regional lens: one regional search per paradigm looked at, or it's owed, naming the region's countries and the paradigms",
+    "site": "1d16808b288a"
   },
   "replication ignores a changed result": {
     "file": "test/unit.test.mjs",
@@ -624,6 +649,11 @@
     "test": "paradigm rotation: tonight's paradigms in the briefing; entries publish as quotable fragments; the tracker quotes them; the rotation moves on only for those published",
     "site": "3eefb2359019"
   },
+  "the unlooked-at late from the start": {
+    "file": "test/promises.test.mjs",
+    "test": "the rotation: a paradigm past its cycle is late, oldest first; one never looked at is late only once the first cycle is out",
+    "site": "e53b1bd8b2c0"
+  },
   "the week counts headlines from outside the week": {
     "file": "test/unit.test.mjs",
     "test": "the week's changes: people's commits to the lab and the site, not the machinery running",
@@ -648,6 +678,11 @@
     "file": "test/paradigms.test.mjs",
     "test": "a Sunday: the week in review first, then the deep dive or roundtable on the deep model, with a longer clock, from the bank; a floor of two",
     "site": "f55fad9b0753"
+  },
+  "the week's promises unsaid": {
+    "file": "test/paradigms.test.mjs",
+    "test": "a Sunday: the week in review first, then the deep dive or roundtable on the deep model, with a longer clock, from the bank; a floor of two",
+    "site": "3dcf6cd96dda"
   },
   "the whole roadmap history named in the first brief": {
     "file": "test/days.test.mjs",
@@ -682,7 +717,7 @@
   "what a shift asked goes unrecorded": {
     "file": "test/days.test.mjs",
     "test": "a day of two shifts: the first takes its share, the second has the rest and no rotation; fifteen notes a day, claims included; one brief, updated with both",
-    "site": "a893987d1dcb"
+    "site": "b84d02b8b8f4"
   },
   "write-ups quotable": {
     "file": "test/claims.test.mjs",

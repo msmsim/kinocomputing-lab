@@ -31,6 +31,7 @@ import { dueAt, hold, release } from "./release.mjs";
 import { itemsOf, shippedFor } from "./shipped.mjs";
 import { currentOn, forSite, readEmphases } from "./emphases.mjs";
 import { missionOf } from "./mission.mjs";
+import { KINDS, checkPromises, escalated, readLedger, WHAT as PROMISED } from "./promises.mjs";
 
 const ORIGIN = readJson(join(LAB, "config/lab.json")).kinocomputing.origin;
 
@@ -491,13 +492,7 @@ if (unvisited.length) report.push(`- Tonight's paradigms not looked at, so they 
 // Where the shift looked (AGENT.md, "Where to look"): every search it ran,
 // by source, and each kind of looking a paradigm pass owes that it skipped.
 const searched = readJsonl(join(LAB, "state/search-log.jsonl")).filter((s) => s.date === run.date && Number(s.shift ?? 1) === SHIFT);
-const KINDS = {
-  "literature beyond OpenAlex and arXiv": (s) => ["s2", "europepmc"].includes(s.source),
-  "a citation trail": (s) => /-(?:cites|refs)$/.test(s.source),
-  "the regional lens": (s) => Boolean(s.country) || ["ukri", "openaire"].includes(s.source),
-  "money": (s) => ["nsf", "nih", "ukri", "openaire", "edgar"].includes(s.source),
-  "what an outsider can use": (s) => ["github", "zenodo"].includes(s.source) || s.patents,
-};
+// The kinds of looking: KINDS, in tools/promises.mjs.
 if (searched.length || looked.size) {
   const bySource = new Map();
   for (const s of searched) {
@@ -519,6 +514,35 @@ const dayTotal = earlierToday + out.length;
 if (SHIFT >= (config.shifts?.per_day ?? 1) && dayTotal < floor) {
   report.push(`- Published ${dayTotal} note(s) today, under the daily minimum of ${floor}.`);
   told.push(`${dayTotal === 0 ? "Nothing was" : `Only ${dayTotal} note${dayTotal === 1 ? " was" : "s were"}`} published today, short of the lab's daily ${floor}.`);
+}
+
+// The lab's promises (tools/promises.mjs): each checked against the record,
+// appended to the ledger, which is append-only like the claims: a shift's
+// edit to what's there is put back. A miss is owed work in the next
+// briefing; two running go to Matt.
+const ledgerPath = join(LAB, "state/promises.jsonl");
+let ledgerCommitted = [];
+try {
+  ledgerCommitted = execFileSync("git", ["show", "HEAD:state/promises.jsonl"], { cwd: LAB, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).split("\n").filter((l) => l.trim());
+} catch {
+  ledgerCommitted = [];
+}
+const ledgerNow = existsSync(ledgerPath) ? readFileSync(ledgerPath, "utf8").split("\n").filter((l) => l.trim()) : [];
+if (ledgerCommitted.some((line, i) => ledgerNow[i] !== line) || ledgerNow.length !== ledgerCommitted.length) {
+  report.push("- The promises ledger (state/promises.jsonl) was edited during the shift; put back. Only settle writes it.");
+}
+const checked = checkPromises({
+  lab: LAB, config, run, date: run.date, shift: SHIFT, lastShift: SHIFT >= (config.shifts?.per_day ?? 1),
+  looked: [...looked], searched, dayTotal, floor,
+});
+writeFileSync(ledgerPath, [...ledgerCommitted, ...checked.map((c) => JSON.stringify(c))].map((l) => `${l}\n`).join(""));
+const ledgerLines = ledgerCommitted.length + checked.length;
+const promiseAsks = [];
+for (const c of checked.filter((c) => c.outcome === "missed")) report.push(`- Promise missed: ${PROMISED[c.id]} (${c.detail}).${c.owed ? " Owed next shift." : ""}`);
+for (const e of escalated(readLedger(LAB)).filter((e) => checked.some((c) => c.id === e.id))) {
+  const ask = `The lab has missed a promise ${e.running} checks running: ${PROMISED[e.id]} (${e.last.detail}). Is the promise, or the machinery, wrong?`;
+  promiseAsks.push(ask);
+  told.push(ask);
 }
 
 // The day's picture: every brief opens with one (AGENT.md, "The brief"). The
@@ -685,7 +709,7 @@ writeFileSync(join(LAB, "state/last-settle.json"), json({ date: run.date, shift:
 // review counts both (tools/week.mjs), since the PI's attention is a ceiling
 // on how much the lab can do (INFLUENCES.md, "The attention ceiling").
 appendFileSync(join(LAB, "state/attention.jsonl"), `${JSON.stringify({
-  date: run.date, shift: SHIFT, asks: asksIn(shiftSaid),
+  date: run.date, shift: SHIFT, asks: [...asksIn(shiftSaid), ...promiseAsks],
   takes: run.steers.filter((st) => !st.share).length, shares: run.steers.filter((st) => st.share).length,
 })}\n`);
 
@@ -707,6 +731,7 @@ if (briefPage && !notePath(BRIEF)) broken.push("the brief was written but is nei
 if (existsSync(pictureDir)) broken.push("the day's picture is still in outbox/brief/");
 const claimsNow = existsSync(claimsPath) ? readFileSync(claimsPath, "utf8").split("\n").filter((l) => l.trim()) : [];
 if (committed.some((line, i) => claimsNow[i] !== line)) broken.push("a committed claim was lost or changed in state/claims.jsonl");
+if (readJsonl(ledgerPath).length !== ledgerLines) broken.push(`state/promises.jsonl has ${readJsonl(ledgerPath).length} lines, not the ${ledgerLines} settle left`);
 if (readJsonl(spendPath).length !== spendBefore + spendAppended) broken.push(`state/spend.jsonl has ${readJsonl(spendPath).length} lines, not the ${spendBefore + spendAppended} settle left`);
 const settledNow = readJson(join(LAB, "state/last-settle.json"), {});
 if (settledNow.date !== run.date || !(settledNow.shifts ?? []).includes(SHIFT)) broken.push("state/last-settle.json doesn't record this shift");
