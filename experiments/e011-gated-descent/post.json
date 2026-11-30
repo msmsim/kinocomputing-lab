@@ -1,0 +1,27 @@
+{
+  "single_0.001": 0.5309947748702951,
+  "single_0.002": 0.32489752834599783,
+  "single_0.005": 0.2709998431844156,
+  "fast_lr_0.01": {
+    "never": 0.857,
+    "write-all": 0.2985,
+    "gated": 0.284,
+    "gated_beats_writeall_streams": 23,
+    "gated_beats_single0.005_streams": 10
+  },
+  "fast_lr_0.02": {
+    "never": 0.7948,
+    "write-all": 0.5264,
+    "gated": 0.454,
+    "gated_beats_writeall_streams": 30,
+    "gated_beats_single0.005_streams": 0
+  },
+  "fast_lr_0.05": {
+    "never": 1.7061,
+    "write-all": 1.7225,
+    "gated": 1.5781,
+    "gated_beats_writeall_streams": 30,
+    "gated_beats_single0.005_streams": 0
+  },
+  "single_0.005_mean": 0.2709998431844156
+}

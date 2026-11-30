@@ -4,19 +4,19 @@
 
 The discrete, digital paradigm that has carried computing for seventy years is too energy-hungry and too disembodied to carry intelligence much further, and its era is ending. Kinocomputing exists to find what comes next before most people do, and to act on it. Computing tends to reward one dominant paradigm at a time, so the lab tests the alternatives, and the spaces between them, on evidence rather than stories; says which is most likely to dominate, and how sure it is; and moves early: from exploration to experiments, from experiments to products, and from products to the organisations that grow around them, so we're ahead of the majority when it arrives.
 
-Run kind: **light**. Model claude-sonnet-5-5, up to $0.76. Exa search up to $0.37 (`node tools/search.mjs exa "…"`). Bank $2.83.
+Run kind: **light**. Model claude-sonnet-5-5, up to $1.88. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $2.38.
 
-## Shift 1 of 2: breadth
+## Shift 2 of 2: depth
 
-The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
+The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.76. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 2 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $1.88. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **03:23 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **06:07 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -29,7 +29,7 @@ Weather forecasting runs in several regimes at once: the Met Office counts five,
 - The NWP horseshoe: https://www.kinocomputing.com/the-nwp-horseshoe
 - Thermodynamic computing doesn’t shortcut numerical weather prediction yet: https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr
 
-Notes in the last seven days: 1; last served 2026-11-29.
+Notes in the last seven days: 2; last served 2026-11-30.
 
 ### A theory of descendability (`descendability`, until 2027-01-10)
 
@@ -48,64 +48,17 @@ Some things are best described as discrete and others as continuous, and at some
 
 Notes in the last seven days: 1; last served 2026-11-29.
 
-Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
+**Tonight's lead: A theory of descendability** (`descendability`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
 
-Behind (fewer than 2 notes in seven days): The regimes of weather forecasting, as one picture; A theory of descendability; Where the discrete meets the continuous.
+Behind (fewer than 2 notes in seven days): A theory of descendability; Where the discrete meets the continuous.
 
 ## Tonight's paradigms
 
-The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days:
-
-- **Slime-mould and chemical computing** (`slime-mould-chemical`, Living substrates): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
-- **World models / JEPA** (`world-models`, Paradigms of intelligence): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
-- **Active inference / free-energy principle** (`active-inference`, Paradigms of intelligence): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
+None: `state/paradigms.json` is empty.
 
 ## The PI's takes and shares
 
-### share:836-olive-bitterns
-
-A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
-
-https://github.com/msmsim/kinocomputing-lab/blob/main/reading/836-olive-bitterns.html.
-
-> Shared: Technology | Recast Systems
-> Relevant for our interest in numerical weather prediction. Especially how meteorological engineering might show up in downstream NWP.
-> Excerpt: “Models validate and guide every operation we do. They enable us to gain additional insights from observations and iteratively improve as we collect more data. Entire physics engines have been ported over to GPUs to run simulations magnitudes faster than traditional platforms.”
-
-Links:
-- https://recastsystems.com/technology
-
-### share:853-moss-crows
-
-A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
-
-https://github.com/msmsim/kinocomputing-lab/blob/main/reading/853-moss-crows.html.
-
-> Shared: Zero to ASIC Courses | Zero to ASIC Course
-> Might be a path to reality.
-> Excerpt: “Learn to design your own ASIC and get it fabricated! Thanks to the open source Process Development Kit from Google and Skywater and the LibreLane ASIC flow, we now have the opportunity to get involved in this exciting field without signing NDAs or paying a fortune for tool licenses.”
-
-Links:
-- https://zerotoasiccourse.com/
-
-### share:937-olive-crows
-
-A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
-
-https://github.com/msmsim/kinocomputing-lab/blob/main/reading/937-olive-crows.html.
-
-> Shared: From Divergence to Liveness - by Venkatesh Rao
-> When I talk about analysing and thinking from the perspective of World Machines, this is what I mean. Liveness, New Nature and so on are the ways to approach problems and questions when we’re doing historical analysis.
-> Excerpt: “I don’t want to try and survey or summarize the enormous breadth and depth of history we covered this year (attend the two upcoming meetings for a sense of that), but the big takeaway for me from studying the phenomenology of divergence at Big History scale is that increasing material plenty over the last 400 years, provisioned by technology and market economics, has allowed us to retreat into increasingly solipsistic and divergent personal realities. What I call solipsistic reality tunnels. AI is merely the cherry on the top.”
-> Excerpt: “The Divergence Machine has made it increasingly possible to inhabit our preferred escaped realities safely and sustainably. Idiosyncratic epistemologies and ontologies are just two pieces of the puzzle. A great many other pieces had to come together for the machine to mature and reach its current stable operating condition. Material plenty. Workable plurality in polities. Ways of metabolizing revolutionary energies. The invention of “nature” itself and a more sophisticated relationship with it. The ideas of Adam Smith and Darwin. The invention of those amazing simulated imagined communities, nation-states. Encyclopedias. Global travel. The integration of the Americas into the world system, and the rise of the US into an underground empire. We read about all this in 2026.
-> And the old Modernity Machine had to continue to operate stably beneath this space of ever-ramifying and diverging solipsistic reality tunnels. Organizing trade and book-keeping, moving commodities, keeping the barbarian nomad periphery in check.”
-> Excerpt: “I’ve written a few things on the topic already, but I don’t yet have a firm handle on how to approach it through a reading program. We are hypothesizing that the Liveness Machine is just starting to take shape, so history is going to be less helpful for our explorations. We’re going to have to get into more speculative genres of inquiry. Of course, given that the “future is already here, just unevenly distributed,” we can probably find some food for thought in history and contemporary events, but it won’t be enough.
-> What I do have so far is a sort of central dogma — intelligence is already history. The emergence of AI will powerfully shape the future of course, but in an essential way it is more part of the end of the Dawn phase of the Divergence Machine. A marker of its maturation into the Day phase. It’s already priced in to WMT to a significant degree.”
-> Excerpt: “New Nature though, is going to embody artificial liveness somehow, and that’s not quite the same notion as artificial life. Artificial life is biomimicry. Artificial liveness is an embodiment of an emerging world-scale process metaphysics; a kind of diffuse infrastructural haunting, a technological elan vital starting to circulate across the planet.
-> That much is already clear from very early signs. There are signs ranging from micro to macro. The contours of the Liveness Machine are already forming. Our challenge is to learn to see them.”
-
-Links:
-- https://contraptions.venkateshrao.com/p/from-divergence-to-liveness?r=233ko&triedRedirect=true
+None since last night.
 
 ## Write-ups quoting an older version
 
@@ -125,15 +78,7 @@ None.
 
 ## New reading
 
-For q-018:
-
-- Dual-Context Analog Retrieval for Time Series Forecasting (2026-10-02) https://arxiv.org/abs/2610.03491v1
-- Conditional Regime Analog Forecasting with Trajectories: A Nonparametric Framework for Multivariate Probabilistic (2026-08-10) https://arxiv.org/abs/2608.09534v1
-- Kernel Methods for Stochastic Dynamical Systems with Application to Koopman Eigenfunctions: Feynman-Kac Representations and RKHS Approximation (2026-03-01) https://arxiv.org/abs/2603.01077v1
-
-For arXiv: Emerging Technologies (unconventional computing):
-
-- Multiphoton interference and internal phase references in classical shadow tomography of noisy linear-optical networks (2026-11-26) https://arxiv.org/abs/2611.35360v1
+None.
 
 ## Open questions
 
@@ -242,3 +187,6 @@ For arXiv: Emerging Technologies (unconventional computing):
 - lab-2026-11-29-threshold-traits-bits
 - lab-2026-11-29-weather-analogue-returns
 - lab-2026-11-29-week-in-review-controls
+- lab-2026-11-30-brief
+- lab-2026-11-30-cloud-seeding-forecast-in-the-loop
+- lab-2026-11-30-open-silicon-path-to-testing

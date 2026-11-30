@@ -79,3 +79,9 @@ Entry format:
 - Slime mould "redesigned the Tokyo rail network" (Tero et al. 2010; Nakagaki 2000 maze): status pending.
 - "The brain minimises free energy" (Friston 2010): pending.
 - RoboJEPA "first verified scaling law for a JEPA robotic world model": pending.
+
+## Worked 2026-11-30 (shift 2): "a slime mould redesigned the Tokyo rail network" (Tero et al., Science 327, 439-442, 22 Jan 2010, doi 10.1126/science.1177894; author manuscript read in full from the Hiroshima University repository, supplement not available)
+- Story as told: Science news "reproduces plan of Tokyo rail network"; Freakonomics "the mold forms the most lean and efficient network possible".
+- Chain: the experiment is Tero 2010 (the maze-solving, Nakagaki 2000, is a different, earlier result and is not the rail claim; not traced here).
+- What the paper says: 36 oat-flake sites at Tokyo-area cities, plasmodium started at Tokyo; results vary between runs; geography imposed by light for some runs. Relative to the minimum spanning tree: total length rail ~1.8 vs slime mould 1.75 +- 0.30 (n=21); travel distance 0.85 vs 0.85 +- 0.04; fraction of single faults that isolate a part 4% (rail) vs 14 +- 4% (lit) and 20 +- 13% (unlit). Conclusion: "similar characteristics". A separate mathematical model, with hand-picked parameters, matched the rail network or beat both on a benefit-cost ratio (0.7 vs about 0.5).
+- Status: **overstretched** (similar on cost and efficiency; worse on resilience; terrain imposed; one map). Not checked: later replications on other cities; supplement.

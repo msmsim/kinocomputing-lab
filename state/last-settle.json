@@ -1,22 +1,24 @@
 {
   "date": "2026-11-30",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.37",
-    "$0.07 Exa",
-    "published lab-2026-11-30-cloud-seeding-forecast-in-the-loop",
-    "published lab-2026-11-30-open-silicon-path-to-testing",
+    "$1.11",
+    "$0.01 Exa",
+    "2 claim(s)",
+    "published lab-2026-11-30-gated-descent-claim",
+    "published lab-2026-11-30-gated-descent-loses-to-slow-learning",
+    "published lab-2026-11-30-slime-mould-tokyo-rail-overstretched",
     "held the brief for 08:45"
   ],
   "report": [
+    "- Replication of e011-gated-descent on seed 2: agrees (gated_vs_best_single_rate_mean_error_reduction -4.5556, was -4.7607).",
     "- share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- Not published: lab-2026-11-30-paradigm-active-inference is a paradigm entry of 1637 characters; an entry is at most 1500.",
-    "- Not published: lab-2026-11-30-paradigm-slime-mould-chemical is a paradigm entry of 1807 characters; an entry is at most 1500.",
-    "- Not published: lab-2026-11-30-paradigm-world-models is a paradigm entry of 1706 characters; an entry is at most 1500.",
-    "- Tonight's paradigms not looked at, so they come round again: slime-mould-chemical, world-models, active-inference.",
-    "- Searches: openalex (regional) 3, exa-agent 3."
+    "- Searches: openalex 1, arxiv 1, europepmc 1, exa 1.",
+    "- Promise missed: at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate (1 of 4 with an image). Owed next shift.",
+    "- Promise missed: the monthly visibility check is done in the month's first shift (not done for 2026-11). Owed next shift."
   ]
 }

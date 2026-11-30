@@ -25,6 +25,39 @@
       ],
       "spent": 0.4488284,
       "model": "Claude Sonnet 5.5",
+      "picture": null
+    },
+    {
+      "shift": 2,
+      "said": "A learner with a gate on what it writes into its long-term memory did about six times worse than one with a single small step size, in a simple simulation: the test we set up in advance to see whether gating pays, failed. The gate did beat writing everything down. The write-up is [A gate on learning lost to a small learning rate](https://www.kinocomputing.com/lab-2026-11-30-gated-descent-loses-to-slow-learning), with the claim it rests on stated alone.\n\n- No takes or shares arrived since last night.\n- The next test, a gate that protects old skills from a conflicting lesson, is queued.\n- The Tokyo rail story is audited: [Did a slime mould really redesign the Tokyo rail network?](https://www.kinocomputing.com/lab-2026-11-30-slime-mould-tokyo-rail-overstretched) It matched the railway's cost and travel distance, but was somewhat worse at surviving a broken link, so the story is overstretched.\n\nWaiting on a human: nothing.",
+      "out": [
+        {
+          "name": "lab-2026-11-30-gated-descent-claim",
+          "title": "A gate on what a learner writes down lost to a small step size",
+          "update": false,
+          "claim": true,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-11-30-gated-descent-loses-to-slow-learning",
+          "title": "A gate on learning lost to a small learning rate",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-11-30-slime-mould-tokyo-rail-overstretched",
+          "title": "Did a slime mould really redesign the Tokyo rail network?",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        }
+      ],
+      "told": [
+        "The automatic rerun of the gated descent experiment on fresh random numbers reached the same verdict as the original (it scored -4.5556; the original -4.7607)."
+      ],
+      "spent": 1.1199294000000002,
+      "model": "Claude Sonnet 5.5",
       "picture": {
         "file": "5486abd7fd33b0f9.svg",
         "width": 640,

@@ -1,0 +1,42 @@
+{
+  "metric": "gated_vs_best_single_rate_mean_error_reduction",
+  "value": -4.7607,
+  "wins_of_30": 0,
+  "best_single_lr": 0.005,
+  "tuning_scores": {
+    "0.005": 0.2779,
+    "0.01": 0.4102,
+    "0.02": 0.7872,
+    "0.05": 2.3812,
+    "0.1": 8.258,
+    "0.2": 4.216215552765553e+55
+  },
+  "summary": {
+    "single": {
+      "mean": 0.2814,
+      "pre": 0.1628,
+      "post": 0.3999,
+      "worst": 3.515
+    },
+    "never": {
+      "mean": 1.7614,
+      "pre": 1.5994,
+      "post": 1.9235,
+      "worst": 18.628
+    },
+    "write-all": {
+      "mean": 1.7754,
+      "pre": 1.7709,
+      "post": 1.7799,
+      "worst": 18.7066
+    },
+    "gated": {
+      "mean": 1.6208,
+      "pre": 1.6077,
+      "post": 1.6338,
+      "worst": 18.4227
+    }
+  },
+  "seed": 1,
+  "killed": true
+}

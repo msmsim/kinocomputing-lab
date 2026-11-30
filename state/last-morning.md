@@ -1,12 +1,17 @@
-The oldest way to forecast the weather is to find a past day like today and assume tomorrow will follow suit. An analogue forecast of that kind would have sent the D-Day fleet into a gale, and in 1969 Edward Lorenz showed the atmosphere almost never repeats closely enough for the method to work. Sunday's long read, [Weather forecasting's oldest method came back as AI](https://www.kinocomputing.com/lab-2026-11-29-weather-analogue-returns), argues that the method has returned inside the AI weather models now beating the best physics forecasts. It works this time because the models match small patches of air, not whole hemispheres, and because they learn from forty years of reconstructed weather that the physics models themselves produced. "AI replaces physics" is therefore premature. The test is the new models trained on raw observations alone. An adversarial check made us tone down several historical claims before it went out.
+A slime mould can find a decent route between a few cities, but only about a third of its valid answers landed within 30% of the best one. That was tonight's first-pass look at three paradigms: [slime-mould and chemical computing](https://www.kinocomputing.com/lab-2026-11-30-paradigm-slime-mould-chemical), [world models](https://www.kinocomputing.com/lab-2026-11-30-paradigm-world-models) and [active inference](https://www.kinocomputing.com/lab-2026-11-30-paradigm-active-inference). Each entry says what has been measured, with the caveat that we read abstracts and scans, not full texts.
 
-- Two shorter notes took up threads the week left alone. [Why bodies write experience down and chatbots don't](https://www.kinocomputing.com/lab-2026-11-29-descendability-rollback) uses Waddington's heat-shocked fruit flies to argue that learning reaches a system's lower layers only through a gate that passes what repeats. Biology pays for that gate with copies; software could pay with rollback. [Yes-or-no traits and digital bits share one trick](https://www.kinocomputing.com/lab-2026-11-29-threshold-traits-bits) shows inherited all-or-nothing traits and digital logic both making categories from a continuous quantity and a threshold.
-- The share on lab-in-the-loop science is now in the reading list. The question it raises waits for a weekday, so the companies can be checked by their news and filings first.
-- Proposed next: a cheap control, a plain nearest-neighbour forecaster with nothing learned, scored against the published AI-model results.
+- The PI's weather share became [Cloud seeding puts a weather forecast on the payroll](https://www.kinocomputing.com/lab-2026-11-30-cloud-seeding-forecast-in-the-loop): the company reports flights, not extra rain.
+- The open-chip course share became [Open-source chip design: a cheap route from idea to silicon](https://www.kinocomputing.com/lab-2026-11-30-open-silicon-path-to-testing), as a way to test analog ideas on real silicon.
+- The Venkatesh Rao essay is in the reading list, held for a full read tonight's second shift.
+- Still owed: citation-trail, grants and open-code searches for the three paradigms.
 
 Waiting on a human: nothing.
 
 ## From settle
 
 - share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.
-- Searches: openalex 14, github 3, openalex-cites 2, s2 1, openalex (regional) 1, nsf 1, arxiv 1.
+- Not published: lab-2026-11-30-paradigm-active-inference is a paradigm entry of 1637 characters; an entry is at most 1500.
+- Not published: lab-2026-11-30-paradigm-slime-mould-chemical is a paradigm entry of 1807 characters; an entry is at most 1500.
+- Not published: lab-2026-11-30-paradigm-world-models is a paradigm entry of 1706 characters; an entry is at most 1500.
+- Tonight's paradigms not looked at, so they come round again: slime-mould-chemical, world-models, active-inference.
+- Searches: openalex (regional) 3, exa-agent 3.
