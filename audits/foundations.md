@@ -74,3 +74,8 @@ Entry format:
 - Neuromorphic: TrueNorth "five orders of magnitude lower energy" (Merolla et al. 2014); Loihi ~15 pJ per synaptic operation (Davies et al. 2019); Hala Point >15 TOPS/W (vendor, sparse special case). Status: not yet traced.
 - Hyperdimensional: "orders-of-magnitude efficiency and brain-like robustness" as stated in surveys; check against the 2025 Vergés et al. comparison. Status: not yet traced.
 - Wetware: DishBrain "learned to play Pong" (Kagan et al. 2022) and the energy-efficiency framing of organoid computers. Status: not yet traced.
+
+## Queued 2026-11-30 (not yet traced)
+- Slime mould "redesigned the Tokyo rail network" (Tero et al. 2010; Nakagaki 2000 maze): status pending.
+- "The brain minimises free energy" (Friston 2010): pending.
+- RoboJEPA "first verified scaling law for a JEPA robotic world model": pending.

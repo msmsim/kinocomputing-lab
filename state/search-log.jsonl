@@ -54,3 +54,9 @@
 {"date":"2026-11-29","shift":2,"at":"2026-11-29T05:16:35Z","source":"openalex","query":"\"genetic assimilation of an acquired character\""}
 {"date":"2026-11-29","shift":2,"at":"2026-11-29T05:16:43Z","source":"openalex","query":"catastrophic interference connectionist networks sequential learning problem"}
 {"date":"2026-11-29","shift":2,"at":"2026-11-29T05:17:35Z","source":"openalex","query":"Falconer inheritance of liability to certain diseases estimated from incidence among relatives"}
+{"date":"2026-11-30","shift":1,"at":"2026-11-30T02:24:13Z","source":"openalex","query":"slime mould Physarum chemical computing","country":"jp,kr,tw"}
+{"date":"2026-11-30","shift":1,"at":"2026-11-30T02:24:14Z","source":"openalex","query":"world model JEPA","country":"jp,kr,tw"}
+{"date":"2026-11-30","shift":1,"at":"2026-11-30T02:24:15Z","source":"openalex","query":"active inference free energy principle","country":"jp,kr,tw"}
+{"date":"2026-11-30","shift":1,"at":"2026-11-30T02:24:16Z","source":"exa-agent","query":"What has been measured in slime mould and chemical (reaction-diffusion, Belousov-Zhabotinsky, Physarum) computing since 2025-11, who is doing it, what can an outsider use, what could a one-person lab test, and which founding claims does it lean on?"}
+{"date":"2026-11-30","shift":1,"at":"2026-11-30T02:24:46Z","source":"exa-agent","query":"What has been measured in world models and JEPA (joint-embedding predictive architectures) since 2025-11, who is doing it, what can an outsider use, what could a one-person lab test, and which founding claims does it lean on?"}
+{"date":"2026-11-30","shift":1,"at":"2026-11-30T02:25:15Z","source":"exa-agent","query":"What has been measured in active inference / free-energy principle since 2025-11, who is doing it, what can an outsider use, what could a one-person lab test, and which founding claims does it lean on?"}
