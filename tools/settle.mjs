@@ -31,7 +31,7 @@ import { dueAt, hold, release } from "./release.mjs";
 import { itemsOf, shippedFor } from "./shipped.mjs";
 import { currentOn, forSite, readEmphases } from "./emphases.mjs";
 import { missionOf } from "./mission.mjs";
-import { KINDS, checkPromises, escalated, readLedger, WHAT as PROMISED } from "./promises.mjs";
+import { KINDS, checkPromises, escalated, readHeldBack, readLedger, WHAT as PROMISED } from "./promises.mjs";
 
 const ORIGIN = readJson(join(LAB, "config/lab.json")).kinocomputing.origin;
 
@@ -278,8 +278,11 @@ const names = existsSync(outbox) ? readdirSync(outbox).filter((f) => f.endsWith(
 const pattern = new RegExp(config.publish.name_pattern);
 const isPublished = (name) => existsSync(join(LAB, "published", `${name}.md`));
 let count = 0;
+// Each note held back, and why, for the next briefing's Owed (tools/promises.mjs).
+const refusedTonight = [];
 const reject = (file, why) => {
   mkdirSync(rejected, { recursive: true });
+  refusedTonight.push({ file, date: run.date, why });
   renameSync(join(outbox, file), join(rejected, file));
   report.push(`- Not published: ${file.replace(/\.md$/, "")} ${why}.`);
 };
@@ -379,7 +382,7 @@ for (const { file, name, data, body } of parsed) {
   try {
     page = await renderNote({
       markdown: body, name, voice, pin: data.pin === true, changeNote: update ? data.change_note ?? null : null,
-      answers: !update && data.answers ? data.answers : null, kind: data.kind, section: data.section ?? null, maxClaim: config.publish.max_claim_chars, maxParadigm: config.publish.max_paradigm_chars,
+      answers: !update && data.answers ? data.answers : null, kind: data.kind, section: data.section ?? null, maxClaim: config.publish.max_claim_chars,
       quote: quoteResolver, image, model: run.model, at: holdNotes ? due : now(), kino: KINO, origin: config.kinocomputing.origin,
     });
   } catch (error) {
@@ -402,7 +405,18 @@ for (const { file, name, data, body } of parsed) {
   summary.push(`${update ? "updated" : "published"} ${name}`);
   out.push({ name, title: titleOf(body) ?? name, update, claim, paradigm: data.kind === "paradigm" });
   if (data.kind === "paradigm") looked.add(data.paradigm);
+  // Out now, so an earlier version held back is no longer owed.
+  rmSync(join(rejected, file), { force: true });
+  // Length is a guide, not a limit: a long entry goes out, and is mentioned.
+  const guide = config.publish.paradigm_chars_guide;
+  if (data.kind === "paradigm" && guide && body.trim().length > guide) report.push(`- ${name} is a paradigm entry of ${body.trim().length} characters; the guide is ${guide}. Published as it is.`);
 }
+// Paradigms the shift worked on: those published, and those whose entry was
+// held back. The promises about how a paradigm is searched cover both.
+const worked = new Set([...looked, ...parsed.filter((n) => n.data.kind === "paradigm" && refusedTonight.some((r) => r.file === n.file)
+  && (tracker.paradigms ?? []).some((p) => p.id === n.data.paradigm)).map((n) => n.data.paradigm)]);
+const heldBack = [...readHeldBack(LAB).filter((h) => !refusedTonight.some((r) => r.file === h.file)), ...refusedTonight];
+writeFileSync(join(LAB, "state/held-back.json"), json(heldBack));
 // The rotation moves on only for a paradigm whose entry went out tonight: one
 // the shift didn't get to comes round again tomorrow.
 if (looked.size) {
@@ -493,14 +507,14 @@ if (unvisited.length) report.push(`- Tonight's paradigms not looked at, so they 
 // by source, and each kind of looking a paradigm pass owes that it skipped.
 const searched = readJsonl(join(LAB, "state/search-log.jsonl")).filter((s) => s.date === run.date && Number(s.shift ?? 1) === SHIFT);
 // The kinds of looking: KINDS, in tools/promises.mjs.
-if (searched.length || looked.size) {
+if (searched.length || worked.size) {
   const bySource = new Map();
   for (const s of searched) {
     const name = s.source === "openalex" && s.country ? "openalex (regional)" : s.source === "exa" && s.patents ? "exa (patents)" : s.source;
     bySource.set(name, (bySource.get(name) ?? 0) + 1);
   }
   report.push(`- Searches: ${searched.length ? [...bySource].sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(", ") : "none logged"}.`);
-  const skipped = looked.size ? Object.entries(KINDS).filter(([, is]) => !searched.some(is)).map(([kind]) => kind) : [];
+  const skipped = worked.size ? Object.entries(KINDS).filter(([, is]) => !searched.some(is)).map(([kind]) => kind) : [];
   if (skipped.length) report.push(`- Paradigms were looked at without ${skipped.join(", ")} (AGENT.md, "Where to look").`);
 }
 const held = parsed.length - out.length;
@@ -533,7 +547,7 @@ if (ledgerCommitted.some((line, i) => ledgerNow[i] !== line) || ledgerNow.length
 }
 const checked = checkPromises({
   lab: LAB, config, run, date: run.date, shift: SHIFT, lastShift: SHIFT >= (config.shifts?.per_day ?? 1),
-  looked: [...looked], searched, dayTotal, floor,
+  looked: [...worked], searched, dayTotal, floor,
 });
 writeFileSync(ledgerPath, [...ledgerCommitted, ...checked.map((c) => JSON.stringify(c))].map((l) => `${l}\n`).join(""));
 const ledgerLines = ledgerCommitted.length + checked.length;
@@ -616,9 +630,17 @@ function withoutWaiting(said) {
   const after = next === -1 ? "" : rest.slice(next).trim();
   return [text.slice(0, at).trim(), after].filter(Boolean).join("\n\n").replace(/\n{3,}/g, "\n\n");
 }
+// A shift writes its account before settle decides what goes out, so it can
+// link a note that was held back. The brief never links a lab note that isn't
+// out: it keeps the words and says the note was held back.
+const withoutDeadLinks = (said) => said.replace(/\[([^\]\n]+)\]\(([^)\s]+)\)/g, (whole, text, url) => {
+  const name = url.startsWith(ORIGIN) ? url.slice(ORIGIN.length).split(/[?#]/)[0].replace(/\.html$|\/$/g, "") : "";
+  if (!/^lab-\d{4}-\d{2}-\d{2}-/.test(name) || name === BRIEF || isPublished(name)) return whole;
+  return `${text} (held back by the publishing checks)`;
+});
 const briefOf = (said) => {
   const shifts = shiftsWith(said);
-  const parts = shifts.map((s) => ({ ...s, body: withoutWaiting(s.said) }));
+  const parts = shifts.map((s) => ({ ...s, body: withoutDeadLinks(withoutWaiting(s.said)) }));
   const several = shifts.length > 1;
   // Everything the day published, once each, in the order it went out.
   const published = new Map();

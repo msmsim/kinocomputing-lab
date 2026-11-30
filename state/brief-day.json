@@ -18,10 +18,31 @@
           "update": false,
           "claim": false,
           "paradigm": false
+        },
+        {
+          "name": "lab-2026-11-30-paradigm-slime-mould-chemical",
+          "title": "Slime-mould and chemical computing: small wins, big caveats",
+          "update": false,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-11-30-paradigm-world-models",
+          "title": "World models and JEPA: predicting in meaning-space, not pixels",
+          "update": false,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-11-30-paradigm-active-inference",
+          "title": "Active inference: good agents, unproven law of biology",
+          "update": false,
+          "claim": false,
+          "paradigm": true
         }
       ],
       "told": [
-        "3 notes were held back for failing the publishing checks; [the lab's log](https://github.com/msmsim/kinocomputing-lab/blob/main/MORNING.md) says why."
+        "The three paradigm entries were held back overnight for length, and published that evening."
       ],
       "spent": 0.4488284,
       "model": "Claude Sonnet 5.5",

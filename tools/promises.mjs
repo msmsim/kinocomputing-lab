@@ -192,10 +192,29 @@ export function weekOf(ledger, since) {
   }).filter((p) => p.kept + p.missed);
 }
 
+/**
+ * Notes settle held back, and why: { file, date, why }. One leaves the list
+ * when its file leaves outbox/rejected/: sent again, or deleted as not worth it.
+ */
+export function readHeldBack(lab) {
+  const path = join(lab, "state/held-back.json");
+  if (!existsSync(path)) return [];
+  let all;
+  try { all = JSON.parse(readFileSync(path, "utf8")); } catch { return []; }
+  return (Array.isArray(all) ? all : []).filter((h) => h?.file && existsSync(join(lab, "outbox/rejected", h.file)));
+}
+
 /** The briefing's section: what's owed, first thing. */
-export function owedSection(ledger) {
+export function owedSection(ledger, heldBack = []) {
   const due = owed(ledger);
-  if (!due.length) return [];
+  if (!due.length && !heldBack.length) return [];
+  const notes = heldBack.length ? [
+    "Notes settle held back. Fix each and move it from outbox/rejected/ to the outbox, or delete it if it isn't worth sending:",
+    "",
+    ...heldBack.map((h) => `- \`outbox/rejected/${h.file}\` (${h.date}): ${h.why.replace(/^— /, "")}`),
+    "",
+  ] : [];
+  if (!due.length) return ["## Owed", "", ...notes];
   return [
     "## Owed",
     "",
@@ -203,5 +222,6 @@ export function owedSection(ledger) {
     "",
     ...due.map((d) => `- **${WHAT[d.id] ?? d.id}** (missed ${d.date}, shift ${d.shift}${d.running > 1 ? `; ${d.running} checks running, so Matt has been told` : ""}): ${d.owed}`),
     "",
+    ...notes,
   ];
 }

@@ -697,7 +697,8 @@ For each of tonight's paradigms, cheaply:
 4. **Update the working file**: what changed, organisations added, the
    scan's leads with what you checked.
 5. **Publish its entry** (`kind: paradigm`, `paradigm: <id>`): a fragment
-   of at most 1,500 characters, in the lab's own voice, for a stranger: what
+   of about 1,500 characters (a guide, not a limit: a longer one still
+   goes out, and the report says how long), in the lab's own voice, for a stranger: what
    it is in a clause; where it stands now, measured results first, each
    with its source linked; what an outsider can use; and, when there is
    one, what the lab could test. Its first version takes a new name

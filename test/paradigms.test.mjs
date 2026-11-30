@@ -44,7 +44,7 @@ test("paradigm rotation: tonight's paradigms in the briefing; entries publish as
     write("outbox/lab-2026-11-21-paradigm-voiced.md", "---\nkind: paradigm\nparadigm: quantum\nvoice: concrete\n---\n\n**Voiced**\n\nIn a voice.\n");
     write("outbox/lab-2026-11-21-shelfless.md", "---\nkind: notebook\nsection: gossip\n---\n\n**Shelfless**\n\nNo such section.\n");
     write("outbox/lab-2026-11-21-tracker.md", "---\nkind: notebook\nsection: tracker\n---\n\n**The tracker**\n\nWhat it is.\n\n![[lab-2026-11-21-paradigm-photonic]]\n");
-    write("MORNING.md", "Looked at photonics.\n");
+    write("MORNING.md", "Looked at [photonics](https://www.kinocomputing.com/lab-2026-11-21-paradigm-photonic) and [quantum](https://www.kinocomputing.com/lab-2026-11-21-paradigm-voiced).\n");
     write("state/claude-output.json", JSON.stringify({ total_cost_usd: 0.5, num_turns: 9, is_error: false }));
     write("state/search-log.jsonl", [
       { date: "2026-11-20", shift: 1, source: "github", query: "yesterday's" },
@@ -75,19 +75,33 @@ test("paradigm rotation: tonight's paradigms in the briefing; entries publish as
     ], "every paradigm, with its entry when it has one");
     const morning = read("MORNING.md");
     assert.match(morning, /Not published: lab-2026-11-21-paradigm-nowhere — a paradigm entry names its paradigm, and "nowhere" isn't one/);
-    assert.match(morning, /Not published: lab-2026-11-21-paradigm-long is a paradigm entry of \d+ characters/);
+    assert.match(morning, /- lab-2026-11-21-paradigm-long is a paradigm entry of \d+ characters; the guide is 1500\. Published as it is\./);
+    assert.ok(!/lab-2026-11-21-paradigm-photonic is a paradigm entry of/.test(morning), "one within the guide isn't mentioned");
+    assert.ok(existsSync(join(w.kino, "notes/lab-2026-11-21-paradigm-long.html")), "a long entry goes out");
+    const brief = read("published/lab-2026-11-21-brief.md");
+    assert.match(brief, /\[photonics\]\(https:\/\/www\.kinocomputing\.com\/lab-2026-11-21-paradigm-photonic\) and quantum \(held back by the publishing checks\)\./, "the brief links only what's out");
+    const lensCheck = read("state/promises.jsonl").trim().split("\n").map((l) => JSON.parse(l)).find((l) => l.id === "regional-lens");
+    if (lensCheck) assert.match(lensCheck.detail, /for 3 paradigms looked at/, "one held back counts as looked at");
+    else assert.fail("the regional lens wasn't checked");
     assert.match(morning, /Not published: lab-2026-11-21-paradigm-voiced is a paradigm in a voice/);
     assert.match(morning, /Not published: lab-2026-11-21-shelfless asks for the section "gossip", which the site doesn't have/);
     assert.match(morning, /Tonight's paradigms not looked at, so they come round again: thermodynamic\./);
     const after = JSON.parse(read("state/paradigms.json")).paradigms;
-    assert.deepEqual(after.map((p) => p.last_checked), ["2026-11-21", null, null, null, null]);
+    assert.deepEqual(after.map((p) => p.last_checked), ["2026-11-21", null, "2026-11-21", null, null], "a held-back entry doesn't move the rotation");
     assert.match(readFileSync(join(w.kino, "notes/lab-2026-11-21-brief.html"), "utf8"), /Photonic computing<\/a>, a paradigm entry/);
 
     // An entry stays an entry.
     write("outbox/lab-2026-11-21-paradigm-photonic.md", "---\nkind: notebook\nchange_note: now a write-up\n---\n\n**Photonic computing**\n\nLonger now.\n");
     w.node(w.lab, ["tools/prepare.mjs"], "2026-11-22T02:00:00Z");
+    assert.match(read("state/tonight.md"), /## Owed\n[\s\S]*- `outbox\/rejected\/lab-2026-11-21-shelfless\.md` \(2026-11-21\): asks for the section "gossip"/, "what was held back is owed, with why");
+    write("outbox/lab-2026-11-21-shelfless.md", "---\nkind: notebook\n---\n\n**Shelfless**\n\nShelved now.\n");
+    rmSync(join(w.lab, "outbox/rejected/lab-2026-11-21-paradigm-nowhere.md"));
     w.node(w.lab, ["tools/settle.mjs"], "2026-11-22T03:00:00Z");
     assert.match(read("MORNING.md"), /a note's kind can't change/);
+    const owing = JSON.parse(read("state/held-back.json")).map((h) => h.file);
+    assert.ok(!owing.includes("lab-2026-11-21-shelfless.md") && !existsSync(join(w.lab, "outbox/rejected/lab-2026-11-21-shelfless.md")), "sent again: no longer owed");
+    assert.ok(!owing.includes("lab-2026-11-21-paradigm-nowhere.md"), "deleted: no longer owed");
+    assert.ok(owing.includes("lab-2026-11-21-paradigm-voiced.md"), "neither: still owed");
 
     // Every update says what changed.
     write("outbox/lab-2026-11-21-paradigm-photonic.md", "---\nkind: paradigm\nparadigm: photonic\n---\n\n**Photonic computing**\n\nA new measured result.\n");

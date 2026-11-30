@@ -183,7 +183,7 @@ export function withFigures(markdown, image, { most = 3 } = {}) {
 }
 
 export async function renderNote({ markdown, name, pin = false, changeNote = null, answers = null, kind = "notebook", voice = null, section = null,
-  maxClaim = 1000, maxParadigm = 1500, quote = null, image = null, model, at, kino, origin }) {
+  maxClaim = 1000, quote = null, image = null, model, at, kino, origin }) {
   const refused = refusals(markdown);
   if (refused.length) throw new Error(`uses ${refused.join(" and ")}, which the blyg can't carry`);
   const extracted = extractQuotes(markdown.trim());
@@ -197,7 +197,6 @@ export async function renderNote({ markdown, name, pin = false, changeNote = nul
   if (claim && markdown.trim().length > maxClaim) throw new Error(`is a claim of ${markdown.trim().length} characters; a claim is at most ${maxClaim}`);
   if (section && !SECTIONS.includes(section)) throw new Error(`asks for the section "${section}", which the site doesn't have; use ${SECTIONS.join(", ")}`);
   const shelf = kind === "paradigm" ? "tracker" : kind === "brief" ? "briefs" : section ?? "lab";
-  if (kind === "paradigm" && markdown.trim().length > maxParadigm) throw new Error(`is a paradigm entry of ${markdown.trim().length} characters; an entry is at most ${maxParadigm}`);
   const { mathml } = await import(pathToFileURL(join(kino, "tools", "maths.mjs")).href);
   let maths;
   try {

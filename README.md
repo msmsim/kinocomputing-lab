@@ -152,7 +152,11 @@ Settle checks each against the record (the search log, the paradigm list,
 what's published, `audits/`), never against what the shift says, and
 appends the result to `state/promises.jsonl`, append-only like the claims.
 
-A miss with work to make up opens the next briefing as **Owed**. A promise
+A miss with work to make up opens the next briefing as **Owed**, with any
+note settle held back and why (`state/held-back.json`), until it's sent again
+or deleted from `outbox/rejected/`. A paradigm whose entry was held back still
+counts as looked at for the promises about searching, though not for the
+rotation. The brief never links a lab note that isn't out. A promise
 missed at two checks running goes to the PI: in the brief, and among the
 week's asks, since that usually means the promise or the machinery is wrong
 rather than the shift. The week in review counts each promise kept and

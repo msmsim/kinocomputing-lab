@@ -14,7 +14,7 @@ import { LAB, allowance, dayOf, frontMatter, json, now, readJson, readJsonl, reg
 import { weekInReview } from "./week.mjs";
 import { briefingSection, coverage, currentOn, leading, readEmphases } from "./emphases.mjs";
 import { missionOf } from "./mission.mjs";
-import { owedSection, readLedger } from "./promises.mjs";
+import { owedSection, readHeldBack, readLedger } from "./promises.mjs";
 import { searchMore } from "./sources.mjs";
 import { readingShares, takeSteers, staleThreads, fetchJson } from "./steers.mjs";
 import { search } from "./search.mjs";
@@ -223,8 +223,8 @@ const lines = [
   "",
   // The mission first: every shift works under it (CHARTER.md, "Mission").
   ...(mission ? ["## The mission", "", mission, ""] : []),
-  // Then what the lab owes from promises it missed (tools/promises.mjs).
-  ...owedSection(readLedger(LAB)),
+  // Then what the lab owes from promises it missed, and notes held back (tools/promises.mjs).
+  ...owedSection(readLedger(LAB), readHeldBack(LAB)),
   `Run kind: **${money.kind}**. Model ${model}, up to $${modelUsd.toFixed(2)}.` +
     (exaUsd ? ` Exa search up to $${exaUsd.toFixed(2)} (\`node tools/search.mjs exa "…"\`).` : " Exa search is off tonight; arXiv and OpenAlex are free.") +
     ` Bank $${money.bank.toFixed(2)}.`,

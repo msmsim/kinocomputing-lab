@@ -29,10 +29,25 @@
     "test": "a Sunday: the week in review first, then the deep dive or roundtable on the deep model, with a longer clock, from the bank; a floor of two",
     "site": "b731f49ff477"
   },
+  "a held-back note isn't owed": {
+    "file": "test/paradigms.test.mjs",
+    "test": "paradigm rotation: tonight's paradigms in the briefing; entries publish as quotable fragments; the tracker quotes them; the rotation moves on only for those published",
+    "site": "02e575d48c5d"
+  },
+  "a held-back paradigm escapes the promises": {
+    "file": "test/paradigms.test.mjs",
+    "test": "paradigm rotation: tonight's paradigms in the briefing; entries publish as quotable fragments; the tracker quotes them; the rotation moves on only for those published",
+    "site": "cbe24beef0f6"
+  },
   "a later shift's bad picture throws away a good one": {
     "file": "test/days.test.mjs",
     "test": "the day's picture: placed after the brief's lead, kept by a later shift that has none, replaced by one that has; a bad one left out and reported; a day without one reported",
     "site": "f4b15a35d24a"
+  },
+  "a long paradigm entry unmentioned": {
+    "file": "test/paradigms.test.mjs",
+    "test": "paradigm rotation: tonight's paradigms in the briefing; entries publish as quotable fragments; the tracker quotes them; the rotation moves on only for those published",
+    "site": "8a88b1a96773"
   },
   "a lost claim passes settle's checks": {
     "file": "test/claims.test.mjs",
@@ -53,6 +68,11 @@
     "file": "test/paradigms.test.mjs",
     "test": "a Sunday: the week in review first, then the deep dive or roundtable on the deep model, with a longer clock, from the bank; a floor of two",
     "site": "74cb277d9ec6"
+  },
+  "a note sent again is still owed": {
+    "file": "test/paradigms.test.mjs",
+    "test": "paradigm rotation: tonight's paradigms in the briefing; entries publish as quotable fragments; the tracker quotes them; the rotation moves on only for those published",
+    "site": "b56382c40fb6"
   },
   "a note's kind can change": {
     "file": "test/claims.test.mjs",
@@ -204,6 +224,11 @@
     "test": "paradigm rotation: tonight's paradigms in the briefing; entries publish as quotable fragments; the tracker quotes them; the rotation moves on only for those published",
     "site": "c7b5d2ba482f"
   },
+  "every lab link taken for dead": {
+    "file": "test/paradigms.test.mjs",
+    "test": "paradigm rotation: tonight's paradigms in the briefing; entries publish as quotable fragments; the tracker quotes them; the rotation moves on only for those published",
+    "site": "8e3accc2f542"
+  },
   "every link new every night": {
     "file": "test/shares.test.mjs",
     "test": "shares from Subset: waiting in reading/, briefed like takes, offered again until handled, kept as sent",
@@ -342,12 +367,7 @@
   "owed work left out of the briefing": {
     "file": "test/promises.test.mjs",
     "test": "through the nights: a miss is owed first thing next shift; a shift's edit to the ledger is put back; two running reach the brief and the week's asks; kept clears it",
-    "site": "974b572c6a3b"
-  },
-  "paradigm entries any length": {
-    "file": "test/paradigms.test.mjs",
-    "test": "paradigm rotation: tonight's paradigms in the briefing; entries publish as quotable fragments; the tracker quotes them; the rotation moves on only for those published",
-    "site": "36a3d00391af"
+    "site": "d1637afeda33"
   },
   "paradigm entries are threads": {
     "file": "test/paradigms.test.mjs",
@@ -463,6 +483,11 @@
     "file": "test/nights.test.mjs",
     "test": "three nights, end to end: takes handled or re-offered, claims kept, experiments replicated, notes published, versioned and pinned",
     "site": "9a6d073a1704"
+  },
+  "the brief links notes that were held back": {
+    "file": "test/paradigms.test.mjs",
+    "test": "paradigm rotation: tonight's paradigms in the briefing; entries publish as quotable fragments; the tracker quotes them; the rotation moves on only for those published",
+    "site": "69a0c59a9e0b"
   },
   "the brief opens with a label": {
     "file": "test/shares.test.mjs",
