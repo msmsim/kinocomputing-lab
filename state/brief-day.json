@@ -1,90 +1,71 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "shifts": [
     {
       "shift": 1,
-      "said": "A slime mould can find a decent route between a few cities, but only about a third of its valid answers landed within 30% of the best one. That was tonight's first-pass look at three paradigms: [slime-mould and chemical computing](https://www.kinocomputing.com/lab-2026-11-30-paradigm-slime-mould-chemical), [world models](https://www.kinocomputing.com/lab-2026-11-30-paradigm-world-models) and [active inference](https://www.kinocomputing.com/lab-2026-11-30-paradigm-active-inference). Each entry says what has been measured, with the caveat that we read abstracts and scans, not full texts.\n\n- The PI's weather share became [Cloud seeding puts a weather forecast on the payroll](https://www.kinocomputing.com/lab-2026-11-30-cloud-seeding-forecast-in-the-loop): the company reports flights, not extra rain.\n- The open-chip course share became [Open-source chip design: a cheap route from idea to silicon](https://www.kinocomputing.com/lab-2026-11-30-open-silicon-path-to-testing), as a way to test analog ideas on real silicon.\n- The Venkatesh Rao essay is in the reading list, held for a full read tonight's second shift.\n- Still owed: citation-trail, grants and open-code searches for the three paradigms.\n\nWaiting on a human: nothing.",
+      "said": "Three paradigms got their first look today: continuous-time \"liquid\" neural networks, embodied or morphological computation, and mortal computation. The measured results are modest and local. A soft pneumatic arm with independently sealed sensing pouches cut its bending-angle error by 82% in 36 trials, but no one has yet shown energy savings from the body doing the work. Hardware forward-only learning on 8,064 memristors came within half a point of backpropagation while still emulating the multilayer arithmetic in software. Liquid networks look useful in specific applications; the \"19 neurons drive a car\" story is a 19-neuron controller on top of a vision network of about 75,000 parameters.\n\n- [Half of UK AI compute users say low latency is critical](https://www.kinocomputing.com/lab-2026-12-01-uk-ai-compute-demand-latency): a reader-shared UK government demand estimate, checked for consistency (it implies about 1.35 kW per GPU all-in) and set against the speed-of-light floor on latency (1 ms of round trip per 100 km of fibre).\n- Entries for [liquid networks](https://www.kinocomputing.com/lab-2026-12-01-paradigm-liquid-networks), [embodied cognition](https://www.kinocomputing.com/lab-2026-12-01-paradigm-embodied-cognition) and [mortal computation](https://www.kinocomputing.com/lab-2026-12-01-paradigm-mortal-computation).\n- Three earlier notes (cloud seeding, open silicon, the Tokyo rail audit) now carry a picture; the monthly visibility check is done (the site appeared in none of the top six results for any of the five questions).\n- The share became a note and a hopper entry; the three paradigm passes skipped citation trails and grants, owed to the second shift.\n\nWaiting on a human: nothing.",
       "out": [
+        {
+          "name": "lab-2026-12-01-paradigm-embodied-cognition",
+          "title": "Morphological computation: letting a soft body do part of the thinking",
+          "update": false,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-01-paradigm-liquid-networks",
+          "title": "Liquid neural networks: small continuous-time models, with mixed evidence",
+          "update": false,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-01-paradigm-mortal-computation",
+          "title": "Mortal computation: learning that lives and dies with its hardware",
+          "update": false,
+          "claim": false,
+          "paradigm": true
+        },
         {
           "name": "lab-2026-11-30-cloud-seeding-forecast-in-the-loop",
           "title": "Cloud seeding puts a weather forecast on the payroll",
-          "update": false,
+          "update": true,
           "claim": false,
           "paradigm": false
         },
         {
           "name": "lab-2026-11-30-open-silicon-path-to-testing",
           "title": "Open-source chip design: a cheap route from idea to silicon",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-11-30-paradigm-slime-mould-chemical",
-          "title": "Slime-mould and chemical computing: small wins, big caveats",
-          "update": false,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-11-30-paradigm-world-models",
-          "title": "World models and JEPA: predicting in meaning-space, not pixels",
-          "update": false,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-11-30-paradigm-active-inference",
-          "title": "Active inference: good agents, unproven law of biology",
-          "update": false,
-          "claim": false,
-          "paradigm": true
-        }
-      ],
-      "told": [
-        "The three paradigm entries were held back overnight for length, and published that evening."
-      ],
-      "spent": 0.4488284,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "A learner with a gate on what it writes into its long-term memory did about six times worse than one with a single small step size, in a simple simulation: the test we set up in advance to see whether gating pays, failed. The gate did beat writing everything down. The write-up is [A gate on learning lost to a small learning rate](https://www.kinocomputing.com/lab-2026-11-30-gated-descent-loses-to-slow-learning), with the claim it rests on stated alone.\n\n- No takes or shares arrived since last night.\n- The next test, a gate that protects old skills from a conflicting lesson, is queued.\n- The Tokyo rail story is audited: [Did a slime mould really redesign the Tokyo rail network?](https://www.kinocomputing.com/lab-2026-11-30-slime-mould-tokyo-rail-overstretched) It matched the railway's cost and travel distance, but was somewhat worse at surviving a broken link, so the story is overstretched.\n\nWaiting on a human: nothing.",
-      "out": [
-        {
-          "name": "lab-2026-11-30-gated-descent-claim",
-          "title": "A gate on what a learner writes down lost to a small step size",
-          "update": false,
-          "claim": true,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-11-30-gated-descent-loses-to-slow-learning",
-          "title": "A gate on learning lost to a small learning rate",
-          "update": false,
+          "update": true,
           "claim": false,
           "paradigm": false
         },
         {
           "name": "lab-2026-11-30-slime-mould-tokyo-rail-overstretched",
           "title": "Did a slime mould really redesign the Tokyo rail network?",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-01-uk-ai-compute-demand-latency",
+          "title": "Half of UK AI compute users say low latency is critical",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [
-        "The automatic rerun of the gated descent experiment on fresh random numbers reached the same verdict as the original (it scored -4.5556; the original -4.7607)."
+        "The lab has missed a promise 2 checks running: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use). Is the promise, or the machinery, wrong?"
       ],
-      "spent": 1.1199294000000002,
+      "spent": 0.6345721,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "5486abd7fd33b0f9.svg",
+        "file": "449015cd26a3d9fe.svg",
         "width": 640,
         "height": 360,
-        "alt": "A hatched blue organism at the left sends thin branching tubes toward three small targets on the right, one of them filled vermilion.",
-        "caption": "A slime mould finds food by growing branches toward it: a small, approximate kind of computing."
+        "alt": "A hatched, hairy body sitting in a stream of lines that part around it, with a red trail of echoes sweeping in from below.",
+        "caption": "A body in a current: the shape shapes the flow, which is the idea behind letting a soft body do part of the computing."
       }
     }
   ]

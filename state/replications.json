@@ -1,13 +1,1 @@
-[
-  {
-    "experiment": "e011-gated-descent",
-    "of": "60f7c628",
-    "seed": 2,
-    "at": "2026-11-30T05:15:41Z",
-    "metric": "gated_vs_best_single_rate_mean_error_reduction",
-    "original": -4.7607,
-    "value": -4.5556,
-    "killed": true,
-    "agrees": true
-  }
-]
+[]

@@ -1,24 +1,28 @@
 {
-  "date": "2026-11-30",
-  "shift": 2,
+  "date": "2026-12-01",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$1.11",
-    "$0.01 Exa",
-    "2 claim(s)",
-    "published lab-2026-11-30-gated-descent-claim",
-    "published lab-2026-11-30-gated-descent-loses-to-slow-learning",
-    "published lab-2026-11-30-slime-mould-tokyo-rail-overstretched",
+    "$0.52",
+    "$0.11 Exa",
+    "published lab-2026-12-01-paradigm-embodied-cognition",
+    "published lab-2026-12-01-paradigm-liquid-networks",
+    "published lab-2026-12-01-paradigm-mortal-computation",
+    "updated lab-2026-11-30-cloud-seeding-forecast-in-the-loop",
+    "updated lab-2026-11-30-open-silicon-path-to-testing",
+    "updated lab-2026-11-30-slime-mould-tokyo-rail-overstretched",
+    "published lab-2026-12-01-uk-ai-compute-demand-latency",
     "held the brief for 08:45"
   ],
   "report": [
-    "- Replication of e011-gated-descent on seed 2: agrees (gated_vs_best_single_rate_mean_error_reduction -4.5556, was -4.7607).",
     "- share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- Searches: openalex 1, arxiv 1, europepmc 1, exa 1.",
-    "- Promise missed: at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate (1 of 4 with an image). Owed next shift.",
-    "- Promise missed: the monthly visibility check is done in the month's first shift (not done for 2026-11). Owed next shift."
+    "- lab-2026-12-01-paradigm-embodied-cognition is a paradigm entry of 1928 characters; the guide is 1500. Published as it is.",
+    "- lab-2026-12-01-paradigm-liquid-networks is a paradigm entry of 2003 characters; the guide is 1500. Published as it is.",
+    "- lab-2026-12-01-paradigm-mortal-computation is a paradigm entry of 1879 characters; the guide is 1500. Published as it is.",
+    "- Searches: exa 5, exa-agent 3, openalex (regional) 3.",
+    "- Paradigms were looked at without literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use (AGENT.md, \"Where to look\").",
+    "- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use). Owed next shift."
   ]
 }

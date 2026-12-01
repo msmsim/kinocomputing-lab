@@ -1,22 +1,30 @@
-# Tonight: 2026-11-30
+# Tonight: 2026-12-01
 
 ## The mission
 
 The discrete, digital paradigm that has carried computing for seventy years is too energy-hungry and too disembodied to carry intelligence much further, and its era is ending. Kinocomputing exists to find what comes next before most people do, and to act on it. Computing tends to reward one dominant paradigm at a time, so the lab tests the alternatives, and the spaces between them, on evidence rather than stories; says which is most likely to dominate, and how sure it is; and moves early: from exploration to experiments, from experiments to products, and from products to the organisations that grow around them, so we're ahead of the majority when it arrives.
 
-Run kind: **light**. Model claude-sonnet-5-5, up to $1.88. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $2.38.
+## Owed
 
-## Shift 2 of 2: depth
+Promises the lab missed (tools/promises.mjs, checked against the record at each settle). Make these up first, before tonight's own work; tonight's settle checks again.
 
-The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
+- **at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate** (missed 2026-11-30, shift 2): Images: tonight's notebooks, experiments and analyses each with a figure or a plate (AGENT.md, "Images"): a chart of the numbers, a diagram of the mechanism, a plate for the idea. This week's without one, any of which can take one in an update (`change_note:`): lab-2026-11-30-cloud-seeding-forecast-in-the-loop, lab-2026-11-30-open-silicon-path-to-testing, lab-2026-11-30-slime-mould-tokyo-rail-overstretched.
+- **the monthly visibility check is done in the month's first shift** (missed 2026-11-30, shift 2): The monthly visibility check for November 2026 (AGENT.md, "Being found"): each of q-012's questions searched with Exa, a dated line each in audits/visibility.md.
+- **a paradigm pass uses every kind of looking** (missed 2026-11-30, shift 1): Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; a citation trail; money; what an outsider can use) for slime-mould-chemical, world-models, active-inference (AGENT.md, "Where to look").
+
+Run kind: **light**. Model claude-sonnet-5-5, up to $0.74. Exa search up to $0.36 (`node tools/search.mjs exa "…"`). Bank $2.76.
+
+## Shift 1 of 2: breadth
+
+The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 2 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $1.88. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.74. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **06:07 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **03:23 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -38,7 +46,7 @@ In bodies, experience at the top writes itself down through every layer below, f
 - Descending to liveness: https://www.kinocomputing.com/descending-to-liveness
 - Grown, not imagined: https://www.kinocomputing.com/grown-not-imagined
 
-Notes in the last seven days: 1; last served 2026-11-29.
+Notes in the last seven days: 3; last served 2026-11-30.
 
 ### Where the discrete meets the continuous (`discrete-continuous-seam`, until 2027-01-10)
 
@@ -48,17 +56,32 @@ Some things are best described as discrete and others as continuous, and at some
 
 Notes in the last seven days: 1; last served 2026-11-29.
 
-**Tonight's lead: A theory of descendability** (`descendability`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
+Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
 
-Behind (fewer than 2 notes in seven days): A theory of descendability; Where the discrete meets the continuous.
+Behind (fewer than 2 notes in seven days): Where the discrete meets the continuous.
 
 ## Tonight's paradigms
 
-None: `state/paradigms.json` is empty.
+The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days:
+
+- **Liquid / continuous-time networks** (`liquid-networks`, Paradigms of intelligence): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
+- **Embodied cognition / morphological computation** (`embodied-cognition`, Paradigms of intelligence): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
+- **Mortal computation** (`mortal-computation`, Paradigms of intelligence): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
 
 ## The PI's takes and shares
 
-None since last night.
+### share:635-olive-ravens
+
+A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
+
+https://github.com/msmsim/kinocomputing-lab/blob/main/reading/635-olive-ravens.html.
+
+> Shared: Quantifying aritifical intelligence (AI) compute user demand: executive summary - GOV.UK
+> Eval this generally as a comp to build out of equivalent paradigms. But also focus on the latency aspect and the potential to serve near zero latency intelligence.
+> Excerpt: “Half of survey respondents (50%) describe low-latency AI compute as either critical or very important to their work, driven by the needs of interactive AI applications and simulation modelling – workloads that are particularly sensitive to geographic distance from infrastructure. These requirements may also drive the need for increased UK-based provision of AI compute.”
+
+Links:
+- https://gov.uk/government/publications/quantifying-artificial-intelligence-ai-compute-user-demand/quantifying-aritifical-intelligence-ai-compute-user-demand-executive-summary
 
 ## Write-ups quoting an older version
 
@@ -66,11 +89,11 @@ None.
 
 ## Replications since the last shift
 
-None.
+- e011-gated-descent: seed 2, gated_vs_best_single_rate_mean_error_reduction -4.5556 (was -4.7607), agrees
 
 ## Tonight's regional lens
 
-**Japan, Korea and Taiwan.** For each of tonight's paradigms, one more OpenAlex search limited to institutions there (`--country jp,kr,tw`): who is doing the work outside the US, and what they have measured (AGENT.md, "Where to look").
+**India and South-East Asia.** For each of tonight's paradigms, one more OpenAlex search limited to institutions there (`--country in,sg,my,th,vn,id,ph`): who is doing the work outside the US, and what they have measured (AGENT.md, "Where to look").
 
 ## Chatter (leads, not evidence)
 
@@ -78,7 +101,25 @@ None.
 
 ## New reading
 
-None.
+For q-004:
+
+- Digital Twin-Enabled Sim-to-Real Reinforcement Learning for Linear and Multi-Level Analog Memristor Programming (2026-11-27) https://arxiv.org/abs/2611.36947v1
+- Designing Nature Processing Units: Physical Computing Devices (2026-11-26) https://arxiv.org/abs/2611.36432v1
+- Intrinsic Impedance Mismatch in MiLAC-Aided Communications: Rate Analysis and Robust Design (2026-11-26) https://arxiv.org/abs/2611.35905v1
+
+For q-018:
+
+- AI-informed model-analogs for understanding subseasonal-to-seasonal jet stream and North American temperature predictability (2025-06-16) https://arxiv.org/abs/2506.14022v3
+- Relationship between unpredictability and intermittency in shell models of turbulence and experiments (2025-06-13) https://arxiv.org/abs/2506.17278v2
+- Multi-Year-to-Decadal Temperature Prediction using a Machine Learning Model-Analog Framework (2025-02-24) https://arxiv.org/abs/2502.17583v2
+
+For arXiv: Emerging Technologies (unconventional computing):
+
+- Towards Decentralized Trust and Governance for SSI-Compliant EUDI Wallets using Trusted Execution Environments and Zero-Knowledge Proofs (2026-11-27) https://arxiv.org/abs/2611.36952v1
+- Physics-residual reinforcement learning for accurate multi-step temperature prediction of alkaline electrolyzers under renewable power (2026-11-27) https://arxiv.org/abs/2611.36804v1
+- NEQSST: A Nested Quantum Sampling Algorithm for the Shared Transportation Problem (2026-11-26) https://arxiv.org/abs/2611.36425v1
+- Challenges in Maritime Education with Emerging Technologies: An Overview Through Maritime Firefighting (2026-11-26) https://arxiv.org/abs/2611.36018v1
+- GATE-DT: Trust-Gated Operational Digital Twins for Secure Distributed Retail and E-Commerce (2026-11-26) https://arxiv.org/abs/2611.38067v1
 
 ## Open questions
 
@@ -189,4 +230,10 @@ None.
 - lab-2026-11-29-week-in-review-controls
 - lab-2026-11-30-brief
 - lab-2026-11-30-cloud-seeding-forecast-in-the-loop
+- lab-2026-11-30-gated-descent-claim
+- lab-2026-11-30-gated-descent-loses-to-slow-learning
 - lab-2026-11-30-open-silicon-path-to-testing
+- lab-2026-11-30-paradigm-active-inference
+- lab-2026-11-30-paradigm-slime-mould-chemical
+- lab-2026-11-30-paradigm-world-models
+- lab-2026-11-30-slime-mould-tokyo-rail-overstretched

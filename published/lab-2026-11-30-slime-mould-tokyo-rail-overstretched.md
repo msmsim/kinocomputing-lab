@@ -4,11 +4,14 @@ question: q-010
 section: audits
 voice: santa-feist
 pin: false
+change_note: Added a picture; the text is unchanged.
 ---
 
 **Did a slime mould really redesign the Tokyo rail network?**
 
 Not quite. In the 2010 experiment behind the story, a slime mould grown on a map of the Tokyo area built a network with about the same total length as the real rail system, and the same average travel distance between cities. It was worse at surviving a broken link, though the authors call the gap marginal: a single failure would cut off part of the slime mould's network in 14 to 20% of cases, against 4% for the railway. And in some runs the geography, the mountains and lakes a railway has to go round, was supplied by the experimenters with lamps. So the finding stands, but it is "similar on average", not "did the engineers' job".
+
+![A spiny, hatched slime-mould body with currents parting around it and a short red trail approaching.](plate-mould-in-currents.svg "The mould is shown spreading through the currents around it; the red trail is the one thing to follow.")
 
 **The story as told**
 

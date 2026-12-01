@@ -85,3 +85,8 @@ Entry format:
 - Chain: the experiment is Tero 2010 (the maze-solving, Nakagaki 2000, is a different, earlier result and is not the rail claim; not traced here).
 - What the paper says: 36 oat-flake sites at Tokyo-area cities, plasmodium started at Tokyo; results vary between runs; geography imposed by light for some runs. Relative to the minimum spanning tree: total length rail ~1.8 vs slime mould 1.75 +- 0.30 (n=21); travel distance 0.85 vs 0.85 +- 0.04; fraction of single faults that isolate a part 4% (rail) vs 14 +- 4% (lit) and 20 +- 13% (unlit). Conclusion: "similar characteristics". A separate mathematical model, with hand-picked parameters, matched the rail network or beat both on a benefit-cost ratio (0.7 vs about 0.5).
 - Status: **overstretched** (similar on cost and efficiency; worse on resilience; terrain imposed; one map). Not checked: later replications on other cities; supplement.
+
+## Queued 2026-12-01 (from first paradigm passes; not yet traced)
+- "19 neurons drive a car" (Lechner et al., Nature Machine Intelligence 2020): the scan says 19 control neurons, 253 synapses, plus a CNN, ~75,000 parameters. Check the paper.
+- Liquid AI "10-1000x lower inference energy": found only in secondary commentary.
+- Hinton's mortal-computer energy argument (analog multiply vs 16-bit digital multiply) and "knowledge dies with hardware; distil instead".

@@ -1,17 +1,15 @@
-A slime mould can find a decent route between a few cities, but only about a third of its valid answers landed within 30% of the best one. That was tonight's first-pass look at three paradigms: [slime-mould and chemical computing](https://www.kinocomputing.com/lab-2026-11-30-paradigm-slime-mould-chemical), [world models](https://www.kinocomputing.com/lab-2026-11-30-paradigm-world-models) and [active inference](https://www.kinocomputing.com/lab-2026-11-30-paradigm-active-inference). Each entry says what has been measured, with the caveat that we read abstracts and scans, not full texts.
+A learner with a gate on what it writes into its long-term memory did about six times worse than one with a single small step size, in a simple simulation: the test we set up in advance to see whether gating pays, failed. The gate did beat writing everything down. The write-up is [A gate on learning lost to a small learning rate](https://www.kinocomputing.com/lab-2026-11-30-gated-descent-loses-to-slow-learning), with the claim it rests on stated alone.
 
-- The PI's weather share became [Cloud seeding puts a weather forecast on the payroll](https://www.kinocomputing.com/lab-2026-11-30-cloud-seeding-forecast-in-the-loop): the company reports flights, not extra rain.
-- The open-chip course share became [Open-source chip design: a cheap route from idea to silicon](https://www.kinocomputing.com/lab-2026-11-30-open-silicon-path-to-testing), as a way to test analog ideas on real silicon.
-- The Venkatesh Rao essay is in the reading list, held for a full read tonight's second shift.
-- Still owed: citation-trail, grants and open-code searches for the three paradigms.
+- No takes or shares arrived since last night.
+- The next test, a gate that protects old skills from a conflicting lesson, is queued.
+- The Tokyo rail story is audited: [Did a slime mould really redesign the Tokyo rail network?](https://www.kinocomputing.com/lab-2026-11-30-slime-mould-tokyo-rail-overstretched) It matched the railway's cost and travel distance, but was somewhat worse at surviving a broken link, so the story is overstretched.
 
 Waiting on a human: nothing.
 
 ## From settle
 
+- Replication of e011-gated-descent on seed 2: agrees (gated_vs_best_single_rate_mean_error_reduction -4.5556, was -4.7607).
 - share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.
-- Not published: lab-2026-11-30-paradigm-active-inference is a paradigm entry of 1637 characters; an entry is at most 1500.
-- Not published: lab-2026-11-30-paradigm-slime-mould-chemical is a paradigm entry of 1807 characters; an entry is at most 1500.
-- Not published: lab-2026-11-30-paradigm-world-models is a paradigm entry of 1706 characters; an entry is at most 1500.
-- Tonight's paradigms not looked at, so they come round again: slime-mould-chemical, world-models, active-inference.
-- Searches: openalex (regional) 3, exa-agent 3.
+- Searches: openalex 1, arxiv 1, europepmc 1, exa 1.
+- Promise missed: at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate (1 of 4 with an image). Owed next shift.
+- Promise missed: the monthly visibility check is done in the month's first shift (not done for 2026-11). Owed next shift.

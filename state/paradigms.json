@@ -137,19 +137,19 @@
       "id": "liquid-networks",
       "name": "Liquid / continuous-time networks",
       "group": "Paradigms of intelligence",
-      "last_checked": null
+      "last_checked": "2026-12-01"
     },
     {
       "id": "embodied-cognition",
       "name": "Embodied cognition / morphological computation",
       "group": "Paradigms of intelligence",
-      "last_checked": null
+      "last_checked": "2026-12-01"
     },
     {
       "id": "mortal-computation",
       "name": "Mortal computation",
       "group": "Paradigms of intelligence",
-      "last_checked": null
+      "last_checked": "2026-12-01"
     },
     {
       "id": "neural-cellular-automata",
