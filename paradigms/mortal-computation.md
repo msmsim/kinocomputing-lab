@@ -6,3 +6,9 @@ Code: pytorch/examples mnist_forward_forward; mpezeshki; INTEGNANO ForwardLearni
 Regional (IN/SG/...): the OpenAlex search for "mortal computation" returned only human-"mortal" noise: nothing relevant.
 Founding stories: weights-copy "immortality" vs analog quirks; analog energy intuition (Ohm/Kirchhoff vs 16-bit multiply); distillation as the way to pass on knowledge. Add to ledger.
 Not yet done: citation trail, grants. Lead: drift adaptation then distillation between two simulated crossbars.
+
+## 2026-12-01 (shift 2): owed searches
+- arXiv "mortal computation" returns noise (mortality prediction etc.); Europe PMC: Ororbia, contrastive signal-dependent plasticity in spiking circuits (Science Advances, 2024), a forward-only-style learning lead.
+- Citation trail: I guessed an arXiv id for Hinton's forward-forward paper and the result (openalex-cites) was a set of unrelated training-method papers; not trustworthy as a trail, redo with the verified id.
+- Outsider: pytorch_forward_forward (mpezeshki, MIT, 1,503 stars) and others on GitHub implement Hinton's forward-forward.
+- Money: UKRI has an active EPSRC studentship on ion-charged nanolayer materials for analog deep learning (ref 2923647); NSF search was noise.

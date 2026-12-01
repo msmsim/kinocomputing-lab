@@ -1,28 +1,22 @@
 {
   "date": "2026-12-01",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.52",
-    "$0.11 Exa",
-    "published lab-2026-12-01-paradigm-embodied-cognition",
-    "published lab-2026-12-01-paradigm-liquid-networks",
-    "published lab-2026-12-01-paradigm-mortal-computation",
-    "updated lab-2026-11-30-cloud-seeding-forecast-in-the-loop",
-    "updated lab-2026-11-30-open-silicon-path-to-testing",
-    "updated lab-2026-11-30-slime-mould-tokyo-rail-overstretched",
-    "published lab-2026-12-01-uk-ai-compute-demand-latency",
+    "$1.09",
+    "$0.01 Exa",
+    "1 claim(s)",
+    "published lab-2026-12-01-liquid-cell-wider-gaps-claim",
+    "published lab-2026-12-01-liquid-cells-wider-gaps",
+    "published lab-2026-12-01-where-to-follow-thermodynamic-computing",
     "held the brief for 08:45"
   ],
   "report": [
+    "- Replication of e012-liquid-irregular-sampling on seed 2: agrees (cfc_advantage_at_70pct_drop_rel_to_best_baseline -0.3645, was -0.3159).",
     "- share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- lab-2026-12-01-paradigm-embodied-cognition is a paradigm entry of 1928 characters; the guide is 1500. Published as it is.",
-    "- lab-2026-12-01-paradigm-liquid-networks is a paradigm entry of 2003 characters; the guide is 1500. Published as it is.",
-    "- lab-2026-12-01-paradigm-mortal-computation is a paradigm entry of 1879 characters; the guide is 1500. Published as it is.",
-    "- Searches: exa 5, exa-agent 3, openalex (regional) 3.",
-    "- Paradigms were looked at without literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use (AGENT.md, \"Where to look\").",
-    "- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use). Owed next shift."
+    "- Searches: openalex-cites 3, ukri 3, github 3, openaire 2, arxiv 2, openalex 2, europepmc 2, exa 2, s2 1, zenodo 1, nsf 1."
   ]
 }

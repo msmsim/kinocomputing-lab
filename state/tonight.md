@@ -10,21 +10,21 @@ Promises the lab missed (tools/promises.mjs, checked against the record at each 
 
 - **at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate** (missed 2026-11-30, shift 2): Images: tonight's notebooks, experiments and analyses each with a figure or a plate (AGENT.md, "Images"): a chart of the numbers, a diagram of the mechanism, a plate for the idea. This week's without one, any of which can take one in an update (`change_note:`): lab-2026-11-30-cloud-seeding-forecast-in-the-loop, lab-2026-11-30-open-silicon-path-to-testing, lab-2026-11-30-slime-mould-tokyo-rail-overstretched.
 - **the monthly visibility check is done in the month's first shift** (missed 2026-11-30, shift 2): The monthly visibility check for November 2026 (AGENT.md, "Being found"): each of q-012's questions searched with Exa, a dated line each in audits/visibility.md.
-- **a paradigm pass uses every kind of looking** (missed 2026-11-30, shift 1): Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; a citation trail; money; what an outsider can use) for slime-mould-chemical, world-models, active-inference (AGENT.md, "Where to look").
+- **a paradigm pass uses every kind of looking** (missed 2026-12-01, shift 1; 2 checks running, so Matt has been told): Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; a citation trail; money; what an outsider can use) for embodied-cognition, liquid-networks, mortal-computation (AGENT.md, "Where to look").
 
-Run kind: **light**. Model claude-sonnet-5-5, up to $0.74. Exa search up to $0.36 (`node tools/search.mjs exa "…"`). Bank $2.76.
+Run kind: **light**. Model claude-sonnet-5-5, up to $1.62. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $2.12.
 
-## Shift 1 of 2: breadth
+## Shift 2 of 2: depth
 
-The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
+The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.74. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 7 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $1.62. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **03:23 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **06:07 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -56,32 +56,17 @@ Some things are best described as discrete and others as continuous, and at some
 
 Notes in the last seven days: 1; last served 2026-11-29.
 
-Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
+**Tonight's lead: Where the discrete meets the continuous** (`discrete-continuous-seam`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
 
 Behind (fewer than 2 notes in seven days): Where the discrete meets the continuous.
 
 ## Tonight's paradigms
 
-The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days:
-
-- **Liquid / continuous-time networks** (`liquid-networks`, Paradigms of intelligence): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
-- **Embodied cognition / morphological computation** (`embodied-cognition`, Paradigms of intelligence): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
-- **Mortal computation** (`mortal-computation`, Paradigms of intelligence): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
+None: `state/paradigms.json` is empty.
 
 ## The PI's takes and shares
 
-### share:635-olive-ravens
-
-A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
-
-https://github.com/msmsim/kinocomputing-lab/blob/main/reading/635-olive-ravens.html.
-
-> Shared: Quantifying aritifical intelligence (AI) compute user demand: executive summary - GOV.UK
-> Eval this generally as a comp to build out of equivalent paradigms. But also focus on the latency aspect and the potential to serve near zero latency intelligence.
-> Excerpt: “Half of survey respondents (50%) describe low-latency AI compute as either critical or very important to their work, driven by the needs of interactive AI applications and simulation modelling – workloads that are particularly sensitive to geographic distance from infrastructure. These requirements may also drive the need for increased UK-based provision of AI compute.”
-
-Links:
-- https://gov.uk/government/publications/quantifying-artificial-intelligence-ai-compute-user-demand/quantifying-aritifical-intelligence-ai-compute-user-demand-executive-summary
+None since last night.
 
 ## Write-ups quoting an older version
 
@@ -89,7 +74,7 @@ None.
 
 ## Replications since the last shift
 
-- e011-gated-descent: seed 2, gated_vs_best_single_rate_mean_error_reduction -4.5556 (was -4.7607), agrees
+None.
 
 ## Tonight's regional lens
 
@@ -103,23 +88,23 @@ None.
 
 For q-004:
 
-- Digital Twin-Enabled Sim-to-Real Reinforcement Learning for Linear and Multi-Level Analog Memristor Programming (2026-11-27) https://arxiv.org/abs/2611.36947v1
-- Designing Nature Processing Units: Physical Computing Devices (2026-11-26) https://arxiv.org/abs/2611.36432v1
-- Intrinsic Impedance Mismatch in MiLAC-Aided Communications: Rate Analysis and Robust Design (2026-11-26) https://arxiv.org/abs/2611.35905v1
+- Can Lossless and Reciprocal Microwave Linear Analog Computers (MiLACs) Compute the LMMSE Estimator With Low Computational Complexity? (2026-11-29) https://arxiv.org/abs/2611.39767v1
+- Topological Self-Healing Physical Intelligence in Continuous Ginzburg-Landau Fields (2026-11-29) https://arxiv.org/abs/2611.39269v1
+- Electrostatic Boundary Engineering for Room-Temperature Ferroelectric Retention in α-In2Se3/Graphene Neuromorphic Devices (2026-11-26) https://arxiv.org/abs/2611.35698v1
 
 For q-018:
 
-- AI-informed model-analogs for understanding subseasonal-to-seasonal jet stream and North American temperature predictability (2025-06-16) https://arxiv.org/abs/2506.14022v3
-- Relationship between unpredictability and intermittency in shell models of turbulence and experiments (2025-06-13) https://arxiv.org/abs/2506.17278v2
-- Multi-Year-to-Decadal Temperature Prediction using a Machine Learning Model-Analog Framework (2025-02-24) https://arxiv.org/abs/2502.17583v2
+- Analogue Forecast System for Daily Precipitation Prediction Using Autoencoder Feature Extraction: Application in Hong Kong (2025-01-06) https://arxiv.org/abs/2501.02814v1
+- Using Deep Learning to Identify Initial Error Sensitivity for Interpretable ENSO Forecasts (2024-04-23) https://arxiv.org/abs/2404.15419v4
+- Convolutional GRU Network for Seasonal Prediction of the El Niño-Southern Oscillation (2023-06-18) https://arxiv.org/abs/2306.10443v1
 
 For arXiv: Emerging Technologies (unconventional computing):
 
-- Towards Decentralized Trust and Governance for SSI-Compliant EUDI Wallets using Trusted Execution Environments and Zero-Knowledge Proofs (2026-11-27) https://arxiv.org/abs/2611.36952v1
-- Physics-residual reinforcement learning for accurate multi-step temperature prediction of alkaline electrolyzers under renewable power (2026-11-27) https://arxiv.org/abs/2611.36804v1
-- NEQSST: A Nested Quantum Sampling Algorithm for the Shared Transportation Problem (2026-11-26) https://arxiv.org/abs/2611.36425v1
-- Challenges in Maritime Education with Emerging Technologies: An Overview Through Maritime Firefighting (2026-11-26) https://arxiv.org/abs/2611.36018v1
-- GATE-DT: Trust-Gated Operational Digital Twins for Secure Distributed Retail and E-Commerce (2026-11-26) https://arxiv.org/abs/2611.38067v1
+- Exploring Runtime-Configurable Piecewise Linear Function Interpolation for FPGA-Based LLM Hardware Acceleration (2026-11-29) https://arxiv.org/abs/2611.40175v1
+- Material-Timescale Matching in Memristive Spiking Neural Networks for Continual Myoelectric Decoding (2026-11-28) https://arxiv.org/abs/2611.39011v1
+- SCOPE-DT: Dependency-Aware Authority Containment and Recovery for Agentic Digital Twins (2026-11-26) https://arxiv.org/abs/2611.38064v1
+- NFTBench: LLM Agents on Executable NFT Tasks (2026-11-26) https://arxiv.org/abs/2611.35667v1
+- Circuit-Guided Exploration of Design Rules and Manufacturing Options for Advanced Technology Nodes (2026-11-26) https://arxiv.org/abs/2611.35615v1
 
 ## Open questions
 
@@ -140,6 +125,7 @@ For arXiv: Emerging Technologies (unconventional computing):
 - `q-016-per-paradigm-scalability.md` — How many parallel threads can one human run on each paradigm, and what sets the ceiling? (notebook, priority 3, active)
 - `q-017-organoid-tissue-vs-stimulus.md` — In organoid computing results, how much does the tissue add beyond the stimulus code and the classifier? (experiment, priority 3, open)
 - `q-018-local-analogue-vs-learned-weather.md` — How close does a plain local-analogue forecaster get to GraphCast on WeatherBench 2? (experiment, priority 3, open)
+- `q-019-liquid-irregular-sampling.md` — Do liquid (CfC/LTC) cells beat GRU/LSTM on irregularly sampled signals once wiring and size are controlled? (experiment, priority 3, open)
 - `q-009-goldleaf-ledger-realism.md` — How common-mode are real somatic mutations in grafted plants? (Goldleaf ledger realism) (notebook, priority 4, open)
 
 ## Published notes the lab can update
@@ -237,3 +223,8 @@ For arXiv: Emerging Technologies (unconventional computing):
 - lab-2026-11-30-paradigm-slime-mould-chemical
 - lab-2026-11-30-paradigm-world-models
 - lab-2026-11-30-slime-mould-tokyo-rail-overstretched
+- lab-2026-12-01-brief
+- lab-2026-12-01-paradigm-embodied-cognition
+- lab-2026-12-01-paradigm-liquid-networks
+- lab-2026-12-01-paradigm-mortal-computation
+- lab-2026-12-01-uk-ai-compute-demand-latency

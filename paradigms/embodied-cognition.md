@@ -6,3 +6,8 @@ Code: OpenPRC-dev, SoftArmRC, softzoo, sors, opencr-mujoco; HF dataset Ndolphin/
 Regional: Thai-affiliated (Manoonpong coauthor): soft crawling robot control 2025; embodied timing tug-of-war 2026-10; Singapore (Natividad, Yeow) soft wearable robotics review 2026-11.
 Founding stories: McGeer/Collins passive walker (Science 2005); Pfeifer-Iida "body does computation"; counter-view Müller and Hoffmann 2017 (Artificial Life 23:1). Add to ledger.
 Not yet done: citation trail, grants, s2. Lead: spring-chain shake test.
+
+## 2026-12-01 (shift 2): owed searches
+- Literature beyond OpenAlex/arXiv (Europe PMC): Ohad, Porat & Meroz, "Embodied mechanical sensing through self-generated motion in climbing plants", Science Advances, 2026-11-27, doi 10.1126/sciadv.aej2582 (abstract only seen; a possible entry update). Jiang & Xu, connectomes as priors for embodied control (Biomimetics, 2026-11).
+- Money: UKRI hits are old EPSRC studentships on soft robotics and sensory-motor coupling; OpenAIRE and GitHub returned nothing useful.
+- Citation trail not run (no single anchor paper chosen).

@@ -6,3 +6,8 @@
 {"date":"2026-11-30","shift":1,"id":"kinds-of-search","outcome":"missed","detail":"skipped literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use","owed":"Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; a citation trail; money; what an outsider can use) for slime-mould-chemical, world-models, active-inference (AGENT.md, \"Where to look\")."}
 {"date":"2026-12-01","shift":1,"id":"regional-lens","outcome":"kept","detail":"3 regional searches (India and South-East Asia) for 3 paradigms looked at"}
 {"date":"2026-12-01","shift":1,"id":"kinds-of-search","outcome":"missed","detail":"skipped literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use","owed":"Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; a citation trail; money; what an outsider can use) for embodied-cognition, liquid-networks, mortal-computation (AGENT.md, \"Where to look\")."}
+{"date":"2026-12-01","shift":2,"id":"rotation","outcome":"kept","detail":"32 of 32 within 14 days"}
+{"date":"2026-12-01","shift":2,"id":"daily-floor","outcome":"kept","detail":"10 of 5"}
+{"date":"2026-12-01","shift":2,"id":"images","outcome":"kept","detail":"6 of 7 with an image"}
+{"date":"2026-12-01","shift":2,"id":"maths","outcome":"kept","detail":"2 of 17 with maths"}
+{"date":"2026-12-01","shift":2,"id":"visibility-check","outcome":"kept","detail":"done for 2026-12"}

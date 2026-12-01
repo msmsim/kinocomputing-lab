@@ -75,3 +75,25 @@
 {"date":"2026-12-01","shift":1,"at":"2026-12-01T02:24:25Z","source":"openalex","query":"\"mortal computation\" OR \"mortal computers\"","country":"in,sg,my,th,vn,id,ph"}
 {"date":"2026-12-01","shift":1,"at":"2026-12-01T02:24:25Z","source":"exa-agent","query":"Embodied cognition and morphological computation (body as computational resource, soft robots, physical reservoir in bodies): what has been measured since 2026-06-01, who is doing it, what an outsider can use, what a one-person lab could test, founding claims"}
 {"date":"2026-12-01","shift":1,"at":"2026-12-01T02:24:25Z","source":"openalex","query":"\"liquid time-constant\" OR \"liquid neural network\"","country":"in,sg,my,th,vn,id,ph"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:08:13Z","source":"openalex-cites","query":"10.1038/s42256-020-00237-3"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:08:14Z","source":"s2","query":"liquid time-constant networks closed-form continuous-time"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:08:33Z","source":"ukri","query":"liquid neural networks"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:08:34Z","source":"openaire","query":"morphological computation soft robotics"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:08:34Z","source":"github","query":"mortal computation forward-forward"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:08:35Z","source":"zenodo","query":"liquid time-constant network"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:08:36Z","source":"openalex-cites","query":"10.1038/s42256-020-00237-3"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:08:39Z","source":"arxiv","query":"\"neural circuit policies\""}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:08:39Z","source":"openalex","query":"Neural circuit policies enabling auditable autonomy"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:19:23Z","source":"openalex","query":"morphological computation soft robot"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:19:23Z","source":"europepmc","query":"morphological computation embodied"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:19:37Z","source":"ukri","query":"soft robotics morphological computation"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:19:38Z","source":"openaire","query":"embodied intelligence soft robot"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:19:39Z","source":"github","query":"morphological computation soft robot simulation"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:19:40Z","source":"arxiv","query":"\"mortal computation\""}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:19:40Z","source":"openalex-cites","query":"10.48550/arxiv.2212.13345"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:19:41Z","source":"github","query":"forward-forward algorithm"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:19:41Z","source":"ukri","query":"analog neural network hardware training"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:19:42Z","source":"nsf","query":"analog in-memory training hardware"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:19:43Z","source":"europepmc","query":"mortal computation analog"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:20:06Z","source":"exa","query":"where to follow thermodynamic computing research blog newsletter"}
+{"date":"2026-12-01","shift":2,"at":"2026-12-01T05:20:06Z","source":"exa","query":"thermodynamic computing"}

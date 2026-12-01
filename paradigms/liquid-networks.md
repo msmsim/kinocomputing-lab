@@ -6,3 +6,9 @@ Code: mlech26l/ncps, raminmh/CfC, raminmh/liquid_time_constant_networks.
 Regional (IN/SG/...): Indian applied papers (stock prediction with Boruta+LNN, memory-enhanced LNN, graph-augmented LNN for food hazards). No measured head-to-head.
 Founding stories: "19 neurons drive a car" (Lechner 2020, NMI): really 19 control neurons plus a CNN, ~75k params; Liquid AI "10-1000x lower energy" (no benchmark found). Add both to foundations ledger.
 Not yet done: citation trail, grants, s2/europepmc. Lead: ncps CfC/LTC/GRU/LSTM on irregular sampling with wiring shuffled.
+
+## 2026-12-01 (shift 2): owed searches
+- Citation trail (openalex-cites on Lechner et al. 2020, doi 10.1038/s42256-020-00237-3): citing works are mostly from the same group (Liquid Time-constant Networks, CfC, Liquid S4) plus broad AI surveys. The paper has no open full text (Unpaywall, OpenAlex: closed), so the "19 neurons" audit stays at abstract/scan level.
+- Money: UKRI search for liquid neural networks returned only unrelated physics studentships; none found.
+- Outsider: github and OpenAIRE searches returned nothing useful (ncps remains the known library); Zenodo noise. Semantic Scholar was busy.
+- Lab test: e012 (dense CfC vs GRU/LSTM, widening gaps): CfC worse at 70% dropped. See the note.
