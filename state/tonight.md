@@ -1,4 +1,4 @@
-# Tonight: 2026-12-01
+# Tonight: 2026-12-02
 
 ## The mission
 
@@ -8,23 +8,21 @@ The discrete, digital paradigm that has carried computing for seventy years is t
 
 Promises the lab missed (tools/promises.mjs, checked against the record at each settle). Make these up first, before tonight's own work; tonight's settle checks again.
 
-- **at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate** (missed 2026-11-30, shift 2): Images: tonight's notebooks, experiments and analyses each with a figure or a plate (AGENT.md, "Images"): a chart of the numbers, a diagram of the mechanism, a plate for the idea. This week's without one, any of which can take one in an update (`change_note:`): lab-2026-11-30-cloud-seeding-forecast-in-the-loop, lab-2026-11-30-open-silicon-path-to-testing, lab-2026-11-30-slime-mould-tokyo-rail-overstretched.
-- **the monthly visibility check is done in the month's first shift** (missed 2026-11-30, shift 2): The monthly visibility check for November 2026 (AGENT.md, "Being found"): each of q-012's questions searched with Exa, a dated line each in audits/visibility.md.
 - **a paradigm pass uses every kind of looking** (missed 2026-12-01, shift 1; 2 checks running, so Matt has been told): Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; a citation trail; money; what an outsider can use) for embodied-cognition, liquid-networks, mortal-computation (AGENT.md, "Where to look").
 
-Run kind: **light**. Model claude-sonnet-5-5, up to $1.62. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $2.12.
+Run kind: **light**. Model claude-sonnet-5-5, up to $0.68. Exa search up to $0.33 (`node tools/search.mjs exa "…"`). Bank $2.52.
 
-## Shift 2 of 2: depth
+## Shift 1 of 2: breadth
 
-The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
+The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 7 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $1.62. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.68. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **06:07 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **03:23 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -54,15 +52,17 @@ Some things are best described as discrete and others as continuous, and at some
 
 - Discreteness as a choice made within a continuous world: https://www.kinocomputing.com/discreteness-as-a-choice-made-within-a-continuous-world
 
-Notes in the last seven days: 1; last served 2026-11-29.
+Notes in the last seven days: 3; last served 2026-12-01.
 
-**Tonight's lead: Where the discrete meets the continuous** (`discrete-continuous-seam`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
-
-Behind (fewer than 2 notes in seven days): Where the discrete meets the continuous.
+Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
 
 ## Tonight's paradigms
 
-None: `state/paradigms.json` is empty.
+The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days:
+
+- **Neural cellular automata / self-organising systems** (`neural-cellular-automata`, Paradigms of intelligence): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
+- **Superconducting / cryogenic logic** (`superconducting-logic`, Speculative frontiers): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
+- **Spintronic and magnonic computing** (`spintronic-magnonic`, Speculative frontiers): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
 
 ## The PI's takes and shares
 
@@ -74,37 +74,19 @@ None.
 
 ## Replications since the last shift
 
-None.
+- e012-liquid-irregular-sampling: seed 2, cfc_advantage_at_70pct_drop_rel_to_best_baseline -0.3645 (was -0.3159), agrees
 
 ## Tonight's regional lens
 
-**India and South-East Asia.** For each of tonight's paradigms, one more OpenAlex search limited to institutions there (`--country in,sg,my,th,vn,id,ph`): who is doing the work outside the US, and what they have measured (AGENT.md, "Where to look").
+**the rest of the world.** For each of tonight's paradigms, one more OpenAlex search limited to institutions there (`--country au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke`): who is doing the work outside the US, and what they have measured (AGENT.md, "Where to look").
 
 ## Chatter (leads, not evidence)
 
-None.
+- #organoids, 2026-12-01: Postdoctoral position in cell biology at University of Colorado Boulder University of Colorado Boulder See the full job description on jobRx https://mas.to/@jobRxiv/117713536320084541 (links to https://jobrxiv.org/job/university-of-colorado-boulder-27778-postdoctoral-position-in-cell-biology-at-university-of-colorado-boulder/)
 
 ## New reading
 
-For q-004:
-
-- Can Lossless and Reciprocal Microwave Linear Analog Computers (MiLACs) Compute the LMMSE Estimator With Low Computational Complexity? (2026-11-29) https://arxiv.org/abs/2611.39767v1
-- Topological Self-Healing Physical Intelligence in Continuous Ginzburg-Landau Fields (2026-11-29) https://arxiv.org/abs/2611.39269v1
-- Electrostatic Boundary Engineering for Room-Temperature Ferroelectric Retention in α-In2Se3/Graphene Neuromorphic Devices (2026-11-26) https://arxiv.org/abs/2611.35698v1
-
-For q-018:
-
-- Analogue Forecast System for Daily Precipitation Prediction Using Autoencoder Feature Extraction: Application in Hong Kong (2025-01-06) https://arxiv.org/abs/2501.02814v1
-- Using Deep Learning to Identify Initial Error Sensitivity for Interpretable ENSO Forecasts (2024-04-23) https://arxiv.org/abs/2404.15419v4
-- Convolutional GRU Network for Seasonal Prediction of the El Niño-Southern Oscillation (2023-06-18) https://arxiv.org/abs/2306.10443v1
-
-For arXiv: Emerging Technologies (unconventional computing):
-
-- Exploring Runtime-Configurable Piecewise Linear Function Interpolation for FPGA-Based LLM Hardware Acceleration (2026-11-29) https://arxiv.org/abs/2611.40175v1
-- Material-Timescale Matching in Memristive Spiking Neural Networks for Continual Myoelectric Decoding (2026-11-28) https://arxiv.org/abs/2611.39011v1
-- SCOPE-DT: Dependency-Aware Authority Containment and Recovery for Agentic Digital Twins (2026-11-26) https://arxiv.org/abs/2611.38064v1
-- NFTBench: LLM Agents on Executable NFT Tasks (2026-11-26) https://arxiv.org/abs/2611.35667v1
-- Circuit-Guided Exploration of Design Rules and Manufacturing Options for Advanced Technology Nodes (2026-11-26) https://arxiv.org/abs/2611.35615v1
+None.
 
 ## Open questions
 
@@ -224,7 +206,10 @@ For arXiv: Emerging Technologies (unconventional computing):
 - lab-2026-11-30-paradigm-world-models
 - lab-2026-11-30-slime-mould-tokyo-rail-overstretched
 - lab-2026-12-01-brief
+- lab-2026-12-01-liquid-cell-wider-gaps-claim
+- lab-2026-12-01-liquid-cells-wider-gaps
 - lab-2026-12-01-paradigm-embodied-cognition
 - lab-2026-12-01-paradigm-liquid-networks
 - lab-2026-12-01-paradigm-mortal-computation
 - lab-2026-12-01-uk-ai-compute-demand-latency
+- lab-2026-12-01-where-to-follow-thermodynamic-computing

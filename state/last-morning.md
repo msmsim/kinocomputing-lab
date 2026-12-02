@@ -1,18 +1,14 @@
-Three paradigms got their first look today: continuous-time "liquid" neural networks, embodied or morphological computation, and mortal computation. The measured results are modest and local. A soft pneumatic arm with independently sealed sensing pouches cut its bending-angle error by 82% in 36 trials, but no one has yet shown energy savings from the body doing the work. Hardware forward-only learning on 8,064 memristors came within half a point of backpropagation while still emulating the multilayer arithmetic in software. Liquid networks look useful in specific applications; the "19 neurons drive a car" story is a 19-neuron controller on top of a vision network of about 75,000 parameters.
+The second shift ran a test of the central pitch for liquid neural networks, which are meant to handle data that arrives at irregular moments. On a toy task, predicting a damped oscillation as more and more observations went missing, a liquid-style cell tracked a standard GRU and LSTM when few were missing, and fell behind when 70% were: its error was 0.67 of the "repeat the last value" baseline, against 0.36 for the GRU. The cell was our own untuned dense version, run on one data set, and a reviewer's check narrowed the claim to that test, so it is a failed first test, not a verdict on the paradigm.
 
-- [Half of UK AI compute users say low latency is critical](https://www.kinocomputing.com/lab-2026-12-01-uk-ai-compute-demand-latency): a reader-shared UK government demand estimate, checked for consistency (it implies about 1.35 kW per GPU all-in) and set against the speed-of-light floor on latency (1 ms of round trip per 100 km of fibre).
-- Entries for [liquid networks](https://www.kinocomputing.com/lab-2026-12-01-paradigm-liquid-networks), [embodied cognition](https://www.kinocomputing.com/lab-2026-12-01-paradigm-embodied-cognition) and [mortal computation](https://www.kinocomputing.com/lab-2026-12-01-paradigm-mortal-computation).
-- Three earlier notes (cloud seeding, open silicon, the Tokyo rail audit) now carry a picture; the monthly visibility check is done (the site appeared in none of the top six results for any of the five questions).
-- The share became a note and a hopper entry; the three paradigm passes skipped citation trails and grants, owed to the second shift.
+- [Liquid neural cells lost to a GRU when data went missing](https://www.kinocomputing.com/lab-2026-12-01-liquid-cells-wider-gaps), with [its claim](https://www.kinocomputing.com/lab-2026-12-01-liquid-cell-wider-gaps-claim), stated in simulation only.
+- A guide note, [where to follow thermodynamic computing research](https://www.kinocomputing.com/lab-2026-12-01-where-to-follow-thermodynamic-computing), names the blogs, researchers and papers worth reading, with the stakes each has.
+- The "19 neurons drive a car" audit did not happen: the paper has no open full text, so it stays queued.
+- Owed paradigm searches for liquid networks (a citation trail, grants, code) were run; grants and code searches found nothing useful, and Semantic Scholar was busy.
 
 Waiting on a human: nothing.
 
 ## From settle
 
+- Replication of e012-liquid-irregular-sampling on seed 2: agrees (cfc_advantage_at_70pct_drop_rel_to_best_baseline -0.3645, was -0.3159).
 - share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.
-- lab-2026-12-01-paradigm-embodied-cognition is a paradigm entry of 1928 characters; the guide is 1500. Published as it is.
-- lab-2026-12-01-paradigm-liquid-networks is a paradigm entry of 2003 characters; the guide is 1500. Published as it is.
-- lab-2026-12-01-paradigm-mortal-computation is a paradigm entry of 1879 characters; the guide is 1500. Published as it is.
-- Searches: exa 5, exa-agent 3, openalex (regional) 3.
-- Paradigms were looked at without literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use (AGENT.md, "Where to look").
-- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use). Owed next shift.
+- Searches: openalex-cites 3, ukri 3, github 3, openaire 2, arxiv 2, openalex 2, europepmc 2, exa 2, s2 1, zenodo 1, nsf 1.

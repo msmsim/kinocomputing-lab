@@ -155,19 +155,19 @@
       "id": "neural-cellular-automata",
       "name": "Neural cellular automata / self-organising systems",
       "group": "Paradigms of intelligence",
-      "last_checked": null
+      "last_checked": "2026-12-02"
     },
     {
       "id": "superconducting-logic",
       "name": "Superconducting / cryogenic logic",
       "group": "Speculative frontiers",
-      "last_checked": null
+      "last_checked": "2026-12-02"
     },
     {
       "id": "spintronic-magnonic",
       "name": "Spintronic and magnonic computing",
       "group": "Speculative frontiers",
-      "last_checked": null
+      "last_checked": "2026-12-02"
     },
     {
       "id": "memcomputing",

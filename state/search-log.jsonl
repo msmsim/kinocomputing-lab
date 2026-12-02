@@ -97,3 +97,26 @@
 {"date":"2026-12-01","shift":2,"at":"2026-12-01T05:19:43Z","source":"europepmc","query":"mortal computation analog"}
 {"date":"2026-12-01","shift":2,"at":"2026-12-01T05:20:06Z","source":"exa","query":"where to follow thermodynamic computing research blog newsletter"}
 {"date":"2026-12-01","shift":2,"at":"2026-12-01T05:20:06Z","source":"exa","query":"thermodynamic computing"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:07Z","source":"openalex","query":"magnonic spin-wave computing","country":"au,nz,ca,br,il,ae,tr,za"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:07Z","source":"exa-agent","query":"Neural cellular automata (Mordvintsev growing NCA, self-organising systems): since 2026-06, what has been measured, who is doing it, what an outsider can use, what a one-person lab could test, founding claims"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:07Z","source":"s2","query":"\"neural cellular automata\""}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:07Z","source":"exa-agent","query":"Spintronic and magnonic computing (spin-wave logic, MRAM-based, magnonic reservoir): since 2026-06, what has been measured, who is doing it, what an outsider can use, what a one-person lab could test, founding claims"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:07Z","source":"openalex","query":"\"neural cellular automata\"","country":"au,nz,ca,br,il,ae,tr,za"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:07Z","source":"github","query":"micromagnetic simulation magnon"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:07Z","source":"arxiv","query":"\"magnonic\" OR \"spin-wave\" computing"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:07Z","source":"openalex","query":"superconducting single flux quantum logic","country":"au,nz,ca,br,il,ae,tr,za"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:07Z","source":"exa-agent","query":"Superconducting / cryogenic logic (SFQ, AQFP, imec superconducting digital): since 2026-06, what has been measured, who is doing it, what an outsider can use, what a one-person lab could test, founding claims"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:07Z","source":"github","query":"neural cellular automata"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:07Z","source":"openaire","query":"superconducting digital logic"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:08Z","source":"ukri","query":"magnonic spintronic computing"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:08Z","source":"arxiv","query":"\"neural cellular automata\""}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:08Z","source":"github","query":"single flux quantum simulator OR josephson circuit"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:24:08Z","source":"arxiv","query":"\"superconducting digital\" OR \"single flux quantum\" logic"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:25:09Z","source":"nsf","query":"neural cellular automata"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:25:09Z","source":"zenodo","query":"magnonic spin-wave"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:25:09Z","source":"nsf","query":"superconducting single flux quantum digital logic"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:25:09Z","source":"openalex-cites","query":"10.48550/arxiv.2609.36126"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:25:09Z","source":"openalex-cites","query":"10.1038/s41563-026-02778-1"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:25:09Z","source":"openalex-cites","query":"10.1088/1361-6668/aeaeb2"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:25:09Z","source":"openaire","query":"magnonic computing"}
+{"date":"2026-12-02","shift":1,"at":"2026-12-02T02:25:09Z","source":"exa","query":"superconducting digital logic funding OR raise OR startup"}

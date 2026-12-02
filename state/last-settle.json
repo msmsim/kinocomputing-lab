@@ -1,22 +1,24 @@
 {
-  "date": "2026-12-01",
-  "shift": 2,
+  "date": "2026-12-02",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$1.09",
-    "$0.01 Exa",
-    "1 claim(s)",
-    "published lab-2026-12-01-liquid-cell-wider-gaps-claim",
-    "published lab-2026-12-01-liquid-cells-wider-gaps",
-    "published lab-2026-12-01-where-to-follow-thermodynamic-computing",
+    "$0.52",
+    "$0.08 Exa",
+    "published lab-2026-12-02-paradigm-neural-cellular-automata",
+    "published lab-2026-12-02-paradigm-spintronic-magnonic",
+    "published lab-2026-12-02-paradigm-superconducting-logic",
+    "published lab-2026-12-02-nca-passes-the-test-then-drifts",
+    "published lab-2026-12-02-superconducting-density-is-a-design-number",
     "held the brief for 08:45"
   ],
   "report": [
-    "- Replication of e012-liquid-irregular-sampling on seed 2: agrees (cfc_advantage_at_70pct_drop_rel_to_best_baseline -0.3645, was -0.3159).",
     "- share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- Searches: openalex-cites 3, ukri 3, github 3, openaire 2, arxiv 2, openalex 2, europepmc 2, exa 2, s2 1, zenodo 1, nsf 1."
+    "- lab-2026-12-02-paradigm-neural-cellular-automata is a paradigm entry of 1902 characters; the guide is 1500. Published as it is.",
+    "- lab-2026-12-02-paradigm-spintronic-magnonic is a paradigm entry of 1913 characters; the guide is 1500. Published as it is.",
+    "- lab-2026-12-02-paradigm-superconducting-logic is a paradigm entry of 1877 characters; the guide is 1500. Published as it is.",
+    "- Searches: openalex (regional) 3, exa-agent 3, github 3, arxiv 3, openalex-cites 3, openaire 2, nsf 2, s2 1, ukri 1, zenodo 1, exa 1."
   ]
 }

@@ -90,3 +90,9 @@ Entry format:
 - "19 neurons drive a car" (Lechner et al., Nature Machine Intelligence 2020): the scan says 19 control neurons, 253 synapses, plus a CNN, ~75,000 parameters. Check the paper.
 - Liquid AI "10-1000x lower inference energy": found only in secondary commentary.
 - Hinton's mortal-computer energy argument (analog multiply vs 16-bit digital multiply) and "knowledge dies with hardware; distil instead".
+
+## Queued 2026-12-02 (from first paradigm passes; not yet traced)
+- Growing NCA "self-repair" (Mordvintsev et al., Distill 2020): later work (arXiv 2609.36797, PMC13512756) says repair depends on training with damaged states and on small distributed updates. Trace and compare.
+- Superconducting logic "100x energy, 1,000x density vs CMOS" (imec press release 2026-09-07 words it as "potential"): check whether the figure includes cryocooler power.
+- AQFP "1.4e-21 J per switching event" (8-bit adder, Yokohama, IEICE 2021): check whether it counts the AC clock and refrigeration.
+- Spin-wave logic "no Joule heating, so low energy": check whether transducer (electrical-to-magnon) losses are counted; start from the Zenodo transducer-loss dataset.
