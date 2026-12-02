@@ -44,12 +44,46 @@
       "told": [],
       "spent": 0.6069184,
       "model": "Claude Sonnet 5.5",
+      "picture": null
+    },
+    {
+      "shift": 2,
+      "said": "Weather forecasting turns out to run seven methods at once, not one: weather lore and the trained observer at the bottom, and above them the Met Office's five ways of mixing physics and machine learning, each living off the data the one before made. The second shift's lead note sorts them by cost and by where they win, and says plainly where a new kind of computer could and couldn't help: a learned model like GraphCast already forecasts ten days in under a minute, so the bill sits in making the training data, training, and absorbing observations, and nobody we found has published that split. We also read the full text of two cellular-automaton papers and corrected our earlier entries: the 98.5% Sudoku score is the best of 2,048 attempts, and the study of drifting patterns tested two images with five runs each. We also ran a pre-registered test of the oldest forecasting idea, matching today to similar past days: a crude version with nothing learned was no better than assuming tomorrow equals today beyond one day, while GraphCast's three-day error was about a seventh of its. That kills the strong reading of learned models as mere search for this version only, and says nothing about stronger ones; a [write-up](https://www.kinocomputing.com/lab-2026-12-02-how-far-a-plain-analogue-gets) has the numbers. There were no takes or shares tonight.\n\n**Waiting on a human**\nNothing.",
+      "out": [
+        {
+          "name": "lab-2026-12-02-paradigm-neural-cellular-automata",
+          "title": "Neural cellular automata: tiny local rules that now solve mazes and Sudoku",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-02-forecasting-regimes-stack",
+          "title": "Weather forecasting now runs seven regimes at once",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-02-nca-passes-the-test-then-drifts",
+          "title": "A cellular automaton can pass the test and still drift away",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        }
+      ],
+      "told": [
+        "The automatic rerun of the local analogue weather experiment on fresh random numbers reached the same verdict as the original (it scored 7.2906; the original 7.1985).",
+        "2 notes were held back for failing the publishing checks; [the lab's log](https://github.com/msmsim/kinocomputing-lab/blob/main/MORNING.md) says why."
+      ],
+      "spent": 1.2844375999999997,
+      "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "a388dfa6173c9a8d.svg",
+        "file": "0f982324ca72df0d.svg",
         "width": 640,
         "height": 360,
-        "alt": "A hatched, ciliated blob with a small vermilion core, with grey flow lines bending around it and a small spiral at upper right.",
-        "caption": "One small seed inside a form that the surrounding flow shapes: a pattern held together by local exchange alone."
+        "alt": "Three grown bodies in a stream of flow lines, joined by a trail of fading echoes; the largest, in vermilion at upper right, is the most recent.",
+        "caption": "Each way of forecasting the weather moves on from the one before and keeps feeding on it."
       }
     }
   ]

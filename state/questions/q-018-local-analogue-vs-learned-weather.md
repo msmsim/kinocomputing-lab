@@ -28,3 +28,5 @@ form ("the network is mostly an expensive search"): analogue within 20% of
 GraphCast's Z500 RMSE at 3 days. Fit on a runner: coarse grid (1.5° or
 coarser), a subsample of training years, one test month; check download size
 first.
+
+Log, 2026-12-02 (e013): ran a crude version (Z500 only, 3x3 patch at 3 degrees, 20,000 library patches, k=10, NH, 16 December-2020 inits). 3-day Z500 RMSE 87.7 m against GraphCast's 12.2 m (ratio 7.2) and persistence's 87.0 m; 1-day gain over persistence only 8.5% (predicted 25%). Strong form killed for this crude analogue; it says little about better ones. Next: several variables, a 5x5 patch, full library, k sweep, tendency correction.

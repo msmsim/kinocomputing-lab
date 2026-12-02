@@ -1,0 +1,10 @@
+{
+  "of": "2092ae1d",
+  "seed": 2,
+  "at": "2026-12-02T03:38:18Z",
+  "metric": "analogue_over_graphcast_z500_rmse_3day",
+  "original": 7.1985,
+  "value": 7.2906,
+  "killed": true,
+  "agrees": true
+}

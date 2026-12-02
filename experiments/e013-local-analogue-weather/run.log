@@ -1,0 +1,6 @@
+library (14080, 31, 120) 0.9070265293121338
+library samples (19938, 10) 1.865283727645874
+lead 1 53.177879627835694 70.16483235359192
+lead 3 87.66908357860108 191.7513313293457
+lead 5 101.60346049825682 314.5927834510803
+{"metric": "analogue_over_graphcast_z500_rmse_3day", "value": 7.1985, "seed": 1, "killed": true, "analogue_gain_over_persistence_1day": 0.085, "rmse_m": {"1": {"analogue": 53.18, "persistence": 58.12, "climatology": 90.86, "graphcast": 4.04}, "3": {"analogue": 87.67, "persistence": 86.97, "climatology": 89.41, "graphcast": 12.18}, "5": {"analogue": 101.6, "persistence": 95.28, "climatology": 89.01, "graphcast": 26.3}}, "n_inits": 16, "n_library": 19938, "seconds": 315}

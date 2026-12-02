@@ -4,25 +4,19 @@
 
 The discrete, digital paradigm that has carried computing for seventy years is too energy-hungry and too disembodied to carry intelligence much further, and its era is ending. Kinocomputing exists to find what comes next before most people do, and to act on it. Computing tends to reward one dominant paradigm at a time, so the lab tests the alternatives, and the spaces between them, on evidence rather than stories; says which is most likely to dominate, and how sure it is; and moves early: from exploration to experiments, from experiments to products, and from products to the organisations that grow around them, so we're ahead of the majority when it arrives.
 
-## Owed
+Run kind: **light**. Model claude-sonnet-5-5, up to $1.41. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $1.91.
 
-Promises the lab missed (tools/promises.mjs, checked against the record at each settle). Make these up first, before tonight's own work; tonight's settle checks again.
+## Shift 2 of 2: depth
 
-- **a paradigm pass uses every kind of looking** (missed 2026-12-01, shift 1; 2 checks running, so Matt has been told): Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; a citation trail; money; what an outsider can use) for embodied-cognition, liquid-networks, mortal-computation (AGENT.md, "Where to look").
-
-Run kind: **light**. Model claude-sonnet-5-5, up to $0.68. Exa search up to $0.33 (`node tools/search.mjs exa "…"`). Bank $2.52.
-
-## Shift 1 of 2: breadth
-
-The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
+The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.68. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 5 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $1.41. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **03:23 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **04:10 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -54,15 +48,11 @@ Some things are best described as discrete and others as continuous, and at some
 
 Notes in the last seven days: 3; last served 2026-12-01.
 
-Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
+**Tonight's lead: The regimes of weather forecasting, as one picture** (`weather-forecasting-regimes`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
 
 ## Tonight's paradigms
 
-The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days:
-
-- **Neural cellular automata / self-organising systems** (`neural-cellular-automata`, Paradigms of intelligence): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
-- **Superconducting / cryogenic logic** (`superconducting-logic`, Speculative frontiers): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
-- **Spintronic and magnonic computing** (`spintronic-magnonic`, Speculative frontiers): never looked at: a first pass, from the round-up's entry; no note yet, so this is its first.
+None: `state/paradigms.json` is empty.
 
 ## The PI's takes and shares
 
@@ -74,7 +64,7 @@ None.
 
 ## Replications since the last shift
 
-- e012-liquid-irregular-sampling: seed 2, cfc_advantage_at_70pct_drop_rel_to_best_baseline -0.3645 (was -0.3159), agrees
+None.
 
 ## Tonight's regional lens
 
@@ -82,7 +72,7 @@ None.
 
 ## Chatter (leads, not evidence)
 
-- #organoids, 2026-12-01: Postdoctoral position in cell biology at University of Colorado Boulder University of Colorado Boulder See the full job description on jobRx https://mas.to/@jobRxiv/117713536320084541 (links to https://jobrxiv.org/job/university-of-colorado-boulder-27778-postdoctoral-position-in-cell-biology-at-university-of-colorado-boulder/)
+None.
 
 ## New reading
 
@@ -108,6 +98,7 @@ None.
 - `q-017-organoid-tissue-vs-stimulus.md` — In organoid computing results, how much does the tissue add beyond the stimulus code and the classifier? (experiment, priority 3, open)
 - `q-018-local-analogue-vs-learned-weather.md` — How close does a plain local-analogue forecaster get to GraphCast on WeatherBench 2? (experiment, priority 3, open)
 - `q-019-liquid-irregular-sampling.md` — Do liquid (CfC/LTC) cells beat GRU/LSTM on irregularly sampled signals once wiring and size are controlled? (experiment, priority 3, open)
+- `q-020-superconducting-margins-and-cooling.md` — How much device spread does a flux-pulse cell tolerate, and what does the refrigerator do to the headline energy? (experiment, priority 3, open)
 - `q-009-goldleaf-ledger-realism.md` — How common-mode are real somatic mutations in grafted plants? (Goldleaf ledger realism) (notebook, priority 4, open)
 
 ## Published notes the lab can update
@@ -213,3 +204,9 @@ None.
 - lab-2026-12-01-paradigm-mortal-computation
 - lab-2026-12-01-uk-ai-compute-demand-latency
 - lab-2026-12-01-where-to-follow-thermodynamic-computing
+- lab-2026-12-02-brief
+- lab-2026-12-02-nca-passes-the-test-then-drifts
+- lab-2026-12-02-paradigm-neural-cellular-automata
+- lab-2026-12-02-paradigm-spintronic-magnonic
+- lab-2026-12-02-paradigm-superconducting-logic
+- lab-2026-12-02-superconducting-density-is-a-design-number

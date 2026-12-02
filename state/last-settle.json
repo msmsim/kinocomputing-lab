@@ -1,24 +1,28 @@
 {
   "date": "2026-12-02",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.52",
-    "$0.08 Exa",
-    "published lab-2026-12-02-paradigm-neural-cellular-automata",
-    "published lab-2026-12-02-paradigm-spintronic-magnonic",
-    "published lab-2026-12-02-paradigm-superconducting-logic",
-    "published lab-2026-12-02-nca-passes-the-test-then-drifts",
-    "published lab-2026-12-02-superconducting-density-is-a-design-number",
+    "$1.28",
+    "$0.01 Exa",
+    "1 claim(s)",
+    "updated lab-2026-12-02-paradigm-neural-cellular-automata",
+    "published lab-2026-12-02-forecasting-regimes-stack",
+    "updated lab-2026-12-02-nca-passes-the-test-then-drifts",
     "held the brief for 08:45"
   ],
   "report": [
+    "- Replication of e013-local-analogue-weather on seed 2: agrees (analogue_over_graphcast_z500_rmse_3day 7.2906, was 7.1985).",
     "- share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- lab-2026-12-02-paradigm-neural-cellular-automata is a paradigm entry of 1902 characters; the guide is 1500. Published as it is.",
-    "- lab-2026-12-02-paradigm-spintronic-magnonic is a paradigm entry of 1913 characters; the guide is 1500. Published as it is.",
-    "- lab-2026-12-02-paradigm-superconducting-logic is a paradigm entry of 1877 characters; the guide is 1500. Published as it is.",
-    "- Searches: openalex (regional) 3, exa-agent 3, github 3, arxiv 3, openalex-cites 3, openaire 2, nsf 2, s2 1, ukri 1, zenodo 1, exa 1."
+    "- Not published: lab-2026-12-02-crude-analogue-forecast-claim is a claim of 1128 characters; a claim is at most 1000.",
+    "- lab-2026-12-02-paradigm-neural-cellular-automata is a paradigm entry of 2095 characters; the guide is 1500. Published as it is.",
+    "- Not published: lab-2026-12-02-how-far-a-plain-analogue-gets quotes lab-2026-12-02-crude-analogue-forecast-claim, which isn't a note on kinocomputing.",
+    "- Searches: openalex 6, exa 1.",
+    "- Paradigms were looked at without literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use (AGENT.md, \"Where to look\").",
+    "- Promise missed: every paradigm looked at gets a search in the night's region (0 regional searches (the rest of the world) for 1 paradigm looked at). Owed next shift.",
+    "- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use). Owed next shift."
   ]
 }
