@@ -106,6 +106,7 @@ const MUTANTS = [
   ["searches unlogged", "tools/search.mjs", "  appendFileSync(join(LAB, \"state/search-log.jsonl\"),", "  if (0) appendFileSync(join(LAB, \"state/search-log.jsonl\"),"],
   ["skipped kinds unsaid", "tools/settle.mjs", "  if (skipped.length) report.push(", "  if (false) report.push("],
   ["the late scheduler run stands down", "tools/check-shift.sh", "if [ \"${NIGHTLY:-}\" = true ] && [ \"$shift_no\" = 1 ] && has 1; then shift_no=2; fi", ""],
+  ["yesterday's schedule works today", "tools/check-shift.sh", "  [ \"$at\" -lt \"$due\" ] && late=true", ""],
   ["no New in Reading", "tools/settle.mjs", "    ...(addedToday.length ? [", "    ...(false ? ["],
   ["notes may open with a label", "tools/render.mjs", "    const problem = leadProblem(html);", "    const problem = null;"],
   ["the byline leads", "tools/render.mjs", "return `${markdown.trimEnd()}\\n\\n_By [${voice}](${origin}about), one of the lab's AI voices_\\n`;", "return `_By [${voice}](${origin}about), one of the lab's AI voices_\\n\\n${markdown}`;"],

@@ -7,7 +7,8 @@
 #
 # From the environment: EVENT (schedule | workflow_dispatch), SCHEDULE (the
 # cron line that fired), NIGHTLY ("true" from the outside scheduler), ASKED
-# (the shift a dispatch asked for).
+# (the shift a dispatch asked for), NOW (the time of day, HH:MM UTC; the
+# clock's by default).
 #
 # A run started by hand always goes ahead. A scheduled one, or the outside
 # scheduler's, stands down if its shift has settled today, and the second
@@ -34,8 +35,25 @@ has() { case " $settled " in *" $1 "*) return 0 ;; *) return 1 ;; esac; }
 # 05:07 run once arrived asking for none, and stood down as a settled first.
 if [ "${NIGHTLY:-}" = true ] && [ "$shift_no" = 1 ] && has 1; then shift_no=2; fi
 
+# GitHub can deliver a scheduled run most of a day late. One that arrives
+# before its own time of day is yesterday's, and stands down: past midnight
+# it would otherwise work today's shift hours early (a 02:23 backup came at
+# 00:46 and worked the first shift; a 06:29 one came at 03:09 and worked the
+# second), ahead of the on-time scheduler.
+late=false
+if [ "${EVENT:-}" = schedule ] && [ -n "${SCHEDULE:-}" ]; then
+  now=${NOW:-$(date -u +%H:%M)}
+  set -- $SCHEDULE
+  due=$((10#$2 * 60 + 10#$1))
+  at=$((10#${now%%:*} * 60 + 10#${now#*:}))
+  [ "$at" -lt "$due" ] && late=true
+fi
+
 go=true
-if [ "${EVENT:-}" = schedule ] || [ "${NIGHTLY:-}" = true ]; then
+if [ "$late" = true ]; then
+  echo "scheduled for $SCHEDULE but arrived at $now: yesterday's run; standing down" >&2
+  go=false
+elif [ "${EVENT:-}" = schedule ] || [ "${NIGHTLY:-}" = true ]; then
   if has "$shift_no"; then
     echo "shift $shift_no already settled today; standing down" >&2
     go=false

@@ -408,7 +408,7 @@ test("check-shift: which shift a run is, and whether it should work it", () => {
   const check = (env, settled) => {
     if (settled === null) rmSync(file, { force: true });
     else writeFileSync(file, JSON.stringify(settled));
-    const r = spawnSync("bash", [join(LAB, "tools/check-shift.sh"), file, "2026-11-24"], { encoding: "utf8", env: { PATH: process.env.PATH, ...env } });
+    const r = spawnSync("bash", [join(LAB, "tools/check-shift.sh"), file, "2026-11-24"], { encoding: "utf8", env: { PATH: process.env.PATH, NOW: "12:00", ...env } });
     return r.stdout.trim().replace(/\n/g, " ");
   };
   const today = (shifts) => ({ date: "2026-11-24", ...(shifts ? { shifts } : {}) });
@@ -427,6 +427,11 @@ test("check-shift: which shift a run is, and whether it should work it", () => {
     assert.equal(check({ EVENT: "schedule", SCHEDULE: "29 6 * * *" }, today([1])), "shift=2 go=true");
     assert.equal(check({ EVENT: "workflow_dispatch", ASKED: "2" }, today([1, 2])), "shift=2 go=true", "by hand always goes ahead");
     assert.equal(check({ EVENT: "workflow_dispatch", ASKED: "7" }, null), "shift=1 go=true", "anything else is a first shift");
+    assert.equal(check({ EVENT: "schedule", SCHEDULE: "23 2 * * *", NOW: "00:46" }, null), "shift=1 go=false", "a schedule arriving before its own time is yesterday's");
+    assert.equal(check({ EVENT: "schedule", SCHEDULE: "29 6 * * *", NOW: "03:09" }, today([1])), "shift=2 go=false", "a late second doesn't run early");
+    assert.equal(check({ EVENT: "schedule", SCHEDULE: "23 2 * * *", NOW: "02:23" }, null), "shift=1 go=true", "on time goes");
+    assert.equal(check({ EVENT: "schedule", SCHEDULE: "7 5 * * *", NOW: "09:05" }, today([1])), "shift=2 go=true", "late the same day still goes");
+    assert.equal(check({ EVENT: "workflow_dispatch", NIGHTLY: "true", ASKED: "1", NOW: "00:10" }, null), "shift=1 go=true", "the outside scheduler isn't judged by the clock");
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

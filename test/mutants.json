@@ -783,5 +783,10 @@
     "file": "test/nights.test.mjs",
     "test": "three nights, end to end: takes handled or re-offered, claims kept, experiments replicated, notes published, versioned and pinned",
     "site": "693696b33342"
+  },
+  "yesterday's schedule works today": {
+    "file": "test/unit.test.mjs",
+    "test": "check-shift: which shift a run is, and whether it should work it",
+    "site": "73026ed6a36a"
   }
 }
