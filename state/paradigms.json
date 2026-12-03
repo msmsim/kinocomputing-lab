@@ -155,7 +155,7 @@
       "id": "neural-cellular-automata",
       "name": "Neural cellular automata / self-organising systems",
       "group": "Paradigms of intelligence",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-03"
     },
     {
       "id": "superconducting-logic",
@@ -173,19 +173,19 @@
       "id": "memcomputing",
       "name": "Memcomputing",
       "group": "Speculative frontiers",
-      "last_checked": null
+      "last_checked": "2026-12-03"
     },
     {
       "id": "whole-brain-emulation",
       "name": "Whole-brain emulation",
       "group": "Speculative frontiers",
-      "last_checked": null
+      "last_checked": "2026-12-03"
     },
     {
       "id": "quantum-theories-of-mind",
       "name": "Quantum theories of mind",
       "group": "Speculative frontiers",
-      "last_checked": null
+      "last_checked": "2026-12-03"
     },
     {
       "id": "physical-limits",

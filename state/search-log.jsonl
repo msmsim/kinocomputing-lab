@@ -127,3 +127,30 @@
 {"date":"2026-12-02","shift":2,"at":"2026-12-02T03:10:31Z","source":"openalex","query":"ensemble data assimilation end-to-end machine learning weather observations Aardvark"}
 {"date":"2026-12-02","shift":2,"at":"2026-12-02T03:10:42Z","source":"openalex","query":"\"GraphCast\" learning skillful medium-range global weather forecasting"}
 {"date":"2026-12-02","shift":2,"at":"2026-12-02T03:10:42Z","source":"openalex","query":"ECMWF AIFS ensemble operational machine learning forecast"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:47:21Z","source":"openalex","query":"neural cellular automata","country":"au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:47:22Z","source":"openalex","query":"memcomputing"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:47:22Z","source":"openalex","query":"memcomputing self-organizing logic gates","country":"gb,ie,de,fr,nl,be,lu,ch,at,it,es,pt,dk,se,no,fi,is,pl,cz,sk,hu,si,hr,ro,bg,gr,ee,lv,lt"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:47:23Z","source":"openalex","query":"whole-brain emulation connectome"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:47:23Z","source":"openalex","query":"whole brain emulation connectome simulation","country":"gb,ie,de,fr,nl,be,lu,ch,at,it,es,pt,dk,se,no,fi,is,pl,cz,sk,hu,si,hr,ro,bg,gr,ee,lv,lt"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:47:24Z","source":"openalex","query":"quantum theories of consciousness microtubules"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:47:24Z","source":"openalex","query":"quantum biology consciousness orchestrated reduction","country":"gb,ie,de,fr,nl,be,lu,ch,at,it,es,pt,dk,se,no,fi,is,pl,cz,sk,hu,si,hr,ro,bg,gr,ee,lv,lt"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:47:30Z","source":"s2","query":"neural cellular automata"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:47:49Z","source":"openaire","query":"neural cellular automata"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:47:53Z","source":"ukri","query":"cellular automata self-organising"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:02Z","source":"s2","query":"memcomputing digital memcomputing machines"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:20Z","source":"openalex-cites","query":"10.1063/5.0288274"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:21Z","source":"nsf","query":"memcomputing"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:21Z","source":"openaire","query":"memcomputing"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:23Z","source":"github","query":"memcomputing"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:23Z","source":"exa","query":"MemComputing Inc Di Ventra company"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:24Z","source":"europepmc","query":"whole-brain emulation connectome","preprints":true}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:40Z","source":"openalex-cites","query":"10.5281/zenodo.24117928"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:40Z","source":"ukri","query":"connectome whole brain simulation"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:43Z","source":"github","query":"whole brain emulation drosophila connectome"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:44Z","source":"exa","query":"Eon Systems whole-brain emulation fly"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:45Z","source":"europepmc","query":"microtubule anesthetic quantum consciousness"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:51Z","source":"openalex-cites","query":"10.1093/nc/niaf011"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:51Z","source":"nsf","query":"quantum biology consciousness"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:52Z","source":"ukri","query":"quantum biology"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:58Z","source":"github","query":"orch-or quantum consciousness"}
+{"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:58Z","source":"exa","query":"quantum mind experiment test Penrose Hameroff results"}

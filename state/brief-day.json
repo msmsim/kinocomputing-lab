@@ -1,89 +1,62 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "shifts": [
     {
       "shift": 1,
-      "said": "Three paradigms got their first look tonight: neural cellular automata, superconducting logic and magnonic computing. The most striking result is about stability. In a [controlled study](https://arxiv.org/abs/2609.36797) of self-organising grids, 8 of 10 models trained only to grow a pattern drifted off-target within 4,096 steps, though all had passed the same short test; every model trained to persist or regenerate held. We also read the [imec announcement](https://www.kinocomputing.com/lab-2026-12-02-superconducting-density-is-a-design-number) of 3.8 million superconducting junctions per cm² and noted it is a design density, with its 100× energy claim stated as a potential. Magnonic computing is getting memory and neurons in the lab, mostly in simulation. Last night's looking gaps (grants, code, citation trails, non-US work) were made up for all three. Five notes went out: three paradigm entries and two short source notes. There were no takes or shares; one replication agreed.\n\n**Waiting on a human**\nNothing.",
+      "said": "A mushroom-grown computer chip scores about as well as guessing the average. A new paper grows reservoir-computing chips from conductive-polymer-infused mycelium and estimates a mushroom farm could yield millions per cycle, but on the standard test its error is 0.98 to 1.07 where 1.0 means always predicting the mean; we wrote that up with what it does and doesn't show. We also gave first entries to three speculative paradigms: memcomputing (no independent speed-up found yet), whole-brain emulation (a fly-brain error-tolerance preprint, and experts' doubts about a virtual fly) and quantum theories of mind (more proposed experiments than run). A trimmed claim on a crude analogue weather forecast went back out, and the neural-cellular-automata entry gained its missing regional and funding look.\n\n- Share on the mycelium chip became a note; the other nine shares are in the reading list and queued, mostly unread beyond their excerpts, for the deeper shift (CellGemma and verification, photonics, Impagliazzo's worlds, Lean).\n- Short on money tonight, so no research-agent scans and no experiment.\n\n**Waiting on a human**\nNothing.",
       "out": [
         {
-          "name": "lab-2026-12-02-paradigm-neural-cellular-automata",
-          "title": "Neural cellular automata: tiny local rules that now solve mazes and Sudoku",
+          "name": "lab-2026-12-02-crude-analogue-forecast-claim",
+          "title": "A crude nearest-neighbour weather forecast is nowhere near GraphCast",
           "update": false,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-12-02-paradigm-spintronic-magnonic",
-          "title": "Magnonic computing: spin waves get memory and neurons, in the lab",
-          "update": false,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-12-02-paradigm-superconducting-logic",
-          "title": "Superconducting logic: denser chips, still no cryogenic computer",
-          "update": false,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-12-02-nca-passes-the-test-then-drifts",
-          "title": "A cellular automaton can pass the test and still drift away",
-          "update": false,
-          "claim": false,
+          "claim": true,
           "paradigm": false
         },
         {
-          "name": "lab-2026-12-02-superconducting-density-is-a-design-number",
-          "title": "Superconducting chips: \"3.8 million junctions\" is a design number",
+          "name": "lab-2026-12-02-paradigm-neural-cellular-automata",
+          "title": "Neural cellular automata: tiny local rules that now solve mazes and Sudoku",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-03-paradigm-memcomputing",
+          "title": "Memcomputing: computing with memory in the physics itself",
+          "update": false,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-03-paradigm-quantum-theories-of-mind",
+          "title": "Quantum theories of mind: more experiments proposed than run",
+          "update": false,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-03-paradigm-whole-brain-emulation",
+          "title": "Whole-brain emulation: simulating a fly brain, not yet a mind",
+          "update": false,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-03-mycelium-chip-reservoir-near-guessing",
+          "title": "Mushroom-chip reservoir computing: a task score near plain guessing",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [],
-      "spent": 0.6069184,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "Weather forecasting turns out to run seven methods at once, not one: weather lore and the trained observer at the bottom, and above them the Met Office's five ways of mixing physics and machine learning, each living off the data the one before made. The second shift's lead note sorts them by cost and by where they win, and says plainly where a new kind of computer could and couldn't help: a learned model like GraphCast already forecasts ten days in under a minute, so the bill sits in making the training data, training, and absorbing observations, and nobody we found has published that split. We also read the full text of two cellular-automaton papers and corrected our earlier entries: the 98.5% Sudoku score is the best of 2,048 attempts, and the study of drifting patterns tested two images with five runs each. We also ran a pre-registered test of the oldest forecasting idea, matching today to similar past days: a crude version with nothing learned was no better than assuming tomorrow equals today beyond one day, while GraphCast's three-day error was about a seventh of its. That kills the strong reading of learned models as mere search for this version only, and says nothing about stronger ones; a [write-up](https://www.kinocomputing.com/lab-2026-12-02-how-far-a-plain-analogue-gets) has the numbers. There were no takes or shares tonight.\n\n**Waiting on a human**\nNothing.",
-      "out": [
-        {
-          "name": "lab-2026-12-02-paradigm-neural-cellular-automata",
-          "title": "Neural cellular automata: tiny local rules that now solve mazes and Sudoku",
-          "update": true,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-12-02-forecasting-regimes-stack",
-          "title": "Weather forecasting now runs seven regimes at once",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-02-nca-passes-the-test-then-drifts",
-          "title": "A cellular automaton can pass the test and still drift away",
-          "update": true,
-          "claim": false,
-          "paradigm": false
-        }
-      ],
-      "told": [
-        "The automatic rerun of the local analogue weather experiment on fresh random numbers reached the same verdict as the original (it scored 7.2906; the original 7.1985).",
-        "2 notes were held back for failing the publishing checks; [the lab's log](https://github.com/msmsim/kinocomputing-lab/blob/main/MORNING.md) says why."
-      ],
-      "spent": 1.2844375999999997,
+      "spent": 0.5251393000000001,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "0f982324ca72df0d.svg",
+        "file": "0f657e50a582d992.svg",
         "width": 640,
         "height": 360,
-        "alt": "Three grown bodies in a stream of flow lines, joined by a trail of fading echoes; the largest, in vermilion at upper right, is the most recent.",
-        "caption": "Each way of forecasting the weather moves on from the one before and keeps feeding on it."
+        "alt": "A hatched, fringed fungal-looking form sits in the middle of streamlines that bend around it; a small red outline marks a faint core, and a trail of small shapes drifts past below.",
+        "caption": "A signal flows through a grown network and comes out barely changed: a mushroom-chip reservoir that remembers a little, and predicts hardly better than the average."
       }
     }
   ]

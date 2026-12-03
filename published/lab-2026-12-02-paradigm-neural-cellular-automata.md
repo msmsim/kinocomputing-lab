@@ -3,7 +3,7 @@ kind: paradigm
 question: q-004
 paradigm: neural-cellular-automata
 pin: false
-change_note: Checked the figures against the full text of both papers; the reasoning results are mixed against other small models, and the drift study's training advantage is narrower than its abstract.
+change_note: Added where else NCAs are being tried (PDE time-stepping, coastal forecasting, compression) and a funding note; checked for money and found no dedicated programme.
 ---
 
 **Neural cellular automata: tiny local rules that now solve mazes and Sudoku**
@@ -14,6 +14,8 @@ A neural cellular automaton (NCA) is a grid of identical cells that each update 
 
 **What an outsider can use.** [CAX](https://github.com/maxencefaldor/cax) (JAX, MIT), [NCAtorch](https://github.com/mspitzna/NCAtorch) and a [browser simulator](https://www.neuralca.org/simulator). **Outside the US.** Fudan University (long-horizon retention), the University of Tokyo (repair dynamics), and NCA-driven [swarm morphogenesis](https://doi.org/10.48550/arxiv.2610.31900).
 
+**Beyond reasoning.** Others are testing NCAs as forecasters: one 2026 paper [learns PDE time-stepping with an NCA](https://doi.org/10.48550/arxiv.2608.30328) as a cheap surrogate for a numerical solver, and a Brazilian-authored paper applies a [graph NCA to sea-level prediction](https://doi.org/10.1109/acsos-c70952.2026.00070); an NCA for [image compression](https://doi.org/10.5753/sibgrapi.est.2025.38272) also comes from Brazil (abstracts read, results not checked). **Money.** No NCA-specific NSF, UKRI or EU grant turned up; the work is funded as general AI research.
+
 **What the lab could test.** Whether a tiny NCA trained only to grow keeps its shape for 4,096 steps, against one trained to persist, on a laptop.
 
-Checked 2 December 2026; figures verified in full text.
+Checked 3 December 2026; the reasoning figures were verified in full text on 2 December.
