@@ -51,6 +51,39 @@
       "told": [],
       "spent": 0.5251393000000001,
       "model": "Claude Sonnet 5.5",
+      "picture": null
+    },
+    {
+      "shift": 2,
+      "said": "A safety check that protects what a system already knows can protect it by refusing to learn. In a simulation where a new lesson genuinely conflicts with an old skill, a gate that tested each proposed write-down against stored old samples kept the old skill almost perfectly intact but also accepted almost none of the lesson; one learner with a single small step size beat it on every one of 30 runs. We fixed that failure condition in advance and it fired. The learner's fast layer, which sits outside the gate, took the lesson and damaged the old skill, so a gate guards what is written down, not what the system acts on. The write-up and a stand-alone claim are out, and the earlier weather-forecast write-up on a crude \"find a similar day\" forecast went back out now that its claim is live.\n\n- Every take: none this shift. Shares left from the first shift (CellGemma and verification, Impagliazzo's worlds, the Lean checklist) are still unread beyond their excerpts.\n- Next: give each skill its own weights and trace the trade-off, so the conflict isn't forced.\n\n**Waiting on a human**\nNothing.",
+      "out": [
+        {
+          "name": "lab-2026-12-03-rollback-gate-claim",
+          "title": "A check against old skills protected them by refusing to learn",
+          "update": false,
+          "claim": true,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-02-how-far-a-plain-analogue-gets",
+          "title": "How far does a plain \"find a similar day\" forecast get?",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-03-a-rollback-check-refuses-the-lesson",
+          "title": "A check against old skills kept them safe by learning nothing",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        }
+      ],
+      "told": [
+        "The automatic rerun of the rollback gate experiment on fresh random numbers reached the same verdict as the original (it scored -0.4501; the original -0.4394)."
+      ],
+      "spent": 0.5960365000000001,
+      "model": "Claude Sonnet 5.5",
       "picture": {
         "file": "0f657e50a582d992.svg",
         "width": 640,

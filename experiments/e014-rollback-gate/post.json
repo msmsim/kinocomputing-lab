@@ -1,0 +1,33 @@
+{
+  "never": {
+    "score": 6.0038,
+    "eA": 0.0,
+    "eB": 6.0038,
+    "worstA": 0.0
+  },
+  "single 0.001": {
+    "score": 2.9508,
+    "eA": 1.0484,
+    "eB": 1.9023,
+    "worstA": 2.2108
+  },
+  "single 0.0005": {
+    "score": 3.5134,
+    "eA": 0.418,
+    "eB": 3.0954,
+    "worstA": 1.0259
+  },
+  "rollback (slow layer only)": {
+    "score": 5.9829,
+    "eA": 0.0007,
+    "eB": 5.9823,
+    "worstA": 0.0011
+  },
+  "rollback (slow+fast)": {
+    "score": 4.3033,
+    "eA": 2.623,
+    "eB": 1.6803,
+    "worstA": 15.0233
+  },
+  "slow_only_beats_never_streams": 2
+}

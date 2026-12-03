@@ -1,0 +1,48 @@
+{
+  "metric": "rollback_vs_best_single_rate_score_reduction",
+  "value": -0.4394,
+  "wins_of_30": 0,
+  "best_single_lr": 0.001,
+  "tuning_scores": {
+    "0.001": 3.7439,
+    "0.002": 3.841,
+    "0.005": 4.5006,
+    "0.01": 5.0122,
+    "0.02": 5.7277,
+    "0.05": 8.0368
+  },
+  "summary": {
+    "single": {
+      "score": 2.8381,
+      "eA": 0.9351,
+      "eB": 1.903,
+      "worstA": 2.0433
+    },
+    "rehearsal": {
+      "score": 2.82,
+      "eA": 0.4927,
+      "eB": 2.3274,
+      "worstA": 0.9152
+    },
+    "write-all": {
+      "score": 5.3862,
+      "eA": 4.1838,
+      "eB": 1.2025,
+      "worstA": 16.4603
+    },
+    "persist": {
+      "score": 4.9519,
+      "eA": 3.8271,
+      "eB": 1.1248,
+      "worstA": 15.9523
+    },
+    "rollback": {
+      "score": 4.0851,
+      "eA": 2.4656,
+      "eB": 1.6196,
+      "worstA": 13.8917
+    }
+  },
+  "seed": 1,
+  "killed": true
+}
