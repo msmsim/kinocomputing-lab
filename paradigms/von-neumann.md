@@ -7,3 +7,7 @@ Round-up (PI): stored-program, exact logic on bits; TSMC A16 promised ~15-20% po
 
 ## 2026-12-04
 - OpenAlex cn/hk/mo: only reviews of RRAM/memristor CIM (doi 10.1038/s44287-025-00250-x, 10.1155/int/8837606). Entry: checked, no measured change.
+
+## 2026-12-04 (shift 2, owed searches)
+- europepmc, openalex-cites (no results for the Nanoscale Advances DOI), nsf (nothing relevant), ukri (memristor in-memory studentship, Southampton MINDS CDT), github (edge-llm-memory-wall: Pi 5 decode roofline, author-reported, under review IEEE IoT-J after TC rejection; not rerun), zenodo (Landauer preprints, non-peer-reviewed, ignored), s2 busy.
+- Added the Pi 5 roofline to the entry. Lead: rerun the one-line law on a laptop CPU.

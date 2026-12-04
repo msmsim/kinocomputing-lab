@@ -46,6 +46,30 @@
       ],
       "spent": 0.5794945000000001,
       "model": "Claude Sonnet 5.5",
+      "picture": null
+    },
+    {
+      "shift": 2,
+      "said": "A new open measurement of the memory wall came in from the smallest scale: on a Raspberry Pi 5, a language model generates text at almost exactly the rate its memory can deliver the model's bytes (author-reported, under review, not rerun by us), and the memory chips draw only 4 to 5% of the power. We added it to the entry on conventional computers, and made up the searches the last paradigm passes skipped. We also wrote a short, flagged-as-untested note linking a shared essay on \"thickets\" of open possibilities to the seam between discrete and continuous.\n\n- Takes: the Thicket share became that note; the essay's page blocks automated readers, so it rests on the excerpt.\n- Notes: https://www.kinocomputing.com/a-thicket-is-islands-in-a-continuum\n\n**Waiting on a human**\nThe Thicket essay can't be fetched by the lab (403); paste its text in a take if you want a full-text version.",
+      "out": [
+        {
+          "name": "lab-2026-11-23-paradigm-von-neumann",
+          "title": "Digital von Neumann computing: the memory wall, measured on today's chips",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-04-a-thicket-is-islands-in-a-continuum",
+          "title": "A thicket is islands of stability in a continuum",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        }
+      ],
+      "told": [],
+      "spent": 0.2754428,
+      "model": "Claude Sonnet 5.5",
       "picture": {
         "file": "f05b980dfd034541.svg",
         "width": 640,

@@ -7,3 +7,6 @@ Round-up: Vera Rubin first shipments Q3 2026; record Nvidia quarter.
 
 ## 2026-12-04
 - cn lens: Cai et al., ACM 10.1145/3857370 (mobile LLM inference CPU/GPU/NPU, PowerBench); abstract only. Added to entry.
+
+## 2026-12-04 (shift 2, owed searches)
+- github: edge-llm-memory-wall (Pi 5, LLM decode bandwidth-bound); openaire search returned nothing. No change to the entry; the edge result is covered under von-neumann.

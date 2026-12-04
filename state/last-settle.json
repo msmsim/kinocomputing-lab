@@ -1,27 +1,20 @@
 {
   "date": "2026-12-04",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.55",
-    "$0.03 Exa",
-    "updated lab-2026-11-23-paradigm-gpus",
+    "$0.28",
     "updated lab-2026-11-23-paradigm-von-neumann",
-    "published lab-2026-12-04-paradigm-physical-limits",
-    "published lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score",
-    "published lab-2026-12-04-new-fields-are-built-by-outsiders-with-a-forum",
+    "published lab-2026-12-04-a-thicket-is-islands-in-a-continuum",
     "held the brief for 08:45"
   ],
   "report": [
     "- share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- share:906-plum-crabs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- Takes not handled, offered again tomorrow: share:906-plum-crabs",
-    "- lab-2026-11-23-paradigm-gpus is a paradigm entry of 1717 characters; the guide is 1500. Published as it is.",
-    "- lab-2026-12-04-paradigm-physical-limits is a paradigm entry of 1795 characters; the guide is 1500. Published as it is.",
-    "- Searches: arxiv 3, openalex (regional) 3, openalex 2, exa-agent 1.",
-    "- Paradigms were looked at without literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use (AGENT.md, \"Where to look\").",
-    "- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use). Owed next shift."
+    "- share:890-violet-toads was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
+    "- lab-2026-11-23-paradigm-von-neumann is a paradigm entry of 1698 characters; the guide is 1500. Published as it is.",
+    "- Searches: europepmc 2, s2 1, openalex-cites 1, nsf 1, ukri 1, github 1, zenodo 1, openaire 1."
   ]
 }
