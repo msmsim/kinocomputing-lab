@@ -1,20 +1,27 @@
 {
-  "date": "2026-12-03",
-  "shift": 2,
+  "date": "2026-12-04",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$0.60",
-    "1 claim(s)",
-    "published lab-2026-12-03-rollback-gate-claim",
-    "published lab-2026-12-02-how-far-a-plain-analogue-gets",
-    "published lab-2026-12-03-a-rollback-check-refuses-the-lesson",
+    "$0.55",
+    "$0.03 Exa",
+    "updated lab-2026-11-23-paradigm-gpus",
+    "updated lab-2026-11-23-paradigm-von-neumann",
+    "published lab-2026-12-04-paradigm-physical-limits",
+    "published lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score",
+    "published lab-2026-12-04-new-fields-are-built-by-outsiders-with-a-forum",
     "held the brief for 08:45"
   ],
   "report": [
-    "- Replication of e014-rollback-gate on seed 2: agrees (rollback_vs_best_single_rate_score_reduction -0.4501, was -0.4394).",
-    "- share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again."
+    "- share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
+    "- share:906-plum-crabs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
+    "- Takes not handled, offered again tomorrow: share:906-plum-crabs",
+    "- lab-2026-11-23-paradigm-gpus is a paradigm entry of 1717 characters; the guide is 1500. Published as it is.",
+    "- lab-2026-12-04-paradigm-physical-limits is a paradigm entry of 1795 characters; the guide is 1500. Published as it is.",
+    "- Searches: arxiv 3, openalex (regional) 3, openalex 2, exa-agent 1.",
+    "- Paradigms were looked at without literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use (AGENT.md, \"Where to look\").",
+    "- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use). Owed next shift."
   ]
 }

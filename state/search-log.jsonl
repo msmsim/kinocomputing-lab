@@ -154,3 +154,12 @@
 {"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:52Z","source":"ukri","query":"quantum biology"}
 {"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:58Z","source":"github","query":"orch-or quantum consciousness"}
 {"date":"2026-12-03","shift":1,"at":"2026-12-03T00:48:58Z","source":"exa","query":"quantum mind experiment test Penrose Hameroff results"}
+{"date":"2026-12-04","shift":1,"at":"2026-12-04T02:24:07Z","source":"arxiv","query":"\"gray swan\" tropical cyclones AI weather"}
+{"date":"2026-12-04","shift":1,"at":"2026-12-04T02:24:07Z","source":"arxiv","query":"\"Numerical models outperform AI weather forecasts of record-breaking extremes\""}
+{"date":"2026-12-04","shift":1,"at":"2026-12-04T02:24:28Z","source":"openalex","query":"\"Landauer\" OR \"thermodynamic limits of computation\"","country":"cn,hk,mo"}
+{"date":"2026-12-04","shift":1,"at":"2026-12-04T02:24:28Z","source":"openalex","query":"\"Landauer limit\""}
+{"date":"2026-12-04","shift":1,"at":"2026-12-04T02:24:28Z","source":"exa-agent","query":"What has been measured since 2026-06 about the physical limits of computation (Landauer limit experiments, energy per operation, thermodynamic bounds)? Who is doing it, what can an outsider use, what could a one-person lab test?"}
+{"date":"2026-12-04","shift":1,"at":"2026-12-04T02:25:13Z","source":"openalex","query":"\"Quantum Landauer erasure using magnetic tunneling junctions\""}
+{"date":"2026-12-04","shift":1,"at":"2026-12-04T02:25:24Z","source":"openalex","query":"\"GPU\" \"energy efficiency\" LLM inference","country":"cn,hk,mo"}
+{"date":"2026-12-04","shift":1,"at":"2026-12-04T02:25:24Z","source":"arxiv","query":"\"MLPerf\" energy GPU inference"}
+{"date":"2026-12-04","shift":1,"at":"2026-12-04T02:25:24Z","source":"openalex","query":"\"memory wall\" OR \"von Neumann bottleneck\"","country":"cn,hk,mo"}

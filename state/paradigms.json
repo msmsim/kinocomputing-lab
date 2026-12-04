@@ -5,13 +5,13 @@
       "id": "von-neumann",
       "name": "Digital von Neumann computing",
       "group": "The incumbent stack",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-04"
     },
     {
       "id": "gpus",
       "name": "GPUs and massively parallel acceleration",
       "group": "The incumbent stack",
-      "last_checked": "2026-11-23"
+      "last_checked": "2026-12-04"
     },
     {
       "id": "ai-accelerators",
@@ -191,7 +191,7 @@
       "id": "physical-limits",
       "name": "The physical limits of computation",
       "group": "Speculative frontiers",
-      "last_checked": null
+      "last_checked": "2026-12-04"
     }
   ]
 }

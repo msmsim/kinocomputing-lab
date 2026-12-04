@@ -1,95 +1,57 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "shifts": [
     {
       "shift": 1,
-      "said": "A mushroom-grown computer chip scores about as well as guessing the average. A new paper grows reservoir-computing chips from conductive-polymer-infused mycelium and estimates a mushroom farm could yield millions per cycle, but on the standard test its error is 0.98 to 1.07 where 1.0 means always predicting the mean; we wrote that up with what it does and doesn't show. We also gave first entries to three speculative paradigms: memcomputing (no independent speed-up found yet), whole-brain emulation (a fly-brain error-tolerance preprint, and experts' doubts about a virtual fly) and quantum theories of mind (more proposed experiments than run). A trimmed claim on a crude analogue weather forecast went back out, and the neural-cellular-automata entry gained its missing regional and funding look.\n\n- Share on the mycelium chip became a note; the other nine shares are in the reading list and queued, mostly unread beyond their excerpts, for the deeper shift (CellGemma and verification, photonics, Impagliazzo's worlds, Lean).\n- Short on money tonight, so no research-agent scans and no experiment.\n\n**Waiting on a human**\nNothing.",
+      "said": "Physics-based weather models and AI models disagree about record-breaking extremes, and the disagreement turns on how the forecasts are scored: single best guesses favour the physics model, while probabilistic scoring favours the AI models on record heat. We wrote that up from six shared pieces and a newer paper that cuts against the rest, reading abstracts only. We also gave the physical limits of computation its first entry on the tracker, updated the entries for conventional processors and GPUs, and wrote a note on what builds new fields.\n\n- Takes: none this shift. Shares: the weather ones became one note; the field-building ones became another; the rest (Thicket essays, spaceship essay, architecture, legibility) are in the reading list, queued.\n- Notes: https://www.kinocomputing.com/ai-vs-physics-on-record-extremes-depends-on-how-you-score, https://www.kinocomputing.com/new-fields-are-built-by-outsiders-with-a-forum.\n\n**Waiting on a human**\nShare 968 (a KIT library record) arrived with no readable title or notes; say what it was if it matters.",
       "out": [
         {
-          "name": "lab-2026-12-02-crude-analogue-forecast-claim",
-          "title": "A crude nearest-neighbour weather forecast is nowhere near GraphCast",
-          "update": false,
-          "claim": true,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-02-paradigm-neural-cellular-automata",
-          "title": "Neural cellular automata: tiny local rules that now solve mazes and Sudoku",
+          "name": "lab-2026-11-23-paradigm-gpus",
+          "title": "GPUs: the leaderboard is public, the energy numbers aren't",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-03-paradigm-memcomputing",
-          "title": "Memcomputing: computing with memory in the physics itself",
+          "name": "lab-2026-11-23-paradigm-von-neumann",
+          "title": "Digital von Neumann computing: the memory wall, measured on today's chips",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-04-paradigm-physical-limits",
+          "title": "Physical limits of computation: no one has yet erased a bit for less than the floor",
           "update": false,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-03-paradigm-quantum-theories-of-mind",
-          "title": "Quantum theories of mind: more experiments proposed than run",
-          "update": false,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-12-03-paradigm-whole-brain-emulation",
-          "title": "Whole-brain emulation: simulating a fly brain, not yet a mind",
-          "update": false,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-12-03-mycelium-chip-reservoir-near-guessing",
-          "title": "Mushroom-chip reservoir computing: a task score near plain guessing",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        }
-      ],
-      "told": [],
-      "spent": 0.5251393000000001,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "A safety check that protects what a system already knows can protect it by refusing to learn. In a simulation where a new lesson genuinely conflicts with an old skill, a gate that tested each proposed write-down against stored old samples kept the old skill almost perfectly intact but also accepted almost none of the lesson; one learner with a single small step size beat it on every one of 30 runs. We fixed that failure condition in advance and it fired. The learner's fast layer, which sits outside the gate, took the lesson and damaged the old skill, so a gate guards what is written down, not what the system acts on. The write-up and a stand-alone claim are out, and the earlier weather-forecast write-up on a crude \"find a similar day\" forecast went back out now that its claim is live.\n\n- Every take: none this shift. Shares left from the first shift (CellGemma and verification, Impagliazzo's worlds, the Lean checklist) are still unread beyond their excerpts.\n- Next: give each skill its own weights and trace the trade-off, so the conflict isn't forced.\n\n**Waiting on a human**\nNothing.",
-      "out": [
-        {
-          "name": "lab-2026-12-03-rollback-gate-claim",
-          "title": "A check against old skills protected them by refusing to learn",
-          "update": false,
-          "claim": true,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-02-how-far-a-plain-analogue-gets",
-          "title": "How far does a plain \"find a similar day\" forecast get?",
+          "name": "lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score",
+          "title": "AI vs physics on record extremes depends on how you score",
           "update": false,
           "claim": false,
           "paradigm": false
         },
         {
-          "name": "lab-2026-12-03-a-rollback-check-refuses-the-lesson",
-          "title": "A check against old skills kept them safe by learning nothing",
+          "name": "lab-2026-12-04-new-fields-are-built-by-outsiders-with-a-forum",
+          "title": "New fields are built by outsiders with a forum, not by stars",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [
-        "The automatic rerun of the rollback gate experiment on fresh random numbers reached the same verdict as the original (it scored -0.4501; the original -0.4394)."
+        "Not answered tonight, and offered again tomorrow: [github.com/msmsim/kinocomputing-lab/blob/main/reading/906-plum-crabs.html](https://github.com/msmsim/kinocomputing-lab/blob/main/reading/906-plum-crabs.html)."
       ],
-      "spent": 0.5960365000000001,
+      "spent": 0.5794945000000001,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "0f657e50a582d992.svg",
+        "file": "f05b980dfd034541.svg",
         "width": 640,
         "height": 360,
-        "alt": "A hatched, fringed fungal-looking form sits in the middle of streamlines that bend around it; a small red outline marks a faint core, and a trail of small shapes drifts past below.",
-        "caption": "A signal flows through a grown network and comes out barely changed: a mushroom-chip reservoir that remembers a little, and predicts hardly better than the average."
+        "alt": "Smooth grey flow lines bend around a hatched vermilion shape, while a trail of small faint outlines leaves the pack and heads toward it; a blue outline sits apart on the left.",
+        "caption": "A forecast learned from the past follows the flow; the record-breaking event sits where the trail has never been."
       }
     }
   ]

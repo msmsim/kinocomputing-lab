@@ -1,13 +1,1 @@
-[
-  {
-    "experiment": "e014-rollback-gate",
-    "of": "a0bc9e29",
-    "seed": 2,
-    "at": "2026-12-03T02:27:16Z",
-    "metric": "rollback_vs_best_single_rate_score_reduction",
-    "original": -0.4394,
-    "value": -0.4501,
-    "killed": true,
-    "agrees": true
-  }
-]
+[]

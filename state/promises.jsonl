@@ -27,3 +27,5 @@
 {"date":"2026-12-03","shift":2,"id":"images","outcome":"kept","detail":"8 of 13 with an image"}
 {"date":"2026-12-03","shift":2,"id":"maths","outcome":"kept","detail":"3 of 33 with maths"}
 {"date":"2026-12-03","shift":2,"id":"visibility-check","outcome":"kept","detail":"done for 2026-12"}
+{"date":"2026-12-04","shift":1,"id":"regional-lens","outcome":"kept","detail":"3 regional searches (China) for 3 paradigms looked at"}
+{"date":"2026-12-04","shift":1,"id":"kinds-of-search","outcome":"missed","detail":"skipped literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use","owed":"Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; a citation trail; money; what an outsider can use) for gpus, von-neumann, physical-limits (AGENT.md, \"Where to look\")."}

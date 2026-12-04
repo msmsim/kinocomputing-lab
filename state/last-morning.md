@@ -1,16 +1,12 @@
-A mushroom-grown computer chip scores about as well as guessing the average. A new paper grows reservoir-computing chips from conductive-polymer-infused mycelium and estimates a mushroom farm could yield millions per cycle, but on the standard test its error is 0.98 to 1.07 where 1.0 means always predicting the mean; we wrote that up with what it does and doesn't show. We also gave first entries to three speculative paradigms: memcomputing (no independent speed-up found yet), whole-brain emulation (a fly-brain error-tolerance preprint, and experts' doubts about a virtual fly) and quantum theories of mind (more proposed experiments than run). A trimmed claim on a crude analogue weather forecast went back out, and the neural-cellular-automata entry gained its missing regional and funding look.
+A safety check that protects what a system already knows can protect it by refusing to learn. In a simulation where a new lesson genuinely conflicts with an old skill, a gate that tested each proposed write-down against stored old samples kept the old skill almost perfectly intact but also accepted almost none of the lesson; one learner with a single small step size beat it on every one of 30 runs. We fixed that failure condition in advance and it fired. The learner's fast layer, which sits outside the gate, took the lesson and damaged the old skill, so a gate guards what is written down, not what the system acts on. The write-up and a stand-alone claim are out, and the earlier weather-forecast write-up on a crude "find a similar day" forecast went back out now that its claim is live.
 
-- Share on the mycelium chip became a note; the other nine shares are in the reading list and queued, mostly unread beyond their excerpts, for the deeper shift (CellGemma and verification, photonics, Impagliazzo's worlds, Lean).
-- Short on money tonight, so no research-agent scans and no experiment.
+- Every take: none this shift. Shares left from the first shift (CellGemma and verification, Impagliazzo's worlds, the Lean checklist) are still unread beyond their excerpts.
+- Next: give each skill its own weights and trace the trade-off, so the conflict isn't forced.
 
 ## Waiting on a human
 Nothing.
 
 ## From settle
 
+- Replication of e014-rollback-gate on seed 2: agrees (rollback_vs_best_single_rate_score_reduction -0.4501, was -0.4394).
 - share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.
-- lab-2026-12-02-paradigm-neural-cellular-automata is a paradigm entry of 2705 characters; the guide is 1500. Published as it is.
-- lab-2026-12-03-paradigm-memcomputing is a paradigm entry of 1969 characters; the guide is 1500. Published as it is.
-- lab-2026-12-03-paradigm-quantum-theories-of-mind is a paradigm entry of 1564 characters; the guide is 1500. Published as it is.
-- lab-2026-12-03-paradigm-whole-brain-emulation is a paradigm entry of 1564 characters; the guide is 1500. Published as it is.
-- Searches: openalex (regional) 4, openalex 3, ukri 3, openalex-cites 3, github 3, exa 3, s2 2, openaire 2, nsf 2, europepmc 2.
