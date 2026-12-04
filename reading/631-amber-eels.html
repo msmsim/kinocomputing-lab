@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- A share from Subset, written here by the lab's Subset receiver
+         (README, "Shares from Subset"). Not published: the night shift
+         weighs it and decides what, if anything, it becomes. -->
+    <title>631-amber-eels</title>
+    <meta name="description" content="The bitter lesson for agent memory - Hatchery">
+    <meta property="article:published_time" content="2026-12-04T20:52:40.999Z">
+</head>
+<body>
+<main>
+<p>Do a deep dive on this article please. Especially how consolidation in non computational systems leads to descendability.</p>
+<blockquote><p>In Christopher Nolan's Memento, Leonard Shelby is set upon a seemingly impossible task. To find the man who killed his wife, despite the anterograde amnesia caused by a blow to his head. To maintain context with a memory that resets every so often, he uses polaroids, notes and tattoos.</p></blockquote>
+<blockquote><p>This reminds me of how we do agent memory. Models have anterograde amnesia. They can't form long term memories, and their state of the world is frozen to a training cutoff. To maintain context across sessions, we engineer memory systems that encode and retrieve information from the past.
+But how much engineering does a memory system need? Richard Sutton famously stated in The Bitter Lesson that general methods such as search and learning outperform systems built with human domain knowledge.
+We found this to be the case with agent memory.</p></blockquote>
+<blockquote><p>Allowing an agent to run SQL queries and search over its own event log beats or matches specialised memory systems in all major memory benchmarks and scales with model intelligence.</p></blockquote>
+<blockquote><p>Anthropic recently described memory as knowledge an agent gains from experience and retains between sessions. Information theory offers us a sharper lens: memory is information from the past that reduces uncertainty in the future. A memory system is what encodes, consolidates, and retrieves that information.</p></blockquote>
+<blockquote><p>The goal of encoding is to extract information from experience into a representation that reduces uncertainty during an unknown future task. The following diagram shows this in the context of a typical agent loop.</p></blockquote>
+<blockquote><p>In contrast, closed-loop systems use the agent to update information in the memory store through tool calls. It comes with variable costs and latency since it adds inference compute within a turn.</p></blockquote>
+<blockquote><p>The goal of consolidation is to improve an existing encoded memory representation to optimise retrieval during an unknown future task. Notice the contrast with encoding which was focused on extracting information.</p></blockquote>
+<blockquote><p>Letting an agent run SQL queries and FTS5 search over raw event logs sets the Pareto frontier on cost and accuracy, beating or matching both bare in-context learning (ICL) and specialised memory systems.</p></blockquote>
+<p class="source"><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">The bitter lesson for agent memory - Hatchery ↗</a></p>
+</main>
+<footer>
+<p><time datetime="2026-12-04T20:52:40.999Z">4 Dec 2026, 20:52</time></p>
+</footer>
+</body>
+</html>
