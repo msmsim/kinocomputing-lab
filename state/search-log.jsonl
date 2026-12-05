@@ -172,3 +172,19 @@
 {"date":"2026-12-04","shift":2,"at":"2026-12-04T05:08:37Z","source":"europepmc","query":"Landauer limit biological computation energy"}
 {"date":"2026-12-04","shift":2,"at":"2026-12-04T05:08:38Z","source":"openaire","query":"GPU energy efficiency AI inference"}
 {"date":"2026-12-04","shift":2,"at":"2026-12-04T05:08:44Z","source":"europepmc","query":"Torres-Martínez thermodynamic constraints neural efficiency cognitive architecture"}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:24:32Z","source":"openalex","query":"\"complementary learning systems\" hippocampus neocortex McClelland"}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:24:33Z","source":"openalex","query":"\"Sleep and the price of plasticity\""}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:24:33Z","source":"openalex","query":"\"Reactivation of hippocampal ensemble memories during sleep\""}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:24:34Z","source":"openalex","query":"\"Germinal centers\" Victora Nussenzweig"}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:25:35Z","source":"exa-agent","query":"What has been measured since 2026-11-23 in domain-specific AI accelerators (TPU, Cerebras, Groq, MLPerf, inference energy per token)? Who is doing it, what can an outsider use, what could a one-person lab test, and which founding claims does it lean on?"}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:26:09Z","source":"openalex","query":"AI accelerator inference energy","country":"jp,kr,tw"}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:26:09Z","source":"zenodo","query":"measured energy LLM inference H100 B200"}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:26:13Z","source":"arxiv","query":"symbolic AI neurosymbolic formal verification theorem proving LLM"}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:26:14Z","source":"openalex","query":"formal verification theorem proving neural","country":"jp,kr,tw"}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:26:25Z","source":"exa-agent","query":"What has been measured since 2026-11-24 in symbolic AI and neurosymbolic systems (formal verification of AI-written code, Lean theorem proving with LLMs, SMT-checked LLM reasoning)? Who is doing it, what can an outsider use, what could a one-person lab test?"}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:27:17Z","source":"exa-agent","query":"What has been measured since 2026-11-24 about transformers and the scaling hypothesis (scaling laws, energy per token, diminishing returns, data limits)? Who is doing it, what can an outsider use, what could a one-person lab test?"}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:27:54Z","source":"openalex","query":"scaling laws large language models","country":"jp,kr,tw"}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:28:09Z","source":"s2","query":"LLM inference energy per token measurement"}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:28:28Z","source":"openalex-cites","query":"10.1111/j.1551-6709.2011.01214.x"}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:28:28Z","source":"ukri","query":"neurosymbolic verification"}
+{"date":"2026-12-05","shift":1,"at":"2026-12-05T02:28:29Z","source":"github","query":"lean4 web framework verified"}

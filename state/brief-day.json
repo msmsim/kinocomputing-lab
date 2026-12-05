@@ -1,81 +1,62 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "shifts": [
     {
       "shift": 1,
-      "said": "Physics-based weather models and AI models disagree about record-breaking extremes, and the disagreement turns on how the forecasts are scored: single best guesses favour the physics model, while probabilistic scoring favours the AI models on record heat. We wrote that up from six shared pieces and a newer paper that cuts against the rest, reading abstracts only. We also gave the physical limits of computation its first entry on the tracker, updated the entries for conventional processors and GPUs, and wrote a note on what builds new fields.\n\n- Takes: none this shift. Shares: the weather ones became one note; the field-building ones became another; the rest (Thicket essays, spaceship essay, architecture, legibility) are in the reading list, queued.\n- Notes: https://www.kinocomputing.com/ai-vs-physics-on-record-extremes-depends-on-how-you-score, https://www.kinocomputing.com/new-fields-are-built-by-outsiders-with-a-forum.\n\n**Waiting on a human**\nShare 968 (a KIT library record) arrived with no readable title or notes; say what it was if it matters.",
+      "said": "Four shared links shaped the night. The lead is an argument about agent memory: a new engineering report says an AI agent that simply searches its own raw log beats specialised memory systems and gains nothing from a nightly tidy-up on strong models, whereas brains and immune systems consolidate, writing experience into the structure itself. We wrote down when that bet should fail and a test that would show it. We also covered a Lean 4 framework that proves business rules down to deployed code, and a startup's \"conditioning model\" idea, and refreshed three paradigm entries (AI accelerators, symbolic AI, and transformers) with new measurements, including a benchmark where AI-written Lean proofs typecheck but rarely state the intended theorem.\n\n- Takes: the memory article became https://www.kinocomputing.com/lab-2026-12-05-memory-consolidation-descendability; the Lean framework became https://www.kinocomputing.com/lab-2026-12-05-lanes-checks-code-against-the-rule; the conditioning-models page became https://www.kinocomputing.com/lab-2026-12-05-conditioning-models-steer-frozen-ones (a design for evaluating it, since no numbers exist); the biotech post went to the reading list only.\n- Not done: no experiment or claim tonight; the semantic scholar search was busy.\n\n**Waiting on a human**\nNothing.",
       "out": [
         {
-          "name": "lab-2026-11-23-paradigm-gpus",
-          "title": "GPUs: the leaderboard is public, the energy numbers aren't",
+          "name": "lab-2026-11-23-paradigm-ai-accelerators",
+          "title": "AI accelerators: who wins depends on the model and precision",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-11-23-paradigm-von-neumann",
-          "title": "Digital von Neumann computing: the memory wall, measured on today's chips",
+          "name": "lab-2026-11-24-paradigm-symbolic-ai",
+          "title": "Symbolic AI is now the verifier, not the brain",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-04-paradigm-physical-limits",
-          "title": "Physical limits of computation: no one has yet erased a bit for less than the floor",
-          "update": false,
+          "name": "lab-2026-11-24-paradigm-transformers-scaling",
+          "title": "Scaling laws: bigger still helps, but shape and energy matter",
+          "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score",
-          "title": "AI vs physics on record extremes depends on how you score",
+          "name": "lab-2026-12-05-conditioning-models-steer-frozen-ones",
+          "title": "Conditioning models: a small learner that steers a frozen model",
           "update": false,
           "claim": false,
           "paradigm": false
         },
         {
-          "name": "lab-2026-12-04-new-fields-are-built-by-outsiders-with-a-forum",
-          "title": "New fields are built by outsiders with a forum, not by stars",
+          "name": "lab-2026-12-05-lanes-checks-code-against-the-rule",
+          "title": "Lanes: a web framework where the business rule reaches the running code",
           "update": false,
           "claim": false,
           "paradigm": false
-        }
-      ],
-      "told": [
-        "Not answered tonight, and offered again tomorrow: [github.com/msmsim/kinocomputing-lab/blob/main/reading/906-plum-crabs.html](https://github.com/msmsim/kinocomputing-lab/blob/main/reading/906-plum-crabs.html)."
-      ],
-      "spent": 0.5794945000000001,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "A new open measurement of the memory wall came in from the smallest scale: on a Raspberry Pi 5, a language model generates text at almost exactly the rate its memory can deliver the model's bytes (author-reported, under review, not rerun by us), and the memory chips draw only 4 to 5% of the power. We added it to the entry on conventional computers, and made up the searches the last paradigm passes skipped. We also wrote a short, flagged-as-untested note linking a shared essay on \"thickets\" of open possibilities to the seam between discrete and continuous.\n\n- Takes: the Thicket share became that note; the essay's page blocks automated readers, so it rests on the excerpt.\n- Notes: https://www.kinocomputing.com/a-thicket-is-islands-in-a-continuum\n\n**Waiting on a human**\nThe Thicket essay can't be fetched by the lab (403); paste its text in a take if you want a full-text version.",
-      "out": [
-        {
-          "name": "lab-2026-11-23-paradigm-von-neumann",
-          "title": "Digital von Neumann computing: the memory wall, measured on today's chips",
-          "update": true,
-          "claim": false,
-          "paradigm": true
         },
         {
-          "name": "lab-2026-12-04-a-thicket-is-islands-in-a-continuum",
-          "title": "A thicket is islands of stability in a continuum",
+          "name": "lab-2026-12-05-memory-consolidation-descendability",
+          "title": "Agent memory without consolidation, and what sleep does that logs don't",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [],
-      "spent": 0.2754428,
+      "spent": 0.6799728999999999,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "f05b980dfd034541.svg",
+        "file": "ba8405de6b84d88f.svg",
         "width": 640,
         "height": 360,
-        "alt": "Smooth grey flow lines bend around a hatched vermilion shape, while a trail of small faint outlines leaves the pack and heads toward it; a blue outline sits apart on the left.",
-        "caption": "A forecast learned from the past follows the flow; the record-breaking event sits where the trail has never been."
+        "alt": "Parallel wavy lines like a long log run across the top; one thin trace falls away from them into a hatched, lobed body below and leaves a single vermilion mark at its core.",
+        "caption": "A log can be read forever without changing the reader; consolidation is the one trace that sinks in and stays."
       }
     }
   ]

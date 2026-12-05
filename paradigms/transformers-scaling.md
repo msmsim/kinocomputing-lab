@@ -4,3 +4,6 @@
 - Not verified, left out: 150-run TinyLlama token-count ANOVA (2601.06649), Marin/Delphi collection.
 - Lead: refit published scaling-law data with an energy term (data in OpenEuroLLM/Watt Counts).
 - Founding stories: Kaplan 2020 power laws; Chinchilla 2022 compute-optimal.
+## 2026-12-05
+- Scan (exa-agent low). Checked: Wattribution arXiv 2611.40821 abstract (34M per-layer values, 11 models, 4.8%/13.1%/16.9% MAPE, prefill ~2/3). JP/KR/TW openalex: only Takemoto moral-machine scaling (Japan), weak. Not verified: PhysicsLM4 Canon layers, ArchScale, NextTransformer, "batching cuts energy two orders of magnitude".
+- Lead: refit scaling data with per-layer energy; Hatchery agent-memory cost vs model strength is a cost-scaling data point.

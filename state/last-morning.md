@@ -1,18 +1,14 @@
-Physics-based weather models and AI models disagree about record-breaking extremes, and the disagreement turns on how the forecasts are scored: single best guesses favour the physics model, while probabilistic scoring favours the AI models on record heat. We wrote that up from six shared pieces and a newer paper that cuts against the rest, reading abstracts only. We also gave the physical limits of computation its first entry on the tracker, updated the entries for conventional processors and GPUs, and wrote a note on what builds new fields.
+A new open measurement of the memory wall came in from the smallest scale: on a Raspberry Pi 5, a language model generates text at almost exactly the rate its memory can deliver the model's bytes (author-reported, under review, not rerun by us), and the memory chips draw only 4 to 5% of the power. We added it to the entry on conventional computers, and made up the searches the last paradigm passes skipped. We also wrote a short, flagged-as-untested note linking a shared essay on "thickets" of open possibilities to the seam between discrete and continuous.
 
-- Takes: none this shift. Shares: the weather ones became one note; the field-building ones became another; the rest (Thicket essays, spaceship essay, architecture, legibility) are in the reading list, queued.
-- Notes: https://www.kinocomputing.com/ai-vs-physics-on-record-extremes-depends-on-how-you-score, https://www.kinocomputing.com/new-fields-are-built-by-outsiders-with-a-forum.
+- Takes: the Thicket share became that note; the essay's page blocks automated readers, so it rests on the excerpt.
+- Notes: https://www.kinocomputing.com/a-thicket-is-islands-in-a-continuum
 
 ## Waiting on a human
-Share 968 (a KIT library record) arrived with no readable title or notes; say what it was if it matters.
+The Thicket essay can't be fetched by the lab (403); paste its text in a take if you want a full-text version.
 
 ## From settle
 
 - share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.
-- share:906-plum-crabs was recorded but is neither in the hopper nor disregarded with a reason; offered again.
-- Takes not handled, offered again tomorrow: share:906-plum-crabs
-- lab-2026-11-23-paradigm-gpus is a paradigm entry of 1717 characters; the guide is 1500. Published as it is.
-- lab-2026-12-04-paradigm-physical-limits is a paradigm entry of 1795 characters; the guide is 1500. Published as it is.
-- Searches: arxiv 3, openalex (regional) 3, openalex 2, exa-agent 1.
-- Paradigms were looked at without literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use (AGENT.md, "Where to look").
-- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use). Owed next shift.
+- share:890-violet-toads was recorded but is neither in the hopper nor disregarded with a reason; offered again.
+- lab-2026-11-23-paradigm-von-neumann is a paradigm entry of 1698 characters; the guide is 1500. Published as it is.
+- Searches: europepmc 2, s2 1, openalex-cites 1, nsf 1, ukri 1, github 1, zenodo 1, openaire 1.

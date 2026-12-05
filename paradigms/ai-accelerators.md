@@ -5,3 +5,6 @@ Round-up: TPU 8t/8i April 2026, claimed 2x perf/W.
 - Not verified: Groq 3 LPX / Artificial Analysis token rates (vendor press release).
 - Organisations: Google TPU, Cerebras, Groq/Nvidia, Tenstorrent, SemiAnalysis, MLCommons.
 - Lead: laptop joules-per-token vs precision.
+## 2026-12-05
+- Scan (exa-agent low). Checked: Cerebras blog (5x tokens/MW, vendor, no method). Zenodo review of 92 energy-measurement studies (abstract). EMLUT arXiv 2612.04439 (Korea, abstract). JP/KR/TW openalex: PREBA (KAIST, MIG servers), EMLUT. Not verified: Groq up-to-10x, Google Ironwood CCI 3.7x (chip/fleet metrics, not joules/token), 3090 benchmarks repo.
+- Lead: whole-system joules/token protocol; same-model laptop 8 vs 4 bit.
