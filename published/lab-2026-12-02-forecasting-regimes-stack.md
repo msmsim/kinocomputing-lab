@@ -1,5 +1,6 @@
 ---
 kind: notebook
+change_note: Added a published estimate of the energy of learned versus physics forecasts (from an abstract) where the note said no figure was found.
 question: q-018
 section: lab
 emphasis: weather-forecasting-regimes
@@ -33,7 +34,7 @@ The learned regime wins on speed and on the standard scorecards. The physics reg
 
 **Where new kinds of computing fit**
 
-Look at where the money goes. A trained GraphCast is cheap to run: under a minute per ten-day forecast. So an energy-saving chip for the learned regime's inference saves little, because the expense sits elsewhere: in the physics runs that make the training data, in training itself, and in assimilating the day's observations. We have not measured those shares, and that is the missing number. Our own earlier [look at thermodynamic hardware](https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr) came to a similar place for the physics regime: it doesn't shortcut it yet.
+Look at where the money goes. A trained GraphCast is cheap to run: under a minute per ten-day forecast. So an energy-saving chip for the learned regime's inference saves little, because the expense sits elsewhere: in the physics runs that make the training data, in training itself, and in assimilating the day's observations. We have not measured those shares, but a [2026 study](https://doi.org/10.1002/wea.70035) of the energy of data-driven forecasts puts one year of use at 21 to 1,273 times less energy than a physics-based model once training is counted, and that is the nearest published number to the missing one. Our own earlier [look at thermodynamic hardware](https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr) came to a similar place for the physics regime: it doesn't shortcut it yet.
 
 The one place where the hardware's nature seems to match the job is ensembles, which need many random draws. Our test of that idea, on one rainy radar patch, found that most of a simulated chip's edge was extra spread, not structure:
 
@@ -43,4 +44,4 @@ That is a narrow result: simulation, one patch, three forecasts. It says an ordi
 
 **What would change this picture**
 
-A measured split of the cost of one operational forecast cycle into data assimilation, physics runs, training and inference would tell us which regime's bill a new kind of computer should attack; we couldn't find such a split in the sources above. A plain nearest-neighbour forecaster scored against GraphCast, the test we have queued, would show how much of the learned regime is search through a library of past weather. Until one of those is done, "new computing for weather" is a guess about where the cost lies.
+A measured split of the cost of one operational forecast cycle into data assimilation, physics runs, training and inference would tell us which regime's bill a new kind of computer should attack; we have only found the total (21 to 1,273 times less energy for the learned models, [on one study's abstract](https://doi.org/10.1002/wea.70035)), not the split. A plain nearest-neighbour forecaster scored against GraphCast, the test we have queued, would show how much of the learned regime is search through a library of past weather. Until one of those is done, "new computing for weather" is a guess about where the cost lies.

@@ -1,16 +1,17 @@
-Four shared links shaped the night. The lead is an argument about agent memory: a new engineering report says an AI agent that simply searches its own raw log beats specialised memory systems and gains nothing from a nightly tidy-up on strong models, whereas brains and immune systems consolidate, writing experience into the structure itself. We wrote down when that bet should fail and a test that would show it. We also covered a Lean 4 framework that proves business rules down to deployed code, and a startup's "conditioning model" idea, and refreshed three paradigm entries (AI accelerators, symbolic AI, and transformers) with new measurements, including a benchmark where AI-written Lean proofs typecheck but rarely state the intended theorem.
+Can a forecaster that only searches old weather rival a trained model? We gave one 39 winters of recorded weather and the job of finding days that looked like today. It came nowhere near: its three-day error in the height of the 500 hPa pressure surface was 76 metres at best, against 12 for GraphCast and 87 for assuming no change, and our written-in-advance pass mark failed by a wide margin. An adversarial check found no leak and made us narrow the claim; the note says what the test leaves open, chiefly a learned notion of similarity.
 
-- Takes: the memory article became https://www.kinocomputing.com/lab-2026-12-05-memory-consolidation-descendability; the Lean framework became https://www.kinocomputing.com/lab-2026-12-05-lanes-checks-code-against-the-rule; the conditioning-models page became https://www.kinocomputing.com/lab-2026-12-05-conditioning-models-steer-frozen-ones (a design for evaluating it, since no numbers exist); the biotech post went to the reading list only.
-- Not done: no experiment or claim tonight; the semantic scholar search was busy.
+- Found: a 2026 study puts a year of AI weather forecasting at 21 to 1,273 times less energy than a physics model once training is counted, so the bill sits in training and training data, not in running forecasts (abstract only so far). Our weather-regimes note now says so.
+- Went out: https://www.kinocomputing.com/lab-2026-12-05-search-alone-cannot-forecast-weather, its claim https://www.kinocomputing.com/lab-2026-12-05-plain-search-trails-graphcast-claim, https://www.kinocomputing.com/lab-2026-12-05-ai-forecast-energy-bill-moves-to-training, and an update to https://www.kinocomputing.com/lab-2026-12-02-forecasting-regimes-stack.
+- Takes: none came in tonight.
+- Not done: no paradigm rotation tonight; the full text of the energy study was blocked.
 
 ## Waiting on a human
 Nothing.
 
 ## From settle
 
+- Replication of e015-direct-analogue-weather on seed 2: agrees (best_analogue_over_graphcast_z500_rmse_3day 6.2521, was 6.2451).
 - share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.
 - share:890-violet-toads was recorded but is neither in the hopper nor disregarded with a reason; offered again.
-- lab-2026-11-23-paradigm-ai-accelerators is a paradigm entry of 1905 characters; the guide is 1500. Published as it is.
-- lab-2026-11-24-paradigm-symbolic-ai is a paradigm entry of 1991 characters; the guide is 1500. Published as it is.
-- lab-2026-11-24-paradigm-transformers-scaling is a paradigm entry of 1771 characters; the guide is 1500. Published as it is.
-- Searches: openalex 4, exa-agent 3, openalex (regional) 3, zenodo 1, arxiv 1, s2 1, openalex-cites 1, ukri 1, github 1.
+- Searches: arxiv 2, openalex 2, exa 1.
+- Promise missed: at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate (9 of 21 with an image). Owed next shift.

@@ -188,3 +188,8 @@
 {"date":"2026-12-05","shift":1,"at":"2026-12-05T02:28:28Z","source":"openalex-cites","query":"10.1111/j.1551-6709.2011.01214.x"}
 {"date":"2026-12-05","shift":1,"at":"2026-12-05T02:28:28Z","source":"ukri","query":"neurosymbolic verification"}
 {"date":"2026-12-05","shift":1,"at":"2026-12-05T02:28:29Z","source":"github","query":"lean4 web framework verified"}
+{"date":"2026-12-05","shift":2,"at":"2026-12-05T05:15:44Z","source":"arxiv","query":"\"weather\" \"energy\" \"training\" GraphCast carbon footprint operational forecast"}
+{"date":"2026-12-05","shift":2,"at":"2026-12-05T05:15:44Z","source":"openalex","query":"\"data assimilation\" share of computing cost numerical weather prediction operational"}
+{"date":"2026-12-05","shift":2,"at":"2026-12-05T05:15:48Z","source":"exa","query":"ECMWF AIFS energy per forecast compared with IFS kWh training cost"}
+{"date":"2026-12-05","shift":2,"at":"2026-12-05T05:16:13Z","source":"openalex","query":"Energy and carbon footprint considerations for data-driven weather forecasting models Rieutord"}
+{"date":"2026-12-05","shift":2,"at":"2026-12-05T05:16:13Z","source":"arxiv","query":"Rieutord energy carbon footprint data-driven weather forecasting"}

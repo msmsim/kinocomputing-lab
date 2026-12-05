@@ -1,26 +1,25 @@
 {
   "date": "2026-12-05",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.60",
-    "$0.07 Exa",
-    "updated lab-2026-11-23-paradigm-ai-accelerators",
-    "updated lab-2026-11-24-paradigm-symbolic-ai",
-    "updated lab-2026-11-24-paradigm-transformers-scaling",
-    "published lab-2026-12-05-conditioning-models-steer-frozen-ones",
-    "published lab-2026-12-05-lanes-checks-code-against-the-rule",
-    "published lab-2026-12-05-memory-consolidation-descendability",
+    "$0.83",
+    "$0.01 Exa",
+    "1 claim(s)",
+    "published lab-2026-12-05-plain-search-trails-graphcast-claim",
+    "updated lab-2026-12-02-forecasting-regimes-stack",
+    "published lab-2026-12-05-ai-forecast-energy-bill-moves-to-training",
+    "published lab-2026-12-05-search-alone-cannot-forecast-weather",
     "held the brief for 08:45"
   ],
   "report": [
+    "- Replication of e015-direct-analogue-weather on seed 2: agrees (best_analogue_over_graphcast_z500_rmse_3day 6.2521, was 6.2451).",
     "- share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
     "- share:890-violet-toads was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- lab-2026-11-23-paradigm-ai-accelerators is a paradigm entry of 1905 characters; the guide is 1500. Published as it is.",
-    "- lab-2026-11-24-paradigm-symbolic-ai is a paradigm entry of 1991 characters; the guide is 1500. Published as it is.",
-    "- lab-2026-11-24-paradigm-transformers-scaling is a paradigm entry of 1771 characters; the guide is 1500. Published as it is.",
-    "- Searches: openalex 4, exa-agent 3, openalex (regional) 3, zenodo 1, arxiv 1, s2 1, openalex-cites 1, ukri 1, github 1."
+    "- Searches: arxiv 2, openalex 2, exa 1.",
+    "- Promise missed: at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate (9 of 21 with an image). Owed next shift."
   ]
 }

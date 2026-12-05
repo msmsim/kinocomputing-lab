@@ -4,19 +4,19 @@
 
 The discrete, digital paradigm that has carried computing for seventy years is too energy-hungry and too disembodied to carry intelligence much further, and its era is ending. Kinocomputing exists to find what comes next before most people do, and to act on it. Computing tends to reward one dominant paradigm at a time, so the lab tests the alternatives, and the spaces between them, on evidence rather than stories; says which is most likely to dominate, and how sure it is; and moves early: from exploration to experiments, from experiments to products, and from products to the organisations that grow around them, so we're ahead of the majority when it arrives.
 
-Run kind: **light**. Model claude-sonnet-5-5, up to $0.80. Exa search up to $0.40 (`node tools/search.mjs exa "…"`). Bank $3.15.
+Run kind: **light**. Model claude-sonnet-5-5, up to $1.97. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $2.47.
 
-## Shift 1 of 2: breadth
+## Shift 2 of 2: depth
 
-The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
+The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.80. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 6 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $1.97. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **03:23 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **06:07 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -38,7 +38,7 @@ In bodies, experience at the top writes itself down through every layer below, f
 - Descending to liveness: https://www.kinocomputing.com/descending-to-liveness
 - Grown, not imagined: https://www.kinocomputing.com/grown-not-imagined
 
-Notes in the last seven days: 5; last served 2026-12-03.
+Notes in the last seven days: 8; last served 2026-12-05.
 
 ### Where the discrete meets the continuous (`discrete-continuous-seam`, until 2027-01-10)
 
@@ -48,100 +48,19 @@ Some things are best described as discrete and others as continuous, and at some
 
 Notes in the last seven days: 4; last served 2026-12-04.
 
-Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
+**Tonight's lead: The regimes of weather forecasting, as one picture** (`weather-forecasting-regimes`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
 
 ## Tonight's paradigms
 
-The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days:
-
-- **Domain-specific AI accelerators** (`ai-accelerators`, The incumbent stack): last looked at 2026-11-23, so search from then; its note is `lab-2026-11-23-paradigm-ai-accelerators`, to update.
-- **Symbolic AI** (`symbolic-ai`, The incumbent stack): last looked at 2026-11-24, so search from then; its note is `lab-2026-11-24-paradigm-symbolic-ai`, to update.
-- **Transformers and the scaling hypothesis** (`transformers-scaling`, The incumbent stack): last looked at 2026-11-24, so search from then; its note is `lab-2026-11-24-paradigm-transformers-scaling`, to update.
+None: `state/paradigms.json` is empty.
 
 ## The PI's takes and shares
 
-### share:631-amber-eels
-
-A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
-
-https://github.com/msmsim/kinocomputing-lab/blob/main/reading/631-amber-eels.html.
-
-> Shared: The bitter lesson for agent memory - Hatchery
-> Do a deep dive on this article please. Especially how consolidation in non computational systems leads to descendability.
-> Excerpt: “In Christopher Nolan's Memento, Leonard Shelby is set upon a seemingly impossible task. To find the man who killed his wife, despite the anterograde amnesia caused by a blow to his head. To maintain context with a memory that resets every so often, he uses polaroids, notes and tattoos.”
-> Excerpt: “This reminds me of how we do agent memory. Models have anterograde amnesia. They can't form long term memories, and their state of the world is frozen to a training cutoff. To maintain context across sessions, we engineer memory systems that encode and retrieve information from the past.
-> But how much engineering does a memory system need? Richard Sutton famously stated in The Bitter Lesson that general methods such as search and learning outperform systems built with human domain knowledge.
-> We found this to be the case with agent memory.”
-> Excerpt: “Allowing an agent to run SQL queries and search over its own event log beats or matches specialised memory systems in all major memory benchmarks and scales with model intelligence.”
-> Excerpt: “Anthropic recently described memory as knowledge an agent gains from experience and retains between sessions. Information theory offers us a sharper lens: memory is information from the past that reduces uncertainty in the future. A memory system is what encodes, consolidates, and retrieves that information.”
-> Excerpt: “The goal of encoding is to extract information from experience into a representation that reduces uncertainty during an unknown future task. The following diagram shows this in the context of a typical agent loop.”
-> Excerpt: “In contrast, closed-loop systems use the agent to update information in the memory store through tool calls. It comes with variable costs and latency since it adds inference compute within a turn.”
-> Excerpt: “The goal of consolidation is to improve an existing encoded memory representation to optimise retrieval during an unknown future task. Notice the contrast with encoding which was focused on extracting information.”
-> Excerpt: “Letting an agent run SQL queries and FTS5 search over raw event logs sets the Pareto frontier on cost and accuracy, beating or matching both bare in-context learning (ICL) and specialised memory systems.”
-
-Links:
-- https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
-
-### share:700-onyx-frogs
-
-A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
-
-https://github.com/msmsim/kinocomputing-lab/blob/main/reading/700-onyx-frogs.html.
-
-> Shared: GitHub - tacitresearch/lanes: Lanes: an extended standard library and concurrent runtime for Lean 4 · GitHub
-> Do a writeup of this. This sorta thing is descendability of a sorts.
-> Excerpt: “Lanes is a web framework, database layer, and verified runtime for Lean 4. You write your application's tables, SERIALIZABLE transactions, typed HTML views, and routes as pure Lean code, and Lanes runs them on a native per-core event-loop server backed by PostgreSQL or SQLite — with outbox jobs, live-updating routes, auth, WebSockets, S3, and Redis built in.
-> Because your logic is pure and deterministic, the exact code you deploy is checked by a counterexample finder (FindDb), explored by a model checker (Check.Search), and proved correct with Lean's kernel (txn_wp) — no separate spec language, no runtime ORM magic, and no TypeScript build step.
-> It is built for software that agents write and people must be able to trust: an agent can write code faster than anyone can review it, so business invariants, authorization rules, and schema migrations are machine-checked alongside the code that runs.”
-> Excerpt: “A Lanes application is a stateless native binary backed by a database (PostgreSQL in production, SQLite for single-node apps, or --memory for instant tests):”
-> Excerpt: “Type checker: Refuses IO inside Txn/Query, catches broken route links and mismatched HTTP methods in Hx.request, and enforces exhaustive matches at protocol seams.
-> Pure loopback tests (Http.RouterLoopback, Http.Loopback): Drive full HTTP/HTML/DB flows in memory with zero sockets and deterministic clocks.
-> Counterexample finder (FindDb) & model checker (Check.Search): Exhaustively test transactions, migrations, and outbox worker interleavings (with lost commits, retries, and restarts) and print concrete failing traces.
-> Machine-checked proofs (txn_wp, Lanes.Proofs): Prove invariants for all inputs, all database sizes, and all concurrent SERIALIZABLE runs — checked by Lean's kernel with axiom gates (Tests/Axioms/) allowing only Lean's three standard axioms.”
-
-Links:
-- https://github.com/tacitresearch/lanes
-
-### share:882-coral-voles
-
-A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
-
-https://github.com/msmsim/kinocomputing-lab/blob/main/reading/882-coral-voles.html.
-
-> Shared: Devotion Labs | Specific intelligence. Better outcomes.
-> Want to eval the different model types emerging? Event models, conditioning models, decision models and so on.
-> Excerpt: “Devotion is building Artificial Specific Intelligence.”
-> Excerpt: “We are building an entirely new class of model. One that steers your frontier intelligence more accurately and more precisely than ever before. We call them Conditioning Models.
-> The outcomes are significantly more accurate because they are specific to you, your organisation and how you like to work.
-> Our models work with any frontier intelligence; rented or open-weight.
-> Devotion’s models reside entirely within your organisational perimeter. They are sovereign by design.
-> They learn your organisation’s explicit and tacit knowledge and distil your expertise, recursively.
-> And condition every single prompt, accurately and dynamically.
-> Our models continue to learn and adapt to your organisation’s ways of working, regardless of changes to your frontier models.”
-
-Links:
-- https://devotionlabs.ai/#approach
-
-### share:989-amber-moles
-
-A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
-
-https://github.com/msmsim/kinocomputing-lab/blob/main/reading/989-amber-moles.html.
-
-> Shared: Stronger, a decade longer — Euler Biologics
-> Excerpt: “EB-001 achieves in vivo proof-of-concept. In a validated translational model of postmenopausal osteoporosis, EB-001 leveraged a novel bone formation mechanism to rebuild lost bone.
-> Bernoulli catalyzes our progress towards pipeline-in-a-person. Bernoulli led a blinded analysis of >1TB of raw µCT data in a weekend.
-> Euler's pipeline extends the emerging Longevity Stack. Bernoulli gives us the leverage to pursue a pipeline of novel products to preserve and enhance function.
-> Euler's mission is to help older adults stay stronger, a decade longer. We believe that just as extended periods of atrophy compound, the benefits of preserving strength and activity compound too. If we help older adults remain independent, societies won't have to choose between growth and care.”
-> Excerpt: “To accelerate our work, we've begun building Bernoulli, our frontier AI-powered co-pilot platform. As we've progressed, we've found frontier AI upskilling our team such that now we get more done with a single scientist than a team of three. AI progress across multiple domains, each exciting yet not enabling, compounds to enable better first-in-class drugs. The Pipeline-in-a-Person dream - as Cody Tranbarger outlined: a single person advancing a pipeline of first-in-class programs - is within reach.”
-> Excerpt: “For many families, a loved one isn't lost abruptly. Often grandma is doing fine. But, one day she falls. An ER visit. She's okay. And then, another fall. This time, it's a broken hip. An extended stay in a hospital bed. Eventually she comes home. But, life isn't the same. Soon she needs full-time assistance. And then, it's a nursing home. Or, a final fall.”
-
-Links:
-- https://euler.bio/blog/stronger-a-decade-longer
+None since last night.
 
 ## Write-ups quoting an older version
 
-- the-alternative-paradigms-tracker: digital-von-neumann-computing-the-memory-wall-measured-on-to (quoted v1, now v3); gpus-the-leaderboard-is-public-the-energy-numbers-arent (quoted v1, now v2)
+- the-alternative-paradigms-tracker: digital-von-neumann-computing-the-memory-wall-measured-on-to (quoted v1, now v3); gpus-the-leaderboard-is-public-the-energy-numbers-arent (quoted v1, now v2); ai-accelerators-who-wins-depends-on-the-model-and-precision (quoted v1, now v2); symbolic-ai-is-now-the-verifier-not-the-brain (quoted v1, now v2); scaling-laws-bigger-still-helps-but-shape-and-energy-matter (quoted v1, now v2)
 
 ## Replications since the last shift
 
@@ -157,11 +76,9 @@ None.
 
 ## New reading
 
-For arXiv: Emerging Technologies (unconventional computing):
+For bioRxiv and other preprints: biological computing:
 
-- QUBO Optimization Method for Fault Location in Distribution Networks and Application to Coherent Ising Machine (2026-12-03) https://arxiv.org/abs/2612.05067v1
-- SuperSIM+: Benchmarking Stochastic-Computing Neural Networks Based on Superconducting Josephson Devices (2026-12-03) https://arxiv.org/abs/2612.04988v1
-- Multiphoton classical shadow tomography in noisy linear-optical networks: Adjoint-tower inversion and coherent crosstalk (2026-12-02) https://arxiv.org/abs/2612.03989v2
+- Sensory experience drives glutamate spillover, presynaptic LTP and functional connectome remodeling in the barrel cortex (2026-08-26) https://doi.org/10.64898/2026.08.22.746422
 
 ## Open questions
 
@@ -310,3 +227,7 @@ For arXiv: Emerging Technologies (unconventional computing):
 - lab-2026-12-04-brief
 - lab-2026-12-04-new-fields-are-built-by-outsiders-with-a-forum
 - lab-2026-12-04-paradigm-physical-limits
+- lab-2026-12-05-brief
+- lab-2026-12-05-conditioning-models-steer-frozen-ones
+- lab-2026-12-05-lanes-checks-code-against-the-rule
+- lab-2026-12-05-memory-consolidation-descendability

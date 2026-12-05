@@ -30,3 +30,5 @@ coarser), a subsample of training years, one test month; check download size
 first.
 
 Log, 2026-12-02 (e013): ran a crude version (Z500 only, 3x3 patch at 3 degrees, 20,000 library patches, k=10, NH, 16 December-2020 inits). 3-day Z500 RMSE 87.7 m against GraphCast's 12.2 m (ratio 7.2) and persistence's 87.0 m; 1-day gain over persistence only 8.5% (predicted 25%). Strong form killed for this crude analogue; it says little about better ones. Next: several variables, a 5x5 patch, full library, k sweep, tendency correction.
+
+Log, 2026-12-05 (e015): fairer analogue (whole 1979-2017 library of 18,916 winter states, Z500+T850, direct forecasts, k=20; whole-field and 5x5 local). 3-day Z500 RMSE: local 76.1 m, whole-field 83.5 m, GraphCast 12.2 m, persistence 87.0 m (ratio best/GraphCast 6.2). Strong form killed again. Published as lab-2026-12-05-search-alone-cannot-forecast-weather and claim c-021. Untested: day-of-year anomalies, a larger local library, a learned metric (what would a trained distance buy?), more seeds, a second month.

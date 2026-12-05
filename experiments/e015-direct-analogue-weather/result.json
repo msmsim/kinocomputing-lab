@@ -1,0 +1,47 @@
+{
+  "metric": "best_analogue_over_graphcast_z500_rmse_3day",
+  "value": 6.2451,
+  "seed": 1,
+  "killed": true,
+  "gain_over_persistence": {
+    "1": {
+      "global_analogue": 0.0672,
+      "local_analogue": 0.1149
+    },
+    "3": {
+      "global_analogue": 0.0398,
+      "local_analogue": 0.1254
+    },
+    "5": {
+      "global_analogue": -0.0089,
+      "local_analogue": 0.1401
+    }
+  },
+  "rmse_m": {
+    "1": {
+      "global_analogue": 54.21,
+      "local_analogue": 51.44,
+      "persistence": 58.12,
+      "climatology": 88.63,
+      "graphcast": 4.04
+    },
+    "3": {
+      "global_analogue": 83.51,
+      "local_analogue": 76.06,
+      "persistence": 86.97,
+      "climatology": 87.34,
+      "graphcast": 12.18
+    },
+    "5": {
+      "global_analogue": 96.13,
+      "local_analogue": 81.94,
+      "persistence": 95.28,
+      "climatology": 87.11,
+      "graphcast": 26.3
+    }
+  },
+  "n_inits": 16,
+  "n_library_states": 18916,
+  "n_local_samples": 100000,
+  "seconds": 290
+}

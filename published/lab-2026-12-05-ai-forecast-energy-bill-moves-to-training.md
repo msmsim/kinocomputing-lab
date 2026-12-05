@@ -1,0 +1,23 @@
+---
+kind: notebook
+question: q-018
+section: lab
+emphasis: weather-forecasting-regimes
+pin: false
+---
+
+**AI weather models: 21 to 1,273 times less energy, once trained**
+
+Run for a year, a trained weather model needs between 21 and 1,273 times less energy than a physics-based forecast, according to a 2026 study from Météo-France and Met Éireann. The range is wide because the answer depends on which model, which resolution and how many forecasts you run. The same study says the training is far more costly than one physics forecast, "rapidly compensated" by the savings per forecast. That moves the weather question, for anyone who wants cheaper hardware for forecasting, from where a forecast is run to where the learning and the training data come from.
+
+**What the sources say**
+
+- The study, [Energy and carbon footprint considerations for data-driven weather forecasting models](https://doi.org/10.1002/wea.70035) (Rieutord, Mignon, McAufield and Gleeson, *Weather*, March 2026), gathers published figures for training and for inference, and compares a one-year use case. We could read only its abstract (the full text was blocked to our fetcher), so the model-by-model numbers and the physics model it compares against are not checked here. The authors conclude that for low-resolution forecasts, data-driven models can significantly cut the carbon footprint of forecasting; the word "low-resolution" is theirs, and it is a limit.
+- The European centre's own sub-seasonal model, [AIFS-SUBS](https://arxiv.org/abs/2607.05100), uses about 200 times less energy than the physics model for a single-member 46-day forecast on ECMWF's supercomputer, by the authors' account.
+- A slide from an ECMWF talk on running a forecast on one machine, found through search and not opened by us in full, puts a physics-based forecast at 180,000 and an AI forecast at 0.3, in the centre's own computing units, and the reanalysis that trains these models (ERA5) at 15 billion, once. Dividing, which is our arithmetic and not the slide's: the training data cost as much as about 83,000 physics forecasts. The slide's configuration is unknown to us, so the ratio of 600,000 between a forecast and an AI forecast is an indication, not a benchmark.
+
+**What follows, and what doesn't**
+
+Three bills sit behind a learned forecast: the physics runs that made its training data, the training, and each forecast. Cheap per-forecast energy is real. But it also means the part that remains costly is the part that new hardware for *inference* does not touch, which is the point we made [earlier](https://www.kinocomputing.com/lab-2026-12-02-forecasting-regimes-stack) from a guess. Now there is a published estimate of the split, though only at the level of abstracts and one slide.
+
+Not shown: that the 21 to 1,273 range holds at operational resolution, how much energy goes into assimilating the day's observations, or what a year of ensemble runs costs. Those are the numbers that would say where a new kind of computer could help; none of them is in the three sources above.
