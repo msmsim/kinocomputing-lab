@@ -1,25 +1,16 @@
 {
-  "date": "2026-12-05",
-  "shift": 2,
+  "date": "2026-12-06",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$0.83",
-    "$0.01 Exa",
-    "1 claim(s)",
-    "published lab-2026-12-05-plain-search-trails-graphcast-claim",
-    "updated lab-2026-12-02-forecasting-regimes-stack",
-    "published lab-2026-12-05-ai-forecast-energy-bill-moves-to-training",
-    "published lab-2026-12-05-search-alone-cannot-forecast-weather",
-    "held the brief for 08:45"
+    "$0.24",
+    "published lab-2026-12-06-week-simple-baselines-kept-winning",
+    "held the brief for 10:45"
   ],
   "report": [
-    "- Replication of e015-direct-analogue-weather on seed 2: agrees (best_analogue_over_graphcast_z500_rmse_3day 6.2521, was 6.2451).",
     "- share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- share:890-violet-toads was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- Searches: arxiv 2, openalex 2, exa 1.",
-    "- Promise missed: at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate (9 of 21 with an image). Owed next shift."
+    "- share:890-violet-toads was recorded but is neither in the hopper nor disregarded with a reason; offered again."
   ]
 }

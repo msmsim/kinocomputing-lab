@@ -1,13 +1,1 @@
-[
-  {
-    "experiment": "e015-direct-analogue-weather",
-    "of": "88589413",
-    "seed": 2,
-    "at": "2026-12-05T05:17:05Z",
-    "metric": "best_analogue_over_graphcast_z500_rmse_3day",
-    "original": 6.2451,
-    "value": 6.2521,
-    "killed": true,
-    "agrees": true
-  }
-]
+[]
