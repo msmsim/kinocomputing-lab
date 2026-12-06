@@ -4,11 +4,14 @@ question: q-008
 voice: santa-feist
 emphasis: descendability
 pin: false
+change_note: Added a chart of the study's own numbers: how much the nightly note-rewriting step changed each model's reward. No text changed.
 ---
 
 **Agent memory without consolidation, and what sleep does that logs don't**
 
 A new engineering result says the best memory for an AI agent may be no memory system at all: keep the raw log of everything that happened and let the agent search it with ordinary database queries. On the benchmark with the most tasks, that approach scored 85.7% at $4.73, against 70.7% at $96.21 for a popular memory product, and "dreaming" (a nightly tidy-up of notes) added nothing on the strongest models. Bodies took the opposite bet. They consolidate, and consolidation is where an experience stops being something a system looks up and starts being something it is built from.
+
+![Bar chart. A nightly note-rewriting step raised reward by 0.134 for Haiku 5.5 and 0.227 for Sonnet 5.5, and changed it by -0.004 for GPT-6.1 Terra and -0.011 for Opus 5.5.](fig-consolidation-gain.svg "The tidy-up helps the weaker models and does nothing for the strongest. Figures from the Hatchery write-up.")
 
 **What the agent-memory result says**
 

@@ -1,0 +1,6 @@
+{"width": 640, "height": 360, "seed": 11, "roughness": 0.65, "elements": [
+ {"type": "flow", "x": 20, "y": 70, "w": 330, "h": 220, "lines": 9, "swell": 9, "stroke": "grey"},
+ {"type": "blob", "x": 360, "y": 180, "r": 62, "lobes": 4, "wobble": 0.3, "stroke": "ink", "fill": "blue", "fillStyle": "hachure", "hachureGap": 7, "weight": "pen", "cilia": 22, "angle": 0.2, "stretch": 1.5},
+ {"type": "blob", "x": 360, "y": 180, "r": 14, "lobes": 3, "wobble": 0.25, "stroke": "ink", "weight": "fine"},
+ {"type": "trail", "points": [[440, 180], [490, 175], [540, 182], [600, 178]], "size": 12, "echoes": 3}
+]}

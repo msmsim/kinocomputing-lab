@@ -1,16 +1,21 @@
 {
   "date": "2026-12-06",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.24",
-    "published lab-2026-12-06-week-simple-baselines-kept-winning",
+    "$1.95",
+    "updated lab-2026-12-04-a-thicket-is-islands-in-a-continuum",
+    "updated lab-2026-12-05-memory-consolidation-descendability",
+    "published lab-2026-12-06-roundtable-digital-at-the-edges",
     "held the brief for 10:45"
   ],
   "report": [
-    "- share:733-pearl-frogs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- share:890-violet-toads was recorded but is neither in the hopper nor disregarded with a reason; offered again."
+    "- share:749-ash-swifts was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
+    "- share:749-ash-swifts was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
+    "- share:906-plum-crabs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
+    "- share:906-plum-crabs was recorded but is neither in the hopper nor disregarded with a reason; offered again."
   ]
 }
