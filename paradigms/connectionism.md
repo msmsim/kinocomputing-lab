@@ -8,3 +8,6 @@
 
 ## 2026-11-25
 Entry rejected 24 Nov for "A100" (undefined jargon); republished as lab-2026-11-25-paradigm-connectionism with "data-centre GPUs". Tracker republished.
+
+## 2026-12-07
+Scan (exa-agent low) + abstract check: Wattribution (arXiv 2611.40821) confirmed in abstract: 20 ms NVML buffer, ~34M per-layer values, 11 models, prefill ~2/3 of energy on long prompts, 4.8%/13.1%/16.9% MAPE. Entry updated. Tools: Zeus, CodeCarbon, ML.ENERGY, MLPerf Training. Not searched in depth: regional lens (rest of world) — spent on the other two. Lead: Zeus on CPU for energy per correct answer.

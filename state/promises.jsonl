@@ -49,3 +49,5 @@
 {"date":"2026-12-06","shift":2,"id":"images","outcome":"kept","detail":"12 of 23 with an image"}
 {"date":"2026-12-06","shift":2,"id":"maths","outcome":"kept","detail":"6 of 48 with maths"}
 {"date":"2026-12-06","shift":2,"id":"visibility-check","outcome":"kept","detail":"done for 2026-12"}
+{"date":"2026-12-07","shift":1,"id":"regional-lens","outcome":"missed","detail":"1 regional search (the rest of the world) for 3 paradigms looked at","owed":"The regional lens for the rest of the world: an OpenAlex search limited to its institutions (`--country au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke`) for each of analog-in-memory, connectionism, photonic, and anything it changes in their entries."}
+{"date":"2026-12-07","shift":1,"id":"kinds-of-search","outcome":"missed","detail":"skipped literature beyond OpenAlex and arXiv, a citation trail, money, what an outsider can use","owed":"Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; a citation trail; money; what an outsider can use) for analog-in-memory, connectionism, photonic (AGENT.md, \"Where to look\")."}

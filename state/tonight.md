@@ -1,29 +1,22 @@
-# Tonight: 2026-12-06
+# Tonight: 2026-12-07
 
 ## The mission
 
 The discrete, digital paradigm that has carried computing for seventy years is too energy-hungry and too disembodied to carry intelligence much further, and its era is ending. Kinocomputing exists to find what comes next before most people do, and to act on it. Computing tends to reward one dominant paradigm at a time, so the lab tests the alternatives, and the spaces between them, on evidence rather than stories; says which is most likely to dominate, and how sure it is; and moves early: from exploration to experiments, from experiments to products, and from products to the organisations that grow around them, so we're ahead of the majority when it arrives.
 
-## Owed
+Run kind: **light**. Model claude-sonnet-5-5, up to $0.66. Exa search up to $0.32 (`node tools/search.mjs exa "…"`). Bank $2.44.
 
-Promises the lab missed (tools/promises.mjs, checked against the record at each settle). Make these up first, before tonight's own work; tonight's settle checks again.
+## Shift 1 of 2: breadth
 
-- **at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate** (missed 2026-12-05, shift 2): Images: tonight's notebooks, experiments and analyses each with a figure or a plate (AGENT.md, "Images"): a chart of the numbers, a diagram of the mechanism, a plate for the idea. This week's without one, any of which can take one in an update (`change_note:`): lab-2026-12-05-ai-forecast-energy-bill-moves-to-training, lab-2026-12-05-conditioning-models-steer-frozen-ones, lab-2026-12-05-lanes-checks-code-against-the-rule, lab-2026-12-05-memory-consolidation-descendability, lab-2026-12-04-a-thicket-is-islands-in-a-continuum, lab-2026-12-04-ai-vs-physics-on-record-extremes-depends-on-how-you-score, lab-2026-12-04-new-fields-are-built-by-outsiders-with-a-forum, lab-2026-12-03-mycelium-chip-reservoir-near-guessing and 4 more.
-
-Run kind: **deep**. Model claude-opus-5-5, up to $2.39. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $2.89.
-
-## Sunday 2, shift 2: the roundtable
-
-The roundtable: all five voices on one question orthogonal to the week, each turn written by the `voice` subagent in that voice. Positions of at most 150 words, rebuttals of at most 120, the crux in at most 100, and a bet each of at most 80 (AGENT.md, "Sundays").
+The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
 
 ## Tonight's output
 
-Sunday publishes at least 2 notes: the week in review and the roundtable, and whatever takes and shares earn. Use the money: $2.39 on claude-opus-5-5.
-
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.66. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **07:07 UTC** (120 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **03:23 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -36,7 +29,7 @@ Weather forecasting runs in several regimes at once: the Met Office counts five,
 - The NWP horseshoe: https://www.kinocomputing.com/the-nwp-horseshoe
 - Thermodynamic computing doesn’t shortcut numerical weather prediction yet: https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr
 
-Notes in the last seven days: 9; last served 2026-12-06.
+Notes in the last seven days: 8; last served 2026-12-06.
 
 ### A theory of descendability (`descendability`, until 2027-01-10)
 
@@ -45,7 +38,7 @@ In bodies, experience at the top writes itself down through every layer below, f
 - Descending to liveness: https://www.kinocomputing.com/descending-to-liveness
 - Grown, not imagined: https://www.kinocomputing.com/grown-not-imagined
 
-Notes in the last seven days: 7; last served 2026-12-05.
+Notes in the last seven days: 5; last served 2026-12-05.
 
 ### Where the discrete meets the continuous (`discrete-continuous-seam`, until 2027-01-10)
 
@@ -53,15 +46,37 @@ Some things are best described as discrete and others as continuous, and at some
 
 - Discreteness as a choice made within a continuous world: https://www.kinocomputing.com/discreteness-as-a-choice-made-within-a-continuous-world
 
-Notes in the last seven days: 3; last served 2026-12-04.
+Notes in the last seven days: 4; last served 2026-12-06.
+
+Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
 
 ## Tonight's paradigms
 
-None: `state/paradigms.json` is empty.
+The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days:
+
+- **Connectionism and deep learning** (`connectionism`, The incumbent stack): last looked at 2026-11-25, so search from then; its note is `lab-2026-11-25-paradigm-connectionism`, to update.
+- **Analog in-memory computing** (`analog-in-memory`, Let physics compute): last looked at 2026-11-25, so search from then; its note is `lab-2026-11-25-paradigm-analog-in-memory`, to update.
+- **Photonic / optical computing** (`photonic`, Let physics compute): last looked at 2026-11-25, so search from then; its note is `lab-2026-11-25-paradigm-photonic`, to update.
 
 ## The PI's takes and shares
 
-None since last night.
+### share:795-slate-kites
+
+A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
+
+https://github.com/msmsim/kinocomputing-lab/blob/main/reading/795-slate-kites.html.
+
+> Shared: Scaling Physical Verification · Scaling Trust Community
+> Evaluate this initiative as well as the eleven seed projects. They may tie to our paradigms and to our emphasises.
+> Excerpt: “Can a critical component carry markers printed deep inside it that prove where it came from? Can a biological system keep a signature in its genome as it reproduces and mutates? Can two undersea robots derive a shared secret by sounding out the environment between them?
+> These are some of the questions behind eleven new seed projects managed by Scaling Trust as part of ARIA’s Trust Everything, Everywhere1 opportunity space. We hope this first cohort helps establish a new field for machine verification of the physical world.
+> (a)”
+> Excerpt: “That could put making in far more hands: medicines made near the patient, spare parts printed where they break. But when making costs almost nothing, verification has to keep up, or trust becomes the bottleneck. We need to trust what we make ourselves, whether it’s code or a part printed from an AI’s design. Others need to trust it enough to engage with it and build on it. Without scalable physical verification this trust breaks down, and the economic and social progress that abundant creation could support never forms.”
+> Excerpt: “As reality becomes vibecodeable, we believe physical verification should scale to eventually become fast, cheap, and non-destructive enough to advance physical AI capabilities2 and bring their benefits to the world. These eleven seed projects are among the first steps on that path.”
+> Excerpt: “Each seed tests a physical system or process on a security task: show what something is, where it came from, what really happened, or keep a secret and open only for the right key.”
+
+Links:
+- https://scalingtrust.org.uk/blog/scaling-physical-verification
 
 ## Write-ups quoting an older version
 
@@ -73,15 +88,18 @@ None.
 
 ## Tonight's regional lens
 
-**India and South-East Asia.** For each of tonight's paradigms, one more OpenAlex search limited to institutions there (`--country in,sg,my,th,vn,id,ph`): who is doing the work outside the US, and what they have measured (AGENT.md, "Where to look").
+**the rest of the world.** For each of tonight's paradigms, one more OpenAlex search limited to institutions there (`--country au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke`): who is doing the work outside the US, and what they have measured (AGENT.md, "Where to look").
 
 ## Chatter (leads, not evidence)
 
-- #reservoircomputing, 2026-12-06: Show HN: Photonic Reservoir Compressor – Hybrid Sin Optical and RANS Compression github.com · 2 points · 0 comments · HN thread TL;DR A Show https://welley.social/g/hndigest/@show/posts/pt_01m94texp4e0v9fsbs5nrexxc6 (links to https://github.com/synthesis496/photonic-reservoir-compressor/)
+None.
 
 ## New reading
 
-None.
+For q-004:
+
+- Stochastic threshold sampling of exponential family activations and their gradients for efficient in-memory computing and learning (2026-12-04) https://arxiv.org/abs/2612.06739v1
+- Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics (2026-12-03) https://arxiv.org/abs/2612.06517v1
 
 ## Open questions
 
@@ -104,6 +122,7 @@ None.
 - `q-018-local-analogue-vs-learned-weather.md` — How close does a plain local-analogue forecaster get to GraphCast on WeatherBench 2? (experiment, priority 3, open)
 - `q-019-liquid-irregular-sampling.md` — Do liquid (CfC/LTC) cells beat GRU/LSTM on irregularly sampled signals once wiring and size are controlled? (experiment, priority 3, open)
 - `q-020-superconducting-margins-and-cooling.md` — How much device spread does a flux-pulse cell tolerate, and what does the refrigerator do to the headline energy? (experiment, priority 3, open)
+- `q-021-bits-at-the-edge.md` — How many bits must the edge of a post-digital computer carry, and what does each bit cost? (notebook, priority 3, open)
 - `q-009-goldleaf-ledger-realism.md` — How common-mode are real somatic mutations in grafted plants? (Goldleaf ledger realism) (notebook, priority 4, open)
 
 ## Published notes the lab can update
@@ -238,4 +257,5 @@ None.
 - lab-2026-12-05-plain-search-trails-graphcast-claim
 - lab-2026-12-05-search-alone-cannot-forecast-weather
 - lab-2026-12-06-brief
+- lab-2026-12-06-roundtable-digital-at-the-edges
 - lab-2026-12-06-week-simple-baselines-kept-winning

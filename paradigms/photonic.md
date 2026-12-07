@@ -6,3 +6,6 @@
 - Organisations: Harvard/Loncar, Muenster/Pernice, MIT/NTT/USC, Lightmatter, Lightelligence, Celestial AI (links, not arithmetic).
 - Leads: optical-core vs system energy spreadsheet; noisy-MZI MNIST sweep.
 - Founding stories: Shen 2017 "100x faster, orders of magnitude cheaper"; sub-attojoule/sub-photon claim; "free fan-out". Ledger.
+
+## 2026-12-07
+Scan + report read (executive summary, text search): Leibniz Supercomputing Centre (Germany) evaluation of Q.ANT Gen-1/Gen-2 NPUs, Zenodo 24112408, CC BY 4.0: ~25x (ResNet18 inference) to >50x (matmul) per-card speed-up between generations, lower energy per op (no figure extracted), fixed-point only, projection "competitive within 2-3 generations" is extrapolation. Q.ANT whitepaper (Nov 2026) PDF not read. Country: Germany (LRZ; Q.ANT is German). Lead: pull the report's power tables for an energy-per-op check next shift.

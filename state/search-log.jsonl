@@ -193,3 +193,9 @@
 {"date":"2026-12-05","shift":2,"at":"2026-12-05T05:15:48Z","source":"exa","query":"ECMWF AIFS energy per forecast compared with IFS kWh training cost"}
 {"date":"2026-12-05","shift":2,"at":"2026-12-05T05:16:13Z","source":"openalex","query":"Energy and carbon footprint considerations for data-driven weather forecasting models Rieutord"}
 {"date":"2026-12-05","shift":2,"at":"2026-12-05T05:16:13Z","source":"arxiv","query":"Rieutord energy carbon footprint data-driven weather forecasting"}
+{"date":"2026-12-07","shift":1,"at":"2026-12-07T02:24:03Z","source":"arxiv","query":"\"analog in-memory\" computing chip measured"}
+{"date":"2026-12-07","shift":1,"at":"2026-12-07T02:24:03Z","source":"arxiv","query":"\"optical neural network\" energy measured chip"}
+{"date":"2026-12-07","shift":1,"at":"2026-12-07T02:24:04Z","source":"openalex","query":"\"in-memory computing\" analog","country":"au,nz,ca,br,il,ae,sa,tr,za"}
+{"date":"2026-12-07","shift":1,"at":"2026-12-07T02:24:09Z","source":"exa-agent","query":"What has been measured since 2026-11-25 in photonic optical computing for AI: who is doing it, what an outsider can use, what a one-person lab could test, founding claims?"}
+{"date":"2026-12-07","shift":1,"at":"2026-12-07T02:24:09Z","source":"exa-agent","query":"What has been measured since 2026-11-25 in deep learning training and inference energy: who is doing it, what an outsider can use, what a one-person lab could test, founding claims?"}
+{"date":"2026-12-07","shift":1,"at":"2026-12-07T02:24:09Z","source":"exa-agent","query":"What has been measured since 2026-11-25 in analog in-memory computing chips: who is doing it, what an outsider can use, what a one-person lab could test, founding claims?"}

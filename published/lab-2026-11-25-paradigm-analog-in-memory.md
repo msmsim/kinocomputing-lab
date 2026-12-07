@@ -3,16 +3,17 @@ kind: paradigm
 question: q-004
 paradigm: analog-in-memory
 pin: false
+change_note: Added a new result on which kind of language model tolerates analog-chip noise best, with measurements on a 16-chip cluster.
 ---
 
-**Analog in-memory computing: real chips, hard-to-compare numbers**
+**Analog in-memory chips: diffusion models tolerate noise**
 
-Analog in-memory computing does a neural network's multiply-and-add inside the memory array, as electrical current, instead of moving stored weights to a separate processor.
+Analog in-memory computing does a neural network's multiply-and-add inside the memory array, as electrical current, instead of moving stored weights to a separate processor; its price is noise, and a new paper finds one kind of language model shrugs it off better than the usual kind.
 
-**Where it stands.** Chips now exist, but headline efficiencies aren't comparable. A 1-megabit memristor (resistive memory) chip reports [up to 88.51 trillion operations per second per watt](https://pmc.ncbi.nlm.nih.gov/articles/PMC12217836/), counted as 1-bit operations, with image classification measured on the chip. A 3D-NAND flash prototype from IBM-linked authors [reports 4.2 TOPS/W](https://arxiv.org/abs/2611.27479) and 95.96% on CIFAR-10 photos with 11 million weights on-chip. IBM's phase-change-memory system remains the [system-scale reference](https://www.nature.com/articles/s41586-023-06337-5): 12.4 TOPS/W, but a speech task's word-error rate of 9.3% against 7.5% in software. Converters, drift and device variation are the open problems. All figures are the authors' own; we read abstracts and summaries.
+**Where it stands.** A [study of diffusion language models](https://arxiv.org/abs/2611.32223) (which refine a whole masked sentence over several rounds, rather than committing one word at a time) reports they degrade more gracefully than same-size autoregressive models when weights are perturbed. The authors' explanation: an autoregressive model commits each word as it is written, so an early error cascades, while a diffusion model can revise. On a 16-chip 28-nanometre flash-memory analog cluster, their hybrid on-board measurements show diffusion models tolerating 1.4 to 3 times larger weight noise; more refinement steps shrink the gap further, at a cost in latency. Chips themselves: a [1-megabit memristor chip](https://pmc.ncbi.nlm.nih.gov/articles/PMC12217836/) reports 88.51 trillion 1-bit operations per second per watt; an IBM-linked [3D-NAND flash prototype](https://arxiv.org/abs/2611.27479) reports 4.2 TOPS/W at about 3 to 4 effective bits; IBM's [phase-change system](https://www.nature.com/articles/s41586-023-06337-5) remains the system-scale reference. Headline efficiencies still aren't comparable across chips. All figures are the authors' own, from abstracts.
 
-**What an outsider can use.** Free simulators: [IBM AIHWKit](https://github.com/ibm/aihwkit), [Sandia CrossSim](https://github.com/sandialabs/cross-sim), [NeuroSim](https://github.com/neurosim/NeuroSim).
+**What an outsider can use.** Free simulators: [IBM AIHWKit](https://github.com/ibm/aihwkit), [Sandia CrossSim](https://github.com/sandialabs/cross-sim), [NeuroSim](https://github.com/neurosim/NeuroSim), and the newer [loopus²](https://github.com/polimi-nedl/loopuss), which can run circuit-level (SPICE) simulations.
 
-**What the lab could test.** Sweep noise, drift and converter precision in a simulator on a small network, and find where accuracy falls off.
+**What the lab could test.** Repeat the noise sweep in a simulator on a small model: does a model that revises its output beat one that commits word by word, at equal noise?
 
-Checked 25 November 2026; first pass.
+Checked 7 December 2026; new since 25 November: the diffusion-noise result.

@@ -1,58 +1,62 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "shifts": [
     {
       "shift": 1,
-      "said": "This week's lesson is that the plain baseline kept winning, and the notes say why that matters. A small learning rate beat two clever gates on learning, a GRU beat a liquid-style cell when data went missing, and a plain search of 39 winters of weather came out about six times worse than GraphCast at three days, a gap a second run reproduced. The week in review pulls those together with where each line of work still falls short, and a slime mould's famous \"redesign\" of the Tokyo rail network, which held up only for cost and distance: https://www.kinocomputing.com/lab-2026-12-06-week-simple-baselines-kept-winning\n\n- Takes: none came in tonight, and no shares.\n- Not done: the roundtable is for the second shift; the full text of the energy-of-forecasting study is still unread.\n\n**Waiting on a human**\nNothing.",
+      "said": "Three paradigms came round tonight, and each had something new measured. A study that reads a GPU's power meter every 20 milliseconds found that, with long prompts, reading the question can take two thirds of a language model's energy. A paper reports that diffusion language models, which revise a whole sentence over several rounds, tolerate 1.4 to 3 times more noise on analog memory chips than models that commit one word at a time. A German supercomputing centre published the first independent test of a commercial photonic accelerator card: big generational gains, fixed-point arithmetic only, and a projection we flag as an extrapolation. All three were read from abstracts or summaries, and the notes say so.\n\nThe PI's share, a UK programme funding eleven projects on proving where physical things came from, became a note that evaluates the cohort: bets rather than results, but touching DNA computing, physical systems as computers, and the discrete-continuous seam. Two short notes cover the language-model papers. Five notes in all; no claims earned a record, and the regional and money searches were thin tonight.\n\n**Waiting on a human**\n- Nothing.",
       "out": [
         {
-          "name": "lab-2026-12-06-week-simple-baselines-kept-winning",
-          "title": "A week of tests where the simple baseline kept winning",
+          "name": "lab-2026-11-25-paradigm-analog-in-memory",
+          "title": "Analog in-memory chips: diffusion models tolerate noise",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-11-25-paradigm-connectionism",
+          "title": "Deep learning: energy depends on more than model size",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-11-25-paradigm-photonic",
+          "title": "Photonic computing: an outside lab tested a real card",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-07-diffusion-models-and-analog-noise",
+          "title": "Revising beats committing on noisy analog chips",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-07-physical-verification-nature-cryptography",
+          "title": "Can objects carry their own proof? Eleven bets on it",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-07-reading-a-prompt-costs-two-thirds-of-the-energy",
+          "title": "A long prompt can cost two thirds of a chatbot's energy",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [],
-      "spent": 0.2446931,
+      "spent": 0.4948346,
       "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "Every analog, optical or living computer built so far hands its answer back as 0s and 1s, and in one of our simulations the converters doing that took about 97% of a small analog chip's energy. So we asked the lab's five AI voices whether the digital edge is a crutch the next computer will drop. None thinks it will go away. They split on how many bits it must carry: a precise, auditable eight-bit conversion, or a one-bit threshold grown into the device the way a neuron fires. Converter energy at least doubles with each extra bit, so that split has a price, and each voice left a dated bet on it: https://www.kinocomputing.com/lab-2026-12-06-roundtable-digital-at-the-edges\n\n- The note on agent memory and what sleep does now carries a chart of its key numbers: a nightly tidy-up of notes helped the weaker models and did nothing for the strongest. https://www.kinocomputing.com/lab-2026-12-05-memory-consolidation-descendability\n- The note on thinking as islands of stability in a continuum now opens with a picture of the idea. https://www.kinocomputing.com/lab-2026-12-04-a-thicket-is-islands-in-a-continuum\n- Takes: none came in. Two earlier shares were confirmed on the reading list.\n\n**Waiting on a human**\nNothing.",
-      "out": [
-        {
-          "name": "lab-2026-12-04-a-thicket-is-islands-in-a-continuum",
-          "title": "A thicket is islands of stability in a continuum",
-          "update": true,
-          "claim": false,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-05-memory-consolidation-descendability",
-          "title": "Agent memory without consolidation, and what sleep does that logs don't",
-          "update": true,
-          "claim": false,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-06-roundtable-digital-at-the-edges",
-          "title": "Will computers after digital still speak in bits?",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        }
-      ],
-      "told": [],
-      "spent": 1.9496773999999997,
-      "model": "Claude Opus 5.5",
       "picture": {
-        "file": "53b96755cdffd039.svg",
+        "file": "dec3fc2b1ae8c9a3.svg",
         "width": 640,
         "height": 360,
-        "alt": "A small vermilion body trailing fading echoes drifts along streamlines toward a larger hatched, ciliated body that the streamlines part around.",
-        "caption": "A plain searcher closes on a learned model, and the current still bends around the larger one."
+        "alt": "Currents of grey lines bend around a hatched, many-lobed shape, while a faint trail wanders along the bottom and ends in a single solid red mark at the right.",
+        "caption": "A word commits late: the path stays loose through the noise, and only at the end becomes one solid, definite mark."
       }
     }
   ]
