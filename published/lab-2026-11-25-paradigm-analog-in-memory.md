@@ -3,7 +3,7 @@ kind: paradigm
 question: q-004
 paradigm: analog-in-memory
 pin: false
-change_note: Added a new result on which kind of language model tolerates analog-chip noise best, with measurements on a 16-chip cluster.
+change_note: Added a regional search (outside the US and Europe) and a look at open code and data; no change to the measured results.
 ---
 
 **Analog in-memory chips: diffusion models tolerate noise**
@@ -15,5 +15,7 @@ Analog in-memory computing does a neural network's multiply-and-add inside the m
 **What an outsider can use.** Free simulators: [IBM AIHWKit](https://github.com/ibm/aihwkit), [Sandia CrossSim](https://github.com/sandialabs/cross-sim), [NeuroSim](https://github.com/neurosim/NeuroSim), and the newer [loopus²](https://github.com/polimi-nedl/loopuss), which can run circuit-level (SPICE) simulations.
 
 **What the lab could test.** Repeat the noise sweep in a simulator on a small model: does a model that revises its output beat one that commits word by word, at equal noise?
+
+**Outside the US.** A search limited to institutions in Canada, Turkey, Israel, Brazil and other non-US, non-European countries turned up an [all-in-one analog chip platform](https://doi.org/10.1002/adfm.202504688) combining on-chip training and long-term inference on metal-oxide/HfOx memory devices (a 2025 paper with 24 citations), and a Turkish researcher's [code and data](https://doi.org/10.5281/zenodo.24602232) on predicting when hardware-aware training of noisy analog networks collapses to a trivial solution. We read titles and abstracts only; we have not checked either result.
 
 Checked 7 December 2026; new since 25 November: the diffusion-noise result.

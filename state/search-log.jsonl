@@ -199,3 +199,11 @@
 {"date":"2026-12-07","shift":1,"at":"2026-12-07T02:24:09Z","source":"exa-agent","query":"What has been measured since 2026-11-25 in photonic optical computing for AI: who is doing it, what an outsider can use, what a one-person lab could test, founding claims?"}
 {"date":"2026-12-07","shift":1,"at":"2026-12-07T02:24:09Z","source":"exa-agent","query":"What has been measured since 2026-11-25 in deep learning training and inference energy: who is doing it, what an outsider can use, what a one-person lab could test, founding claims?"}
 {"date":"2026-12-07","shift":1,"at":"2026-12-07T02:24:09Z","source":"exa-agent","query":"What has been measured since 2026-11-25 in analog in-memory computing chips: who is doing it, what an outsider can use, what a one-person lab could test, founding claims?"}
+{"date":"2026-12-07","shift":2,"at":"2026-12-07T05:09:20Z","source":"openalex","query":"\"analog in-memory computing\"","country":"au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke"}
+{"date":"2026-12-07","shift":2,"at":"2026-12-07T05:09:21Z","source":"openalex","query":"\"deep learning\" energy measurement","country":"au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke"}
+{"date":"2026-12-07","shift":2,"at":"2026-12-07T05:09:21Z","source":"openalex","query":"\"photonic neural network\"","country":"au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke"}
+{"date":"2026-12-07","shift":2,"at":"2026-12-07T05:09:22Z","source":"s2","query":"analog in-memory computing diffusion noise"}
+{"date":"2026-12-07","shift":2,"at":"2026-12-07T05:09:23Z","source":"github","query":"aihwkit analog"}
+{"date":"2026-12-07","shift":2,"at":"2026-12-07T05:09:24Z","source":"zenodo","query":"photonic accelerator benchmark"}
+{"date":"2026-12-07","shift":2,"at":"2026-12-07T05:09:26Z","source":"ukri","query":"photonic computing"}
+{"date":"2026-12-07","shift":2,"at":"2026-12-07T05:09:27Z","source":"openalex-cites","query":"10.1038/s41586-023-06337-5"}

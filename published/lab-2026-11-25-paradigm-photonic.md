@@ -3,7 +3,7 @@ kind: paradigm
 question: q-004
 paradigm: photonic
 pin: false
-change_note: Added an independent supercomputing-centre evaluation of a commercial photonic accelerator, with what it does and does not show about energy.
+change_note: Added a regional search (outside the US and Europe) and open-data leads; no change to the measured results.
 ---
 
 **Photonic computing: an outside lab tested a real card**
@@ -15,5 +15,7 @@ Photonic computing multiplies matrices with light passing through chips, hoping 
 **What an outsider can use.** The report is free (CC BY 4.0). Simulators: [torchonn](https://github.com/JeremieMelo/pytorch-onn), [Neuroptica](https://github.com/fancompute/neuroptica), [LuxIA](https://github.com/smilies-polito/Luxia). Q.ANT's software kit has a simulated backend; the cards need partner access.
 
 **What the lab could test.** Rebuild the energy accounting from the optical core out to the converters, and see how large a matrix must be before optics wins.
+
+**Outside the US.** A search limited to non-US, non-European institutions found Koç University in Turkey [simulating and testing](https://doi.org/10.1515/nanoph-2024-0593) a photonic network that uses chaotic light in multimode fibre to improve learning. On open data, a Greek group deposited an [8×8 photonic tensor core](https://doi.org/10.5281/zenodo.24080930) built from silicon-germanium modulators and a wavelength router. Abstracts only; neither result is checked here.
 
 Checked 7 December 2026; new since 25 November: the Leibniz report.

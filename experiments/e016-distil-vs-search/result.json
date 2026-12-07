@@ -1,0 +1,114 @@
+{
+ "metric": "settings where strong-reader crossover is later than weak-reader's",
+ "value": "0/6",
+ "seed": 1,
+ "killed": true,
+ "never_overtaken": [],
+ "detail": {
+  "d2_idx_k5": {
+   "crossover": 6,
+   "dist_cpc_end": 1.0312926628585788,
+   "search_cpc_end": 13.368680982409558
+  },
+  "d2_idx_k40": {
+   "crossover": 6,
+   "dist_cpc_end": 1.0312926628585788,
+   "search_cpc_end": 31.320353257480015
+  },
+  "d2_scan_k5": {
+   "crossover": 6,
+   "dist_cpc_end": 1.0312926628585788,
+   "search_cpc_end": 23.08870699834215
+  },
+  "d2_scan_k40": {
+   "crossover": 6,
+   "dist_cpc_end": 1.0312926628585788,
+   "search_cpc_end": 41.03721404680388
+  },
+  "d2_flat_k5": {
+   "crossover": null,
+   "dist_cpc_end": 1.0312926628585788,
+   "search_cpc_end": 1.0263928427802693
+  },
+  "d2_flat_k40": {
+   "crossover": null,
+   "dist_cpc_end": 1.0312926628585788,
+   "search_cpc_end": 1.0260586084961592
+  },
+  "d2_accuracy_last1000": {
+   "k5": 0.98275,
+   "k40": 0.9893999999999998,
+   "dist": 0.9948499999999999
+  },
+  "d5_idx_k5": {
+   "crossover": 0,
+   "dist_cpc_end": 1.04643240508329,
+   "search_cpc_end": 14.393310200344374
+  },
+  "d5_idx_k40": {
+   "crossover": 0,
+   "dist_cpc_end": 1.04643240508329,
+   "search_cpc_end": 32.58251398569359
+  },
+  "d5_scan_k5": {
+   "crossover": 0,
+   "dist_cpc_end": 1.04643240508329,
+   "search_cpc_end": 24.858317914031275
+  },
+  "d5_scan_k40": {
+   "crossover": 0,
+   "dist_cpc_end": 1.04643240508329,
+   "search_cpc_end": 42.69094890539143
+  },
+  "d5_flat_k5": {
+   "crossover": 7,
+   "dist_cpc_end": 1.04643240508329,
+   "search_cpc_end": 1.105059698334353
+  },
+  "d5_flat_k40": {
+   "crossover": 3,
+   "dist_cpc_end": 1.04643240508329,
+   "search_cpc_end": 1.0674071485283518
+  },
+  "d5_accuracy_last1000": {
+   "k5": 0.9214500000000001,
+   "k40": 0.95595,
+   "dist": 0.9859500000000001
+  },
+  "d10_idx_k5": {
+   "crossover": 5,
+   "dist_cpc_end": 1.0615322915185952,
+   "search_cpc_end": 15.727720624786716
+  },
+  "d10_idx_k40": {
+   "crossover": 5,
+   "dist_cpc_end": 1.0615322915185952,
+   "search_cpc_end": 34.127056334877366
+  },
+  "d10_scan_k5": {
+   "crossover": 5,
+   "dist_cpc_end": 1.0615322915185952,
+   "search_cpc_end": 27.16294402830702
+  },
+  "d10_scan_k40": {
+   "crossover": 5,
+   "dist_cpc_end": 1.0615322915185952,
+   "search_cpc_end": 44.71467176913883
+  },
+  "d10_flat_k5": {
+   "crossover": 11,
+   "dist_cpc_end": 1.0615322915185952,
+   "search_cpc_end": 1.2075102924341863
+  },
+  "d10_flat_k40": {
+   "crossover": 8,
+   "dist_cpc_end": 1.0615322915185952,
+   "search_cpc_end": 1.1180065450466017
+  },
+  "d10_accuracy_last1000": {
+   "k5": 0.8479999999999999,
+   "k40": 0.9199999999999999,
+   "dist": 0.9775500000000001
+  }
+ }
+}

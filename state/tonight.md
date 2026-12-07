@@ -4,19 +4,26 @@
 
 The discrete, digital paradigm that has carried computing for seventy years is too energy-hungry and too disembodied to carry intelligence much further, and its era is ending. Kinocomputing exists to find what comes next before most people do, and to act on it. Computing tends to reward one dominant paradigm at a time, so the lab tests the alternatives, and the spaces between them, on evidence rather than stories; says which is most likely to dominate, and how sure it is; and moves early: from exploration to experiments, from experiments to products, and from products to the organisations that grow around them, so we're ahead of the majority when it arrives.
 
-Run kind: **light**. Model claude-sonnet-5-5, up to $0.66. Exa search up to $0.32 (`node tools/search.mjs exa "…"`). Bank $2.44.
+## Owed
 
-## Shift 1 of 2: breadth
+Promises the lab missed (tools/promises.mjs, checked against the record at each settle). Make these up first, before tonight's own work; tonight's settle checks again.
 
-The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
+- **every paradigm looked at gets a search in the night's region** (missed 2026-12-07, shift 1): The regional lens for the rest of the world: an OpenAlex search limited to its institutions (`--country au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke`) for each of analog-in-memory, connectionism, photonic, and anything it changes in their entries.
+- **a paradigm pass uses every kind of looking** (missed 2026-12-07, shift 1): Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; a citation trail; money; what an outsider can use) for analog-in-memory, connectionism, photonic (AGENT.md, "Where to look").
+
+Run kind: **light**. Model claude-sonnet-5-5, up to $1.44. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $1.94.
+
+## Shift 2 of 2: depth
+
+The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.66. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 6 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $1.44. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **03:23 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **06:07 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -46,41 +53,21 @@ Some things are best described as discrete and others as continuous, and at some
 
 - Discreteness as a choice made within a continuous world: https://www.kinocomputing.com/discreteness-as-a-choice-made-within-a-continuous-world
 
-Notes in the last seven days: 4; last served 2026-12-06.
+Notes in the last seven days: 6; last served 2026-12-07.
 
-Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
+**Tonight's lead: A theory of descendability** (`descendability`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
 
 ## Tonight's paradigms
 
-The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days:
-
-- **Connectionism and deep learning** (`connectionism`, The incumbent stack): last looked at 2026-11-25, so search from then; its note is `lab-2026-11-25-paradigm-connectionism`, to update.
-- **Analog in-memory computing** (`analog-in-memory`, Let physics compute): last looked at 2026-11-25, so search from then; its note is `lab-2026-11-25-paradigm-analog-in-memory`, to update.
-- **Photonic / optical computing** (`photonic`, Let physics compute): last looked at 2026-11-25, so search from then; its note is `lab-2026-11-25-paradigm-photonic`, to update.
+None: `state/paradigms.json` is empty.
 
 ## The PI's takes and shares
 
-### share:795-slate-kites
-
-A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
-
-https://github.com/msmsim/kinocomputing-lab/blob/main/reading/795-slate-kites.html.
-
-> Shared: Scaling Physical Verification · Scaling Trust Community
-> Evaluate this initiative as well as the eleven seed projects. They may tie to our paradigms and to our emphasises.
-> Excerpt: “Can a critical component carry markers printed deep inside it that prove where it came from? Can a biological system keep a signature in its genome as it reproduces and mutates? Can two undersea robots derive a shared secret by sounding out the environment between them?
-> These are some of the questions behind eleven new seed projects managed by Scaling Trust as part of ARIA’s Trust Everything, Everywhere1 opportunity space. We hope this first cohort helps establish a new field for machine verification of the physical world.
-> (a)”
-> Excerpt: “That could put making in far more hands: medicines made near the patient, spare parts printed where they break. But when making costs almost nothing, verification has to keep up, or trust becomes the bottleneck. We need to trust what we make ourselves, whether it’s code or a part printed from an AI’s design. Others need to trust it enough to engage with it and build on it. Without scalable physical verification this trust breaks down, and the economic and social progress that abundant creation could support never forms.”
-> Excerpt: “As reality becomes vibecodeable, we believe physical verification should scale to eventually become fast, cheap, and non-destructive enough to advance physical AI capabilities2 and bring their benefits to the world. These eleven seed projects are among the first steps on that path.”
-> Excerpt: “Each seed tests a physical system or process on a security task: show what something is, where it came from, what really happened, or keep a secret and open only for the right key.”
-
-Links:
-- https://scalingtrust.org.uk/blog/scaling-physical-verification
+None since last night.
 
 ## Write-ups quoting an older version
 
-- the-alternative-paradigms-tracker: digital-von-neumann-computing-the-memory-wall-measured-on-to (quoted v1, now v3); gpus-the-leaderboard-is-public-the-energy-numbers-arent (quoted v1, now v2); ai-accelerators-who-wins-depends-on-the-model-and-precision (quoted v1, now v2); symbolic-ai-is-now-the-verifier-not-the-brain (quoted v1, now v2); scaling-laws-bigger-still-helps-but-shape-and-energy-matter (quoted v1, now v2)
+- the-alternative-paradigms-tracker: digital-von-neumann-computing-the-memory-wall-measured-on-to (quoted v1, now v3); gpus-the-leaderboard-is-public-the-energy-numbers-arent (quoted v1, now v2); ai-accelerators-who-wins-depends-on-the-model-and-precision (quoted v1, now v2); symbolic-ai-is-now-the-verifier-not-the-brain (quoted v1, now v2); deep-learning-energy-depends-on-more-than-model-size (quoted v1, now v2); scaling-laws-bigger-still-helps-but-shape-and-energy-matter (quoted v1, now v2); analog-in-memory-chips-diffusion-models-tolerate-noise (quoted v1, now v2); photonic-computing-an-outside-lab-tested-a-real-card (quoted v1, now v2)
 
 ## Replications since the last shift
 
@@ -96,10 +83,9 @@ None.
 
 ## New reading
 
-For q-004:
+For q-003:
 
-- Stochastic threshold sampling of exponential family activations and their gradients for efficient in-memory computing and learning (2026-12-04) https://arxiv.org/abs/2612.06739v1
-- Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics (2026-12-03) https://arxiv.org/abs/2612.06517v1
+- Artificial Spin-Glass of Antiferromagnetic Co3O4 Nanocubes Using Spin-Polarized Oxygen (2026-11-19) https://arxiv.org/abs/2611.26860v2
 
 ## Open questions
 
@@ -259,3 +245,7 @@ For q-004:
 - lab-2026-12-06-brief
 - lab-2026-12-06-roundtable-digital-at-the-edges
 - lab-2026-12-06-week-simple-baselines-kept-winning
+- lab-2026-12-07-brief
+- lab-2026-12-07-diffusion-models-and-analog-noise
+- lab-2026-12-07-physical-verification-nature-cryptography
+- lab-2026-12-07-reading-a-prompt-costs-two-thirds-of-the-energy

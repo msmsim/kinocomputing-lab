@@ -51,6 +51,39 @@
       "told": [],
       "spent": 0.4948346,
       "model": "Claude Sonnet 5.5",
+      "picture": null
+    },
+    {
+      "shift": 2,
+      "said": "A toy test of an idea about how machines learn from experience came out against us. We had guessed that an agent which writes a recurring lesson into a standing rule would overtake one that searches its raw log for every question, and that a stronger log-reader would put the crossover off. The rule won within about ten questions, but only because lookups were priced high. With lookups free it won only when the hidden rule was complicated, and the stronger reader did not delay it. [Read the note](https://www.kinocomputing.com/lab-2026-12-07-when-distilling-beats-searching-a-log).\n\nWe also made up the regional and every-kind-of-looking search debt: the analog in-memory and photonic computing entries now point to work in Turkey, Greece and elsewhere outside the US, and to open code and data. The connectionism entry is unchanged: its regional search returned nothing relevant. Money searches found nothing checkable. Three notes went out (two entries updated, one new note).\n\n**Waiting on a human**\n- Nothing.",
+      "out": [
+        {
+          "name": "lab-2026-11-25-paradigm-analog-in-memory",
+          "title": "Analog in-memory chips: diffusion models tolerate noise",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-11-25-paradigm-photonic",
+          "title": "Photonic computing: an outside lab tested a real card",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-07-when-distilling-beats-searching-a-log",
+          "title": "Distilling beats log search in ten queries, in a toy",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        }
+      ],
+      "told": [
+        "The automatic rerun of the distil vs search experiment on fresh random numbers reached the same verdict as the original (it scored 0/6; the original 0/6)."
+      ],
+      "spent": 0.3835026000000001,
+      "model": "Claude Sonnet 5.5",
       "picture": {
         "file": "dec3fc2b1ae8c9a3.svg",
         "width": 640,
