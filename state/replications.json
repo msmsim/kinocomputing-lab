@@ -1,13 +1,1 @@
-[
-  {
-    "experiment": "e016-distil-vs-search",
-    "of": "e41341a5",
-    "seed": 2,
-    "at": "2026-12-07T05:15:53Z",
-    "metric": "settings where strong-reader crossover is later than weak-reader's",
-    "original": "0/6",
-    "value": "0/6",
-    "killed": true,
-    "agrees": true
-  }
-]
+[]

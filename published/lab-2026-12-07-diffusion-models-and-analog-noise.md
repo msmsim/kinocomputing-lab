@@ -4,11 +4,15 @@ question: q-004
 section: lab
 pin: false
 emphasis: discrete-continuous-seam
+change_note: Added a plate illustrating the note; text unchanged.
 ---
+
 
 **Revising beats committing on noisy analog chips**
 
 A language model that can change its mind survives a noisy chip better than one that writes one word at a time, according to a new paper that checked the claim on real hardware as well as in simulation. If it holds up, the best model for an analog chip may not be the best model for a digital one.
+
+![A body carried along a turbulent current and settling at the end.](plate-noise-settled.svg "A trail of echoes moving through a restless current toward one vermilion body, as a noisy computation settles.")
 
 Analog in-memory chips do their arithmetic as electrical current, and every current is slightly off. An ordinary language model (autoregressive, meaning it picks one word, fixes it, and builds the next on top) turns a small error into a permanent one. A [diffusion language model](https://arxiv.org/abs/2611.32223) starts from a fully masked sentence and refines the whole thing over several rounds. The authors compare size-matched pairs of each kind under persistent weight noise and find the diffusion models degrade more gracefully. On a 16-chip analog flash cluster, their hybrid on-board measurements put the extra tolerance at 1.4 to 3 times larger noise. Spending more refinement rounds narrows the clean-versus-noisy gap further, a trade of delay for robustness.
 

@@ -207,3 +207,13 @@
 {"date":"2026-12-07","shift":2,"at":"2026-12-07T05:09:24Z","source":"zenodo","query":"photonic accelerator benchmark"}
 {"date":"2026-12-07","shift":2,"at":"2026-12-07T05:09:26Z","source":"ukri","query":"photonic computing"}
 {"date":"2026-12-07","shift":2,"at":"2026-12-07T05:09:27Z","source":"openalex-cites","query":"10.1038/s41586-023-06337-5"}
+{"date":"2026-12-08","shift":1,"at":"2026-12-08T02:24:33Z","source":"exa-agent","query":"Quantum computing error correction hardware: what has been measured since 2026-11-26, who, what an outsider can use, what a one-person lab could test"}
+{"date":"2026-12-08","shift":1,"at":"2026-12-08T02:24:33Z","source":"exa-agent","query":"Reversible / adiabatic computing (Vaire, adiabatic logic): what has been measured since 2026-11-26, who, what an outsider can use, what a one-person lab could test"}
+{"date":"2026-12-08","shift":1,"at":"2026-12-08T02:24:33Z","source":"exa-agent","query":"Thermodynamic / probabilistic computing (p-bits, Extropic, Normal Computing): what has been measured since 2026-11-26, who, what an outsider can use, what a one-person lab could test"}
+{"date":"2026-12-08","shift":1,"at":"2026-12-08T02:24:33Z","source":"ukri","query":"reversible computing"}
+{"date":"2026-12-08","shift":1,"at":"2026-12-08T02:24:33Z","source":"openalex","query":"reversible adiabatic logic","country":"gb,de,fr,nl,ch,it,es,se,fi,dk"}
+{"date":"2026-12-08","shift":1,"at":"2026-12-08T02:24:33Z","source":"ukri","query":"probabilistic computing"}
+{"date":"2026-12-08","shift":1,"at":"2026-12-08T02:24:33Z","source":"openalex","query":"quantum error correction logical qubits","country":"gb,de,fr,nl,ch,it,es,se,fi,dk"}
+{"date":"2026-12-08","shift":1,"at":"2026-12-08T02:24:33Z","source":"openalex","query":"probabilistic bits thermodynamic computing","country":"gb,de,fr,nl,ch,it,es,se,fi,dk"}
+{"date":"2026-12-08","shift":1,"at":"2026-12-08T02:24:33Z","source":"s2","query":"adiabatic reversible logic energy"}
+{"date":"2026-12-08","shift":1,"at":"2026-12-08T02:24:33Z","source":"github","query":"p-bit probabilistic computing simulator"}
