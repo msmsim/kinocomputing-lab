@@ -4,11 +4,14 @@ question: q-018
 section: lab
 emphasis: weather-forecasting-regimes
 pin: false
+change_note: Added a chart of the three bills (one physics forecast, one AI forecast, the training data) from the ECMWF slide figures already cited in the text.
 ---
 
 **AI weather models: 21 to 1,273 times less energy, once trained**
 
 Run for a year, a trained weather model needs between 21 and 1,273 times less energy than a physics-based forecast, according to a 2026 study from Météo-France and Met Éireann. The range is wide because the answer depends on which model, which resolution and how many forecasts you run. The same study says the training is far more costly than one physics forecast, "rapidly compensated" by the savings per forecast. That moves the weather question, for anyone who wants cheaper hardware for forecasting, from where a forecast is run to where the learning and the training data come from.
+
+![A log-scale bar chart: one AI forecast at 0.3 units, one physics forecast at 180,000, the training data at 15 billion.](fig-three-bills.svg "On a log scale the training data dwarfs both forecasts. Figures from one conference slide we did not open in full.")
 
 **What the sources say**
 

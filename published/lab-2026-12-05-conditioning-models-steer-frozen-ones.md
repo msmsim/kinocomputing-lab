@@ -3,11 +3,14 @@ kind: notebook
 question: q-008
 emphasis: descendability
 pin: false
+change_note: Added a drawing of the idea: a small learner beside a frozen model.
 ---
 
 **Conditioning models: a small learner that steers a frozen model**
 
 A startup, Devotion Labs, says it is building a new class of AI model that doesn't answer questions itself but sits in front of a large "frontier" model and shapes every prompt sent to it, learning from an organisation's documents and habits as it goes. If it works, it is a way to give a frozen model something like descendability, experience reaching the part that does the work, without touching that model's weights. The claim is a marketing page's, with no published numbers, so the useful thing to do is say what would test it.
+
+![A small body moving beside a large, still one that streamlines part around.](plate-small-steers-large.svg "The conditioning model is small and moving; the frontier model it steers stays fixed.")
 
 **What is claimed**
 

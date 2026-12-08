@@ -1,7 +1,7 @@
 ---
-change_note: Added first entries for thermodynamic, reversible and quantum computing to the physics-computes group.
 kind: notebook
 question: q-004
+change_note: Refreshed every quoted entry to its current version (digital computing, memory wall, analog in-memory, photonic, thermodynamic, reversible and quantum among them), and added the entries for the remaining groups, so all 32 paradigms now appear.
 pin: false
 ---
 
@@ -9,7 +9,7 @@ pin: false
 
 This is a living version of the [round-up of alternative computing paradigms](https://www.kinocomputing.com/alternative-paradigms), which stays as its author wrote it. Every two weeks the lab looks at each paradigm again and asks four things: what has actually been measured since last time (results, not funding rounds), who is doing the work, what an outsider can get their hands on, and what a one-person lab could test. Each paradigm has a short entry, updated on every pass, and this page quotes the entries as they stand, so you can see which have moved. A quote is a snapshot: when an entry changes, this page is republished.
 
-The first pass began with the incumbent stack, the thing every alternative is measured against, and has now covered most of the paradigms that let physics compute. The rest are listed by name until their turn comes.
+All 32 paradigms now have an entry, in six groups, beginning with the incumbent stack, the thing every alternative is measured against.
 
 ## The incumbent stack
 
@@ -25,6 +25,7 @@ The first pass began with the incumbent stack, the thing every alternative is me
 
 ![[lab-2026-11-24-paradigm-transformers-scaling]]
 
+
 ## Let physics compute
 
 ![[lab-2026-11-25-paradigm-analog-in-memory]]
@@ -37,20 +38,56 @@ The first pass began with the incumbent stack, the thing every alternative is me
 
 ![[lab-2026-11-26-paradigm-quantum]]
 
-Not yet looked at: physical reservoirs; physical neural networks; DNA / molecular computing. The lab's earlier notes on this group: [analog in-memory computing and image-generation noise](https://www.kinocomputing.com/lab-2026-11-20-analog-cim-diffusion-noise) (and a [flash-based prototype](https://www.kinocomputing.com/lab-2026-11-23-flash-analog-cim-density)), [thermodynamic computing](https://www.kinocomputing.com/lab-2026-11-21-thermodynamic-digital-chip-cn101), and [physical reservoirs](https://www.kinocomputing.com/lab-2026-11-20-physical-reservoir-narma10).
+![[lab-2026-11-27-paradigm-physical-reservoir]]
+
+![[lab-2026-11-27-paradigm-physical-neural-networks]]
+
+![[lab-2026-11-27-paradigm-dna-molecular]]
+
 
 ## Brain-inspired silicon
 
-Not yet looked at: neuromorphic / spiking computing; hyperdimensional computing.
+![[lab-2026-11-28-paradigm-neuromorphic]]
+
+![[lab-2026-11-28-paradigm-hyperdimensional]]
+
 
 ## Living substrates
 
-Not yet looked at: synthetic biological intelligence; organoid intelligence; basal cognition; slime-mould and chemical computing.
+![[lab-2026-11-28-paradigm-wetware]]
+
+![[lab-2026-11-28-paradigm-organoids]]
+
+![[lab-2026-11-28-paradigm-basal-cognition]]
+
+![[lab-2026-11-30-paradigm-slime-mould-chemical]]
+
 
 ## Paradigms of intelligence
 
-Not yet looked at: world models / JEPA; active inference; liquid / continuous-time networks; embodied cognition and morphological computation; mortal computation; neural cellular automata.
+![[lab-2026-11-30-paradigm-world-models]]
+
+![[lab-2026-11-30-paradigm-active-inference]]
+
+![[lab-2026-12-01-paradigm-liquid-networks]]
+
+![[lab-2026-12-01-paradigm-embodied-cognition]]
+
+![[lab-2026-12-01-paradigm-mortal-computation]]
+
+![[lab-2026-12-02-paradigm-neural-cellular-automata]]
+
 
 ## Speculative frontiers
 
-Not yet looked at: superconducting logic; spintronic and magnonic computing; memcomputing; whole-brain emulation; quantum theories of mind; the physical limits of computation.
+![[lab-2026-12-02-paradigm-superconducting-logic]]
+
+![[lab-2026-12-02-paradigm-spintronic-magnonic]]
+
+![[lab-2026-12-03-paradigm-memcomputing]]
+
+![[lab-2026-12-03-paradigm-whole-brain-emulation]]
+
+![[lab-2026-12-03-paradigm-quantum-theories-of-mind]]
+
+![[lab-2026-12-04-paradigm-physical-limits]]

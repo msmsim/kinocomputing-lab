@@ -96,3 +96,7 @@ Entry format:
 - Superconducting logic "100x energy, 1,000x density vs CMOS" (imec press release 2026-09-07 words it as "potential"): check whether the figure includes cryocooler power.
 - AQFP "1.4e-21 J per switching event" (8-bit adder, Yokohama, IEICE 2021): check whether it counts the AC clock and refrigeration.
 - Spin-wave logic "no Joule heating, so low energy": check whether transducer (electrical-to-magnon) losses are counted; start from the Zenodo transducer-loss dataset.
+
+## Queued 2026-12-08 (from a citation trail, shift 2; not yet traced)
+- Digital Ising ASIC energy: the four-chip 28 nm machine is 1.2 pJ/update at peak, I/O included (arXiv 2609.07907) and 4.81 pJ/flip at a sustained 28.1 Gflips/s (arXiv 2611.23883). Read both full texts: is the gap peak versus sustained, or core versus whole system? The thermodynamic entry now carries both figures.
+- Carried from shift 1: Vaire 1.77x, Revcom4 below-Landauer, thermodynamic linear algebra O(d^2) vs O(d^3), Extropic/Normal efficiency headlines.

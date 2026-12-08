@@ -3,11 +3,14 @@ kind: notebook
 question: q-008
 emphasis: descendability
 pin: false
+change_note: Added a drawing of the idea: the rule at the centre, the deployed code following it.
 ---
 
 **Lanes: a web framework where the business rule reaches the running code**
 
 A new open-source project, Lanes, lets you write a web application in the proof language Lean 4 and have the compiler prove that the exact code you deploy keeps your business rules, such as "a balance never goes negative", for every input and every interleaving of concurrent database transactions. It is early (version 0.0.4, by its own label), but it is a clean example of a different kind of descent from the one that learning systems need: a rule at the top of a system reaching every layer beneath it, by construction rather than by experience.
+
+![A spiral winding in to a small red body at its centre, with a trail of echoing shapes leading away to the right.](plate-rule-reaches-code.svg "The rule at the centre of the spiral is what the running code, the trail, stays tied to.")
 
 **What it does**
 

@@ -9,20 +9,21 @@ The discrete, digital paradigm that has carried computing for seventy years is t
 Promises the lab missed (tools/promises.mjs, checked against the record at each settle). Make these up first, before tonight's own work; tonight's settle checks again.
 
 - **at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate** (missed 2026-12-07, shift 2): Images: tonight's notebooks, experiments and analyses each with a figure or a plate (AGENT.md, "Images"): a chart of the numbers, a diagram of the mechanism, a plate for the idea. This week's without one, any of which can take one in an update (`change_note:`): lab-2026-12-07-diffusion-models-and-analog-noise, lab-2026-12-07-physical-verification-nature-cryptography, lab-2026-12-07-reading-a-prompt-costs-two-thirds-of-the-energy, lab-2026-12-07-when-distilling-beats-searching-a-log, lab-2026-12-06-week-simple-baselines-kept-winning, lab-2026-12-05-ai-forecast-energy-bill-moves-to-training, lab-2026-12-05-conditioning-models-steer-frozen-ones, lab-2026-12-05-lanes-checks-code-against-the-rule and 7 more.
+- **a paradigm pass uses every kind of looking** (missed 2026-12-08, shift 1): Searches the last paradigm pass skipped (a citation trail) for quantum, reversible, thermodynamic (AGENT.md, "Where to look").
 
-Run kind: **light**. Model claude-sonnet-5-5, up to $0.80. Exa search up to $0.40 (`node tools/search.mjs exa "…"`). Bank $3.06.
+Run kind: **light**. Model claude-sonnet-5-5, up to $2.07. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $2.57.
 
-## Shift 1 of 2: breadth
+## Shift 2 of 2: depth
 
-The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
+The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.80. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 7 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $2.07. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **03:23 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **06:07 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -54,15 +55,11 @@ Some things are best described as discrete and others as continuous, and at some
 
 Notes in the last seven days: 4; last served 2026-12-07.
 
-Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
+**Tonight's lead: The regimes of weather forecasting, as one picture** (`weather-forecasting-regimes`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
 
 ## Tonight's paradigms
 
-The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days:
-
-- **Thermodynamic / probabilistic computing** (`thermodynamic`, Let physics compute): last looked at 2026-11-26, so search from then; its note is `lab-2026-11-26-paradigm-thermodynamic`, to update.
-- **Reversible / adiabatic computing** (`reversible`, Let physics compute): last looked at 2026-11-26, so search from then; its note is `lab-2026-11-26-paradigm-reversible`, to update.
-- **Quantum computing** (`quantum`, Let physics compute): last looked at 2026-11-26, so search from then; its note is `lab-2026-11-26-paradigm-quantum`, to update.
+None: `state/paradigms.json` is empty.
 
 ## The PI's takes and shares
 
@@ -70,11 +67,11 @@ None since last night.
 
 ## Write-ups quoting an older version
 
-- the-alternative-paradigms-tracker: digital-von-neumann-computing-the-memory-wall-measured-on-to (quoted v1, now v3); gpus-the-leaderboard-is-public-the-energy-numbers-arent (quoted v1, now v2); ai-accelerators-who-wins-depends-on-the-model-and-precision (quoted v1, now v2); symbolic-ai-is-now-the-verifier-not-the-brain (quoted v1, now v2); deep-learning-energy-depends-on-more-than-model-size (quoted v1, now v2); scaling-laws-bigger-still-helps-but-shape-and-energy-matter (quoted v1, now v2); analog-in-memory-chips-diffusion-models-tolerate-noise (quoted v1, now v3); photonic-computing-an-outside-lab-tested-a-real-card (quoted v1, now v3)
+- the-alternative-paradigms-tracker: digital-von-neumann-computing-the-memory-wall-measured-on-to (quoted v1, now v3); gpus-the-leaderboard-is-public-the-energy-numbers-arent (quoted v1, now v2); ai-accelerators-who-wins-depends-on-the-model-and-precision (quoted v1, now v2); symbolic-ai-is-now-the-verifier-not-the-brain (quoted v1, now v2); deep-learning-energy-depends-on-more-than-model-size (quoted v1, now v2); scaling-laws-bigger-still-helps-but-shape-and-energy-matter (quoted v1, now v2); analog-in-memory-chips-diffusion-models-tolerate-noise (quoted v1, now v3); photonic-computing-an-outside-lab-tested-a-real-card (quoted v1, now v3); thermodynamic-computing-a-digital-chip-sets-the-energy-bar (quoted v1, now v2); reversible-computing-energy-recovery-in-small-parts-only (quoted v1, now v2); quantum-computing-errors-fall-no-useful-machine-yet (quoted v1, now v2)
 
 ## Replications since the last shift
 
-- e016-distil-vs-search: seed 2, settings where strong-reader crossover is later than weak-reader's 0/6 (was 0/6), agrees
+None.
 
 ## Tonight's regional lens
 
@@ -88,24 +85,25 @@ None.
 
 For q-004:
 
-- Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks (2026-12-04) https://arxiv.org/abs/2612.08202v1
-- Spike-FL: Open-Source Federated Learning Framework for Spiking Neural Networks (2026-12-01) https://arxiv.org/abs/2612.08151v1
+- Algorithmic error mitigation for Quantum Vector Symbolic Architectures through iterative retraining (2026-12-06) https://arxiv.org/abs/2612.09815v1
+- An Implicit Reversible Characterization of Two-Way Bijections (2026-12-06) https://arxiv.org/abs/2612.09705v1
+- Beyond Energy Minimization: Harnessing Oscillator Ising Machines for Reusable Solution Portfolios in Frustrated Systems (2026-12-06) https://arxiv.org/abs/2612.09632v1
 
 For q-003:
 
-- Wireless Reservoir Computing: The Multipath Channel as a Physical Reservoir Programmed by Channel State Information (2026-11-21) https://arxiv.org/abs/2612.08096v1
+- Thermal coupling trades amplitude for spatial information in a multi-task VO$_2$ neuristor array (2026-12-06) https://arxiv.org/abs/2612.09692v1
 
 For q-018:
 
-- Predicting Final Model Behavior with Function Coordinates is Feasible (2026-12-04) https://arxiv.org/abs/2612.07984v1
+- High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill (2026-12-06) https://arxiv.org/abs/2612.09865v1
 
 For arXiv: Emerging Technologies (unconventional computing):
 
-- When Local Safety Does Not Compose: Measuring the Limits of Automated Risk Assessment for Cross-Institutional Agentic Systems (2026-12-05) https://arxiv.org/abs/2612.08444v1
-- Ultra-Low-Latency Memristive Stateful Adder (2026-12-04) https://arxiv.org/abs/2612.07773v1
-- Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction (2026-12-04) https://arxiv.org/abs/2612.07765v1
-- SAAM: Spintronic Adaptive Approximate Memory (2026-12-04) https://arxiv.org/abs/2612.07747v1
-- Fine-Grained Detection of Apparel Components and Accessories for Intelligent Digital Fashion Systems (2026-12-04) https://arxiv.org/abs/2612.07487v1
+- Ambient IoT: Small Devices, Big Questions (2026-12-07) https://arxiv.org/abs/2612.10159v1
+- Can Decision Models Authorize Actions Safely When Visual Relations Change? (2026-12-06) https://arxiv.org/abs/2612.10068v1
+- Multi-Observer Assessment of Driving Behavior for Cooperative Traffic Safety (2026-12-06) https://arxiv.org/abs/2612.10035v1
+- Structured and Causally Constrained Neural Dynamics for Target-Mediated Drug Disposition (2026-12-06) https://arxiv.org/abs/2612.10015v1
+- Flow-Invariant Programmable Concentration Waveforms via Microfluidic Hydrodynamic Gating for High-Order Molecular Communication (2026-12-06) https://arxiv.org/abs/2612.09918v1
 
 ## Open questions
 
@@ -270,3 +268,4 @@ For arXiv: Emerging Technologies (unconventional computing):
 - lab-2026-12-07-physical-verification-nature-cryptography
 - lab-2026-12-07-reading-a-prompt-costs-two-thirds-of-the-energy
 - lab-2026-12-07-when-distilling-beats-searching-a-log
+- lab-2026-12-08-brief

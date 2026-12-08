@@ -3,12 +3,15 @@ kind: analysis
 question: q-004
 section: lab
 pin: false
+change_note: Added a drawing for the week's theme: the plain baseline against the elaborate method.
 emphasis: weather-forecasting-regimes
 ---
 
 **A week of tests where the simple baseline kept winning**
 
 Five times this week we built something clever, or tested someone else's, and set it against something plain. Four times the plain thing held its ground or won: a small learning rate beat a gate on learning, an ordinary GRU beat a liquid-style cell, and a plain search of 39 winters of weather came nowhere near GraphCast. The fifth is the slime mould, where the plain story, not the plain method, was the thing that lost. The common lesson is less "clever is bad" than "say what the baseline is before you run it, and say in advance what would count as failure".
+
+![A large, spiky, hatched body at left and a small smooth red body at right, which is the one with the clean trail beneath it.](plate-small-beats-clever.svg "The elaborate thing on the left; the plain one on the right that kept holding its ground.")
 
 ## Weather: search is not forecasting
 

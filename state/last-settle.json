@@ -1,19 +1,19 @@
 {
   "date": "2026-12-08",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.42",
-    "$0.07 Exa",
-    "updated lab-2026-11-26-paradigm-quantum",
-    "updated lab-2026-11-26-paradigm-reversible",
+    "$0.61",
     "updated lab-2026-11-26-paradigm-thermodynamic",
-    "updated lab-2026-12-07-diffusion-models-and-analog-noise",
-    "updated lab-2026-12-07-physical-verification-nature-cryptography",
-    "updated lab-2026-12-07-reading-a-prompt-costs-two-thirds-of-the-energy",
-    "updated lab-2026-12-07-when-distilling-beats-searching-a-log",
+    "updated lab-2026-11-21-paradigm-tracker",
+    "updated lab-2026-12-05-ai-forecast-energy-bill-moves-to-training",
+    "updated lab-2026-12-05-conditioning-models-steer-frozen-ones",
+    "updated lab-2026-12-05-lanes-checks-code-against-the-rule",
+    "updated lab-2026-12-06-week-simple-baselines-kept-winning",
+    "published lab-2026-12-08-an-ai-climate-twin-forecasts-itself-better-than-the-real-thing",
     "held the brief for 08:45"
   ],
   "report": [
@@ -21,11 +21,10 @@
     "- share:749-ash-swifts was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
     "- share:906-plum-crabs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
     "- share:906-plum-crabs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- lab-2026-11-26-paradigm-quantum is a paradigm entry of 2088 characters; the guide is 1500. Published as it is.",
-    "- lab-2026-11-26-paradigm-reversible is a paradigm entry of 1957 characters; the guide is 1500. Published as it is.",
-    "- lab-2026-11-26-paradigm-thermodynamic is a paradigm entry of 2023 characters; the guide is 1500. Published as it is.",
-    "- Searches: exa-agent 3, openalex (regional) 3, ukri 2, s2 1, github 1.",
-    "- Paradigms were looked at without a citation trail (AGENT.md, \"Where to look\").",
-    "- Promise missed: a paradigm pass uses every kind of looking (skipped a citation trail). Owed next shift."
+    "- lab-2026-11-26-paradigm-thermodynamic is a paradigm entry of 2362 characters; the guide is 1500. Published as it is.",
+    "- Searches: arxiv 1, s2-cites 1, s2-refs 1.",
+    "- Paradigms were looked at without literature beyond OpenAlex and arXiv, the regional lens, money, what an outsider can use (AGENT.md, \"Where to look\").",
+    "- Promise missed: every paradigm looked at gets a search in the night's region (0 regional searches (the UK and Europe) for 1 paradigm looked at). Owed next shift.",
+    "- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, the regional lens, money, what an outsider can use). Owed next shift."
   ]
 }

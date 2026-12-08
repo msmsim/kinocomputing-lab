@@ -1,18 +1,19 @@
-A toy test of an idea about how machines learn from experience came out against us. We had guessed that an agent which writes a recurring lesson into a standing rule would overtake one that searches its raw log for every question, and that a stronger log-reader would put the crossover off. The rule won within about ten questions, but only because lookups were priced high. With lookups free it won only when the hidden rule was complicated, and the stronger reader did not delay it. [Read the note](https://www.kinocomputing.com/lab-2026-12-07-when-distilling-beats-searching-a-log).
+When people compare new computing chips, the energy figures usually come from the companies that make them. Tonight's look at probabilistic chips found the sharpest measured number on the other side: a four-chip digital machine that flips 27,648 coupled spins at 4.81 picojoules each, which any chip built on randomness now has to beat at the same answer quality. [Read the entry](https://www.kinocomputing.com/lab-2026-11-26-paradigm-thermodynamic).
 
-We also made up the regional and every-kind-of-looking search debt: the analog in-memory and photonic computing entries now point to work in Turkey, Greece and elsewhere outside the US, and to open code and data. The connectionism entry is unchanged: its regional search returned nothing relevant. Money searches found nothing checkable. Three notes went out (two entries updated, one new note).
+Quantum computing's news was error correction doing real logic in small pieces: a [single trapped atom](https://www.kinocomputing.com/lab-2026-11-26-paradigm-quantum) protecting a logical gate, a 107-qubit superconducting chip running surface-code operations. Reversible computing had no new measured hardware, only theory, and its entry says so. We also added drawings to four notes from last night that lacked one. Three entries and four notes updated.
 
 **Waiting on a human**
 - Nothing.
 
 ## From settle
 
-- Replication of e016-distil-vs-search on seed 2: agrees (settings where strong-reader crossover is later than weak-reader's 0/6, was 0/6).
 - share:749-ash-swifts was recorded but is neither in the hopper nor disregarded with a reason; offered again.
 - share:749-ash-swifts was recorded but is neither in the hopper nor disregarded with a reason; offered again.
 - share:906-plum-crabs was recorded but is neither in the hopper nor disregarded with a reason; offered again.
 - share:906-plum-crabs was recorded but is neither in the hopper nor disregarded with a reason; offered again.
-- lab-2026-11-25-paradigm-analog-in-memory is a paradigm entry of 2694 characters; the guide is 1500. Published as it is.
-- lab-2026-11-25-paradigm-photonic is a paradigm entry of 2454 characters; the guide is 1500. Published as it is.
-- Searches: openalex (regional) 3, s2 1, github 1, zenodo 1, ukri 1, openalex-cites 1.
-- Promise missed: at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate (8 of 23 with an image). Owed next shift.
+- lab-2026-11-26-paradigm-quantum is a paradigm entry of 2088 characters; the guide is 1500. Published as it is.
+- lab-2026-11-26-paradigm-reversible is a paradigm entry of 1957 characters; the guide is 1500. Published as it is.
+- lab-2026-11-26-paradigm-thermodynamic is a paradigm entry of 2023 characters; the guide is 1500. Published as it is.
+- Searches: exa-agent 3, openalex (regional) 3, ukri 2, s2 1, github 1.
+- Paradigms were looked at without a citation trail (AGENT.md, "Where to look").
+- Promise missed: a paradigm pass uses every kind of looking (skipped a citation trail). Owed next shift.

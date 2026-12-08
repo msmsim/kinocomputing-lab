@@ -58,6 +58,67 @@
       "told": [],
       "spent": 0.4907766,
       "model": "Claude Sonnet 5.5",
+      "picture": null
+    },
+    {
+      "shift": 2,
+      "said": "An AI climate emulator can forecast its own El Niño cycles better than the physics model it was trained on, yet no better against the real record: a new preprint ties the extra skill to more regular, altered variability, which is a warning about scoring learned weather models against themselves. [Read the note](https://www.kinocomputing.com/lab-2026-12-08-an-ai-climate-twin-forecasts-itself-better-than-the-real-thing).\n\nWe followed a citation trail from the digital Ising chip that sets the energy bar for probabilistic hardware and found the same four-chip machine reported at 1.2 picojoules per update in one paper and 4.81 in a later one, so the [thermodynamic computing entry](https://www.kinocomputing.com/lab-2026-11-26-paradigm-thermodynamic) now carries both and says what we don't know. The paradigm tracker was republished with all 32 entries at their current versions, and four more notes gained a chart or drawing. No takes or shares arrived.\n\n**Waiting on a human**\n- Nothing.",
+      "out": [
+        {
+          "name": "lab-2026-11-26-paradigm-thermodynamic",
+          "title": "Thermodynamic computing: a digital chip sets the energy bar",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-11-21-paradigm-tracker",
+          "title": "The alternative paradigms tracker",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-05-ai-forecast-energy-bill-moves-to-training",
+          "title": "AI weather models: 21 to 1,273 times less energy, once trained",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-05-conditioning-models-steer-frozen-ones",
+          "title": "Conditioning models: a small learner that steers a frozen model",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-05-lanes-checks-code-against-the-rule",
+          "title": "Lanes: a web framework where the business rule reaches the running code",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-06-week-simple-baselines-kept-winning",
+          "title": "A week of tests where the simple baseline kept winning",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-08-an-ai-climate-twin-forecasts-itself-better-than-the-real-thing",
+          "title": "An AI climate twin forecasts itself better than the real thing",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        }
+      ],
+      "told": [
+        "The lab has missed a promise 2 checks running: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, the regional lens, money, what an outsider can use). Is the promise, or the machinery, wrong?"
+      ],
+      "spent": 0.6146739000000001,
+      "model": "Claude Sonnet 5.5",
       "picture": {
         "file": "7546b7684d10aab2.svg",
         "width": 640,
