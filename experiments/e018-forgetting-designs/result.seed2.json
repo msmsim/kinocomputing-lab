@@ -1,0 +1,165 @@
+{
+ "metric": "settings (of 6) where the detector fails the steady-state or the recovery part of the prediction",
+ "value": 0,
+ "decay_faster_than_win1000": 6,
+ "seed": 2,
+ "killed": false,
+ "detail": {
+  "d2_flip": {
+   "win100": {
+    "recovery": 172.4,
+    "pre_acc": 0.9739999999999999
+   },
+   "win300": {
+    "recovery": 267.6,
+    "pre_acc": 0.9872
+   },
+   "win1000": {
+    "recovery": 629.2,
+    "pre_acc": 0.9931999999999999
+   },
+   "decay": {
+    "recovery": 428.6,
+    "pre_acc": 0.9914000000000002
+   },
+   "detect": {
+    "recovery": 137.1,
+    "pre_acc": 0.9934
+   },
+   "all": {
+    "recovery": 1500.0,
+    "pre_acc": 0.9934
+   }
+  },
+  "d2_rotate": {
+   "win100": {
+    "recovery": 132.0,
+    "pre_acc": 0.9738000000000001
+   },
+   "win300": {
+    "recovery": 228.8,
+    "pre_acc": 0.9825999999999999
+   },
+   "win1000": {
+    "recovery": 517.9,
+    "pre_acc": 0.9885999999999999
+   },
+   "decay": {
+    "recovery": 375.2,
+    "pre_acc": 0.9886000000000001
+   },
+   "detect": {
+    "recovery": 151.8,
+    "pre_acc": 0.9906
+   },
+   "all": {
+    "recovery": 984.5,
+    "pre_acc": 0.9906
+   }
+  },
+  "d5_flip": {
+   "win100": {
+    "recovery": 184.5,
+    "pre_acc": 0.9296
+   },
+   "win300": {
+    "recovery": 285.4,
+    "pre_acc": 0.9602
+   },
+   "win1000": {
+    "recovery": 671.8,
+    "pre_acc": 0.975
+   },
+   "decay": {
+    "recovery": 483.6,
+    "pre_acc": 0.9708
+   },
+   "detect": {
+    "recovery": 150.2,
+    "pre_acc": 0.9808
+   },
+   "all": {
+    "recovery": 1500.0,
+    "pre_acc": 0.9808
+   }
+  },
+  "d5_rotate": {
+   "win100": {
+    "recovery": 154.3,
+    "pre_acc": 0.9308
+   },
+   "win300": {
+    "recovery": 263.3,
+    "pre_acc": 0.9578
+   },
+   "win1000": {
+    "recovery": 634.0,
+    "pre_acc": 0.9743999999999999
+   },
+   "decay": {
+    "recovery": 433.8,
+    "pre_acc": 0.9722
+   },
+   "detect": {
+    "recovery": 166.2,
+    "pre_acc": 0.9788
+   },
+   "all": {
+    "recovery": 1149.8,
+    "pre_acc": 0.9788
+   }
+  },
+  "d10_flip": {
+   "win100": {
+    "recovery": 218.2,
+    "pre_acc": 0.8876000000000002
+   },
+   "win300": {
+    "recovery": 310.8,
+    "pre_acc": 0.9357999999999999
+   },
+   "win1000": {
+    "recovery": 728.4,
+    "pre_acc": 0.9692000000000001
+   },
+   "decay": {
+    "recovery": 502.3,
+    "pre_acc": 0.961
+   },
+   "detect": {
+    "recovery": 166.8,
+    "pre_acc": 0.9712
+   },
+   "all": {
+    "recovery": 1500.0,
+    "pre_acc": 0.9712
+   }
+  },
+  "d10_rotate": {
+   "win100": {
+    "recovery": 168.4,
+    "pre_acc": 0.8862
+   },
+   "win300": {
+    "recovery": 272.2,
+    "pre_acc": 0.9366
+   },
+   "win1000": {
+    "recovery": 660.3,
+    "pre_acc": 0.9650000000000001
+   },
+   "decay": {
+    "recovery": 447.6,
+    "pre_acc": 0.9571999999999999
+   },
+   "detect": {
+    "recovery": 168.8,
+    "pre_acc": 0.9687999999999999
+   },
+   "all": {
+    "recovery": 1399.8,
+    "pre_acc": 0.9687999999999999
+   }
+  }
+ }
+}

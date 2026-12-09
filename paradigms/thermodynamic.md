@@ -12,3 +12,6 @@
 - Outsider: thermospike (tlcdv, MIT), thermox, THRML, Torx.
 - Literature beyond OA/arXiv: s2 not run; europepmc timed out. Scan: STT-MTJ RNA folding arXiv 2612.10587 (verified abstract; NUS-led); CN101 128-dim over four tiles, free-energy within 0.8 kJ/mol over six chips (scan, from paper arXiv 2608.00754, not re-read); Korean CT-FET p-bit Nat Commun s41467-026-71906-x 1.25 uW/p-bit (scan, not opened).
 - Unchecked: Tohoku spintronic p-computer press release.
+
+## 2026-12-09 (shift 2): citation trail
+Owed pass. Trail run from the entry's best paper (s2-cites / openalex-cites): nothing new that changes the entry. Thermodynamic: the Ising ASIC paper (arXiv 2609.07907) is cited by one paper, a distributed digital Ising machine (arXiv 2611.23883, already in the entry's list). Reservoir: s2 trail on the metacircuit paper returned an off-topic origami paper. PNN: OpenAlex citers of the Nature paper are language-model papers plus a reservoir tutorial (Stepney 2024). DNA: citers of the Nature 2026 paper are the equilibrium-programs paper (in the entry) and a far-from-equilibrium multimer-templating preprint (bioRxiv, UK; lead, not read).

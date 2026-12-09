@@ -8,22 +8,21 @@ The discrete, digital paradigm that has carried computing for seventy years is t
 
 Promises the lab missed (tools/promises.mjs, checked against the record at each settle). Make these up first, before tonight's own work; tonight's settle checks again.
 
-- **every paradigm looked at gets a search in the night's region** (missed 2026-12-08, shift 2): The regional lens for the UK and Europe: an OpenAlex search limited to its institutions (`--country gb,ie,de,fr,nl,be,lu,ch,at,it,es,pt,dk,se,no,fi,is,pl,cz,sk,hu,si,hr,ro,bg,gr,ee,lv,lt`) for each of thermodynamic, and anything it changes in their entries.
-- **a paradigm pass uses every kind of looking** (missed 2026-12-08, shift 2; 2 checks running, so Matt has been told): Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; the regional lens; money; what an outsider can use) for thermodynamic (AGENT.md, "Where to look").
+- **a paradigm pass uses every kind of looking** (missed 2026-12-09, shift 1; 3 checks running, so Matt has been told): Searches the last paradigm pass skipped (a citation trail) for thermodynamic, dna-molecular, physical-neural-networks, physical-reservoir (AGENT.md, "Where to look").
 
-Run kind: **light**. Model claude-sonnet-5-5, up to $0.80. Exa search up to $0.40 (`node tools/search.mjs exa "…"`). Bank $3.45.
+Run kind: **light**. Model claude-sonnet-5-5, up to $2.21. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $2.71.
 
-## Shift 1 of 2: breadth
+## Shift 2 of 2: depth
 
-The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
+The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.80. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 5 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $2.21. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **03:23 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **06:07 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -55,15 +54,11 @@ Some things are best described as discrete and others as continuous, and at some
 
 Notes in the last seven days: 4; last served 2026-12-07.
 
-Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
+**Tonight's lead: A theory of descendability** (`descendability`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
 
 ## Tonight's paradigms
 
-The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days:
-
-- **Physical reservoir computing** (`physical-reservoir`, Let physics compute): last looked at 2026-11-27, so search from then; its note is `lab-2026-11-27-paradigm-physical-reservoir`, to update.
-- **Physical neural networks** (`physical-neural-networks`, Let physics compute): last looked at 2026-11-27, so search from then; its note is `lab-2026-11-27-paradigm-physical-neural-networks`, to update.
-- **DNA / molecular computing** (`dna-molecular`, Let physics compute): last looked at 2026-11-27, so search from then; its note is `lab-2026-11-27-paradigm-dna-molecular`, to update.
+None: `state/paradigms.json` is empty.
 
 ## The PI's takes and shares
 
@@ -71,7 +66,7 @@ None since last night.
 
 ## Write-ups quoting an older version
 
-None.
+- the-alternative-paradigms-tracker: thermodynamic-computing-a-digital-chip-sets-the-energy-bar (quoted v3, now v4); physical-reservoir-computing-tiny-energy-figures-thin-compar (quoted v2, now v3); physical-neural-networks-training-is-the-live-problem (quoted v1, now v2); dna-computing-from-kinetic-circuits-to-equilibrium-programs (quoted v2, now v3)
 
 ## Replications since the last shift
 
@@ -83,31 +78,23 @@ None.
 
 ## Chatter (leads, not evidence)
 
-- #unconventionalcomputing, 2026-12-08: I've been experimenting with a different way of thinking about computation. Instead of transforming data alone, what if computation could tr https://mastodon.social/@Arjun5140s/117751440725083582
+None.
 
 ## New reading
 
 For q-004:
 
-- Tunneling ferroelectric resistance (2026-12-07) https://arxiv.org/abs/2612.10779v1
-- MiLAC Precoding with Multi-Level Power Constraints and Circuit Awareness (2026-12-05) https://arxiv.org/abs/2612.08721v1
-
-For q-003:
-
-- Physics-guided inverse design of integrated photonic equalisers (2026-12-07) https://arxiv.org/abs/2612.11161v1
+- Benchmarking of QUBO Solvers Across Heterogeneous Computing Substrates: Event-based, Classical, and Quantum (2026-12-08) https://arxiv.org/abs/2612.13573v1
+- A robust and efficient vehicle velocity estimation pipeline based on short-term memory with object simplification (2026-12-08) https://arxiv.org/abs/2612.13143v1
+- Period-Engineered HfO$_2$/ZrO$_2$ Nanolaminates for BEOL-Compatible WO$_x$-Integrated Ferroelectric Capacitors (2026-12-08) https://arxiv.org/abs/2612.12871v1
 
 For arXiv: Emerging Technologies (unconventional computing):
 
-- MotionAlign: Motion-Guided Spatial Alignment for Human--Robot Calibration (2026-12-08) https://arxiv.org/abs/2612.12243v1
-- VSGL: Efficient Graph Regression and Classification via Dual-Branch Hyperdimensional Encoding (2026-12-07) https://arxiv.org/abs/2612.12207v1
-- AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation (2026-12-07) https://arxiv.org/abs/2612.11930v1
-- Can Today's Communication Technologies Support Tomorrow's Connected and Automated Vehicles? (2026-12-07) https://arxiv.org/abs/2612.11668v1
-- Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover (2026-12-07) https://arxiv.org/abs/2612.11419v1
-
-For bioRxiv and other preprints: biological computing:
-
-- PhysarumPose: Differentiable Anatomical Path Growth for Occlusion-Robust Human Pose Estimatio (2026-12-08) https://doi.org/10.21203/rs.3.rs-12027091/v1
-- Learning to play with spikes. Characterizing, predicting, and engineering unsupervised plasticity rules for spiking reservoir computing (2026-09-21) https://doi.org/10.64898/2026.09.15.751573
+- A Streaming Architecture for Quantum Error Syndrome Compression at 4 Kelvin (2026-12-08) https://arxiv.org/abs/2612.13536v1
+- Beyond Exact Equivalence: Verifying Approximate Quantum Compilation with Pauli Propagation (2026-12-08) https://arxiv.org/abs/2612.13462v1
+- Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS (2026-12-08) https://arxiv.org/abs/2612.13368v1
+- Securing the Lifeline: Enforcing Read and Write Access Control in Vehicular Safety Services (2026-12-08) https://arxiv.org/abs/2612.13218v1
+- Quantifying Neurophysiological Interpretations of Decoding Models for EEG-Based Brain-Computer Interfaces (2026-12-08) https://arxiv.org/abs/2612.12559v1
 
 ## Open questions
 
@@ -274,3 +261,5 @@ For bioRxiv and other preprints: biological computing:
 - lab-2026-12-07-when-distilling-beats-searching-a-log
 - lab-2026-12-08-an-ai-climate-twin-forecasts-itself-better-than-the-real-thing
 - lab-2026-12-08-brief
+- lab-2026-12-09-brief
+- lab-2026-12-09-what-a-thermodynamic-computer-owes-time-and-heat

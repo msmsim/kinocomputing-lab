@@ -1,7 +1,7 @@
 ---
 kind: notebook
 question: q-004
-change_note: Refreshed every quoted entry to its current version (digital computing, memory wall, analog in-memory, photonic, thermodynamic, reversible and quantum among them), and added the entries for the remaining groups, so all 32 paradigms now appear.
+change_note: Refreshed four entries that moved since the last version: thermodynamic computing (an RNA-folding probabilistic chip and a new energy-time bound), physical reservoir computing (a one-memristor reservoir at 1.35 pJ and two photonic and piezoelectric chips), physical neural networks (new training methods, still no full energy audit) and DNA computing (checked, one Chinese network added).
 pin: false
 ---
 

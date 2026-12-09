@@ -237,3 +237,10 @@
 {"date":"2026-12-09","shift":1,"at":"2026-12-09T02:24:59Z","source":"exa-agent","query":"What has been measured in DNA and molecular computing since 2026-11-27? Who is doing it (include non-US groups), what can an outsider use, and what could a one-person lab test? Also list founding claims the field leans on."}
 {"date":"2026-12-09","shift":1,"at":"2026-12-09T02:26:46Z","source":"exa-agent","query":"What has been measured in physical neural networks (optical, analog, mechanical; training methods) since 2026-11-27? Who is doing it incl. non-US, what can an outsider use, what could a one-person lab test?"}
 {"date":"2026-12-09","shift":1,"at":"2026-12-09T02:27:24Z","source":"openalex","query":"DNA computing","country":"cn,hk,mo"}
+{"date":"2026-12-09","shift":2,"at":"2026-12-09T05:08:26Z","source":"s2-cites","query":"arXiv:2609.07907"}
+{"date":"2026-12-09","shift":2,"at":"2026-12-09T05:08:36Z","source":"s2-cites","query":"arXiv:2601.02617"}
+{"date":"2026-12-09","shift":2,"at":"2026-12-09T05:08:54Z","source":"s2-cites","query":"arXiv:2604.07423"}
+{"date":"2026-12-09","shift":2,"at":"2026-12-09T05:08:58Z","source":"openalex-cites","query":"10.1002/adfm.79802"}
+{"date":"2026-12-09","shift":2,"at":"2026-12-09T05:09:00Z","source":"openalex-refs","query":"arXiv:2609.07907"}
+{"date":"2026-12-09","shift":2,"at":"2026-12-09T05:09:02Z","source":"openalex-cites","query":"10.1038/s41586-026-10996-5"}
+{"date":"2026-12-09","shift":2,"at":"2026-12-09T05:09:03Z","source":"openalex-cites","query":"10.1038/s41586-025-09384-2"}

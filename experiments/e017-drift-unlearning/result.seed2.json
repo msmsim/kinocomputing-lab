@@ -1,0 +1,117 @@
+{
+ "metric": "settings (of 6) where windowed distiller recovers faster than all-history distiller",
+ "value": 6,
+ "dist_all_faster_than_knn_all": 3,
+ "seed": 2,
+ "killed": false,
+ "detail": {
+  "d2_flip": {
+   "dist_all": {
+    "recovery": 1500.0,
+    "pre_acc": 0.9934
+   },
+   "dist_win": {
+    "recovery": 267.6,
+    "pre_acc": 0.9872
+   },
+   "knn_all": {
+    "recovery": 1500.0,
+    "pre_acc": 0.9747999999999999
+   },
+   "knn_win": {
+    "recovery": 288.8,
+    "pre_acc": 0.9605999999999998
+   }
+  },
+  "d2_rotate": {
+   "dist_all": {
+    "recovery": 984.5,
+    "pre_acc": 0.9906
+   },
+   "dist_win": {
+    "recovery": 228.8,
+    "pre_acc": 0.9825999999999999
+   },
+   "knn_all": {
+    "recovery": 1133.1,
+    "pre_acc": 0.9767999999999999
+   },
+   "knn_win": {
+    "recovery": 220.1,
+    "pre_acc": 0.9588000000000001
+   }
+  },
+  "d5_flip": {
+   "dist_all": {
+    "recovery": 1500.0,
+    "pre_acc": 0.9808
+   },
+   "dist_win": {
+    "recovery": 285.4,
+    "pre_acc": 0.9602
+   },
+   "knn_all": {
+    "recovery": 1500.0,
+    "pre_acc": 0.9071999999999999
+   },
+   "knn_win": {
+    "recovery": 354.6,
+    "pre_acc": 0.8687999999999999
+   }
+  },
+  "d5_rotate": {
+   "dist_all": {
+    "recovery": 1149.8,
+    "pre_acc": 0.9788
+   },
+   "dist_win": {
+    "recovery": 263.3,
+    "pre_acc": 0.9578
+   },
+   "knn_all": {
+    "recovery": 1282.0,
+    "pre_acc": 0.9096000000000002
+   },
+   "knn_win": {
+    "recovery": 315.5,
+    "pre_acc": 0.8699999999999999
+   }
+  },
+  "d10_flip": {
+   "dist_all": {
+    "recovery": 1500.0,
+    "pre_acc": 0.9712
+   },
+   "dist_win": {
+    "recovery": 310.8,
+    "pre_acc": 0.9357999999999999
+   },
+   "knn_all": {
+    "recovery": 1500.0,
+    "pre_acc": 0.8238000000000001
+   },
+   "knn_win": {
+    "recovery": 480.3,
+    "pre_acc": 0.804
+   }
+  },
+  "d10_rotate": {
+   "dist_all": {
+    "recovery": 1399.8,
+    "pre_acc": 0.9687999999999999
+   },
+   "dist_win": {
+    "recovery": 272.2,
+    "pre_acc": 0.9366
+   },
+   "knn_all": {
+    "recovery": 1481.4,
+    "pre_acc": 0.8347999999999999
+   },
+   "knn_win": {
+    "recovery": 539.6,
+    "pre_acc": 0.7906000000000001
+   }
+  }
+ }
+}

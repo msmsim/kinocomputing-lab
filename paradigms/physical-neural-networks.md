@@ -9,3 +9,6 @@ Founding stories: "light-speed, low energy" vs. no complete energy audit in 2026
 Lead: mismatch-robust training test with a wrong digital twin (cheap, CPU).
 
 Second pass 2026-12-09: China lens (OpenAlex cn,hk,mo): Physical Information Bottleneck (arXiv 2602.09569), analog resonant RNN metacircuits (arXiv 2604.17277), CIM-trained energy-based nets (Sci China Phys 10.1007/s11433-026-3105-4), 2T0C DRAM in-memory training (not read). All abstracts only. Michigan phononic metastructure press release 2026-12-08 (paper unseen). Open: no new tools.
+
+## 2026-12-09 (shift 2): citation trail
+Owed pass. Trail run from the entry's best paper (s2-cites / openalex-cites): nothing new that changes the entry. Thermodynamic: the Ising ASIC paper (arXiv 2609.07907) is cited by one paper, a distributed digital Ising machine (arXiv 2611.23883, already in the entry's list). Reservoir: s2 trail on the metacircuit paper returned an off-topic origami paper. PNN: OpenAlex citers of the Nature paper are language-model papers plus a reservoir tutorial (Stepney 2024). DNA: citers of the Nature 2026 paper are the equilibrium-programs paper (in the entry) and a far-from-equilibrium multimer-templating preprint (bioRxiv, UK; lead, not read).

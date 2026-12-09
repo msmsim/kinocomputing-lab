@@ -1,17 +1,17 @@
 {
   "date": "2026-12-09",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.62",
-    "$0.13 Exa",
-    "updated lab-2026-11-26-paradigm-thermodynamic",
-    "updated lab-2026-11-27-paradigm-dna-molecular",
-    "updated lab-2026-11-27-paradigm-physical-neural-networks",
-    "updated lab-2026-11-27-paradigm-physical-reservoir",
-    "published lab-2026-12-09-what-a-thermodynamic-computer-owes-time-and-heat",
+    "$0.93",
+    "2 claim(s)",
+    "published lab-2026-12-09-forgetting-claim",
+    "published lab-2026-12-09-forgetting-detector-claim",
+    "updated lab-2026-11-21-paradigm-tracker",
+    "published lab-2026-12-09-why-a-learning-system-must-forget-to-adapt",
     "held the brief for 08:45"
   ],
   "report": [
@@ -19,12 +19,6 @@
     "- share:749-ash-swifts was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
     "- share:906-plum-crabs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
     "- share:906-plum-crabs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- lab-2026-11-26-paradigm-thermodynamic is a paradigm entry of 2842 characters; the guide is 1500. Published as it is.",
-    "- lab-2026-11-27-paradigm-dna-molecular is a paradigm entry of 2057 characters; the guide is 1500. Published as it is.",
-    "- lab-2026-11-27-paradigm-physical-neural-networks is a paradigm entry of 2231 characters; the guide is 1500. Published as it is.",
-    "- lab-2026-11-27-paradigm-physical-reservoir is a paradigm entry of 2373 characters; the guide is 1500. Published as it is.",
-    "- Searches: openalex (regional) 8, exa-agent 5, europepmc 1, ukri 1, github 1, zenodo 1.",
-    "- Paradigms were looked at without a citation trail (AGENT.md, \"Where to look\").",
-    "- Promise missed: a paradigm pass uses every kind of looking (skipped a citation trail). Owed next shift."
+    "- Searches: s2-cites 3, openalex-cites 3, openalex-refs 1."
   ]
 }
