@@ -7,3 +7,5 @@ Scan leads, NOT verified: Physical Information Bottleneck (arXiv 2602.09569), B-
 Tools: pytorch-onn, neurophox, AnalogVNN, FFzero-local-learning, photontorch.
 Founding stories: "light-speed, low energy" vs. no complete energy audit in 2026 papers.
 Lead: mismatch-robust training test with a wrong digital twin (cheap, CPU).
+
+Second pass 2026-12-09: China lens (OpenAlex cn,hk,mo): Physical Information Bottleneck (arXiv 2602.09569), analog resonant RNN metacircuits (arXiv 2604.17277), CIM-trained energy-based nets (Sci China Phys 10.1007/s11433-026-3105-4), 2T0C DRAM in-memory training (not read). All abstracts only. Michigan phononic metastructure press release 2026-12-08 (paper unseen). Open: no new tools.

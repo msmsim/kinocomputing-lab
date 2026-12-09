@@ -5,3 +5,10 @@
 - Organisations: Normal Computing, Extropic, Camsari lab (UCSB), Univ. Amsterdam/Academia Sinica, Siemens.
 - Founding stories to ledger: Gaussian/OU thermodynamic linear algebra speedup (npj Unconv. Comput. 2024); 2025 Nat Commun 8-cell RLC demo; p-bit PRX 2017.
 - Leads: joules per sample vs GPU at equal quality.
+
+## 2026-12-09 (owed pass, shift 1)
+- Regional (UK/Europe): Rolandi et al. arXiv 2601.04358 = TU Wien/IQOQI Vienna, Kraków, Warsaw, UAB Barcelona + Normal (full intro read). Todri-Sanial oscillatory NN linear algebra (doi 10.1088/2634-4386/ae9e69, abstract only). Kirsten et al. (Normal, UK) doi 10.1038/s44335-026-00098-w: first-order equivalence to preconditioned GD (abstract).
+- Money: UKRI FLF "Reconfigurable Hardware for Thermodynamic Computing" gtr UKRI3086 (holder/amount not read).
+- Outsider: thermospike (tlcdv, MIT), thermox, THRML, Torx.
+- Literature beyond OA/arXiv: s2 not run; europepmc timed out. Scan: STT-MTJ RNA folding arXiv 2612.10587 (verified abstract; NUS-led); CN101 128-dim over four tiles, free-energy within 0.8 kJ/mol over six chips (scan, from paper arXiv 2608.00754, not re-read); Korean CT-FET p-bit Nat Commun s41467-026-71906-x 1.25 uW/p-bit (scan, not opened).
+- Unchecked: Tohoku spintronic p-computer press release.

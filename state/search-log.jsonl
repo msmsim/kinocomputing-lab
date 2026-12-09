@@ -220,3 +220,20 @@
 {"date":"2026-12-08","shift":2,"at":"2026-12-08T05:08:52Z","source":"arxiv","query":"SamudrACE ENSO self-predictability CM4"}
 {"date":"2026-12-08","shift":2,"at":"2026-12-08T05:10:30Z","source":"s2-cites","query":"arXiv:2611.23883"}
 {"date":"2026-12-08","shift":2,"at":"2026-12-08T05:10:48Z","source":"s2-refs","query":"arXiv:2611.23883"}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:23:58Z","source":"openalex","query":"thermodynamic computing","country":"gb,ie,de,fr,nl,be,ch,at,it,es,dk,se,no,fi"}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:23:58Z","source":"openalex","query":"physical reservoir computing","country":"cn,hk,mo"}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:23:58Z","source":"openalex","query":"physical neural networks training hardware","country":"cn,hk,mo"}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:24:00Z","source":"openalex","query":"DNA computing molecular neural network","country":"cn,hk,mo"}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:24:10Z","source":"openalex","query":"thermodynamic computing","country":"gb,de,fr,nl,ch,it,es,dk,se"}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:24:17Z","source":"openalex","query":"physical reservoir computing","country":"cn,hk"}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:24:22Z","source":"openalex","query":"DNA strand displacement computing","country":"cn,hk"}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:24:23Z","source":"europepmc","query":"DNA computing","preprints":true}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:24:53Z","source":"ukri","query":"thermodynamic computing"}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:24:53Z","source":"github","query":"thermodynamic computing p-bit"}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:24:54Z","source":"zenodo","query":"reservoir computing dataset"}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:24:59Z","source":"exa-agent","query":"What has been measured in thermodynamic and probabilistic computing (p-bits, thermodynamic linear algebra, Normal Computing, Extropic) since 2026-11-27? Who is doing it (include non-US groups), what can an outsider use, and what could a one-person lab test? Also list founding claims the field leans on."}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:24:59Z","source":"exa-agent","query":"What has been measured in physical reservoir computing since 2026-11-27? Who is doing it (include non-US groups), what can an outsider use, and what could a one-person lab test? Also list founding claims the field leans on."}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:24:59Z","source":"exa-agent","query":"What has been measured in physical neural networks (hardware-trained, optical/analog) since 2026-11-27? Who is doing it (include non-US groups), what can an outsider use, and what could a one-person lab test? Also list founding claims the field leans on."}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:24:59Z","source":"exa-agent","query":"What has been measured in DNA and molecular computing since 2026-11-27? Who is doing it (include non-US groups), what can an outsider use, and what could a one-person lab test? Also list founding claims the field leans on."}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:26:46Z","source":"exa-agent","query":"What has been measured in physical neural networks (optical, analog, mechanical; training methods) since 2026-11-27? Who is doing it incl. non-US, what can an outsider use, what could a one-person lab test?"}
+{"date":"2026-12-09","shift":1,"at":"2026-12-09T02:27:24Z","source":"openalex","query":"DNA computing","country":"cn,hk,mo"}

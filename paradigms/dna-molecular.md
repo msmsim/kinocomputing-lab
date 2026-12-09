@@ -9,3 +9,5 @@ Founding stories: ~2 bits/nt density; Adleman 1994 as origin of the field's prom
 Lead: simulate scaffold program scaling.
 
 2026-11-27 shift 2: Stérin et al. full text read (open access; supplement not). Affiliation is Maynooth University (Hamilton Institute), NOT Trinity — first entry was wrong; corrected. 4-position yields ~95% (3 h), 82% (1 min); 25-position addition "good completion within 14 h", no yield in text; bit copy 59% at 25. See audits/foundations.md and claim c-013. Still unverified scan leads: DNA diamond storage, DNA-MGC+, Biomemory, MoleculArXiv.
+
+Second pass 2026-12-09: China lens: Ling et al. conformation-programmed DNA computing (Sci Adv aec8383, abstract), review on amplification for DNA computing/storage (smtd.71269), ScienceDB raw data. Scan lead NOT verified (not in Crossref yet): "electronic DNA" vertical electrochemical transistor array, Science aef6372, 2026-12-03 (100% accuracy on 4 symbols, ~8M transistors/cm2): hardware, not solution chemistry. Tools: FUNDNA, Master Schemer (KTH), NUPACK etc. No new wet-lab compute result opened since Maynooth.

@@ -53,7 +53,7 @@
       "id": "thermodynamic",
       "name": "Thermodynamic / probabilistic computing",
       "group": "Let physics compute",
-      "last_checked": "2026-12-08"
+      "last_checked": "2026-12-09"
     },
     {
       "id": "reversible",
@@ -71,19 +71,19 @@
       "id": "physical-reservoir",
       "name": "Physical reservoir computing",
       "group": "Let physics compute",
-      "last_checked": "2026-11-27"
+      "last_checked": "2026-12-09"
     },
     {
       "id": "physical-neural-networks",
       "name": "Physical neural networks",
       "group": "Let physics compute",
-      "last_checked": "2026-11-27"
+      "last_checked": "2026-12-09"
     },
     {
       "id": "dna-molecular",
       "name": "DNA / molecular computing",
       "group": "Let physics compute",
-      "last_checked": "2026-11-27"
+      "last_checked": "2026-12-09"
     },
     {
       "id": "neuromorphic",
