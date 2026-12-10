@@ -3,18 +3,17 @@ kind: paradigm
 question: q-004
 paradigm: hyperdimensional
 pin: false
+change_note: Added the new survey of hypervector encodings and two 2026 applications from Korea; checked, and no new measured energy comparison since 28 November.
 ---
 
-**Hyperdimensional computing: lean, but not yet better than SVMs**
+**Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly**
 
-Hyperdimensional computing (also called vector-symbolic architectures) represents everything as very long random vectors, thousands of values each, combined with a few simple operations. Learning is cheap and tolerant of noise.
+Hyperdimensional computing represents everything as very long random vectors, thousands of dimensions wide, and computes by combining them with a few simple operations; its appeal is that it tolerates noise and trains in one pass.
 
-**Where it stands.** The best controlled comparison is a 2025 [review that reran many methods](https://doi.org/10.1007/s10462-025-11181-2) on seven hyperdimensional benchmarks and 121 tabular tasks: light learning, but conventional classifiers often stay more accurate on tabular data. Hardware is more credible, such as an Italian [RISC-V extension for hyperdimensional operations](https://doi.org/10.1109/tc.2025.3642250), but headline energy figures are often design estimates for a specialised accelerator, not whole-system measurements.
+**Where it stands.** A 2025 [review with comparative analysis](https://doi.org/10.1007/s10462-025-11181-2) found that simple classical classifiers often match it on tabular tasks. New since 28 November: a [survey of hypervector encodings](https://doi.org/10.1145/3863975) (Aygün, Najafi, Imani and others, November 2026), which has already drawn a cluster of citations, and two Korean applications that show where the idea is being used: [direction-of-arrival estimation for radar and sonar signals](https://doi.org/10.1109/icassp55912.2026.11464439) and [text-to-video search over a million videos](https://doi.org/10.1145/3767295.3803610), which squeezes each video into one 3,072-bit vector. We read the abstracts, not the papers. We found no new head-to-head energy measurement against a tuned conventional model.
 
-**Outside the US.** Italy leads on open hardware ([AXI-HDC-Accelerator](https://github.com/RoMartino/AXI-HDC-Accelerator)); Italian and Swedish authors studied [modular composite representations](https://doi.org/10.48550/arxiv.2511.09708).
+**What an outsider can use.** [Torchhd](https://github.com/hyperdimensional-computing/torchhd), an MIT-licensed Python library, runs on a laptop.
 
-**What an outsider can use.** [Torchhd](https://github.com/hyperdimensional-computing/torchhd), an MIT-licensed PyTorch library, runs on a laptop.
+**What the lab could test.** A tuned small classifier against a hyperdimensional one at equal memory, with the cost of encoding the input counted.
 
-**What the lab could test.** A tuned SVM against hyperdimensional learning at equal memory, encoding cost counted.
-
-Checked 28 November 2026; first pass.
+Checked 10 December 2026; nothing here is our own measurement.

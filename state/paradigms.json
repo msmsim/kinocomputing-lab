@@ -89,19 +89,19 @@
       "id": "neuromorphic",
       "name": "Neuromorphic / spiking computing",
       "group": "Brain-inspired silicon",
-      "last_checked": "2026-11-28"
+      "last_checked": "2026-12-10"
     },
     {
       "id": "hyperdimensional",
       "name": "Hyperdimensional computing / vector-symbolic architectures",
       "group": "Brain-inspired silicon",
-      "last_checked": "2026-11-28"
+      "last_checked": "2026-12-10"
     },
     {
       "id": "wetware",
       "name": "Synthetic biological intelligence (wetware)",
       "group": "Living substrates",
-      "last_checked": "2026-11-28"
+      "last_checked": "2026-12-10"
     },
     {
       "id": "organoids",

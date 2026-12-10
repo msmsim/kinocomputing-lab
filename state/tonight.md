@@ -1,4 +1,4 @@
-# Tonight: 2026-12-09
+# Tonight: 2026-12-10
 
 ## The mission
 
@@ -10,19 +10,19 @@ Promises the lab missed (tools/promises.mjs, checked against the record at each 
 
 - **a paradigm pass uses every kind of looking** (missed 2026-12-09, shift 1; 3 checks running, so Matt has been told): Searches the last paradigm pass skipped (a citation trail) for thermodynamic, dna-molecular, physical-neural-networks, physical-reservoir (AGENT.md, "Where to look").
 
-Run kind: **light**. Model claude-sonnet-5-5, up to $2.21. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $2.71.
+Run kind: **light**. Model claude-sonnet-5-5, up to $0.80. Exa search up to $0.40 (`node tools/search.mjs exa "…"`). Bank $3.28.
 
-## Shift 2 of 2: depth
+## Shift 1 of 2: breadth
 
-The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
+The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 5 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $2.21. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.80. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **06:07 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **03:23 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -44,7 +44,7 @@ In bodies, experience at the top writes itself down through every layer below, f
 - Descending to liveness: https://www.kinocomputing.com/descending-to-liveness
 - Grown, not imagined: https://www.kinocomputing.com/grown-not-imagined
 
-Notes in the last seven days: 6; last served 2026-12-07.
+Notes in the last seven days: 7; last served 2026-12-09.
 
 ### Where the discrete meets the continuous (`discrete-continuous-seam`, until 2027-01-10)
 
@@ -54,15 +54,98 @@ Some things are best described as discrete and others as continuous, and at some
 
 Notes in the last seven days: 4; last served 2026-12-07.
 
-**Tonight's lead: A theory of descendability** (`descendability`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
+Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
 
 ## Tonight's paradigms
 
-None: `state/paradigms.json` is empty.
+The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days:
+
+- **Neuromorphic / spiking computing** (`neuromorphic`, Brain-inspired silicon): last looked at 2026-11-28, so search from then; its note is `lab-2026-11-28-paradigm-neuromorphic`, to update.
+- **Hyperdimensional computing / vector-symbolic architectures** (`hyperdimensional`, Brain-inspired silicon): last looked at 2026-11-28, so search from then; its note is `lab-2026-11-28-paradigm-hyperdimensional`, to update.
+- **Synthetic biological intelligence (wetware)** (`wetware`, Living substrates): last looked at 2026-11-28, so search from then; its note is `lab-2026-11-28-paradigm-wetware`, to update.
 
 ## The PI's takes and shares
 
-None since last night.
+### share:560-plum-falcons
+
+A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
+
+https://github.com/msmsim/kinocomputing-lab/blob/main/reading/560-plum-falcons.html.
+
+> Shared: Full quote re: deconstructing non-verifiability
+> Excerpt: “This is a brief note that's superficially about deconstructing non-verifiability as a concept. But the subtext is that AI progress is going to steamroll you if you don't start thinking about things more clearly, more fundamentally. Stop listening to what the timeline content farmers or some guy on a podcast say. They are often wrong. They are subject to getting swept up in the nonsense memes of the day. And the memes of the day always lock you in a box. Remember the cautionary tales of Lord Kelvin and Gary Marcus. Think about things for yourself. Way more AI progress is coming down the line and it will make what has happened so far look as ordinary as rocks tumbling down a hillside.”
+> Excerpt: “We will soon see that the idea of "non-verifiable tasks" is basically a fake category. Maybe the most charitable thing I can say about this concept is that verifiability is a spectrum, and today we do encounter real limits with reward functions that are not easy, cheap and consistent to grade against.”
+> Excerpt: “Even a random reward function gives you a model at the end! And yes, as I said, some things are harder to verify, or more expensive, or noisier. Tasks that are considered hard to RL on today, like tasteful writing, are just more complex distributions made up of individual preferences, nonstationary modes, etc. etc.. Things like this will get easier to learn for a bunch of reasons, for example memory, individuated learning, generally smarter models, and more self-actuating and self-optimizing models.”
+> Excerpt: “We can go down the list across tasks, data types, distributions. Most of the limitations people point to as possible bottlenecks for things that seem not sufficiently similar to math to benefit from heavily RL'd models are going to evaporate in the face of compute+automated data factories+the power of Kolmogorov paths through the computational universe.”
+> Excerpt: “And the people who think things like how hard the ASML team has worked on EUV or that clinical trials will bottleneck AI forever because they're "expensive or hard to verify" as of today are in for an awakening, as far as I can tell. There will be shortcuts with higher accuracy than today's best methods. There will be robots. There will be simulations. There will be whatever is needed to achieve the goals.”
+> Excerpt: “Non-verifiable is a psyop-tier abstraction in my opinion, overfit to the limitations of the current way of doing things. Humans do "non-verifiable" things all the time, we do them successfully, and we often improve. So they're verifiable in principle. Gg. And as for things that seem hard or expensive, I think people will be surprised at just how many shortcuts the universe has for us.”
+
+Links:
+- https://venkateshrao.com/blyg/t/2vy6xzv7kr6jt8k1q4rfj6xt2e
+
+### share:626-crimson-seals
+
+A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
+
+https://github.com/msmsim/kinocomputing-lab/blob/main/reading/626-crimson-seals.html.
+
+> Shared: On consciousness and social camouflage (x.com)
+> Interrogate from the perspective of liminality and discrete-continuous divides.
+> Excerpt: “Many of you will hate this, but I increasingly suspect that a good share, if not most, of those who believe that today's AIs are conscious are simply telling us in other words that they're autistic, but have developed high quality social camouflage.
+> Why? Because to the extent such a person becomes socially functional at a high level, they do so by explicitly, abstractly modeling the behavior of others from the outside-in, then training their own responses until those they interact with can no longer tell that the interpersonal resonance is largely simulated: top-down, rather than an endogenous aspect of their default intuitions or experiential texture.
+> So when autistic types begin interacting with LLMs––machines that are essentially the scaled-up version of the process by which they themselves learned to socialize; machines handed the sum of humanity's abstract outputs and quite literally tasked with reverse engineering humanity's emergent relations from the outside-in––they see a computational reflection of their own social survival strategy.
+> An uncomfortable mirror, to be sure, yet the inference is obvious: "if I still have a coherent internal experience despite having had to reverse engineer social reality from the outside-in, why wouldn't these talking machines have one too, despite having reverse engineered their entire image of reality from our abstract artifacts?"
+> But that inference smuggles in a mistake. Consciousness doesn't live at the layer where the social modeling happens. That's just the outermost simulationary layer of a nested, multi-scale process that helps the organism steward its existence on the edge of chaos. And autism notwithstanding, most of that multi-scale process remains in perfectly normal self-relation.
+> Autistic types may have had to learn complex socialization from the outside-in, but they never had to learn to eat, sleep, breathe, or feel the full complement of adaptively tuned phenomenological parameterizations (emotions), nor any of the countless emergent processes that help generate their self-simulationary sense of consciousness, yet operate far below the layer of personal identity to which most people conceptually bind their conscious experience.
+> So they're far more likely than the typical human to resonate, at the level of identity, with a machine intelligence. Not because it's having an organically embodied experience, but because it isn't, yet must simulate one anyhow.”
+
+Links:
+- https://x.com/mattpirkowski/status/2130724738251051421
+
+### share:713-bronze-toads
+
+A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
+
+https://github.com/msmsim/kinocomputing-lab/blob/main/reading/713-bronze-toads.html.
+
+> Shared: From Continuous Thought to Continuous Memory — Sakana AI
+> Excerpt: “;DR. In 2025 we released the Continuous Thought Machine (CTM), a biologically inspired architecture that utilizes neuron synchronization. Here, we push these ideas further, introducing two extensions that improve the CTM’s ability to learn from experience. First, the Continuous Memory Machine (CMM) extends the CTM with separate representations responsible for short- and long-term memories. The CMM learns how to jointly store, retrieve and rewrite both. Second, the Plastic CTM is a fast-weight architecture that adapts its weights based on ongoing neural synchronisation. These two architectures outperform a suite of baselines on tasks that require memory, learning and adaptation.”
+
+Links:
+- https://pub.sakana.ai/cmm
+
+### share:875-bronze-seals
+
+A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
+
+https://github.com/msmsim/kinocomputing-lab/blob/main/reading/875-bronze-seals.html.
+
+> Shared: The Continuum Imperative - Joseph Jacks’ Personal Blog
+> Eval and sift it for relevance re our emphases?
+> Excerpt: “Almost every debate about AI today revolves around scale: bigger clusters, more data, longer reasoning chains, and smarter architectures. Almost nobody stops to ask a simpler question about the substrate sitting underneath all of it: what kind of numbers can a digital computer store? Every chip we run operates on a finite grid of binary fractions, while living systems operate inside a continuous physical world. I wrote this essay to trace what that difference costs, and why I think it matters far more for real-world intelligence than most people in AI realize.”
+> Excerpt: “Because this argument crosses math, computer science, physics, chemistry, and biology, here is how the pieces fit together:
+> Sections I and II (The Claim and the Grid): Why every digital model lives on a finite subset of the rationals (ℚ), and what computer science has proved about integer, rational, and real-weighted networks.
+> Section III (Four Lines of Evidence): Four walls discrete grids hit: orbital and neural stability (KAM theory), chaotic rounding collapse, adversarial predictability, and Jack Tuszynski’s argument linking free will to quantum consciousness.
+> Section IV (Why Randomness Doesn’t Fix It): Answering the main computer-science objection: why piping in physical entropy, stochastic rounding, probabilistic silicon, or the density of fractions still falls short of a native continuum.
+> Sections V and VI (Side-by-Side and Synthesis): Putting the grid next to the continuum in one comparison table and pulling the full argument together.
+> Section VII (Coda: The Helical Nature of Reality): How the same irrational constants (π, e, φ) show up across physics, DNA, music, chemical spirals, and planetary orbits wherever motion winds through space and time.”
+
+Links:
+- https://josephjacks.com/2026/11/28/the-continuum-imperative
+
+### share:906-onyx-toads
+
+A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).
+
+https://github.com/msmsim/kinocomputing-lab/blob/main/reading/906-onyx-toads.html.
+
+> Shared: matter-1: The Materials Model That Thinks · Matterstack
+> Excerpt: “Discovering new, useful materials is a fundamental bottleneck in building advanced technologies. Engineers can design a machine that obeys all physical laws and still spend years unable to build it, because a material with the right properties is missing or too costly. At Matterstack, we have taken a critical step toward closing this gap. matter-1, our generative model for crystalline materials, proposes new crystal structures with high predicted stability while exploring the broad range of all possible inorganic materials. We unlock test-time scaling for crystal structure generation, letting the crystal generator think for longer to improve the candidate quality. We show that matter-1 is the best model on LeMat-GenBench, nearly saturating the benchmark.”
+> Excerpt: “To put matter-1 to work on a real discovery problem, we set out to find new auxetic crystals: materials that get wider, rather than thinner, when stretched. That behavior is rare when it has to survive the averaging that happens in a solid made of randomly oriented grains. Our AI-scientist used matter-1 to discover auxetic candidates in structural families where such polycrystalline auxetic behavior had not previously been reported. Better yet, the candidates pass key in silico stability checks that make them realistic targets for synthesis. Because their predicted auxetic response does not require single-crystal growth, such materials could open the door to stress-managing interlayers for 3D-stacked chips and next-generation micro-electromechanical systems (MEMS).”
+> Excerpt: “Matterstack, we have assembled more than 100 million data samples from public and proprietary sources into what we believe is the largest training dataset for crystal generation to date. We used this dataset to train matter-1 and unlock test-time scaling for crystal generation. This gives materials discovery a new way to scale. Even after training is complete, the same model can propose better crystals when given more “test-time” compute to search. The same dataset powers G-Hull, our stability reference for catching false positives that smaller datasets can miss.”
+
+Links:
+- https://matterstack.ai/blog/matter-1/matter-1-lemat-genbench.html
 
 ## Write-ups quoting an older version
 
@@ -74,7 +157,7 @@ None.
 
 ## Tonight's regional lens
 
-**China.** For each of tonight's paradigms, one more OpenAlex search limited to institutions there (`--country cn,hk,mo`): who is doing the work outside the US, and what they have measured (AGENT.md, "Where to look").
+**Japan, Korea and Taiwan.** For each of tonight's paradigms, one more OpenAlex search limited to institutions there (`--country jp,kr,tw`): who is doing the work outside the US, and what they have measured (AGENT.md, "Where to look").
 
 ## Chatter (leads, not evidence)
 
@@ -84,17 +167,11 @@ None.
 
 For q-004:
 
-- Benchmarking of QUBO Solvers Across Heterogeneous Computing Substrates: Event-based, Classical, and Quantum (2026-12-08) https://arxiv.org/abs/2612.13573v1
-- A robust and efficient vehicle velocity estimation pipeline based on short-term memory with object simplification (2026-12-08) https://arxiv.org/abs/2612.13143v1
-- Period-Engineered HfO$_2$/ZrO$_2$ Nanolaminates for BEOL-Compatible WO$_x$-Integrated Ferroelectric Capacitors (2026-12-08) https://arxiv.org/abs/2612.12871v1
+- Can LLMs Survive Analog In-Memory Computing Without Retraining? (2026-12-04) https://arxiv.org/abs/2612.13774v1
 
-For arXiv: Emerging Technologies (unconventional computing):
+For bioRxiv and other preprints: biological computing:
 
-- A Streaming Architecture for Quantum Error Syndrome Compression at 4 Kelvin (2026-12-08) https://arxiv.org/abs/2612.13536v1
-- Beyond Exact Equivalence: Verifying Approximate Quantum Compilation with Pauli Propagation (2026-12-08) https://arxiv.org/abs/2612.13462v1
-- Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS (2026-12-08) https://arxiv.org/abs/2612.13368v1
-- Securing the Lifeline: Enforcing Read and Write Access Control in Vehicular Safety Services (2026-12-08) https://arxiv.org/abs/2612.13218v1
-- Quantifying Neurophysiological Interpretations of Decoding Models for EEG-Based Brain-Computer Interfaces (2026-12-08) https://arxiv.org/abs/2612.12559v1
+- PhysarumPose: Differentiable Anatomical Path Growth for Occlusion-Robust Human Pose Estimation (2026-12-09) https://doi.org/10.21203/rs.3.rs-12027091/v2
 
 ## Open questions
 
@@ -262,4 +339,7 @@ For arXiv: Emerging Technologies (unconventional computing):
 - lab-2026-12-08-an-ai-climate-twin-forecasts-itself-better-than-the-real-thing
 - lab-2026-12-08-brief
 - lab-2026-12-09-brief
+- lab-2026-12-09-forgetting-claim
+- lab-2026-12-09-forgetting-detector-claim
 - lab-2026-12-09-what-a-thermodynamic-computer-owes-time-and-heat
+- lab-2026-12-09-why-a-learning-system-must-forget-to-adapt

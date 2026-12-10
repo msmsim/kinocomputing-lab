@@ -244,3 +244,24 @@
 {"date":"2026-12-09","shift":2,"at":"2026-12-09T05:09:00Z","source":"openalex-refs","query":"arXiv:2609.07907"}
 {"date":"2026-12-09","shift":2,"at":"2026-12-09T05:09:02Z","source":"openalex-cites","query":"10.1038/s41586-026-10996-5"}
 {"date":"2026-12-09","shift":2,"at":"2026-12-09T05:09:03Z","source":"openalex-cites","query":"10.1038/s41586-025-09384-2"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:25:41Z","source":"arxiv","query":"\"neuromorphic\" energy benchmark"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:26:01Z","source":"openalex","query":"neuromorphic spiking chip","country":"jp,kr,tw"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:26:02Z","source":"openalex-cites","query":"10.1038/s41467-025-56739-4"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:26:02Z","source":"arxiv","query":"\"hyperdimensional computing\""}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:26:03Z","source":"openalex","query":"hyperdimensional computing","country":"jp,kr,tw"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:26:03Z","source":"openalex-cites","query":"10.1007/s10462-025-11181-2"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:26:03Z","source":"europepmc","query":"organoid intelligence","preprints":true}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:26:15Z","source":"openalex","query":"organoid neurons computing","country":"jp,kr,tw"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:26:16Z","source":"openalex-cites","query":"10.1109/tmbmc.2026.3740084"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:26:16Z","source":"github","query":"hyperdimensional"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:26:17Z","source":"nsf","query":"neuromorphic"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:26:17Z","source":"zenodo","query":"organoid neuron recordings"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:26:35Z","source":"openalex","query":"closed-loop training network bursts cortical cultures"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:26:36Z","source":"exa-agent","query":"Synthetic biological intelligence / organoid computing: what has been measured since 2026-11-28, who, what outsiders can use, what a one-person lab could test"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:27:39Z","source":"openalex","query":"\"analog noise\" \"discrete-time analog computations\" Maass Orponen"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:27:39Z","source":"openalex","query":"\"computational power of neural nets\" Siegelmann Sontag"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:29:00Z","source":"openalex-cites","query":"10.1038/s44335-026-00098-w"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:29:00Z","source":"openalex-cites","query":"10.1038/s41586-025-09384-2"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:29:01Z","source":"openalex-cites","query":"10.1002/apxr.70188"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:29:01Z","source":"openalex-cites","query":"10.1038/s41586-025-09384-2"}
+{"date":"2026-12-10","shift":1,"at":"2026-12-10T02:29:01Z","source":"openalex","query":"DNA strand displacement computation"}
