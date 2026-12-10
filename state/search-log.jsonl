@@ -265,3 +265,11 @@
 {"date":"2026-12-10","shift":1,"at":"2026-12-10T02:29:01Z","source":"openalex-cites","query":"10.1002/apxr.70188"}
 {"date":"2026-12-10","shift":1,"at":"2026-12-10T02:29:01Z","source":"openalex-cites","query":"10.1038/s41586-025-09384-2"}
 {"date":"2026-12-10","shift":1,"at":"2026-12-10T02:29:01Z","source":"openalex","query":"DNA strand displacement computation"}
+{"date":"2026-12-10","shift":2,"at":"2026-12-10T05:08:35Z","source":"arxiv","query":"\"data assimilation\" \"computational cost\" operational weather forecast fraction"}
+{"date":"2026-12-10","shift":2,"at":"2026-12-10T05:08:36Z","source":"openalex","query":"4D-Var computational cost share of operational forecast cycle ECMWF"}
+{"date":"2026-12-10","shift":2,"at":"2026-12-10T05:08:37Z","source":"exa","query":"ECMWF operational forecast compute budget share data assimilation versus ensemble forecast supercomputer"}
+{"date":"2026-12-10","shift":2,"at":"2026-12-10T05:09:27Z","source":"arxiv","query":"GenCast probabilistic weather forecasting with machine learning"}
+{"date":"2026-12-10","shift":2,"at":"2026-12-10T05:09:27Z","source":"arxiv","query":"AIFS CRPS ensemble ECMWF"}
+{"date":"2026-12-10","shift":2,"at":"2026-12-10T05:10:45Z","source":"arxiv","query":"machine learning data assimilation observations to forecast ECMWF AIFS end-to-end"}
+{"date":"2026-12-10","shift":2,"at":"2026-12-10T05:10:48Z","source":"arxiv","query":"\"data assimilation\" \"machine learning\" observations global weather end-to-end"}
+{"date":"2026-12-10","shift":2,"at":"2026-12-10T05:10:48Z","source":"arxiv","query":"AI data assimilation global operational replace 4D-Var"}

@@ -67,3 +67,5 @@
 {"date":"2026-12-09","usd":0.9312935,"source":"model","model":"claude-sonnet-5-5","kind":"light","turns":42,"error":false}
 {"date":"2026-12-10","usd":0.5563255999999999,"source":"model","model":"claude-sonnet-5-5","kind":"light","turns":26,"error":false}
 {"date":"2026-12-10","usd":0.025,"source":"exa"}
+{"date":"2026-12-10","usd":1.3211829,"source":"model","model":"claude-sonnet-5-5","kind":"light","turns":61,"error":false}
+{"date":"2026-12-10","usd":0.007,"source":"exa"}

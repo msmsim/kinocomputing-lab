@@ -1,7 +1,7 @@
 ---
 kind: notebook
 question: q-004
-change_note: Refreshed four entries that moved since the last version: thermodynamic computing (an RNA-folding probabilistic chip and a new energy-time bound), physical reservoir computing (a one-memristor reservoir at 1.35 pJ and two photonic and piezoelectric chips), physical neural networks (new training methods, still no full energy audit) and DNA computing (checked, one Chinese network added).
+change_note: Refreshed the entries that moved since the last version - thermodynamic computing, physical reservoir computing, physical neural networks, DNA computing, neuromorphic computing, hyperdimensional computing and wetware computing (the last three, a Seoul open simulator suggesting spiking energy figures are low, a closed-loop cortical culture preprint, a new hyperdimensional survey).
 pin: false
 ---
 

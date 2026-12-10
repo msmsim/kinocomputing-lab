@@ -51,12 +51,57 @@
       "told": [],
       "spent": 0.5813255999999999,
       "model": "Claude Sonnet 5.5",
+      "picture": null
+    },
+    {
+      "shift": 2,
+      "said": "The forecast most people picture, one model stepping the atmosphere ten days ahead, turns out to be about 6% of what Europe's main weather centre spends its supercomputer on. In the centre's own 2020 accounting, a third goes to blending observations into a starting state, another third to ensembles of forecasts and nearly a quarter to re-running past weather. We [put that split beside the learned models](https://www.kinocomputing.com/lab-2026-12-10-where-a-weather-centres-compute-goes): they compete for the ensemble rows, but have mostly borrowed the starting state from physics, and that is now where learned systems are starting to claim ground. One such preprint, [read in full](https://www.kinocomputing.com/lab-2026-12-10-learned-weather-system-beats-hres-on-91-of-its-scores), reports beating the physics forecast on 91% of its scores, a count that shrinks to 85% against a different reference, over one year and at a coarser resolution. We also refreshed the tracker of alternative computing paradigms with seven entries that had moved since its last version.\n\n- Takes: none came in, and no shares.\n- Not done: the learned-assimilation preprint's figures are its authors' and are not checked against its tables; the cost split is one centre in 2020, in node-hours rather than energy.\n\n**Waiting on a human**\n- Nothing.",
+      "out": [
+        {
+          "name": "lab-2026-12-10-ecmwf-compute-split-claim",
+          "title": "Forecasts are a small share of a weather centre's compute",
+          "update": false,
+          "claim": true,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-10-learned-weather-91-percent-claim",
+          "title": "Learned weather system's 91% win counts cells, one year",
+          "update": false,
+          "claim": true,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-11-21-paradigm-tracker",
+          "title": "The alternative paradigms tracker",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-10-learned-weather-system-beats-hres-on-91-of-its-scores",
+          "title": "Learned weather system beats HRES on 91% of its scores",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-10-where-a-weather-centres-compute-goes",
+          "title": "A third of weather compute goes to the step AI borrows",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        }
+      ],
+      "told": [],
+      "spent": 1.3281828999999998,
+      "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "0484773088295ebb.svg",
+        "file": "3d10a9f88d9e2bd8.svg",
         "width": 640,
         "height": 360,
-        "alt": "Smooth grey streamlines flow across the page and bend around a small hatched, red-filled shape, with a single spiral drifting upstream.",
-        "caption": "A continuous flow bends around one discrete thing: the seam between grid and continuum, where a digital object sits in an analog world."
+        "alt": "A large hatched, hairy body sits in a stream that bends around it; a small vermilion body with fading echoes streaks past in the upper right.",
+        "caption": "The forecast everyone pictures is the small fast body; the bulk of the work is the large one the stream bends around."
       }
     }
   ]
