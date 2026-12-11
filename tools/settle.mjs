@@ -174,6 +174,9 @@ if (hopperLines.some((line) => !/^\d{4}-\d{2}-\d{2}$/.test(String(line.added ?? 
 }
 const knownParadigms = new Set((readJson(join(LAB, "state/paradigms.json"), { paradigms: [] }).paradigms ?? []).map((p) => p.id));
 const hopper = new Map();
+// Shares can point at the same link as an earlier one, and the merge below
+// keeps one share id per link, so which shares reached the hopper is counted here.
+const sharesInHopper = new Set();
 for (const line of hopperLines) {
   const problem = !/^https?:\/\//.test(String(line.url ?? "")) ? "has no http(s) link"
     : !String(line.title ?? "").trim() && !hopper.has(line.url) ? "has no title"
@@ -181,6 +184,7 @@ for (const line of hopperLines) {
     : labIdIn(`<p>${line.title ?? ""} ${line.why ?? ""}</p>`) ? `says "${labIdIn(`<p>${line.title ?? ""} ${line.why ?? ""}</p>`)}", which readers can't look up`
     : null;
   if (problem) { report.push(`- A hopper line ${problem}, so it isn't shown: ${JSON.stringify(line).slice(0, 120)}`); continue; }
+  if (line.share) sharesInHopper.add(String(line.share));
   const before = hopper.get(line.url) ?? { added: line.added ?? run.date, used_in: [], paradigms: [] };
   hopper.set(line.url, {
     ...before,
@@ -193,7 +197,7 @@ for (const line of hopperLines) {
 // put it in the hopper or said why not (`disregarded`): the bar for leaving
 // out what the PI chose to send is high, so leaving one out takes a reason.
 const steerLines = readJsonl(join(LAB, "state/steers.jsonl"));
-const shareInHopper = (slug) => [...hopper.values()].some((h) => h.share === slug);
+const shareInHopper = (slug) => sharesInHopper.has(slug);
 const handled = new Set(steerLines.filter((line) => {
   if (!String(line.steer ?? "").startsWith("share:")) return true;
   if (String(line.disregarded ?? "").trim() || shareInHopper(line.steer.slice(6))) return true;

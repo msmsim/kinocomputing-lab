@@ -106,18 +106,23 @@ test("shares from Subset: waiting in reading/, briefed like takes, offered again
 
     // Left out only with a reason.
     writeFileSync(join(w.lab, "reading/501-ash-bees.html"), '<main>\n<p class="source"><a href="https://example.org/spam">Off topic ↗</a></p>\n</main>\n');
+    // A second share of a link already in the hopper.
+    writeFileSync(join(w.lab, "reading/502-ash-owls.html"), '<main>\n<p class="source"><a href="https://example.org/chip?a=1&amp;b=2">A new photonic chip ↗</a></p>\n</main>\n');
     w.commit();
     w.node(w.lab, ["tools/prepare.mjs"], "2026-11-23T02:00:00Z");
-    writeFileSync(join(w.lab, "state/steers.jsonl"), `${read("state/steers.jsonl")}${JSON.stringify({ steer: "share:501-ash-bees", action: "left out", disregarded: "A product page, nothing to read." })}\n`);
+    writeFileSync(join(w.lab, "state/steers.jsonl"), `${read("state/steers.jsonl")}${JSON.stringify({ steer: "share:501-ash-bees", action: "left out", disregarded: "A product page, nothing to read." })}\n${JSON.stringify({ steer: "share:502-ash-owls", action: "same chip as 500" })}\n`);
+    writeFileSync(join(w.lab, "state/hopper.jsonl"), `${read("state/hopper.jsonl")}${JSON.stringify({ url: "https://example.org/chip?a=1&b=2", title: "A new photonic chip", why: "Shared again.", share: "502-ash-owls" })}\n`);
     w.node(w.lab, ["tools/settle.mjs"], "2026-11-23T03:00:00Z");
     assert.equal(JSON.parse(read("state/seen.json")).takes["share:501-ash-bees"], 1, "disregarded, with a reason, counts as handled");
+    assert.equal(JSON.parse(read("state/seen.json")).takes["share:502-ash-owls"], 1, "a second share of the same link counts as handled");
+    assert.ok(!/share:500-amber-owls was recorded but/.test(read("MORNING.md")), "and so does the first, though the list keeps one entry per link");
     w.commit();
     assert.ok(!read("state/tonight.md").includes("share:500-amber-owls"), "handled once, gone");
 
     // A link keeps the day it came in, however many nights later the list is rebuilt.
     const later = JSON.parse(readFileSync(join(w.kino, "notes/_hopper.json"), "utf8"));
     assert.deepEqual([...new Set(later.items.map((i) => i.added))], ["2026-11-22"]);
-    assert.ok(read("state/hopper.jsonl").trim().split("\n").every((l) => JSON.parse(l).added === "2026-11-22"), "stamped once, in the lab's own file");
+    assert.deepEqual(read("state/hopper.jsonl").trim().split("\n").map((l) => JSON.parse(l).added), ["2026-11-22", "2026-11-22", "2026-11-22", "2026-11-23"], "stamped once, in the lab's own file, the re-share on its own day");
     assert.ok(!read("published/lab-2026-11-23-brief.md").includes("New in Reading"), "nothing new on the 23rd");
 
     // The brief names five of the day's links, the picked ones first, and counts the rest.
