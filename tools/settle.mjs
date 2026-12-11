@@ -348,6 +348,13 @@ for (const { file, name, data, body } of parsed) {
     reject(file, `— a paradigm entry names its paradigm, and "${data.paradigm ?? ""}" isn't one on the tracker's list`);
     continue;
   }
+  // Paradigm entries are fragments the tracker quotes: past the limit, one is
+  // held back to be cut (the guide below it only earns a mention).
+  const limit = config.publish.paradigm_chars_limit;
+  if (data.kind === "paradigm" && limit && body.trim().length > limit) {
+    reject(file, `— a paradigm entry of ${body.trim().length} characters, over the ${limit}-character limit: cut it (aim for about ${config.publish.paradigm_chars_guide ?? limit})`);
+    continue;
+  }
   if (earlierToday + count + claims >= config.publish.max_notes_per_day) {
     reject(file, `— over the ${config.publish.max_notes_per_day}-note daily limit`);
     continue;
@@ -411,9 +418,9 @@ for (const { file, name, data, body } of parsed) {
   if (data.kind === "paradigm") looked.add(data.paradigm);
   // Out now, so an earlier version held back is no longer owed.
   rmSync(join(rejected, file), { force: true });
-  // Length is a guide, not a limit: a long entry goes out, and is mentioned.
+  // Between the guide and the limit, a long entry goes out, and is mentioned.
   const guide = config.publish.paradigm_chars_guide;
-  if (data.kind === "paradigm" && guide && body.trim().length > guide) report.push(`- ${name} is a paradigm entry of ${body.trim().length} characters; the guide is ${guide}. Published as it is.`);
+  if (data.kind === "paradigm" && guide && body.trim().length > guide) report.push(`- ${name} is a paradigm entry of ${body.trim().length} characters; the guide is ${guide}, the limit ${config.publish.paradigm_chars_limit ?? "none"}. Published as it is.`);
 }
 // Paradigms the shift worked on: those published, and those whose entry was
 // held back. The promises about how a paradigm is searched cover both.

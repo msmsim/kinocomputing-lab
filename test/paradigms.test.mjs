@@ -40,7 +40,8 @@ test("paradigm rotation: tonight's paradigms in the briefing; entries publish as
 
     write("outbox/lab-2026-11-21-paradigm-photonic.md", "---\nkind: paradigm\nparadigm: photonic\n---\n\n**Photonic computing**\n\nLight does the linear algebra. Nothing measured has moved since the round-up.\n");
     write("outbox/lab-2026-11-21-paradigm-nowhere.md", "---\nkind: paradigm\nparadigm: nowhere\n---\n\n**Nowhere**\n\nNot on the list.\n");
-    write("outbox/lab-2026-11-21-paradigm-long.md", `---\nkind: paradigm\nparadigm: reversible\n---\n\n**Long**\n\n${"word ".repeat(400)}\n`);
+    write("outbox/lab-2026-11-21-paradigm-long.md", `---\nkind: paradigm\nparadigm: reversible\n---\n\n**Long**\n\n${"word ".repeat(340)}\n`);
+    write("outbox/lab-2026-11-21-paradigm-too-long.md", `---\nkind: paradigm\nparadigm: dna-molecular\n---\n\n**Too long**\n\n${"word ".repeat(420)}\n`);
     write("outbox/lab-2026-11-21-paradigm-voiced.md", "---\nkind: paradigm\nparadigm: quantum\nvoice: concrete\n---\n\n**Voiced**\n\nIn a voice.\n");
     write("outbox/lab-2026-11-21-shelfless.md", "---\nkind: notebook\nsection: gossip\n---\n\n**Shelfless**\n\nNo such section.\n");
     write("outbox/lab-2026-11-21-tracker.md", "---\nkind: notebook\nsection: tracker\n---\n\n**The tracker**\n\nWhat it is.\n\n![[lab-2026-11-21-paradigm-photonic]]\n");
@@ -75,13 +76,15 @@ test("paradigm rotation: tonight's paradigms in the briefing; entries publish as
     ], "every paradigm, with its entry when it has one");
     const morning = read("MORNING.md");
     assert.match(morning, /Not published: lab-2026-11-21-paradigm-nowhere — a paradigm entry names its paradigm, and "nowhere" isn't one/);
-    assert.match(morning, /- lab-2026-11-21-paradigm-long is a paradigm entry of \d+ characters; the guide is 1500\. Published as it is\./);
+    assert.match(morning, /- lab-2026-11-21-paradigm-long is a paradigm entry of \d+ characters; the guide is 1500, the limit 2000\. Published as it is\./);
+    assert.match(morning, /Not published: lab-2026-11-21-paradigm-too-long — a paradigm entry of 2\d{3} characters, over the 2000-character limit: cut it \(aim for about 1500\)/);
+    assert.ok(!existsSync(join(w.kino, "notes/lab-2026-11-21-paradigm-too-long.html")), "over the limit, held back");
     assert.ok(!/lab-2026-11-21-paradigm-photonic is a paradigm entry of/.test(morning), "one within the guide isn't mentioned");
     assert.ok(existsSync(join(w.kino, "notes/lab-2026-11-21-paradigm-long.html")), "a long entry goes out");
     const brief = read("published/lab-2026-11-21-brief.md");
     assert.match(brief, /\[photonics\]\(https:\/\/www\.kinocomputing\.com\/lab-2026-11-21-paradigm-photonic\) and quantum \(held back by the publishing checks\)\./, "the brief links only what's out");
     const lensCheck = read("state/promises.jsonl").trim().split("\n").map((l) => JSON.parse(l)).find((l) => l.id === "regional-lens");
-    if (lensCheck) assert.match(lensCheck.detail, /for 3 paradigms looked at/, "one held back counts as looked at");
+    if (lensCheck) assert.match(lensCheck.detail, /for 4 paradigms looked at/, "those held back count as looked at");
     else assert.fail("the regional lens wasn't checked");
     assert.match(morning, /Not published: lab-2026-11-21-paradigm-voiced is a paradigm in a voice/);
     assert.match(morning, /Not published: lab-2026-11-21-shelfless asks for the section "gossip", which the site doesn't have/);
@@ -190,6 +193,33 @@ test("a Sunday: the week in review first, then the deep dive or roundtable on th
 
     w.node(w.lab, ["tools/prepare.mjs"], "2026-12-06T05:07:00Z", { LAB_SHIFT: "2" });
     assert.match(read("state/tonight.md"), /## Sunday 2, shift 2: the roundtable\n\nThe roundtable: all five voices on one question orthogonal to the week, each turn written by the `voice` subagent in that voice\. Positions of at most 150 words, rebuttals of at most 120, the crux in at most 100, and a bet each of at most 80/);
+  } finally {
+    w.dispose();
+  }
+});
+
+test("paradigm rotation: the briefing gives each paradigm a citation trail to run first, from a paper its entry cites", async () => {
+  const w = makeWorld();
+  const read = (p) => readFileSync(join(w.lab, p), "utf8");
+  try {
+    w.publish("2026-11-20T00:00:00Z");
+    writeFileSync(join(w.lab, "state/paradigms.json"), JSON.stringify({ paradigms: [
+      { id: "photonic", name: "Photonic", group: "G", last_checked: "2026-11-15" },
+      { id: "quantum", name: "Quantum", group: "G", last_checked: "2026-11-15" },
+    ] }));
+    writeFileSync(join(w.lab, "published/lab-2026-11-15-paradigm-photonic.md"), `---\nkind: paradigm\nparadigm: photonic\n---\n\n**Photonic**\n\nData ([Zenodo](https://doi.org/10.5281/zenodo.1)); a chip ([Lee](https://doi.org/10.1038/s41586-026-0002-y)); a preprint (https://arxiv.org/abs/2611.00009). ${"word ".repeat(400)}\n`);
+    writeFileSync(join(w.lab, "published/lab-2026-11-15-paradigm-quantum.md"), "---\nkind: paradigm\nparadigm: quantum\n---\n\n**Quantum**\n\nNothing linked.\n");
+    w.commit();
+    w.node(w.lab, ["tools/prepare.mjs"], "2026-11-21T02:00:00Z");
+    const tonight = read("state/tonight.md");
+    assert.match(tonight, /The citation trail is the one most often skipped, so run it first/);
+    assert.match(tonight, /its note is `lab-2026-11-15-paradigm-photonic`, to update\. It is 2\d{3} characters, over the 2000-character limit: the update must cut it \(aim for about 1500\), or it is held back\./);
+    assert.match(tonight, /\*\*Photonic\*\*[^\n]*\n  Citation trail: `node tools\/search\.mjs openalex-cites 10\.1038\/s41586-026-0002-y --since 2026-11-15` \(or from `10\.48550\/arXiv\.2611\.00009`\)\./);
+    writeFileSync(join(w.lab, "state/paradigms.json"), JSON.stringify({ paradigms: [{ id: "quantum", name: "Quantum", group: "G", last_checked: "2026-11-15" }] }));
+    w.commit();
+    w.node(w.lab, ["tools/prepare.mjs"], "2026-11-22T02:00:00Z");
+    assert.ok(!/over the 2000-character limit/.test(read("state/tonight.md")), "a short entry isn't told to cut");
+    assert.match(read("state/tonight.md"), /\*\*Quantum\*\*[^\n]*\n  Citation trail: from the best paper your first search finds/, "an entry that links no paper");
   } finally {
     w.dispose();
   }

@@ -127,3 +127,15 @@ export function sundayPlan(date, sunday) {
     voice: deepDive && voices.length ? voices[(n / 2) % voices.length] : null,
   };
 }
+
+/**
+ * Papers a note cites that a citation trail can start from, as ids
+ * `openalex-cites` takes: DOIs (not Zenodo's, which are data and code), and
+ * arXiv papers by their DataCite DOI. The first three, in order.
+ */
+export function trailPapers(text) {
+  const ids = [...String(text).matchAll(/doi\.org\/(10\.\d{4,9}\/[^\s)\]>"]+)|arxiv\.org\/(?:abs|pdf)\/(\d{4}\.\d{4,5})/gi)]
+    .map((m) => (m[1] ? m[1].replace(/[.,;]+$/, "") : `10.48550/arXiv.${m[2]}`))
+    .filter((id) => !id.startsWith("10.5281/"));
+  return [...new Set(ids)].slice(0, 3);
+}

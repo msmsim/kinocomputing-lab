@@ -17,7 +17,8 @@
     "name_pattern": "^lab-\\d{4}-\\d{2}-\\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$",
     "max_claims_per_night": 4,
     "max_claim_chars": 1000,
-    "paradigm_chars_guide": 1500
+    "paradigm_chars_guide": 1500,
+    "paradigm_chars_limit": 2000
   },
   "kinocomputing": {
     "origin": "https://www.kinocomputing.com/",

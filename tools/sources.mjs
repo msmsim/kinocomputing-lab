@@ -271,7 +271,9 @@ export async function searchMore(source, query, { n = 10, since = null, recent =
     }
     case "openalex-cites": {
       const id = await openalexId(query, fetch);
-      const body = need(await request(`https://api.openalex.org/works?filter=cites:${id}&per-page=${n}&sort=cited_by_count:desc`, { fetch }), "OpenAlex");
+      // With --since, what came after: citing works from then, newest first.
+      const from = since ? `,from_publication_date:${/^\d{4}$/.test(String(since)) ? `${since}-01-01` : since}` : "";
+      const body = need(await request(`https://api.openalex.org/works?filter=cites:${id}${from}&per-page=${n}&sort=${since ? "publication_date" : "cited_by_count"}:desc`, { fetch }), "OpenAlex");
       return (body.results ?? []).map(parseOpenAlexWork);
     }
     case "openalex-refs": {

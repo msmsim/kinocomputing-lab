@@ -9,7 +9,7 @@ import { execFileSync, spawnSync } from "node:child_process";
 import { appendFileSync, cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { allowance, frontMatter, KINO, LAB, regionFor, rotation, sundayPlan } from "../tools/lib.mjs";
+import { allowance, frontMatter, KINO, LAB, regionFor, rotation, sundayPlan, trailPapers } from "../tools/lib.mjs";
 import { labChanges, siteChanges, siteShipped } from "../tools/week.mjs";
 import * as sources from "../tools/sources.mjs";
 import { checkImage, sketch } from "../tools/figure.mjs";
@@ -558,4 +558,23 @@ test("emphases: a malformed file is named, not used; Matt's order; the week is s
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
+});
+
+test("citation trails: the papers an entry cites, ready for openalex-cites; --since gives what came after, newest first", async () => {
+  assert.deepEqual(trailPapers([
+    "A result ([Kim 2026](https://doi.org/10.1038/s41586-026-0001-x)).",
+    "Its data ([Zenodo](https://doi.org/10.5281/zenodo.23001541)).",
+    "A preprint (https://arxiv.org/abs/2611.01234v2) and the same result again: https://doi.org/10.1038/s41586-026-0001-x.",
+    "Two more: https://doi.org/10.3389/frai.2026.1800219, https://doi.org/10.1145/3857370",
+  ].join("\n")), ["10.1038/s41586-026-0001-x", "10.48550/arXiv.2611.01234", "10.3389/frai.2026.1800219"], "Zenodo's left out, repeats once, the first three");
+  assert.deepEqual(trailPapers("No links at all."), []);
+
+  const urls = [];
+  const fetch = async (url) => { urls.push(url); return { ok: true, status: 200, json: async () => (url.includes("/works/doi:") ? { id: "https://openalex.org/W42" } : { results: [] }) }; };
+  await sources.searchMore("openalex-cites", "10.1038/x", { fetch, since: "2026-11-28" });
+  assert.match(urls[1], /filter=cites:W42,from_publication_date:2026-11-28&per-page=10&sort=publication_date:desc/);
+  await sources.searchMore("openalex-cites", "W42", { fetch, since: "2025" });
+  assert.match(urls[2], /from_publication_date:2025-01-01/);
+  await sources.searchMore("openalex-cites", "W42", { fetch });
+  assert.match(urls[3], /filter=cites:W42&per-page=10&sort=cited_by_count:desc/, "without --since, the most cited");
 });

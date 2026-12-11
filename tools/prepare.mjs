@@ -10,7 +10,7 @@
 
 import { readdirSync, readFileSync, renameSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
-import { LAB, allowance, dayOf, frontMatter, json, now, readJson, readJsonl, regionFor, rotation, sundayPlan } from "./lib.mjs";
+import { LAB, allowance, dayOf, frontMatter, json, now, readJson, readJsonl, regionFor, rotation, sundayPlan, trailPapers } from "./lib.mjs";
 import { weekInReview } from "./week.mjs";
 import { briefingSection, coverage, currentOn, leading, readEmphases } from "./emphases.mjs";
 import { missionOf } from "./mission.mjs";
@@ -306,11 +306,21 @@ const lines = [
   "## Tonight's paradigms",
   "",
   ...(tonightParadigms.length ? [
-    `The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every ${config.paradigms.cycle_days} days:`,
+    `The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every ${config.paradigms.cycle_days} days. Each pass owes one search of every kind (AGENT.md, "Where to look"). The citation trail is the one most often skipped, so run it first: the command under each paradigm follows a paper its entry already cites.`,
     "",
-    ...tonightParadigms.map((p) => {
+    ...tonightParadigms.flatMap((p) => {
       const note = paradigmNote(p.id);
-      return `- **${p.name}** (\`${p.id}\`, ${p.group}): ${p.last_checked ? `last looked at ${p.last_checked}, so search from then` : "never looked at: a first pass, from the round-up's entry"}; ${note ? `its note is \`${note}\`, to update` : "no note yet, so this is its first"}.`;
+      const text = note ? readFileSync(join(LAB, "published", `${note}.md`), "utf8") : "";
+      const trail = trailPapers(text);
+      const length = note ? frontMatter(text).body.trim().length : 0;
+      const limit = config.publish.paradigm_chars_limit;
+      const cut = limit && length > limit ? ` It is ${length} characters, over the ${limit}-character limit: the update must cut it (aim for about ${config.publish.paradigm_chars_guide ?? limit}), or it is held back.` : "";
+      return [
+        `- **${p.name}** (\`${p.id}\`, ${p.group}): ${p.last_checked ? `last looked at ${p.last_checked}, so search from then` : "never looked at: a first pass, from the round-up's entry"}; ${note ? `its note is \`${note}\`, to update` : "no note yet, so this is its first"}.${cut}`,
+        trail.length
+          ? `  Citation trail: \`node tools/search.mjs openalex-cites ${trail[0]}${p.last_checked ? ` --since ${p.last_checked}` : ""}\`${trail.length > 1 ? ` (or from ${trail.slice(1).map((t) => `\`${t}\``).join(", ")})` : ""}.`
+          : "  Citation trail: from the best paper your first search finds (`openalex-cites` or `s2-cites`).",
+      ];
     }),
     "",
   ] : ["None: `state/paradigms.json` is empty.", ""]),

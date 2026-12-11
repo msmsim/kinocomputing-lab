@@ -631,6 +631,10 @@ preprint servers. `--recent` sorts newest first; quote phrases.
 **Citation trails** (the foundations audit, a claim's origin, what came
 after a result): `openalex-cites` and `openalex-refs` take a W… id or a
 DOI; `s2-cites` and `s2-refs` take `arXiv:…`, `DOI:…` or an S2 id.
+`openalex-cites … --since YYYY-MM-DD` gives what cited it since then,
+newest first: for a paradigm pass, the briefing names a paper its entry
+already cites, ready to run. Run it first; it is the kind most often
+skipped.
 
 **The regional lens.** Searches drift to US institutions unless asked not
 to. The briefing names tonight's region; for each of tonight's
@@ -697,8 +701,8 @@ For each of tonight's paradigms, cheaply:
 4. **Update the working file**: what changed, organisations added, the
    scan's leads with what you checked.
 5. **Publish its entry** (`kind: paradigm`, `paradigm: <id>`): a fragment
-   of about 1,500 characters (a guide, not a limit: a longer one still
-   goes out, and the report says how long), in the lab's own voice, for a stranger: what
+   of about 1,500 characters (a guide: a longer one still goes out, and
+   the report says how long; over 2,000 it is held back to be cut), in the lab's own voice, for a stranger: what
    it is in a clause; where it stands now, measured results first, each
    with its source linked; what an outsider can use; and, when there is
    one, what the lab could test. Its first version takes a new name
