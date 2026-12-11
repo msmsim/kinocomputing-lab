@@ -1,0 +1,55 @@
+name: Watch
+
+# Matt hears when something breaks (tools/watch.mjs, roadmap r67): a lab
+# workflow that fails opens an "Alert: <workflow>" issue, or comments on the
+# open one; its next success closes it. Once a day, after the brief is due,
+# a check of the shifts, the brief, the site's workflows and the tokens'
+# expiry, and the "Lab status" issue rewritten. GitHub notifies the repo's
+# owner of each new issue and comment, by email and in its app.
+on:
+  workflow_run:
+    workflows: ["Night shift", "Release the brief", "Build shift", "Tests"]
+    types: [completed]
+  schedule:
+    - cron: "17 11 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  issues: write
+  actions: read
+
+jobs:
+  run:
+    if: github.event_name == 'workflow_run'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Alert, or close the alert
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          WORKFLOW: ${{ github.event.workflow_run.name }}
+          CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          RUN_URL: ${{ github.event.workflow_run.html_url }}
+        run: node tools/watch.mjs run
+
+  daily:
+    if: github.event_name != 'workflow_run'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: The day's check, and the status issue
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          WATCH_TOKENS: KINO_PUSH_TOKEN=${{ secrets.KINO_PUSH_TOKEN }}
+        run: node tools/watch.mjs daily

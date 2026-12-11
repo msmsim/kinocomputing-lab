@@ -189,5 +189,18 @@
       "crux_words": 100,
       "bet_words": 80
     }
+  },
+  "watch": {
+    "warn_days": 30,
+    "tokens": [
+      {
+        "name": "Claude Code's local push token",
+        "expires": "2027-02-22"
+      },
+      {
+        "name": "cron-job.org dispatch token",
+        "expires": null
+      }
+    ]
   }
 }
