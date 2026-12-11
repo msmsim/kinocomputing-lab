@@ -135,6 +135,14 @@ test("art: the brief opens with art, shown as made; how it was made is recorded,
     art("art-sun3.png", artPng("#4361ee"), {});
     shift("2026-11-21T07:00:00Z", { LAB_SHIFT: "2" });
     assert.match(read("MORNING.md"), /The day's art doesn't say how it was made/);
+    art("art-nebula.png", artPng("#560bad"), { made_with: "a Hubble image, posterised", sources: [{ url: "https://commons.wikimedia.org/wiki/File:Pillars.jpg", credit: "NASA, ESA and the Hubble Heritage Team", licence: "Public domain" }] });
+    shift("2026-11-21T07:10:00Z", { LAB_SHIFT: "2" });
+    assert.match(read("published/lab-2026-11-21-brief.md"), /"What the day felt like\. Made from: NASA, ESA and the Hubble Heritage Team \(Public domain\)\."\)/, "the credit in the caption");
+    for (const [licence, why] of [["CC BY-NC 4.0", /public domain, CC0, CC BY or CC BY-SA only/], ["All rights reserved", /public domain, CC0, CC BY or CC BY-SA only/], ["", /without its link, credit and licence/]]) {
+      art("art-bad.png", artPng("#480ca8"), { made_with: "x", sources: [{ url: "https://example.org/a.jpg", credit: "Someone", licence }] });
+      shift("2026-11-21T07:20:00Z", { LAB_SHIFT: "2" });
+      assert.match(read("MORNING.md"), why, licence);
+    }
     art("diagram.svg", "<svg/>", {});
     shift("2026-11-21T07:30:00Z", { LAB_SHIFT: "2" });
     assert.match(read("MORNING.md"), /the day's picture is art \(art-….svg or .png\)/);

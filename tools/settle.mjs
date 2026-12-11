@@ -332,6 +332,7 @@ const looked = new Set();
 // with, so a picture that repeats a recent one is named, and the briefing
 // can suggest a different kind.
 const platesPath = join(LAB, "state/plates.jsonl");
+const OPEN_LICENCE = /^(?:public domain|cc0|cc[ -]by(?:-sa)?)\b/i;
 const plateLog = readJsonl(platesPath);
 const plateSeen = new Set(plateLog.map((p) => p.file));
 const recordPlate = (note, file, bytes, { kind = "plate", madeWith = null } = {}) => {
@@ -626,7 +627,17 @@ if (existsSync(pictureDir)) {
     place(`media/${file}`, bytes, briefHeld);
     recordPlate(BRIEF, file, bytes, { kind: imageKind(meta.file), madeWith: meta.made_with });
     if (imageKind(meta.file) === "art" && !String(meta.made_with ?? "").trim()) report.push("- The day's art doesn't say how it was made (picture.json, `made_with`), so the next can't be told to make it differently.");
-    picture = { file, kind: imageKind(meta.file), width, height, alt: String(meta.alt).trim().replace(/\s+/g, " "), caption: String(meta.caption).trim().replace(/\s+/g, " ") };
+    // Art may be made from public imagery (STYLE.md, "Art"): each source
+    // linked, credited and under a licence that lets the lab change and
+    // republish it, and the credit goes into the caption.
+    const credits = (Array.isArray(meta.sources) ? meta.sources : []).map((src) => {
+      const licence = String(src?.licence ?? "").trim();
+      if (!/^https?:\/\//.test(String(src?.url ?? "")) || !String(src?.credit ?? "").trim() || !licence) throw new Error("names a source without its link, credit and licence (picture.json, `sources`)");
+      if (!OPEN_LICENCE.test(licence) || /\b(?:nc|nd)\b|non-?commercial|no ?deriv/i.test(licence)) throw new Error(`uses a source under "${licence}": public domain, CC0, CC BY or CC BY-SA only, so the lab may change and republish it`);
+      return `${String(src.credit).trim()} (${licence})`;
+    });
+    const caption = [String(meta.caption).trim(), ...(credits.length ? [`Made from: ${credits.join("; ")}.`] : [])].join(" ").replace(/\s+/g, " ");
+    picture = { file, kind: imageKind(meta.file), width, height, alt: String(meta.alt).trim().replace(/\s+/g, " "), caption };
   } catch (error) {
     report.push(`- The day's picture wasn't used: it ${error.message}.`);
   }

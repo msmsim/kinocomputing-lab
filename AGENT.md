@@ -642,7 +642,9 @@ explain the finding, but it should belong to it.
    in it, a question it opens.
 2. Make it, by any means you can run: generative code (Python with numpy,
    matplotlib or Pillow; a script writing SVG), noise, fields, particles,
-   typography, a landscape. Any palette, its own ground. Save it as
+   typography, a landscape, or public imagery worked into something new
+   where it fits (STYLE.md, "Art": openly licensed only, each credited).
+   Any palette, its own ground. Save it as
    `outbox/brief/art-….png` (up to 1600 pixels across, 2 MB) or `.svg`.
    Don't make it the way yesterday's was made: the briefing's "Pictures
    lately" says how the last ones were made, and settle names a repeat.
@@ -652,7 +654,10 @@ explain the finding, but it should belong to it.
 4. Write `outbox/brief/picture.json`: `{"file": "art-….png", "alt": "what
    it shows, for someone who can't see it", "caption": "what to see, in a
    sentence", "made_with": "how, in a few words: e.g. reaction-diffusion in
-   numpy, two inks"}`.
+   numpy, two inks", "sources": [{"url": "the image's page", "credit":
+   "who made it", "licence": "public domain | CC0 | CC BY 4.0 | CC BY-SA
+   4.0"}]}` (`sources` only when it uses someone's image: the credit goes
+   into the caption).
 
 The first shift makes one; the second may replace it with a better one
 from its own work, or leave it. Art that breaks the safety rules (a script,

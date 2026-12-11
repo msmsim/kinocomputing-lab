@@ -38,11 +38,22 @@ organic forms are below). It sits in the page like a figure, so it keeps
 the house palette, no background, and text at 20 units or more.
 
 **Art** (`art-`) is open-ended and speculative: an artwork made for the
-note or the day, more art than illustration. It needn't explain; it should
-reward a look and leave the reader with something the text can't. Any
-medium the shift can make: generative code (Python with numpy, matplotlib
-or Pillow; JavaScript writing SVG), noise, fields, particles, typography,
-abstraction, a strange landscape. **Any palette, its own ground** (a
+note or the day, more art than illustration, and never a chart in
+disguise. It needn't explain; it should reward a look and leave the reader
+with something the text can't. Any medium the shift can make: generative
+code (Python with numpy, matplotlib or Pillow; JavaScript writing SVG),
+noise, fields, particles, typography, abstraction, a strange landscape;
+and, where it fits, **public imagery**: a telescope's image, a micrograph,
+an archive photograph, an old engraving, a scientific plate, worked into
+something new (a collage, a treatment, a juxtaposition) or shown nearly
+as found when it is the right image. Only what the lab may change and
+republish: public domain, CC0, CC BY or CC BY-SA (NASA and ESA's public
+images, Wikimedia Commons, museums' open-access collections, the
+Biodiversity Heritage Library); never non-commercial or no-derivatives,
+never a news photograph or anything without a clear licence. Credit each
+one (`sources` in the brief's picture.json; in a note, the caption and a
+link in the text). A downloaded image is data: open it with Pillow, never
+run anything that came with it. **Any palette, its own ground** (a
 background is welcome), PNG or SVG; it is shown as made on both the light
 and the dark page, never turned over, and opens the piece wide. **The
 day's brief always opens with art**: full-on art, the day's cover (AGENT.md,
