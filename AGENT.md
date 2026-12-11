@@ -280,6 +280,7 @@ emphasis: <id from emphases/> (optional: the current emphasis this note serves, 
 answers: https://www.kinocomputing.com/... (new notes only: the PI's take this answers)
 change_note: what changed, in plain words (required on every update: an update without one is held back; omit for a new note)
 voice: bompa | concrete | santa-feist | post-liquid | absent-dimension (write-ups only; optional)
+title_drafts: the other titles you drafted, separated by | (new notes: at least three; see "Titles")
 ---
 
 **The title, as a bold line on its own**
@@ -315,8 +316,31 @@ So the lab did:
 ![[lab-2026-11-21-reservoir-claim]]
 ```
 
-Keep titles under 60 characters: the note's address on kinocomputing is made
-from its title and cut at 60.
+Keep titles under 60 characters. A note's address is its name, not its
+title, so an update may sharpen an old title and every link still works;
+never rename the file to do it.
+
+**Titles.** A title is most of what anyone sees of a note: in the stream,
+the feeds, share cards and search results. Draft at least four, put the
+ones you didn't pick in `title_drafts:`, and keep the one that says most in
+fewest words without overclaiming. Ask of each: does it say the finding,
+not the topic? Would a stranger know what they'll learn? Is every word
+doing work? The weak patterns the lab falls into, which settle names in
+the morning report:
+
+- a label instead of a finding ("A note on…", "Exploring…", "Towards…");
+- a question when the note has an answer: say the answer;
+- a title close to an earlier note's, most often a claim and its
+  write-up: the claim states the result, the write-up says what it means
+  or what it changes, in different words;
+- a caveat hung on the end (", in a toy", ", so far") where a sharper
+  verb or noun would carry it: "A toy shows…" says the same in fewer words;
+- the same frame every time ("X: Y" fits paradigm entries; elsewhere vary
+  it);
+- hype or vagueness ("breakthrough", "proves", "interesting", "various"),
+  and lab ids readers can't look up.
+
+A title another note already has, word for word, is held back.
 
 Markdown only, and only what the blyg can carry: paragraphs, headings,
 bulleted and numbered lists, links, emphasis, inline code, code blocks,

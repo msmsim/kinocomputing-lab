@@ -31,6 +31,7 @@ import { dueAt, hold, release } from "./release.mjs";
 import { itemsOf, shippedFor } from "./shipped.mjs";
 import { currentOn, forSite, readEmphases } from "./emphases.mjs";
 import { missionOf } from "./mission.mjs";
+import { titleProblems } from "./titles.mjs";
 import { KINDS, checkPromises, escalated, readHeldBack, readLedger, WHAT as PROMISED } from "./promises.mjs";
 
 const ORIGIN = readJson(join(LAB, "config/lab.json")).kinocomputing.origin;
@@ -325,6 +326,9 @@ const out = [];
 const paradigmsPath = join(LAB, "state/paradigms.json");
 const tracker = readJson(paradigmsPath, { paradigms: [] });
 const looked = new Set();
+// Every published note's title, for the title checks (tools/titles.mjs);
+// tonight's join it as they go out.
+const titled = existsSync(join(LAB, "published")) ? readdirSync(join(LAB, "published")).filter((f) => f.endsWith(".md") && !/-brief\.md$/.test(f)).map((f) => ({ name: f.replace(/\.md$/, ""), title: titleOf(readFileSync(join(LAB, "published", f), "utf8")) ?? "" })) : [];
 for (const { file, name, data, body } of parsed) {
   const claim = data.kind === "claim";
   if (!pattern.test(name) && !isPublished(name)) { reject(file, "— not a lab note name"); continue; }
@@ -348,6 +352,11 @@ for (const { file, name, data, body } of parsed) {
     reject(file, `— a paradigm entry names its paradigm, and "${data.paradigm ?? ""}" isn't one on the tracker's list`);
     continue;
   }
+  // Titles (r90): one another note already has is held back; the rest of
+  // what the checks find is mentioned, and the note goes out.
+  const title = titleOf(body);
+  const titleCheck = titleProblems(title, { name, others: titled, drafts: data.title_drafts, kind: data.kind, update: isPublished(name) });
+  if (titleCheck.refuse) { reject(file, titleCheck.refuse); continue; }
   // Paradigm entries are fragments the tracker quotes: past the limit, one is
   // held back to be cut (the guide below it only earns a mention).
   const limit = config.publish.paradigm_chars_limit;
@@ -415,6 +424,10 @@ for (const { file, name, data, body } of parsed) {
   else count += 1;
   summary.push(`${update ? "updated" : "published"} ${name}`);
   out.push({ name, title: titleOf(body) ?? name, update, claim, paradigm: data.kind === "paradigm" });
+  if (titleCheck.notes.length) report.push(`- ${name}'s title "${title}" ${titleCheck.notes.join("; ")} (AGENT.md, "Titles").`);
+  const known = titled.find((t) => t.name === name);
+  if (known) known.title = title ?? "";
+  else titled.push({ name, title: title ?? "" });
   if (data.kind === "paradigm") looked.add(data.paradigm);
   // Out now, so an earlier version held back is no longer owed.
   rmSync(join(rejected, file), { force: true });
