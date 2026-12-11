@@ -24,7 +24,7 @@ import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { appendFileSync, cpSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { KINO, LAB, frontMatter, json, now, readJson, readJsonl, sundayPlan } from "./lib.mjs";
+import { KINO, LAB, frontMatter, json, now, paradigmListChange, readJson, readJsonl, sundayPlan } from "./lib.mjs";
 import { labIdIn, renderNote } from "./render.mjs";
 import { checkImage, imageKind, plateMarks, repeats } from "./figure.mjs";
 import { dueAt, hold, release } from "./release.mjs";
@@ -324,6 +324,21 @@ const earlierShifts = dayBefore?.date === run.date ? (dayBefore.shifts ?? []).fi
 const earlierToday = earlierShifts.reduce((n, s) => n + (s.out ?? []).length, 0);
 const out = [];
 const paradigmsPath = join(LAB, "state/paradigms.json");
+// The list itself may change, at the monthly review (AGENT.md, "The list
+// itself"): checked against the list as committed, put back if it's wrong.
+{
+  let committed = null;
+  try { committed = JSON.parse(execFileSync("git", ["show", "HEAD:state/paradigms.json"], { cwd: LAB, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] })); } catch { /* none committed yet */ }
+  if (committed && existsSync(paradigmsPath)) {
+    let current = null;
+    try { current = JSON.parse(readFileSync(paradigmsPath, "utf8")); } catch { /* unreadable: put back below */ }
+    const { problems, changes } = current ? paradigmListChange(committed, current) : { problems: ["it isn't JSON"], changes: [] };
+    if (problems.length) {
+      writeFileSync(paradigmsPath, json(committed));
+      report.push(`- The paradigm list was put back as it was: ${problems.join("; ")} (AGENT.md, "The list itself").`);
+    } else if (changes.length) report.push(`- The paradigm list changed: ${changes.join("; ")}.`);
+  }
+}
 const tracker = readJson(paradigmsPath, { paradigms: [] });
 const looked = new Set();
 // Every published note's title, for the title checks (tools/titles.mjs);
@@ -477,7 +492,7 @@ if ((tracker.paradigms ?? []).length) {
     if (data.kind === "paradigm" && data.paradigm) entryOf.set(data.paradigm, file.replace(/\.md$/, ""));
   }
   const groups = [];
-  for (const p of tracker.paradigms) {
+  for (const p of tracker.paradigms.filter((x) => !x.retired)) {
     let group = groups.find((g) => g.name === p.group);
     if (!group) groups.push(group = { name: p.group, paradigms: [] });
     group.paradigms.push({ id: p.id, name: p.name, last_checked: p.last_checked ?? null, entry: entryOf.get(p.id) ?? null });

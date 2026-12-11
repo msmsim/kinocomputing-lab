@@ -89,6 +89,11 @@
     "test": "claims are fragments, write-ups are threads that quote them and the PI, and a moved claim makes its write-up stale",
     "site": "9bb01ce23dc6"
   },
+  "a paradigm may vanish from the list": {
+    "file": "test/paradigm-list.test.mjs",
+    "test": "the list: added and retired with reasons, never deleted; a retired paradigm leaves the rotation",
+    "site": "7f6d0d0d569d"
+  },
   "a price counted as maths": {
     "file": "test/promises.test.mjs",
     "test": "maths: two notes in seven days, as the site would draw it; a price or code isn't maths; not behind before a week has passed",
@@ -98,6 +103,11 @@
     "file": "test/pictures.test.mjs",
     "test": "pictures: settle records each plate, names a repeat; the briefing shows the last ones and suggests a kind",
     "site": "9a9e562e8f80"
+  },
+  "a retired paradigm still comes round": {
+    "file": "test/paradigm-list.test.mjs",
+    "test": "the list: added and retired with reasons, never deleted; a retired paradigm leaves the rotation",
+    "site": "65c589172d60"
   },
   "a settled shift runs again": {
     "file": "test/unit.test.mjs",

@@ -793,6 +793,33 @@ Each pass also asks what **founding stories** the paradigm leans on (the
 scan's `founding_claims`): add any new ones to the foundations ledger
 ("The foundations audit").
 
+
+### The list itself
+
+Once a month, on the first shift the briefing says it's due, look at the
+list rather than its entries, so the lab doesn't harden on one taxonomy and
+miss what's coming:
+
+1. **The list.** Read `state/paradigms.json` and the tracker. Should
+   anything be added (a paradigm the round-up missed or that has emerged),
+   merged, split, or retired (gone quiet, absorbed by another)?
+2. **The spaces between.** Search for hybrids and gaps nobody is tracking:
+   pairs of paradigms (photonic reservoirs, analog neuromorphic chips,
+   living substrates trained like neural networks), and work that fits no
+   group. A citation trail from the best paper in a gap; the regional lens;
+   Exa's research agent once, if it's on.
+3. **Change the list, with reasons.** A new paradigm is a line in
+   `state/paradigms.json` with `id`, `name`, `group`, `added` (today) and
+   `why` (one sentence), and `last_checked: null`, so the rotation picks it
+   up first. To retire one, give it `retired` (today) and `why`: it stays on
+   record and leaves the rotation and the tracker. Merge or split by
+   retiring and adding. Never delete a line; settle puts back a list that
+   breaks these rules, and reports every change.
+4. **Record the review**: a `## YYYY-MM` section in
+   `audits/paradigm-list.md`, saying what you considered, what changed and
+   why, and the gaps you found, with sources. If the gaps or changes would
+   interest a reader, publish a short notebook note in the tracker section
+   (`section: tracker`) too. The lab promises the review every month.
 ## The foundations audit
 
 Two standing debts, paid down a little every night there's room, the way a

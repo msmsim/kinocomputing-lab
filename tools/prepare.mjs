@@ -11,6 +11,7 @@
 import { readdirSync, readFileSync, renameSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { COMPOSITIONS, nextComposition } from "./figure.mjs";
+import { REVIEWS_FROM, reviewedIn } from "./promises.mjs";
 import { LAB, allowance, dayOf, frontMatter, json, now, readJson, readJsonl, regionFor, rotation, sundayPlan, trailPapers } from "./lib.mjs";
 import { weekInReview } from "./week.mjs";
 import { briefingSection, coverage, currentOn, leading, readEmphases } from "./emphases.mjs";
@@ -341,6 +342,12 @@ const lines = [
     }),
     "",
   ] : ["None: `state/paradigms.json` is empty.", ""]),
+  ...(SHIFT === 1 && !SUNDAY && today >= REVIEWS_FROM && !reviewedIn(LAB, today.slice(0, 7)) ? [
+    "## The list itself: this month's review",
+    "",
+    `Once a month the first shift looks at the list, not just its entries (AGENT.md, "The list itself"): what to add, merge, split or retire, and what lives in the spaces between paradigms that nobody tracks. It's due for ${today.slice(0, 7)}. The list has ${paradigmList.filter((p) => !p.retired).length} paradigms in ${new Set(paradigmList.filter((p) => !p.retired).map((p) => p.group)).size} groups${paradigmList.some((p) => p.retired) ? `, and ${paradigmList.filter((p) => p.retired).length} retired` : ""}.`,
+    "",
+  ] : []),
   "## The PI's takes and shares",
   "",
   ...(steers.length ? steers.flatMap((s) => [

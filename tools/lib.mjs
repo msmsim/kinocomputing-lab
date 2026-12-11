@@ -71,7 +71,10 @@ export function allowance(budget, spends, today, start) {
  * `cycleDays`, taking those looked at longest ago, never-looked-at first,
  * ties in the tracker's own order.
  */
-export function rotation(paradigms, cycleDays) {
+export function rotation(all, cycleDays) {
+  // A retired paradigm (the monthly review, AGENT.md "The list itself") stays
+  // on record but comes round no more.
+  const paradigms = all.filter((p) => !p.retired);
   if (!paradigms.length) return [];
   const perNight = Math.ceil(paradigms.length / Math.max(1, cycleDays));
   return paradigms
@@ -138,4 +141,38 @@ export function trailPapers(text) {
     .map((m) => (m[1] ? m[1].replace(/[.,;]+$/, "") : `10.48550/arXiv.${m[2]}`))
     .filter((id) => !id.startsWith("10.5281/"));
   return [...new Set(ids)].slice(0, 3);
+}
+
+/**
+ * A change to the paradigm list (state/paradigms.json), checked against the
+ * list as committed: ids unique and plain, each with a name and a group; a
+ * new one says when and why it was added; a retired one says why; none
+ * vanishes (retire it instead). Returns { problems, changes }: lines for the
+ * report.
+ */
+export function paradigmListChange(before, after) {
+  const problems = [];
+  const changes = [];
+  const was = new Map((before?.paradigms ?? []).map((p) => [p.id, p]));
+  const now = after?.paradigms;
+  if (!Array.isArray(now)) return { problems: ["it isn't a list of paradigms"], changes };
+  const seen = new Set();
+  for (const p of now) {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(p?.id ?? ""))) { problems.push(`"${p?.id}" isn't a plain id`); continue; }
+    if (seen.has(p.id)) problems.push(`${p.id} is listed twice`);
+    seen.add(p.id);
+    if (!String(p.name ?? "").trim() || !String(p.group ?? "").trim()) problems.push(`${p.id} has no name or group`);
+    const old = was.get(p.id);
+    if (!old) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(String(p.added ?? "")) || !String(p.why ?? "").trim()) problems.push(`${p.id} is new without \`added\` (a date) and \`why\``);
+      else changes.push(`added ${p.name} (${p.group}): ${p.why}`);
+    }
+    if (p.retired && !old?.retired) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(String(p.retired)) || !String(p.why ?? "").trim()) problems.push(`${p.id} is retired without a date and \`why\``);
+      else changes.push(`retired ${p.name}: ${p.why}`);
+    }
+    if (old?.retired && !p.retired) changes.push(`brought back ${p.name}`);
+  }
+  for (const id of was.keys()) if (!seen.has(id)) problems.push(`${id} was taken off the list; retire it instead, with a reason`);
+  return { problems, changes };
 }

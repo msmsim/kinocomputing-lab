@@ -27,6 +27,13 @@ export const MATHS_WEEKLY = 2;
 export const FIGURE_SHARE = 1 / 3;
 /** That promise began on this day. */
 export const FIGURES_FROM = "2026-12-12";
+/** The monthly review of the paradigm list began on this day. */
+export const REVIEWS_FROM = "2026-12-12";
+/** Whether the paradigm list was reviewed in `month` (YYYY-MM): a section for it in audits/paradigm-list.md. */
+export const reviewedIn = (lab, month) => {
+  const path = join(lab, "audits/paradigm-list.md");
+  return existsSync(path) && new RegExp(`^## ${month}\\b`, "m").test(readFileSync(path, "utf8"));
+};
 /** Both began on this day: notes from before it don't count for or against them. */
 export const PICTURES_FROM = "2026-11-30";
 
@@ -48,6 +55,7 @@ export const PROMISES = [
   { id: "images", what: `at least ${IMAGE_SHARE * 100}% of the notebooks, experiments and analyses in any seven days carry a figure or a plate`, when: "daily" },
   { id: "figures", what: `at least a third of the notebooks, experiments and analyses in any seven days carry a chart, a table or a diagram`, when: "daily" },
   { id: "maths", what: `at least ${MATHS_WEEKLY} notes in any seven days put a quantity or a relation as maths`, when: "daily" },
+  { id: "paradigm-review", what: "the list of paradigms is reviewed, and the spaces between them searched, each month", when: "monthly" },
   { id: "visibility-check", what: "the monthly visibility check is done in the month's first shift", when: "monthly" },
 ];
 export const WHAT = Object.fromEntries(PROMISES.map((p) => [p.id, p.what]));
@@ -146,6 +154,13 @@ export const CHECKS = {
     // A count over seven days can't be behind before it has had seven.
     if (days(date, PICTURES_FROM) < 6) return null;
     return { outcome: "missed", detail, owed: `Maths: tonight's notes, wherever a quantity, a rate, a bound or a relation is the point, put it as a formula (\`$…$\` inline, \`$$…$$\` displayed) and say in words what it says (AGENT.md, "Maths when it helps"). ${MATHS_WEEKLY - using} more this week keeps the promise.` };
+  },
+  "paradigm-review": ({ lab, date, lastShift }) => {
+    if (!lastShift || date < REVIEWS_FROM) return null;
+    const month = date.slice(0, 7);
+    if (reviewedIn(lab, month)) return { outcome: "kept", detail: `done for ${month}` };
+    const name = new Date(`${date}T12:00:00Z`).toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
+    return { outcome: "missed", detail: `not done for ${month}`, owed: `The monthly review of the paradigm list for ${name} (AGENT.md, "The list itself"): what to add, merge, split or retire, the spaces between paradigms searched, and a "## ${month}" section in audits/paradigm-list.md.` };
   },
   "visibility-check": ({ lab, date, lastShift }) => {
     if (!lastShift) return null;

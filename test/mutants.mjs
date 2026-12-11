@@ -199,6 +199,9 @@ const MUTANTS = [
   ["the fast lane merges a call to a new host", "tools/fast-lane.mjs", "if (fresh.length) return `it calls", "if (false) return `it calls"],
   // Varied pictures (r52).
   ["a repeated picture goes unremarked", "tools/settle.mjs", "if (again) report.push(", "if (false) report.push("],
+  // The list itself (r86).
+  ["a paradigm may vanish from the list", "tools/lib.mjs", "  for (const id of was.keys()) if (!seen.has(id)) problems.push(", "  for (const id of []) if (!seen.has(id)) problems.push("],
+  ["a retired paradigm still comes round", "tools/lib.mjs", "const paradigms = all.filter((p) => !p.retired);", "const paradigms = all;"],
   // Three kinds of image (r101).
   ["art is held to the house palette", "tools/figure.mjs", "  if (art) return { kind, ...(size ?? {}), problems: [...new Set(problems)] };\n", ""],
   ["the charts-and-tables promise counts any image", "tools/promises.mjs", "const without = notes.filter((n) => !FIGURE.test(n.body));", "const without = notes.filter((n) => !IMAGE.test(n.body));"],
