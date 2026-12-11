@@ -27,6 +27,15 @@ export const LABEL = "lab-alert";
 export const STATUS_TITLE = "Lab status";
 const DAY = 86_400_000;
 
+// Each alert says, in a line readers don't see, whether the build shift may
+// fix it (BUILD.md, "Alerts"): a failing workflow is code to fix; an expiring
+// token, a missed schedule, a steering attempt or the build's own failure is
+// Matt's. The build takes only alerts this tool opened with the first.
+export const FIXABLE = "<!-- lab-alert: the build may fix this -->";
+export const FOR_MATT = "<!-- lab-alert: for Matt -->";
+/** Workflows whose failures the build may fix: not its own, nor the watcher's. */
+export const buildMayFix = (workflow) => !["Build shift", "Watch"].includes(String(workflow));
+
 /** What to do with a workflow's alert issue, given its conclusion and whether one is open. */
 export function runAction({ conclusion, open }) {
   if (conclusion === "failure" || conclusion === "timed_out" || conclusion === "startup_failure") return open ? "comment" : "open";
@@ -120,9 +129,9 @@ export async function tokenExpiry(token, fetch = globalThis.fetch) {
 }
 
 /** One alert issue: opened, commented on, or closed, as `action` says. */
-export async function alert(gh, title, action, text) {
+export async function alert(gh, title, action, text, { fixable = false } = {}) {
   const issue = await gh.findOpen(title);
-  if (action === "open" || action === "comment") return issue ? gh.comment(issue.number, text) : gh.open(title, text);
+  if (action === "open" || action === "comment") return issue ? gh.comment(issue.number, text) : gh.open(title, `${fixable ? FIXABLE : FOR_MATT}\n${text}`);
   if (action === "close" && issue) return gh.close(issue.number, text);
   return null;
 }
@@ -137,7 +146,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       const open = Boolean(await gh.findOpen(title));
       const action = runAction({ conclusion: env.CONCLUSION, open });
       const text = action === "close" ? `Working again: ${env.RUN_URL}` : `"${env.WORKFLOW}" ended with **${env.CONCLUSION}** at ${now()}: ${env.RUN_URL}`;
-      await alert(gh, title, action, text);
+      await alert(gh, title, action, text, { fixable: buildMayFix(env.WORKFLOW) });
       console.log(`watch: ${env.WORKFLOW} ${env.CONCLUSION}: ${action}`);
     } else if (mode === "daily") {
       const config = readJson(join(LAB, "config/lab.json"), {});
@@ -156,7 +165,17 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       const read = (p) => (existsSync(join(LAB, p)) ? readFileSync(join(LAB, p), "utf8") : "");
       const steering = [...new Set([...steeringAttempts(read("state/last-morning.md")), ...steeringAttempts(read("MORNING.md"))])];
       const problems = dailyProblems({ today, at, perDay: config.shifts?.per_day ?? 1, briefDay, held, siteRuns, tokens, warnDays: config.watch?.warn_days ?? 30, steering });
-      await alert(gh, "Alert: daily check", problems.length ? "open" : "close", problems.length ? problems.map((p) => `- ${p}`).join("\n") : `A clean day: ${today}.`);
+      // The site's failing workflows, each its own alert the build may fix,
+      // closed when its latest run in the day passed; the rest are Matt's.
+      const latest = new Map();
+      for (const r of [...siteRuns].sort((a, b) => String(a.created_at).localeCompare(String(b.created_at)))) latest.set(r.name, r);
+      for (const [wf, r] of latest) {
+        const failed = ["failure", "timed_out", "startup_failure"].includes(r.conclusion);
+        if (failed) await alert(gh, `Alert: site ${wf}`, "open", `On the site (${site}), "${wf}" ended with **${r.conclusion}**: ${r.html_url}`, { fixable: true });
+        else if (r.conclusion === "success") await alert(gh, `Alert: site ${wf}`, "close", `Working again: ${r.html_url}`);
+      }
+      const forMatt = problems.filter((p) => !p.startsWith("On the site"));
+      await alert(gh, "Alert: daily check", forMatt.length ? "open" : "close", forMatt.length ? forMatt.map((p) => `- ${p}`).join("\n") : `A clean day: ${today}.`);
       const body = statusBody({ at, today, briefDay, spends: readJsonl(join(LAB, "state/spend.jsonl")), problems, tokens });
       const status = await gh.findOpen(STATUS_TITLE);
       if (status) await gh.setBody(status.number, body);

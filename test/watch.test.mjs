@@ -2,7 +2,7 @@
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { alert, dailyProblems, github, runAction, statusBody, tokenExpiry, LABEL } from "../tools/watch.mjs";
+import { alert, dailyProblems, FIXABLE, FOR_MATT, github, runAction, statusBody, tokenExpiry, LABEL } from "../tools/watch.mjs";
 
 test("watch: a failed workflow opens an alert, a repeat comments on it, the next success closes it", async () => {
   assert.equal(runAction({ conclusion: "failure", open: false }), "open");
@@ -35,6 +35,9 @@ test("watch: a failed workflow opens an alert, a repeat comments on it, the next
   assert.equal(await alert(gh, "Alert: Night shift", "close", "x"), null, "nothing open, nothing to close");
   await alert(gh, "Alert: Night shift", "open", "a new failure");
   assert.equal(issues.length, 2, "after one closes, a new failure opens a new issue");
+  assert.ok(issues[1].body.startsWith(FOR_MATT), "Matt's, unless said otherwise");
+  await alert(gh, "Alert: Tests", "open", "failed", { fixable: true });
+  assert.ok(issues[2].body.startsWith(`${FIXABLE}\nfailed`), "a fixable one says so, first");
   assert.ok(calls.every((c) => c.includes("/repos/o/lab/")));
 });
 

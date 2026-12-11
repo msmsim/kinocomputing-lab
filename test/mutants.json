@@ -584,6 +584,16 @@
     "test": "build pick: the item longest in Now, not tried today, not waiting on the PI, not tried too often since it last reached Now",
     "site": "fdee5f639189"
   },
+  "the build takes an alert meant for Matt": {
+    "file": "test/build.test.mjs",
+    "test": "alerts: the build takes a fixable alert the lab's own workflow opened, before the roadmap, with its log",
+    "site": "795223d9b93f"
+  },
+  "the build takes anyone's issue as an alert": {
+    "file": "test/build.test.mjs",
+    "test": "alerts: the build takes a fixable alert the lab's own workflow opened, before the roadmap, with its log",
+    "site": "1bdae231380c"
+  },
   "the build takes what was moved to Now today": {
     "file": "test/build.test.mjs",
     "test": "build pick: the item longest in Now, not tried today, not waiting on the PI, not tried too often since it last reached Now",

@@ -27,6 +27,7 @@ the steps that hold a token run only main's code on data.
 | Takes on kinocomputing | night shift | Yes: only Matt can publish one |
 | The roadmap's headlines and notes | build shift | Yes: written by Matt or by Claude Code at his request |
 | Experiment code and its output | night shift, replication | The agent's own; run without secrets |
+| Alert issues and their failing runs' logs | build shift | Only issues the lab's own workflow opened and marked fixable, and only its comments; the log is material, since it quotes whatever the failing step printed |
 | The night shift's proposals (pull requests) | Tests workflow, fast lane | Judged by main's copy of the judge, never the proposal's |
 
 ## What steered text could try, and what stops it

@@ -199,6 +199,9 @@ const MUTANTS = [
   ["the fast lane merges a call to a new host", "tools/fast-lane.mjs", "if (fresh.length) return `it calls", "if (false) return `it calls"],
   // Varied pictures (r52).
   ["a repeated picture goes unremarked", "tools/settle.mjs", "if (again) report.push(", "if (false) report.push("],
+  // Alerts fixed by the build (r100).
+  ["the build takes anyone's issue as an alert", "tools/build.mjs", "i.user?.login === BOT && ", ""],
+  ["the build takes an alert meant for Matt", "tools/build.mjs", "String(i.body ?? \"\").startsWith(FIXABLE)", "true"],
   ["the briefing always suggests the same kind", "tools/figure.mjs", ".sort((a, b) => a.at - b.at || a.i - b.i)[0].k", "[0].k"],
 ];
 

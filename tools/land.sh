@@ -51,6 +51,13 @@ else
   done
 fi
 
+# An alert (an id a<issue>) or a roadmap item (r<n>): what the commit,
+# the pull request and the record say it came from.
+case "$ID" in
+  a[0-9]*) alert="${ID#a}"; origin="Fixing the lab's alert #$alert (https://github.com/msmsim/kinocomputing-lab/issues/$alert)" ;;
+  *) alert=""; origin="Built from the roadmap's $ID (https://www.kinocomputing.com/roadmap#$ID)" ;;
+esac
+
 # Each change as a commit on a branch from where the agent started, judged
 # by main's judge.
 branch="build/${ID}-${DATE}"
@@ -67,7 +74,7 @@ $subject
 
 $body
 
-Built from the roadmap's $ID by the build shift: $RUN_URL
+$origin by the build shift: $RUN_URL
 EOF
     verdict=$(cd "$wt" && node "$TOOLS/build.mjs" judge "$r" "${BASE[$r]}" HEAD)
     land=$(sed -n 's/^land=//p' <<<"$verdict")
@@ -101,7 +108,9 @@ if [ "$outcome" = landed ]; then
   done
 fi
 
-if [ "$outcome" = landed ]; then
+if [ "$outcome" = landed ] && [ -n "$alert" ]; then
+  : # An alert has no roadmap item: the issue hears below, and closes when the workflow next succeeds.
+elif [ "$outcome" = landed ]; then
   # The item to Done, with its commits, by main's roadmap tool.
   moved=no
   for attempt in 1 2 3; do
@@ -117,13 +126,25 @@ elif [ "$outcome" = "for the PI" ]; then
     token="$GH_TOKEN"; [ "$r" = site ] && token="$KINO_TOKEN"
     GH_TOKEN="$token" gh label create "for the PI" --repo "${REPO[$r]}" --color d93f0b --description "Left for the PI" --force >/dev/null 2>&1
     url=$(GH_TOKEN="$token" gh pr create --repo "${REPO[$r]}" --head "$branch" --base main --title "$subject" \
-      --label "for the PI" --body "The build shift's change for the roadmap's $ID (https://www.kinocomputing.com/roadmap#$ID). Its tests and mutants passed; it's left for the PI because $why.
+      --label "for the PI" --body "The build shift's change. $origin. Its tests and mutants passed; it's left for the PI because $why.
 
 $body
 
 $RUN_URL" 2>/dev/null) || url="https://github.com/${REPO[$r]}/tree/$branch"
     links+=("$url")
   done
+fi
+
+# An alert hears what the build did with it.
+if [ -n "$alert" ]; then
+  case "$outcome" in
+    landed) say="The build shift fixed this: ${links[*]:-}. The alert closes when the workflow next succeeds; if it fails again, the next build looks again." ;;
+    "for the PI") say="The build shift has a fix, left for the PI because $why: ${links[*]:-}" ;;
+    *) say="The build shift couldn't fix this: $why." ;;
+  esac
+  GH_TOKEN="$GH_TOKEN" gh issue comment "$alert" --repo msmsim/kinocomputing-lab --body "$say
+
+$RUN_URL" >/dev/null 2>&1 || echo "couldn't comment on alert #$alert"
 fi
 
 # The attempt, recorded in the lab, whatever happened.

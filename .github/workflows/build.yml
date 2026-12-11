@@ -30,6 +30,11 @@ jobs:
   pick:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    # The lab's open alerts, and their failing runs' logs (BUILD.md, "Alerts").
+    permissions:
+      contents: read
+      issues: read
+      actions: read
     outputs:
       id: ${{ steps.pick.outputs.id }}
       date: ${{ steps.pick.outputs.date }}
@@ -47,7 +52,8 @@ jobs:
           date=$(date -u +%F)
           echo "date=$date" >> "$GITHUB_OUTPUT"
           curl -sf https://raw.githubusercontent.com/msmsim/kinocomputing/main/notes/_roadmap.json -o roadmap.json || echo '{"items":[]}' > roadmap.json
-          node tools/build.mjs pick roadmap.json state/build.jsonl "$date" BRIEF.md | tee -a "$GITHUB_OUTPUT"
+          GH_TOKEN="${{ github.token }}" KINO_TOKEN="${{ secrets.KINO_PUSH_TOKEN }}" node tools/build.mjs alerts alerts.json || echo '[]' > alerts.json
+          node tools/build.mjs pick roadmap.json state/build.jsonl "$date" BRIEF.md alerts.json | tee -a "$GITHUB_OUTPUT"
       - if: steps.pick.outputs.id != ''
         uses: actions/upload-artifact@v4
         with:
@@ -205,6 +211,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      issues: write
     steps:
       - uses: actions/checkout@v4
         with:
