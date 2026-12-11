@@ -199,6 +199,10 @@ const MUTANTS = [
   ["the fast lane merges a call to a new host", "tools/fast-lane.mjs", "if (fresh.length) return `it calls", "if (false) return `it calls"],
   // Varied pictures (r52).
   ["a repeated picture goes unremarked", "tools/settle.mjs", "if (again) report.push(", "if (false) report.push("],
+  // Three kinds of image (r101).
+  ["art is held to the house palette", "tools/figure.mjs", "  if (art) return { kind, ...(size ?? {}), problems: [...new Set(problems)] };\n", ""],
+  ["the charts-and-tables promise counts any image", "tools/promises.mjs", "const without = notes.filter((n) => !FIGURE.test(n.body));", "const without = notes.filter((n) => !IMAGE.test(n.body));"],
+  ["a table's numbers sit left", "tools/figure.mjs", "const right = numeric[c] && i > 0;", "const right = false;"],
   // Alerts fixed by the build (r100).
   ["the build takes anyone's issue as an alert", "tools/build.mjs", "i.user?.login === BOT && ", ""],
   ["the build takes an alert meant for Matt", "tools/build.mjs", "String(i.body ?? \"\").startsWith(FIXABLE)", "true"],

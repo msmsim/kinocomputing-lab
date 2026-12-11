@@ -152,8 +152,9 @@ export const SECTIONS = ["lab", "tracker", "audits"];
 // Images (config/house/STYLE.md): each on a line of its own, as
 // `![alt text](file.svg "Caption.")`, the file beside the note. `image`, from
 // settle, checks the file against the house rules and says where it will
-// live: { url, width, height, kind } (kind: plate or figure). A plate opens
-// a piece and may break out of the column; a figure sits in it.
+// live: { url, width, height, kind } (kind: art, plate, gist or figure).
+// Art (and the older plates) open a piece and may break out of the column;
+// a gist or a figure sits in it.
 const LONE_IMAGE = /^!\[([^\]]*)\]\(\s*([^\s)]+)(?:\s+"([^"]*)")?\s*\)\s*$/;
 const escapeHtml = (text) => String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
@@ -177,8 +178,8 @@ export function withFigures(markdown, image, { most = 3 } = {}) {
     return `KINOFIG${drawn.length - 1}X`;
   });
   if (drawn.length > most) throw new Error(`has ${drawn.length} images; a note has at most ${most}`);
-  const plates = drawn.filter((f) => f.startsWith('<figure class="plate"')).length;
-  if (plates > Math.max(1, most - 2)) throw new Error(`has ${plates} plates; one opens a piece, more only in a long one`);
+  const plates = drawn.filter((f) => /^<figure class="(?:plate|art)"/.test(f)).length;
+  if (plates > Math.max(1, most - 2)) throw new Error(`has ${plates} pieces of art; one opens a piece, more only in a long one`);
   return { markdown: out.join("\n"), put: (html) => html.replace(/<p>KINOFIG(\d+)X<\/p>/g, (m, i) => drawn[Number(i)]), count: drawn.length };
 }
 

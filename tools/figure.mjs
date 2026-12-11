@@ -434,6 +434,70 @@ export function compose(kind, seed = 1) {
   ] };
 }
 
+/** CSV text as rows of cells: commas, quoted fields with "" for a quote. */
+export function parseCsv(text) {
+  const rows = [];
+  let row = [];
+  let cell = "";
+  let quoted = false;
+  const t = String(text).replace(/\r\n?/g, "\n");
+  for (let i = 0; i < t.length; i += 1) {
+    const ch = t[i];
+    if (quoted) {
+      if (ch === '"' && t[i + 1] === '"') { cell += '"'; i += 1; } else if (ch === '"') quoted = false; else cell += ch;
+    } else if (ch === '"') quoted = true;
+    else if (ch === ",") { row.push(cell.trim()); cell = ""; } else if (ch === "\n") { row.push(cell.trim()); rows.push(row); row = []; cell = ""; } else cell += ch;
+  }
+  if (cell.trim() || row.length) { row.push(cell.trim()); rows.push(row); }
+  return rows.filter((r) => r.some((c) => c));
+}
+
+/**
+ * A table in the house style (STYLE.md, "Figures"): the first row the
+ * header; numbers right-aligned, words left; ink on rules, crisp, not
+ * hand-drawn, since a table is read, not looked at. `mark` (a body row,
+ * from 1) gets the vermilion bar: the row to look at. It fits a 640-wide
+ * column at the house's smallest text, or says what to cut.
+ */
+export function table(rows, { mark = null, note = null } = {}) {
+  if (rows.length < 2) throw new Error("a table needs a header and at least one row");
+  const cols = Math.max(...rows.map((r) => r.length));
+  if (rows.length > 15) throw new Error(`${rows.length - 1} rows: at most 14 in a table; a chart shows more`);
+  const size = HOUSE.canvas.min_label;
+  const pad = 14;
+  const charW = (cell, bold) => [...String(cell)].reduce((n, ch) => n + (/[0-9.,%$+−-]/.test(ch) ? 0.6 : /[A-Z]/.test(ch) ? 0.66 : /[il.,:;' ]/.test(ch) ? 0.3 : 0.53), 0) * size * (bold ? 1.06 : 1);
+  const widths = Array.from({ length: cols }, (_, c) => Math.ceil(Math.max(...rows.map((r, i) => charW(r[c] ?? "", i === 0))) + pad * 2));
+  const width = 16 + widths.reduce((a, b) => a + b, 0);
+  if (width > HOUSE.canvas.width) throw new Error(`it needs ${width} units across, more than the ${HOUSE.canvas.width} of a column: fewer columns, shorter headers or numbers rounded, or a chart`);
+  const numeric = Array.from({ length: cols }, (_, c) => rows.slice(1).every((r) => !r[c] || /^(?:[—–-]|n\/a)$/i.test(r[c]) || /^[−+-]?[$£€]?[\d.,]+\s*[%×x]?[A-Za-z]{0,3}$/.test(r[c])));
+  const rowH = size * 1.8;
+  const top = 8;
+  const height = Math.ceil(top + rowH * rows.length + 12 + (note ? size * 1.6 : 0));
+  const out = [];
+  rows.forEach((r, i) => {
+    const y = top + rowH * (i + 0.68);
+    if (i > 0 && i === mark) out.push(`<rect x="2" y="${f1(top + rowH * i + 6)}" width="5" height="${f1(rowH - 12)}" fill="${C.vermilion}"/>`);
+    let x = 16;
+    for (let c = 0; c < cols; c += 1) {
+      const right = numeric[c] && i > 0;
+      const tx = right ? x + widths[c] - pad : x + pad;
+      out.push(`<text x="${f1(tx)}" y="${f1(y)}" font-size="${size}" fill="${i === 0 ? C.ink : C["ink-soft"]}"${i === 0 ? ' font-weight="600"' : ""}${right ? ' text-anchor="end"' : ""}${right ? ' font-variant-numeric="tabular-nums"' : ""}>${escape(r[c] ?? "")}</text>`);
+      x += widths[c];
+    }
+    const ry = top + rowH * (i + 1);
+    if (i === 0) out.push(`<line x1="16" y1="${f1(ry)}" x2="${width}" y2="${f1(ry)}" stroke="${C.ink}" stroke-width="1.5"/>`);
+    else if (i < rows.length - 1) out.push(`<line x1="16" y1="${f1(ry)}" x2="${width}" y2="${f1(ry)}" stroke="${C.rule}" stroke-width="1"/>`);
+  });
+  out.push(`<line x1="16" y1="${f1(top + rowH * rows.length)}" x2="${width}" y2="${f1(top + rowH * rows.length)}" stroke="${C.ink}" stroke-width="1"/>`);
+  if (note) out.push(`<text x="16" y="${f1(top + rowH * rows.length + size * 1.4)}" font-size="${size}" fill="${C.grey}" font-style="italic">${escape(note)}</text>`);
+  return [
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" font-family="${escape(HOUSE.font.sans)}" data-forms="table">`,
+    ...out,
+    "</svg>",
+    "",
+  ].join("\n");
+}
+
 /** What a plate was drawn with: { forms: "a b", composition } from its SVG, or null for one drawn otherwise. */
 export function plateMarks(bytes) {
   const head = String(bytes).slice(0, 2000).match(/<svg\b[^>]*>/i)?.[0] ?? "";
@@ -449,6 +513,10 @@ export function plateMarks(bytes) {
  */
 export function repeats(plate, recent, window = 6) {
   const last = recent.slice(-window);
+  // Art says how it was made (picture.json's made_with): the same way as the
+  // last art is a repeat, however different the result.
+  const lastArt = [...recent].reverse().find((r) => r.kind === "art" && r.made_with);
+  if (plate.made_with && lastArt && lastArt.made_with.toLowerCase() === plate.made_with.toLowerCase()) return `is made the same way as ${lastArt.note}'s (${plate.made_with})`;
   if (plate.composition && last.at(-1)?.composition === plate.composition) return `is a ${plate.composition} again, like ${last.at(-1).note}'s`;
   const same = plate.forms && [...last].reverse().find((r) => r.forms === plate.forms);
   return same ? `is drawn with the same forms (${plate.forms}) as ${same.note}'s` : null;
@@ -510,6 +578,16 @@ export function svgSize(text) {
 }
 
 /**
+ * An image's kind, by its file name (STYLE.md): `fig-` a chart, table or
+ * diagram; `gist-` the agent's own drawing of a note's meaning; `art-`
+ * open-ended art; `plate-` the older illustrations.
+ */
+export function imageKind(name) {
+  const base = String(name).replace(/^.*\//, "");
+  return base.startsWith("art-") ? "art" : base.startsWith("gist-") ? "gist" : base.startsWith("plate-") ? "plate" : "figure";
+}
+
+/**
  * The house rules for one image file. Returns { kind, width, height, problems }:
  * no problems means it may be published. SVG: safe (no script, no event
  * handlers, no foreign content, nothing fetched from elsewhere), house
@@ -519,12 +597,18 @@ export function svgSize(text) {
 export function checkImage(bytes, name) {
   const ext = extname(name).toLowerCase();
   const problems = [];
-  const kind = name.replace(/^.*\//, "").startsWith("plate-") ? "plate" : "figure";
+  const kind = imageKind(name);
+  // Art is shown as it was made, on its own ground, on both pages (STYLE.md,
+  // "Art"): no palette, no rule against a background, more room. Everything
+  // else is drawn for the light page and turned over on the dark.
+  const art = kind === "art";
   if (ext === ".png") {
     const size = pngSize(bytes);
     if (!size) return { kind, problems: ["isn't a PNG"] };
-    if (bytes.length > 800_000) problems.push(`is ${Math.round(bytes.length / 1000)} KB; a PNG is at most 800 KB`);
+    const most = art ? 2_000_000 : 800_000;
+    if (bytes.length > most) problems.push(`is ${Math.round(bytes.length / 1000)} KB; a PNG is at most ${most / 1000} KB`);
     if (size.width > 1600) problems.push(`is ${size.width} pixels across; at most 1600`);
+    if (art) return { kind, ...size, problems };
     // On the dark page an image is turned over (STYLE.md, "Colour"), and an
     // opaque ground would become a slab: a PNG needs an alpha channel.
     const colourType = bytes[25];
@@ -533,7 +617,8 @@ export function checkImage(bytes, name) {
   }
   if (ext !== ".svg") return { kind, problems: [`is ${ext || "untyped"}; images are SVG, or PNG for what can't be drawn`] };
   const text = bytes.toString("utf8");
-  if (bytes.length > 300_000) problems.push(`is ${Math.round(bytes.length / 1000)} KB; an SVG is at most 300 KB`);
+  const mostSvg = art ? 800_000 : 300_000;
+  if (bytes.length > mostSvg) problems.push(`is ${Math.round(bytes.length / 1000)} KB; ${art ? "art as SVG" : "an SVG"} is at most ${mostSvg / 1000} KB`);
   if (/<script\b/i.test(text)) problems.push("has a script");
   if (/\son[a-z]+\s*=/i.test(text)) problems.push("has an event handler");
   if (/<foreignObject\b/i.test(text)) problems.push("has foreign content");
@@ -541,6 +626,7 @@ export function checkImage(bytes, name) {
   if (/(?:href|src)\s*=\s*["'](?!#)/i.test(text) || /url\(\s*["']?(?!#)/i.test(text) || /@import/i.test(text)) problems.push("fetches something from elsewhere");
   const size = svgSize(text);
   if (!size) problems.push("has no size (a viewBox, or a width and a height)");
+  if (art) return { kind, ...(size ?? {}), problems: [...new Set(problems)] };
   if (size && backgroundIn(text, size)) problems.push("has a background: draw on nothing, so on the dark page it doesn't become a slab of light (STYLE.md, \"Colour\")");
   const allowed = new Set(Object.values(C).map(norm));
   const strays = [...new Set((text.match(HEX) ?? []).map(norm))].filter((hex) => !allowed.has(hex) && hex !== "#ffffff" && hex !== "#000000");
@@ -600,7 +686,12 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       console.log(`${out}: a ${kind} to start from; make it say the note's idea, then sketch and look at it`);
       process.exit(0);
     }
-    if (command === "sketch" && input && output) writeFileSync(output, sketch(JSON.parse(readFileSync(input, "utf8"))));
+    if (command === "table" && input && output) {
+      // node tools/figure.mjs table data.csv fig-table.svg [--mark N] [--note "Source: …"]
+      const rest = process.argv.slice(5);
+      const opt = (k) => (rest.includes(k) ? rest[rest.indexOf(k) + 1] : null);
+      writeFileSync(output, table(parseCsv(readFileSync(input, "utf8")), { mark: opt("--mark") ? Number(opt("--mark")) : null, note: opt("--note") }));
+    } else if (command === "sketch" && input && output) writeFileSync(output, sketch(JSON.parse(readFileSync(input, "utf8"))));
     else if (command === "diagram" && input && output) writeFileSync(output, diagram(readFileSync(input, "utf8")));
     else if (command === "look" && input && output) {
       writeFileSync(output, look(readFileSync(input, "utf8")));
@@ -611,7 +702,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       console.log(problems.length ? `${input}: ${problems.join("; ")}` : `${input}: a ${kind}, ${width}×${height}, in the house style`);
       process.exit(problems.length ? 1 : 0);
     } else {
-      console.error("usage: node tools/figure.mjs compose [<kind> <seed> <out.json>] | sketch <spec.json> <out.svg> | diagram <in.mmd> <out.svg> | check <image> | look <image.svg> <out.png>");
+      console.error("usage: node tools/figure.mjs compose [<kind> <seed> <out.json>] | table <data.csv> <fig-….svg> [--mark N] [--note T] | sketch <spec.json> <out.svg> | diagram <in.mmd> <out.svg> | check <image> | look <image.svg> <out.png>");
       process.exit(2);
     }
     if (command !== "check") {

@@ -149,6 +149,11 @@
     "test": "emphases: in every briefing with how each has been served; the depth shift leads with the one served least recently; the brief counts the day's; the site gets current and past; one that isn't running counts for none",
     "site": "f338d77e704b"
   },
+  "a table's numbers sit left": {
+    "file": "test/pictures.test.mjs",
+    "test": "three kinds: art keeps its own ground and colours; a gist keeps the house rules; a table is a figure",
+    "site": "159e8dd08441"
+  },
   "an embedded claim counted as an image": {
     "file": "test/promises.test.mjs",
     "test": "images: half the week's notebooks, experiments and analyses carry one, counted from when the promise began; claims and briefs don't count; an embedded claim isn't an image",
@@ -188,6 +193,11 @@
     "file": "test/nights.test.mjs",
     "test": "three nights, end to end: takes handled or re-offered, claims kept, experiments replicated, notes published, versioned and pinned",
     "site": "4a4a15ee8fbe"
+  },
+  "art is held to the house palette": {
+    "file": "test/pictures.test.mjs",
+    "test": "three kinds: art keeps its own ground and colours; a gist keeps the house rules; a table is a figure",
+    "site": "85796c7034fb"
   },
   "briefings without the mission": {
     "file": "test/days.test.mjs",
@@ -613,6 +623,11 @@
     "file": "test/unit.test.mjs",
     "test": "render: a voice signs a write-up under its title; claims and the brief stay in the house voice",
     "site": "7b24dec71987"
+  },
+  "the charts-and-tables promise counts any image": {
+    "file": "test/promises.test.mjs",
+    "test": "figures: a third of the week's notebooks, experiments and analyses carry a chart, a table or a diagram; art and gists don't count for it",
+    "site": "dd82bcc62e6a"
   },
   "the country filter ignored": {
     "file": "test/unit.test.mjs",

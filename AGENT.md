@@ -414,25 +414,27 @@ notebook and not a press release.
   Most results and mechanisms have a quantity worth stating exactly — a
   rate, a bound, an energy per operation, a scaling law — so reach for it:
   the lab promises at least two notes using maths in any seven days.
-- **Images when they earn their place.** Read `config/house/STYLE.md`
-  first. Two kinds: a *plate* (`plate-…`), a hand-drawn-feeling picture
-  that carries one idea, usually straight after the lead, and a *figure*
-  (`fig-…`), a chart from the lab's data or a diagram of how something
-  works. Draw sketches and diagrams with `node tools/figure.mjs`, charts
-  with matplotlib and `config/house/house.mplstyle`; run
-  `node tools/figure.mjs check` on each and look at it before it goes out.
-  Put the files in `outbox/<note name>/` and each image on a line of its
-  own: `![alt text](plate-wall.svg "Caption.")` — the alt text says what
-  it shows to someone who can't see it, the caption what to see. At most
-  three in a note, five in a long piece; none in a claim or a paradigm
-  entry. An image that breaks the house rules refuses the note, with the
-  reason. Most notebooks, experiments and analyses should have one: the
-  numbers as a chart, the mechanism as a diagram, the idea as a plate. The
-  lab promises at least half of them in any seven days carry one, and a
-  plate is a few minutes' work: `node tools/figure.mjs compose <kind>`
-  gives a sound one to make the note's own (STYLE.md, "Plates"). Never
-  draw one only to decorate: if nothing would carry an idea, that note
-  goes without. The brief always has one (below, "The day's picture").
+- **Images: the practical and the speculative.** Read
+  `config/house/STYLE.md` first. Three kinds, by file name: *figures*
+  (`fig-`: charts, tables, diagrams), *gists* (`gist-`: your own drawing of
+  what the note means, with free rein over how) and *art* (`art-`:
+  open-ended, any palette, its own ground). Aim for a blend across the
+  week. A note with numbers worth comparing gets a chart or a table first
+  (matplotlib with `config/house/house.mplstyle`, or `node tools/figure.mjs
+  table data.csv fig-….svg`): standard forms a reader trusts at a glance,
+  and the lab promises a third of the week's notebooks, experiments and
+  analyses carry one. A note about an idea may get a gist; one that opens a
+  question may open with art. Run `node tools/figure.mjs check` on each and
+  look at it before it goes out. Put the files in `outbox/<note name>/` and
+  each image on a line of its own: `![alt text](fig-energy.svg "Caption.")`
+  — the alt text says what it shows to someone who can't see it (for a
+  table, its main rows in words), the caption what to see. At most three in
+  a note, five in a long piece; none in a claim or a paradigm entry. An
+  image that breaks the house rules refuses the note, with the reason. Most
+  notebooks, experiments and analyses should have one, and the lab
+  promises at least half of them in any seven days do. Never make one only
+  to decorate: if nothing would carry an idea, that note goes without. The
+  brief always opens with art (below, "The day's picture").
 - **Give numbers a scale.** "An error of 0.96, where 1.0 is what you'd get
   by always guessing the average" — not a bare 0.96.
 - **Vivid where it helps, exact always.** A good analogy or a concrete
@@ -629,35 +631,34 @@ published and what it cost. Write yours to stand next to the other shift's.
 
 ### The day's picture
 
-Every brief opens with a picture, straight after its first paragraph: the
-day's cover. It is a plate (`config/house/STYLE.md`), never a chart: one
-idea from the day's most intriguing finding, made visible — a metaphor, a
-scene, a juxtaposition, a before and after — so a reader stops and wants
-to know what it means. Beautiful or intriguing, ideally both; never a
-diagram of boxes with labels on them, never decoration.
+Every brief opens with art, straight after its first paragraph: the day's
+cover (`config/house/STYLE.md`, "Art"). Full-on art, not an illustration
+and never a chart: something made in response to the day's most intriguing
+finding, that rewards a look and leaves the reader with what the words
+can't. It may be abstract, strange, beautiful, unsettling; it needn't
+explain the finding, but it should belong to it.
 
-1. Pick the idea while you write MORNING.md: what from tonight would you
-   put on the cover?
-2. Draw it with `node tools/figure.mjs sketch` as `outbox/brief/plate-….svg`,
-   in the plates' look: alien, organic, moving (STYLE.md, "Plates"). Start
-   from `node tools/figure.mjs compose <kind> <seed> plate.json`, the kind
-   whose shape is the day's idea; the briefing's "Pictures lately" suggests
-   the one the lab hasn't drawn for longest, and settle names a picture
-   that repeats a recent one. Few or no words in it;
-   generous empty space; the vermilion once; no background.
-3. Look at it: `node tools/figure.mjs look outbox/brief/plate-….svg
-   /tmp/look.png`, then open the PNG: it shows the light page and the dark.
-   Is it clear at a glance, on both? Does it
-   say one thing? Would you stop for it? If not, draw it again — two or
-   three tries is normal; a better idea beats a better drawing.
-4. Write `outbox/brief/picture.json`: `{"file": "plate-….svg", "alt":
-   "what it shows, for someone who can't see it", "caption": "what to
-   see, in a sentence"}`.
+1. Pick what it answers while you write MORNING.md: the finding, a feeling
+   in it, a question it opens.
+2. Make it, by any means you can run: generative code (Python with numpy,
+   matplotlib or Pillow; a script writing SVG), noise, fields, particles,
+   typography, a landscape. Any palette, its own ground. Save it as
+   `outbox/brief/art-….png` (up to 1600 pixels across, 2 MB) or `.svg`.
+   Don't make it the way yesterday's was made: the briefing's "Pictures
+   lately" says how the last ones were made, and settle names a repeat.
+3. Look at it: open the PNG (for an SVG, `node tools/figure.mjs look
+   outbox/brief/art-….svg /tmp/look.png`). Would you stop for it? Does it
+   belong to today? If not, make it again: two or three tries is normal.
+4. Write `outbox/brief/picture.json`: `{"file": "art-….png", "alt": "what
+   it shows, for someone who can't see it", "caption": "what to see, in a
+   sentence", "made_with": "how, in a few words: e.g. reaction-diffusion in
+   numpy, two inks"}`.
 
-The first shift draws one; the second may replace it with a better one
-from its own work, or leave it. A picture that breaks the house rules is
-left out and the brief goes without; a day that ends without a picture is
-reported in the morning. Spend minutes on it, not the shift.
+The first shift makes one; the second may replace it with a better one
+from its own work, or leave it. Art that breaks the safety rules (a script,
+something fetched from elsewhere) is left out and the brief goes without; a
+day that ends without one is reported in the morning. Spend minutes on it,
+not the shift; keep the code that made it beside it.
 
 ## Where to look
 

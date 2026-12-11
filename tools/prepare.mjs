@@ -312,9 +312,11 @@ const lines = [
     const recent = readJsonl(join(LAB, "state/plates.jsonl")).slice(-6);
     const next = nextComposition(readJsonl(join(LAB, "state/plates.jsonl")));
     return [
-      ...(recent.length ? [...recent].reverse().map((p) => `- ${p.date}, ${p.note}: ${p.composition ? `a ${p.composition}` : p.forms ? `drawn with ${p.forms}` : "drawn by hand"}`) : ["None recorded yet."]),
+      ...(recent.length ? [...recent].reverse().map((p) => `- ${p.date}, ${p.note}: ${p.kind === "art" ? `art${p.made_with ? `, made with ${p.made_with}` : ""}` : `${p.kind === "gist" ? "a gist" : "a plate"}${p.composition ? `, a ${p.composition}` : p.forms ? `, drawn with ${p.forms}` : ""}`}`) : ["None recorded yet."]),
       "",
-      `For tonight's pictures, start from a kind the lab hasn't drawn lately: \`node tools/figure.mjs compose ${next} <seed> plate.json\` (${COMPOSITIONS[next]}), or another kind if the note's idea fits it better (\`node tools/figure.mjs compose\` lists them). Don't repeat the last picture's kind or forms.`,
+      "Tonight's art (the brief's cover, and any note that opens with art): made a different way from the last (STYLE.md, \"Art\").",
+      `For a gist drawn with the sketch tool, a composition the lab hasn't drawn lately: \`node tools/figure.mjs compose ${next} <seed> spec.json\` (${COMPOSITIONS[next]}), or any other, or none: a gist is yours to draw however carries the idea.`,
+      "Charts and tables first wherever a note has numbers (`node tools/figure.mjs table`).",
       "",
     ];
   })(),

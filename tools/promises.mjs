@@ -23,6 +23,10 @@ export const ILLUSTRATED = ["notebook", "experiment", "analysis"];
 export const IMAGE_SHARE = 0.5;
 /** At least this many of the week's notes use maths. */
 export const MATHS_WEEKLY = 2;
+/** At least this share of the same notes carry a chart, a table or a diagram (a `fig-` image): the pragmatic kind. */
+export const FIGURE_SHARE = 1 / 3;
+/** That promise began on this day. */
+export const FIGURES_FROM = "2026-12-12";
 /** Both began on this day: notes from before it don't count for or against them. */
 export const PICTURES_FROM = "2026-11-30";
 
@@ -42,6 +46,7 @@ export const PROMISES = [
   { id: "emphases", what: `each emphasis running a week or more gets at least ${WEEKLY} notes in any seven days`, when: "daily" },
   { id: "daily-floor", what: "the day publishes at least its floor of notes", when: "daily" },
   { id: "images", what: `at least ${IMAGE_SHARE * 100}% of the notebooks, experiments and analyses in any seven days carry a figure or a plate`, when: "daily" },
+  { id: "figures", what: `at least a third of the notebooks, experiments and analyses in any seven days carry a chart, a table or a diagram`, when: "daily" },
   { id: "maths", what: `at least ${MATHS_WEEKLY} notes in any seven days put a quantity or a relation as maths`, when: "daily" },
   { id: "visibility-check", what: "the monthly visibility check is done in the month's first shift", when: "monthly" },
 ];
@@ -49,6 +54,7 @@ export const WHAT = Object.fromEntries(PROMISES.map((p) => [p.id, p.what]));
 
 const days = (a, b) => Math.round((Date.parse(`${a}T00:00:00Z`) - Date.parse(`${b}T00:00:00Z`)) / 86_400_000);
 const IMAGE = /^!\[[^\]]*\]\(/m;
+const FIGURE = /^!\[[^\]]*\]\(\s*fig-/m;
 
 /** The published notes of the seven days to `date`: { name, kind, day, body }. */
 export function weekNotes(lab, date, from = "") {
@@ -121,6 +127,15 @@ export const CHECKS = {
     const detail = `${notes.length - without.length} of ${notes.length} with an image`;
     if (notes.length - without.length >= IMAGE_SHARE * notes.length) return { outcome: "kept", detail };
     return { outcome: "missed", detail, owed: `Images: tonight's notebooks, experiments and analyses each with a figure or a plate (AGENT.md, "Images"): a chart of the numbers, a diagram of the mechanism, a plate for the idea. This week's without one, any of which can take one in an update (\`change_note:\`): ${list(without.sort((a, b) => b.day.localeCompare(a.day)).map((n) => n.name))}.` };
+  },
+  figures: ({ lab, date, lastShift }) => {
+    if (!lastShift) return null;
+    const notes = weekNotes(lab, date, FIGURES_FROM).filter((n) => ILLUSTRATED.includes(n.kind));
+    if (!notes.length) return null;
+    const without = notes.filter((n) => !FIGURE.test(n.body));
+    const detail = `${notes.length - without.length} of ${notes.length} with a chart, table or diagram`;
+    if (notes.length - without.length >= FIGURE_SHARE * notes.length) return { outcome: "kept", detail };
+    return { outcome: "missed", detail, owed: `Charts and tables: tonight's notebooks, experiments and analyses with numbers each with one (\`fig-…\`: matplotlib, or \`node tools/figure.mjs table\`). This week's without one, any of which can take one in an update (\`change_note:\`): ${list(without.sort((a, b) => b.day.localeCompare(a.day)).map((n) => n.name))}.` };
   },
   maths: ({ lab, date, lastShift }) => {
     if (!lastShift || date < PICTURES_FROM) return null;

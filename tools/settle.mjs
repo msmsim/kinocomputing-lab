@@ -26,7 +26,7 @@ import { appendFileSync, cpSync, existsSync, mkdirSync, readdirSync, readFileSyn
 import { dirname, join } from "node:path";
 import { KINO, LAB, frontMatter, json, now, readJson, readJsonl, sundayPlan } from "./lib.mjs";
 import { labIdIn, renderNote } from "./render.mjs";
-import { checkImage, plateMarks, repeats } from "./figure.mjs";
+import { checkImage, imageKind, plateMarks, repeats } from "./figure.mjs";
 import { dueAt, hold, release } from "./release.mjs";
 import { itemsOf, shippedFor } from "./shipped.mjs";
 import { currentOn, forSite, readEmphases } from "./emphases.mjs";
@@ -334,13 +334,14 @@ const looked = new Set();
 const platesPath = join(LAB, "state/plates.jsonl");
 const plateLog = readJsonl(platesPath);
 const plateSeen = new Set(plateLog.map((p) => p.file));
-const recordPlate = (note, file, bytes) => {
+const recordPlate = (note, file, bytes, { kind = "plate", madeWith = null } = {}) => {
   if (plateSeen.has(file)) return;
   plateSeen.add(file);
   const marks = plateMarks(bytes) ?? { forms: null, composition: null };
-  const entry = { date: run.date, note, file, ...marks };
+  const made = String(madeWith ?? "").trim().replace(/\s+/g, " ").slice(0, 120) || null;
+  const entry = { date: run.date, note, file, kind, ...marks, ...(made ? { made_with: made } : {}) };
   const again = repeats(entry, plateLog);
-  if (again) report.push(`- ${note}'s plate ${again}: vary the pictures (STYLE.md, "Plates"; \`figure.mjs compose\`).`);
+  if (again) report.push(`- ${note}'s ${kind === "art" ? "art" : "picture"} ${again}: vary them (STYLE.md, "Three kinds of image").`);
   plateLog.push(entry);
   appendFileSync(platesPath, `${JSON.stringify(entry)}\n`);
 };
@@ -411,7 +412,7 @@ for (const { file, name, data, body } of parsed) {
     const { kind, width, height, problems } = checkImage(bytes, src);
     if (problems.length) throw new Error(`has an image "${src}" that ${problems.join("; ")} (config/house/STYLE.md)`);
     const file = `${createHash("sha256").update(bytes).digest("hex").slice(0, 16)}${src.slice(src.lastIndexOf(".")).toLowerCase()}`;
-    placed.push({ file, bytes, plate: kind === "plate" });
+    placed.push({ file, bytes, plate: kind !== "figure", kind });
     return { url: `${config.kinocomputing.origin}media/${file}`, width, height, kind };
   };
   let page;
@@ -425,9 +426,9 @@ for (const { file, name, data, body } of parsed) {
     reject(file, error.message);
     continue;
   }
-  for (const { file: media, bytes, plate } of placed) {
+  for (const { file: media, bytes, plate, kind: imageKindOf } of placed) {
     place(`media/${media}`, bytes, holdNotes);
-    if (plate) recordPlate(name, media, bytes);
+    if (plate) recordPlate(name, media, bytes, { kind: imageKindOf });
   }
   if (existsSync(join(outbox, name))) {
     mkdirSync(join(LAB, "published", name), { recursive: true });
@@ -614,7 +615,7 @@ if (existsSync(pictureDir)) {
   try {
     const meta = readJson(join(pictureDir, "picture.json"), null);
     if (!meta?.file) throw new Error("has no picture.json naming its file, alt text and caption");
-    if (!/^plate-[a-z0-9._-]*\.(?:svg|png)$/i.test(meta.file)) throw new Error(`is "${meta.file}": the day's picture is a plate (plate-….svg)`);
+    if (!/^(?:art|plate)-[a-z0-9._-]*\.(?:svg|png)$/i.test(meta.file)) throw new Error(`is "${meta.file}": the day's picture is art (art-….svg or .png)`);
     if (!existsSync(join(pictureDir, meta.file))) throw new Error(`names ${meta.file}, which isn't in outbox/brief/`);
     if (String(meta.alt ?? "").trim().length < 12) throw new Error("has no alt text: say what it shows, for a reader who can't see it");
     if (!String(meta.caption ?? "").trim()) throw new Error("has no caption: say what to see");
@@ -623,8 +624,9 @@ if (existsSync(pictureDir)) {
     if (problems.length) throw new Error(`${problems.join("; ")} (config/house/STYLE.md)`);
     const file = `${createHash("sha256").update(bytes).digest("hex").slice(0, 16)}${meta.file.slice(meta.file.lastIndexOf(".")).toLowerCase()}`;
     place(`media/${file}`, bytes, briefHeld);
-    recordPlate(BRIEF, file, bytes);
-    picture = { file, width, height, alt: String(meta.alt).trim().replace(/\s+/g, " "), caption: String(meta.caption).trim().replace(/\s+/g, " ") };
+    recordPlate(BRIEF, file, bytes, { kind: imageKind(meta.file), madeWith: meta.made_with });
+    if (imageKind(meta.file) === "art" && !String(meta.made_with ?? "").trim()) report.push("- The day's art doesn't say how it was made (picture.json, `made_with`), so the next can't be told to make it differently.");
+    picture = { file, kind: imageKind(meta.file), width, height, alt: String(meta.alt).trim().replace(/\s+/g, " "), caption: String(meta.caption).trim().replace(/\s+/g, " ") };
   } catch (error) {
     report.push(`- The day's picture wasn't used: it ${error.message}.`);
   }
@@ -735,7 +737,7 @@ const renderBrief = (markdown) => renderNote({
   quote: quoteResolver, model: run.model, at: briefHeld ? due : now(), kino: KINO, origin: config.kinocomputing.origin,
   image: (src) => {
     if (!picture || src !== picture.file) throw new Error(`has an image (${src}) that isn't the day's picture`);
-    return { url: `${config.kinocomputing.origin}media/${picture.file}`, width: picture.width, height: picture.height, kind: "plate" };
+    return { url: `${config.kinocomputing.origin}media/${picture.file}`, width: picture.width, height: picture.height, kind: picture.kind ?? "plate" };
   },
 });
 try {

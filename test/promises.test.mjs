@@ -212,3 +212,23 @@ test("through the nights: a miss is owed first thing next shift; a shift's edit 
     w.dispose();
   }
 });
+
+test("figures: a third of the week's notebooks, experiments and analyses carry a chart, a table or a diagram; art and gists don't count for it", () => {
+  const note = (body, kind = "notebook") => `---\nkind: ${kind}\n---\n\n**T**\n\nLead.\n\n${body}\n`;
+  const lab = scratch({
+    "published/lab-2026-12-11-before.md": note("No chart."),
+    "published/lab-2026-12-12-table.md": note('![A table of energies](fig-energy.svg "Caption.")', "analysis"),
+    "published/lab-2026-12-12-art.md": note('![An artwork](art-tide.png "Caption.")'),
+    "published/lab-2026-12-12-gist.md": note('![A gist](gist-wall.svg "Caption.")'),
+  });
+  try {
+    assert.equal(CHECKS.figures({ lab, date: "2026-12-11", lastShift: true }), null, "before it began");
+    assert.deepEqual(CHECKS.figures({ lab, date: "2026-12-12", lastShift: true }), { outcome: "kept", detail: "1 of 3 with a chart, table or diagram" });
+    writeFileSync(join(lab, "published/lab-2026-12-13-plain.md"), note("Words.", "experiment"));
+    const missed = CHECKS.figures({ lab, date: "2026-12-13", lastShift: true });
+    assert.equal(missed.outcome, "missed");
+    assert.match(missed.owed, /figure\.mjs table/);
+  } finally {
+    rmSync(lab, { recursive: true, force: true });
+  }
+});

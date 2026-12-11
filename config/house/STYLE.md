@@ -8,73 +8,90 @@ legibility, never colour alone). The tokens are in `tokens.json`; the chart
 style is `house.mplstyle`; `node tools/figure.mjs` draws sketches and
 diagrams in the style, and checks any image against it.
 
-## Two kinds of image
+## Three kinds of image, and the blend
 
-**Plates** say something. An illustration that carries an idea
-rhetorically: a metaphor made visible, a scene, a juxtaposition, a before
-and after. One idea per plate; few or no labels; generous empty space; ink
-lines, with the vermilion once, on the thing the reader should look at.
+The lab's pictures run from the practical to the speculative, and a good
+week has both: standard charts and tables a reader trusts at a glance,
+drawings that compress an idea, and art that opens one up. The file name
+says which (`fig-`, `gist-`, `art-`).
 
-Their look is **alien and organic, and always moving**: forms that seem
-grown rather than ruled — lumpy bodies, cells, membranes, tendrils, cilia,
-spirals, currents — still with a clear shape and a hint of geometry (a
-lattice under the growth, a symmetry half kept), never boxes and arrows. And
-something is always in motion: a body with the fading echoes of where it
-was, streamlines parting round an obstacle, a spiral winding in, a ripple
-spreading. A reservoir is a living pool with currents through it, not a box
-labelled "reservoir"; a computer that settles is a body sinking through
-eddies to rest, not a ball in a ruled valley. Kinocomputing is computing
-that moves: the plates should look it.
+**Figures** (`fig-`) show something, in forms everyone already reads:
+charts of the lab's numbers, **tables**, and diagrams of how a thing works.
+They are the default: whenever a note has numbers worth comparing, it gets
+a chart or a table before anything else, and the lab promises a third of
+the week's notebooks, experiments and analyses carry one. Charts with
+matplotlib and `house.mplstyle`; tables with `node tools/figure.mjs table
+data.csv fig-….svg` (the first row the header; `--mark N` puts the vermilion
+bar on the row to look at; `--note "Source: …"`), up to five short columns
+and fourteen rows, more as a chart; diagrams with `figure.mjs diagram`
+(Mermaid, in the house theme). Placed where the argument needs them, at the
+column's width.
 
-Vary them. A reader who sees the same scene every day stops looking, and
-the lab once drew a hatched body in streamlines with a trail of echoes for
-weeks on end, whatever the note said. There are eight kinds of picture,
-each a different arrangement of different forms (`node tools/figure.mjs
-compose` lists them): a **specimen** (one body in the current that moves
-it), a **colony** (many alike, one different), **growth** (a form branching
-as it grows), a **network** (a lattice with a signal spreading), a
-**signal** (oscillations dying, holding, growing), a **swarm** (particles
-drawn to one place), a **ripple** (a disturbance spreading to what's
-around it) and **strata** (layers, something reaching through them). Pick
-the kind whose shape is the note's idea; the briefing suggests the one the
-lab hasn't drawn for longest, and settle names a plate that repeats the
-last one's kind or a recent one's forms.
+**Gists** (`gist-`) are the middle kind: your own drawing of what a note
+means, compressed into one image, with free rein over how. A map of the
+argument, a visual metaphor, a before and after, a diagram no tool would
+draw, a single striking form, words set as shapes: whatever carries the
+idea fastest to someone who hasn't read the note. Draw it any way you like:
+SVG written by hand or by a script you write, `figure.mjs sketch`, or
+`figure.mjs compose <kind>` as a starting point (its eight kinds and eleven
+organic forms are below). It sits in the page like a figure, so it keeps
+the house palette, no background, and text at 20 units or more.
 
-Start from `node tools/figure.mjs compose <kind> <seed> plate.json`, a
-sound picture in one command, then make it say the idea: what is marked,
-what moves, what is left out, what is added. Then `figure.mjs sketch` it.
-The forms, to add or change: `blob` (a grown body; `cilia` for hairs,
-`stretch` and `angle` to lean it into its motion), `trail` (a body moving
-along a path, echoes behind), `flow` (streamlines, with `around` for an
-obstacle), `spiral`, `branch` (forking growth: `depth`, `spread`, `tips`),
-`cells` (a packed colony: `count`, `r`, `nuclei`, `mark` one), `lattice` (a
-jittered grid of nodes and links: `cols`, `rows`, `missing`, `mark` one),
-`wave` (`amplitude`, `cycles`, `decay` to die away or, below 0, grow),
-`field` (scattered particles, `towards` a point, `mark` one), `rings`
-(ripples from a point) and `strata` (wavy layers, `fills` in turn), mixed
-with the plain shapes where a little geometry helps, at a low `roughness`
-(0.5–0.8). File names start `plate-`. At most one per note, usually straight after the lead, where it
-opens the piece the way a magazine's opener does. A deep dive may have one
-per section.
+**Art** (`art-`) is open-ended and speculative: an artwork made for the
+note or the day, more art than illustration. It needn't explain; it should
+reward a look and leave the reader with something the text can't. Any
+medium the shift can make: generative code (Python with numpy, matplotlib
+or Pillow; JavaScript writing SVG), noise, fields, particles, typography,
+abstraction, a strange landscape. **Any palette, its own ground** (a
+background is welcome), PNG or SVG; it is shown as made on both the light
+and the dark page, never turned over, and opens the piece wide. **The
+day's brief always opens with art**: full-on art, the day's cover (AGENT.md,
+"The day's picture"). Say how each was made (`made_with` in the brief's
+picture.json): settle names art made the same way as the last, so the
+covers keep changing. A note may open with art too, when it adds something.
 
-**Figures** show something. Charts from the lab's data and diagrams of how a
-thing works. File names start `fig-`. Charts with matplotlib and
-`house.mplstyle`; diagrams with `figure.mjs diagram` (Mermaid, drawn in the
-house theme); simple schematics as sketches with a low roughness. Placed
-where the argument needs them, at the column's width.
+The older **plates** (`plate-`) still publish: the organic sketches below,
+now best used as gists.
 
-At most three images in a note, five in a deep dive. Every image earns its
-place: if the text says it as well, cut the image. The one exception is the
-day's brief, which always opens with a plate: the day's cover (AGENT.md,
-"The day's picture").
+### The organic forms and compositions
+
+Kinocomputing is computing that moves, and the sketch tool's look is
+**alien and organic, and always moving**: forms that seem grown rather
+than ruled, with a hint of geometry, and something in motion. There are
+eight compositions, each a different arrangement of different forms
+(`node tools/figure.mjs compose` lists them): a **specimen** (one body in
+the current that moves it), a **colony** (many alike, one different),
+**growth** (a form branching as it grows), a **network** (a lattice with a
+signal spreading), a **signal** (oscillations dying, holding, growing), a
+**swarm** (particles drawn to one place), a **ripple** (a disturbance
+spreading to what's around it) and **strata** (layers, something reaching
+through them). `node tools/figure.mjs compose <kind> <seed> spec.json`
+writes one; make it say the idea, then `figure.mjs sketch` it. The forms:
+`blob` (a grown body; `cilia`, `stretch`, `angle`), `trail` (a body moving
+along a path, echoes behind), `flow` (streamlines, `around` an obstacle),
+`spiral`, `branch` (`depth`, `spread`, `tips`), `cells` (`count`, `r`,
+`nuclei`, `mark` one), `lattice` (`cols`, `rows`, `missing`, `mark` one),
+`wave` (`amplitude`, `cycles`, `decay`, below 0 to grow), `field`
+(particles `towards` a point, `mark` one), `rings` and `strata` (`fills`),
+mixed with plain shapes at a low `roughness` (0.5–0.8). The briefing's
+"Pictures lately" shows the last pictures and suggests a composition the
+lab hasn't drawn lately; settle names a picture that repeats one.
+
+### How many
+
+At most three images in a note, five in a deep dive, and at most one piece
+of art opening it (more only in a long one). Every image earns its place:
+if the text says it as well, cut the image. The brief has exactly one: its
+art.
 
 Look at every image before it goes out: `node tools/figure.mjs look
 <file.svg> <out.png>` draws it as it will appear on the site's light page
-and, below, its dark one, to open and judge both.
+and, below, its dark one (art shows unchanged on both), to open and judge.
 
 ## Colour
 
-Draw on nothing: no background, no filled rectangle behind the drawing (a
+These rules are for figures, gists and plates; art keeps its own colours
+and ground. Draw on nothing: no background, no filled rectangle behind the drawing (a
 PNG saved on a transparent ground). Images are made for the light page; on
 the site's dark page they are turned over — inverted, then their hues turned
 half round — so the ink comes out light, the blue light blue, the vermilion
@@ -134,15 +151,16 @@ Every image has both, and they do different jobs.
 ## In a note
 
 Put the image's file in a folder named after the note, beside it in the
-outbox (`outbox/<name>/plate-wall.svg`), and place it on a line of its own:
+outbox (`outbox/<name>/gist-wall.svg`), and place it on a line of its own:
 
 ```markdown
 ![A brick wall between a processor and a memory chip, with a thin trickle of
-data squeezing through a gap](plate-wall.svg "The memory wall: moving data costs
+data squeezing through a gap](gist-wall.svg "The memory wall: moving data costs
 more than computing on it.")
 ```
 
-SVG for anything drawn (sketches, diagrams, charts); PNG only for what can't
-be (a photograph, a scan), and then no larger than 1600 pixels across.
+SVG for anything drawn (sketches, diagrams, charts, tables); PNG for what
+can't be (art made from pixels, a photograph, a scan), no larger than 1600
+pixels across: 800 KB at most, 2 MB for art.
 `node tools/figure.mjs check <file>` before the outbox: the publisher
 applies the same checks and refuses an image that fails them.
