@@ -75,23 +75,42 @@ export function dailyProblems({ today, at, perDay, briefDay, held, siteRuns = []
 }
 
 /** The "Lab status" issue's body: one line, then a short table. */
-export function statusBody({ at, briefDay, spends, problems, tokens, today }) {
+export function statusBody({ at, briefDay, spends, problems, tokens, today, alerts = [], build = null, roadmap = [], origin = "https://www.kinocomputing.com/" }) {
   const week = new Date(Date.parse(`${today}T00:00:00Z`) - 6 * DAY).toISOString().slice(0, 10);
   const spent = spends.filter((s) => s.date >= week && s.date <= today).reduce((n, s) => n + (Number(s.usd) || 0), 0);
-  const shifts = briefDay?.date === today ? (briefDay.shifts ?? []).length : 0;
+  const todays = briefDay?.date === today ? briefDay.shifts ?? [] : [];
+  const shifts = todays.length;
   const soonest = [...tokens].filter((t) => t.expires).sort((a, b) => a.expires.localeCompare(b.expires))[0];
   const line = `${problems.length ? `⚠️ ${problems.length} problem${problems.length === 1 ? "" : "s"}` : "✅ All well"} · ${shifts} shift${shifts === 1 ? "" : "s"} today · $${spent.toFixed(2)} in 7 days${soonest ? ` · next token expiry ${dayOf(soonest.expires)} (${soonest.name})` : ""}`;
+  const notes = todays.flatMap((s) => s.out ?? []);
+  const stage = (st) => roadmap.filter((i) => i.status === st);
   return [
     line,
     "",
     `Checked ${at}.`,
     "",
     ...(problems.length ? ["**Problems**", "", ...problems.map((p) => `- ${p}`), ""] : []),
+    "**Today**",
+    "",
+    `- The brief: [lab-${today}-brief](${origin}lab-${today}-brief)${todays.some((s) => s.picture) ? ", with its art" : ", no art yet"}`,
+    `- ${notes.length} note${notes.length === 1 ? "" : "s"} published${notes.length ? `: ${notes.slice(0, 8).map((n) => `[${n.title ?? n.name}](${origin}${n.name})`).join(", ")}${notes.length > 8 ? ` and ${notes.length - 8} more` : ""}` : ""}`,
+    `- Open alerts: ${alerts.length ? alerts.map((i) => `[${i.title}](${i.html_url})`).join(", ") : "none"}`,
+    `- The last build: ${build ? `${build.date}, ${build.id}, ${build.outcome}${build.subject ? `: ${build.subject}` : ""}` : "none yet"}`,
+    "",
+    "**The roadmap** ([all of it](" + origin + "roadmap))",
+    "",
+    `- Now: ${stage("now").map((i) => `${i.id} ${i.headline}`).join("; ") || "nothing"}`,
+    `- Next: ${stage("next").map((i) => `${i.id} ${i.headline}`).join("; ") || "nothing"}`,
+    "",
+    "<details><summary>Tokens</summary>",
+    "",
     "| Token | Expires |",
     "|---|---|",
     ...tokens.map((t) => `| ${t.name} | ${t.expires ? dayOf(t.expires) : "unknown"} |`),
     "",
-    "Rewritten every day by tools/watch.mjs. Pin this issue to keep it at the top.",
+    "</details>",
+    "",
+    "Rewritten every day by tools/watch.mjs.",
     "",
   ].join("\n");
 }
@@ -176,7 +195,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       }
       const forMatt = problems.filter((p) => !p.startsWith("On the site"));
       await alert(gh, "Alert: daily check", forMatt.length ? "open" : "close", forMatt.length ? forMatt.map((p) => `- ${p}`).join("\n") : `A clean day: ${today}.`);
-      const body = statusBody({ at, today, briefDay, spends: readJsonl(join(LAB, "state/spend.jsonl")), problems, tokens });
+      const open = (await gh.call("GET", `/repos/${env.GITHUB_REPOSITORY}/issues?state=open&labels=${LABEL}&per_page=50`)).filter((i) => i.title !== STATUS_TITLE && !i.pull_request);
+      const roadmap = await fetch(`https://raw.githubusercontent.com/${site}/main/notes/_roadmap.json`).then((r) => (r.ok ? r.json() : { items: [] })).then((j) => j.items ?? []).catch(() => []);
+      const body = statusBody({ at, today, briefDay, spends: readJsonl(join(LAB, "state/spend.jsonl")), problems, tokens, alerts: open, build: readJsonl(join(LAB, "state/build.jsonl")).at(-1) ?? null, roadmap, origin: config.kinocomputing?.origin });
       const status = await gh.findOpen(STATUS_TITLE);
       if (status) await gh.setBody(status.number, body);
       else await gh.open(STATUS_TITLE, body);

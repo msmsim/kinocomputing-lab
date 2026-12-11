@@ -72,3 +72,17 @@ test("watch: the daily check names missing shifts, a held brief, the site's fail
   assert.equal(await tokenExpiry("t", header("2027-02-22 19:46:50 UTC")), "2027-02-22T19:46:50.000Z");
   assert.equal(await tokenExpiry("t", header(null)), null, "a token without an expiry");
 });
+
+test("watch: the status issue is a broad update: today's brief and notes, open alerts, the last build, Now and Next", () => {
+  const body = statusBody({ at: "2026-12-12T11:17:00Z", today: "2026-12-12", problems: [], spends: [], tokens: [{ name: "a", expires: "2027-02-19T00:00:00.000Z" }],
+    briefDay: { date: "2026-12-12", shifts: [{ shift: 1, out: [{ name: "lab-2026-12-12-x", title: "A cell remembers" }], picture: { file: "f.png" } }] },
+    alerts: [{ title: "Alert: Tests", html_url: "https://github.com/o/lab/issues/9" }],
+    build: { date: "2026-12-12", id: "a9", outcome: "landed", subject: "Settle copes" },
+    roadmap: [{ id: "r99", headline: "A machine of its own", status: "next" }, { id: "r1", headline: "Old", status: "done" }], origin: "https://k.example/" });
+  assert.match(body, /- The brief: \[lab-2026-12-12-brief\]\(https:\/\/k\.example\/lab-2026-12-12-brief\), with its art/);
+  assert.match(body, /- 1 note published: \[A cell remembers\]\(https:\/\/k\.example\/lab-2026-12-12-x\)/);
+  assert.match(body, /- Open alerts: \[Alert: Tests\]\(https:\/\/github\.com\/o\/lab\/issues\/9\)/);
+  assert.match(body, /- The last build: 2026-12-12, a9, landed: Settle copes/);
+  assert.match(body, /- Now: nothing\n- Next: r99 A machine of its own/);
+  assert.match(body, /<details><summary>Tokens<\/summary>[\s\S]*\| a \| 2027-02-19 \|/);
+});
