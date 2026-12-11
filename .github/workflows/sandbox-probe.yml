@@ -1,0 +1,57 @@
+name: Sandbox probe
+
+# Which sandbox setup lets Claude Code run commands on GitHub's runners
+# (HARDENING.md): each variant once, with a few-cent agent run that only
+# tries Bash. Temporary: removed once the shift's setup is chosen.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [userns-only, both-sysctls, apparmor-profile, no-docker-all-sockets]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Install
+        run: |
+          npm install -g @anthropic-ai/claude-code@2.1.325
+          sudo apt-get install -y -qq bubblewrap socat >/dev/null
+          bwrap --version
+      - name: Set up ${{ matrix.variant }}
+        run: |
+          cp config/shift-settings.json /tmp/settings.json
+          case "${{ matrix.variant }}" in
+            userns-only) sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 ;;
+            both-sysctls) sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 kernel.apparmor_restrict_unprivileged_unconfined=0 ;;
+            apparmor-profile)
+              printf 'abi <abi/4.0>,\ninclude <tunables/global>\nprofile bwrap /usr/bin/bwrap flags=(unconfined) {\n  userns,\n  include if exists <local/bwrap>\n}\n' | sudo tee /etc/apparmor.d/bwrap >/dev/null
+              sudo apparmor_parser -r /etc/apparmor.d/bwrap ;;
+            no-docker-all-sockets)
+              sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+              sudo systemctl stop docker.socket docker containerd || true
+              jq '.sandbox.network.allowAllUnixSockets = true' config/shift-settings.json > /tmp/settings.json ;;
+          esac
+          sysctl kernel.apparmor_restrict_unprivileged_userns kernel.apparmor_restrict_unprivileged_unconfined || true
+          bwrap --ro-bind / / --dev /dev --proc /proc --unshare-all true && echo "plain bwrap: ok" || echo "plain bwrap: failed"
+      - name: Try
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TMPDIR: ${{ github.workspace }}/.tmp
+        run: |
+          mkdir -p .tmp
+          claude -p "Use the Bash tool to run exactly: echo sandboxed-ok > probe.txt; curl -s -o /dev/null -w '%{http_code}' https://api.openalex.org/works?per-page=1 >> probe.txt; ls /proc | grep -c '^[0-9]' >> probe.txt. If Bash fails, write its exact error to probe.txt with the Write tool. Then stop." \
+            --settings /tmp/settings.json --model claude-haiku-5-5 --max-budget-usd 0.1 \
+            --permission-mode acceptEdits --allowedTools "Bash Write" < /dev/null > /dev/null || true
+          echo "=== ${{ matrix.variant }}"; cat probe.txt 2>/dev/null || echo "(no probe.txt)"
