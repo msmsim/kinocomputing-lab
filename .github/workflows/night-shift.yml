@@ -47,6 +47,8 @@ concurrency:
 
 permissions:
   contents: write
+  # Research steers from issues are answered on them (tools/issue-replies.mjs).
+  issues: write
   # The shift's machinery changes become a pull request, and main's Tests
   # workflow is started on it (tools/propose.sh).
   pull-requests: write
@@ -346,6 +348,14 @@ jobs:
             git -c core.hooksPath=/dev/null pull --rebase "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" main
           done
           echo "could not push the lab after 3 attempts"; exit 1
+
+      # What the shift did with each research issue, posted back on it.
+      - name: Answer the research issues
+        if: ${{ !cancelled() && env.LEAKED != '1' && hashFiles('.issue-replies.json') != '' }}
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node tools/issue-replies.mjs
 
       - name: Publish to kinocomputing
         env:

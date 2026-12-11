@@ -194,6 +194,11 @@
     "test": "roadmap issues: every new issue is triaged onto the roadmap, a stranger's as a suggestion; only Matt's now counts",
     "site": "a05c4a7eed40"
   },
+  "an outsider's words in a research issue count as Matt's": {
+    "file": "test/issue-steers.test.mjs",
+    "test": "issue steers: Matt's research issues are steers; his edits bring them back; others' words are material; the lab's replies don't count",
+    "site": "b8da2b938907"
+  },
   "an overdue release waits for its trigger": {
     "file": "test/shares.test.mjs",
     "test": "shares from Subset: waiting in reading/, briefed like takes, offered again until handled, kept as sent",

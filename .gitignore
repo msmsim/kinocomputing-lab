@@ -14,3 +14,4 @@ state/settle.log
 .mpl/
 .tmp/
 .shift/
+.issue-replies.json

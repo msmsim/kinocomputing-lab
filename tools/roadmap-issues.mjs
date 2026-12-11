@@ -27,7 +27,7 @@ const day = (iso) => String(iso ?? "").slice(0, 10);
 const names = (issue) => (issue.labels ?? []).map((l) => String(l.name ?? l).toLowerCase());
 
 /** Whether an issue is the roadmap's: not a pull request, an alert or the status page. */
-export const onRoadmap = (issue) => !issue.pull_request && !names(issue).includes("lab-alert") && issue.title !== "Lab status";
+export const onRoadmap = (issue) => !issue.pull_request && !names(issue).some((l) => l === "lab-alert" || l === "research") && issue.title !== "Lab status";
 
 /** An issue body as the roadmap reads it: { note, outline, links }. */
 export function parseBody(body) {
@@ -96,6 +96,10 @@ export function issueItem(issue, events = [], comments = []) {
 
 /** What triage does with a newly opened issue: { labels, comment }, or null to leave it. */
 export function triage(issue) {
+  // A research steer (labelled by Matt): the night shifts read it, not the roadmap.
+  if (names(issue).includes("research") && !issue.pull_request) {
+    return issue.author_association === "OWNER" ? { labels: [], comment: "Taken as a research steer: the next night shift reads it like a take, and says here what it did." } : null;
+  }
   if (!onRoadmap(issue)) return null;
   const labels = names(issue);
   const add = [];
@@ -115,7 +119,7 @@ export function roadmapFrom(archive, issueItems) {
   return { items: [...(archive.items ?? []).filter((i) => /^r\d+$/.test(i.id) && i.status === "done"), ...issueItems] };
 }
 
-const LABEL_COLOURS = { now: "d93f0b", next: "fbca04", later: "c5def5", future: "ededed", internal: "5319e7", external: "0e8a16", suggested: "bfdadc" };
+const LABEL_COLOURS = { research: "1d76db", now: "d93f0b", next: "fbca04", later: "c5def5", future: "ededed", internal: "5319e7", external: "0e8a16", suggested: "bfdadc" };
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const [verb, path] = process.argv.slice(2);
@@ -139,11 +143,13 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       const t = triage(issue);
       if (t) {
         for (const l of t.labels) await ensureLabel(l);
-        await gh.call("POST", `/repos/${repo}/issues/${issue.number}/labels`, { labels: t.labels });
+        if (t.labels.length) await gh.call("POST", `/repos/${repo}/issues/${issue.number}/labels`, { labels: t.labels });
         await gh.call("POST", `/repos/${repo}/issues/${issue.number}/comments`, { body: t.comment });
       }
       console.log(`roadmap: #${issue.number} ${t ? `triaged: ${t.labels.join(", ")}` : "left as it is"}`);
     } else if (verb === "sync") {
+      // The labels Matt steers with, there to pick.
+      for (const l of [...STATUSES, ...TYPES, "research"]) await ensureLabel(l);
       const archive = JSON.parse(readFileSync(path, "utf8"));
       const issues = (await all(`/repos/${repo}/issues?state=all`)).filter(onRoadmap);
       const items = [];

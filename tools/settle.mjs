@@ -216,6 +216,13 @@ for (const steer of run.steers) {
   else missed.push(steer.id);
 }
 writeFileSync(join(LAB, "state/seen.json"), json(seen));
+// What the shift did with each research issue, to be posted back on it
+// (tools/issue-replies.mjs, after the commit): the last line it recorded.
+const replies = run.steers.filter((st) => st.issue && handled.has(st.id)).map((st) => ({
+  issue: st.issue, date: run.date, shift: Number(run.shift ?? 1),
+  action: String([...steerLines].reverse().find((l) => l.steer === st.id)?.action ?? "").trim().slice(0, 2000),
+})).filter((r) => r.action);
+writeFileSync(join(LAB, ".issue-replies.json"), json(replies));
 if (missed.length) {
   report.push(`- Takes not handled, offered again tomorrow: ${missed.join(", ")}`);
   const urls = run.steers.filter((st) => missed.includes(st.id) && !st.share).map((st) => st.url);
