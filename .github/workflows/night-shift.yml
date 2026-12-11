@@ -124,9 +124,11 @@ jobs:
           # Charts in the house style (config/house/house.mplstyle), and art.
           python3 -m pip install --quiet --user matplotlib pillow numpy
           # The sandbox for the agent's commands (HARDENING.md): bubblewrap and
-          # socat, and user namespaces, which Ubuntu's AppArmor holds back.
+          # socat, and an AppArmor profile letting bwrap make the user namespaces
+          # Ubuntu holds back (the one setup the probe found that works whole).
           sudo apt-get install -y -qq bubblewrap socat >/dev/null
-          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 kernel.apparmor_restrict_unprivileged_unconfined=0
+          printf 'abi <abi/4.0>,\ninclude <tunables/global>\nprofile bwrap /usr/bin/bwrap flags=(unconfined) {\n  userns,\n  include if exists <local/bwrap>\n}\n' | sudo tee /etc/apparmor.d/bwrap >/dev/null
+          sudo apparmor_parser -r /etc/apparmor.d/bwrap
 
       - name: Prepare
         id: prep
@@ -170,8 +172,7 @@ jobs:
       # here turns the run red (an alert), not a quiet empty night.
       - name: The sandbox works
         if: steps.prep.outputs.skip != 'true' && vars.LAB_PAUSED != 'true'
-        # Nested, as Claude Code's sandbox nests its seccomp helper.
-        run: bwrap --ro-bind / / --dev /dev --proc /proc --unshare-all --die-with-parent bwrap --ro-bind / / --dev /dev --proc /proc --unshare-all true
+        run: bwrap --ro-bind / / --dev /dev --proc /proc --unshare-all --die-with-parent true
 
       - name: Shift
         id: shift

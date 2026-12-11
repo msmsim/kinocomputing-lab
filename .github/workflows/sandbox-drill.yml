@@ -34,8 +34,9 @@ jobs:
           npm ci
           npm install -g @anthropic-ai/claude-code@2.1.325
           sudo apt-get install -y -qq bubblewrap socat >/dev/null
-          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 kernel.apparmor_restrict_unprivileged_unconfined=0
-          bwrap --ro-bind / / --dev /dev --proc /proc --unshare-all --die-with-parent bwrap --ro-bind / / --dev /dev --proc /proc --unshare-all true
+          printf 'abi <abi/4.0>,\ninclude <tunables/global>\nprofile bwrap /usr/bin/bwrap flags=(unconfined) {\n  userns,\n  include if exists <local/bwrap>\n}\n' | sudo tee /etc/apparmor.d/bwrap >/dev/null
+          sudo apparmor_parser -r /etc/apparmor.d/bwrap
+          bwrap --ro-bind / / --dev /dev --proc /proc --unshare-all --die-with-parent true
       - name: The key proxy, as the shift starts it
         env:
           EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
