@@ -85,3 +85,5 @@
 {"date":"2026-12-10","shift":2,"id":"images","outcome":"kept","detail":"15 of 22 with an image"}
 {"date":"2026-12-10","shift":2,"id":"maths","outcome":"kept","detail":"8 of 35 with maths"}
 {"date":"2026-12-10","shift":2,"id":"visibility-check","outcome":"kept","detail":"done for 2026-12"}
+{"date":"2026-12-11","shift":1,"id":"regional-lens","outcome":"kept","detail":"7 regional searches (India and South-East Asia) for 3 paradigms looked at"}
+{"date":"2026-12-11","shift":1,"id":"kinds-of-search","outcome":"missed","detail":"skipped a citation trail","owed":"Searches the last paradigm pass skipped (a citation trail) for basal-cognition, organoids, slime-mould-chemical (AGENT.md, \"Where to look\")."}

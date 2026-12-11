@@ -273,3 +273,23 @@
 {"date":"2026-12-10","shift":2,"at":"2026-12-10T05:10:45Z","source":"arxiv","query":"machine learning data assimilation observations to forecast ECMWF AIFS end-to-end"}
 {"date":"2026-12-10","shift":2,"at":"2026-12-10T05:10:48Z","source":"arxiv","query":"\"data assimilation\" \"machine learning\" observations global weather end-to-end"}
 {"date":"2026-12-10","shift":2,"at":"2026-12-10T05:10:48Z","source":"arxiv","query":"AI data assimilation global operational replace 4D-Var"}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:24:12Z","source":"openalex","query":"organoid computing neurons electrode","country":"in,sg,my,th,vn,id,ph"}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:24:12Z","source":"europepmc","query":"\"organoid intelligence\" OR \"organoid reservoir computing\"","preprints":true}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:24:12Z","source":"openalex","query":"\"organoid intelligence\""}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:24:12Z","source":"arxiv","query":"\"organoid intelligence\" OR \"brain organoid\" reservoir"}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:24:31Z","source":"openalex","query":"Physarum OR slime mould computing","country":"in,sg,my,th,vn,id,ph"}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:24:31Z","source":"europepmc","query":"Physarum OR \"basal cognition\" OR \"aneural\"","preprints":true}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:24:31Z","source":"openalex","query":"basal cognition aneural learning","country":"in,sg,my,th,vn,id,ph"}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:24:44Z","source":"openalex","query":"basal cognition","country":"sg"}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:24:44Z","source":"openalex","query":"Physarum slime mould","country":"in"}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:24:44Z","source":"exa-agent","query":"What has been measured in organoid intelligence / brain-organoid computing since 2026-11-28 (results, who, what an outsider can use, what a one-person lab could test)? Include founding_claims."}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:24:44Z","source":"openalex","query":"organoid intelligence computing","country":"in"}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:26:36Z","source":"ukri","query":"slime mould OR physarum OR \"basal cognition\""}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:26:36Z","source":"exa-agent","query":"What has been measured in slime-mould (Physarum) and Belousov-Zhabotinsky chemical computing since 2026-11-30: results, who, what an outsider can use. Include founding_claims."}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:26:36Z","source":"s2","query":"Physarum learning habituation 2026"}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:26:36Z","source":"github","query":"physarum simulator"}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:26:36Z","source":"exa-agent","query":"What has been measured in basal cognition / aneural learning (Physarum, ciliates, bioelectric memory, minimal circuits) since 2026-11-28: results, who, what an outsider can use. Include founding_claims."}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:27:17Z","source":"openalex","query":"Belousov-Zhabotinsky photochromic coupled oscillators"}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:27:17Z","source":"europepmc","query":"Stentor habituation"}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:27:17Z","source":"arxiv","query":"habituation gated memory decaying memory single cell"}
+{"date":"2026-12-11","shift":1,"at":"2026-12-11T02:27:17Z","source":"openalex","query":"near-critical spontaneous dynamics human forebrain organoids"}

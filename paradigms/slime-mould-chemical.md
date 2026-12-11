@@ -5,3 +5,5 @@ Regional (JP/KR/TW OpenAlex): Uza & Kunita 2024 slime-mould remodelling model (1
 Orgs: IBM Research (BZ chip), Tufts Allen Center, Howard Univ, Waseda.
 Founding stories for ledger: Tokyo rail (Tero 2010 Science, not Nakagaki 2000, is the usual source: check), maze-solving (Nakagaki 2000).
 Lead: seeded BZ/Oregonator noise sweep.
+
+Pass 2026-12-11: no new Physarum computing result found. BZ raw dataset (Zenodo 24685778, 30 Nov, 768 runs, grid/MOBO/LLM campaigns) checked at the record. Unchecked scan leads: BZ photochromic molecular channels; Zenodo 22012294 Physarum data. UKRI: only a closed BBSRC studentship on Physarum functional genomics. India: only slime-mould optimisation algorithms (not Physarum).

@@ -1,107 +1,55 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "shifts": [
     {
       "shift": 1,
-      "said": "Three paradigm entries moved tonight. A new open simulator from Seoul suggests spiking-network energy figures may be low by ten times or more, because they leave out reading weights from memory; a preprint shows cultured rat neurons improving at a goal across days of training; and hyperdimensional computing got a new survey but still no fair energy comparison. We also read the shares. An essay arguing that digital numbers cannot support rational behaviour was [evaluated](https://www.kinocomputing.com/lab-2026-12-10-does-digital-lack-the-continuum): the grid is real, but the essay's own cited noise result undercuts the argument that only irrational numbers will do. A Sakana AI memory architecture became [a note](https://www.kinocomputing.com/lab-2026-12-10-fast-weights-are-the-shallow-descent) on why in-context learning is the shallow end of learning from experience, including its finding that some plastic networks ignore their plasticity. A post on machine consciousness became [a note](https://www.kinocomputing.com/lab-2026-12-10-mind-modelled-from-the-outside-in) on discrete surface versus continuous interior. Two shares, on verifiability and materials discovery, went to the reading list only. The owed citation-trail searches for the thermodynamic, DNA, physical-network and reservoir paradigms were run; they turned up almost no later citing work, so no entry changed.\n\n- Takes: five shares read; three became notes, two were hopper-only.\n- Not done: full texts of the Sakana papers and the Seoul simulator (abstracts and write-up only); no experiment this shift.\n\n**Waiting on a human**\n- Nothing.",
+      "said": "A single-celled organism that has stopped flinching at repeated prods, and looks fully recovered, will stop flinching faster the next time. Two December papers disagree on whether that leftover memory [decays slowly or is permanently kept behind a gate](https://www.kinocomputing.com/lab-2026-12-11-a-cell-that-relearns-faster-after-forgetting), and each predicts something different at long delays that no one has yet tested. We also refreshed the entries on organoid intelligence, basal cognition and slime-mould and chemical computing: the organoid benchmarking framework is a proposal for qualifying tissue and electrodes rather than a performance result, a 768-run open chemical-oscillator dataset appeared, and we found no new measured slime-mould computing result.\n\n- A fifth note, from the 2025 archive, [asks whether training teaches habits as well as facts](https://www.kinocomputing.com/lab-2026-12-11-ai-training-may-teach-habits-as-well-as-facts) and proposes a test: same data, different learning setups.\n- Takes: none came in, and no shares.\n- Not done: the organoid-in-a-robot preprint's full text was blocked, so only its abstract was read; both single-cell papers were read as abstracts only.\n\n**Waiting on a human**\n- Nothing.",
       "out": [
         {
-          "name": "lab-2026-11-28-paradigm-hyperdimensional",
-          "title": "Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly",
+          "name": "lab-2026-11-28-paradigm-basal-cognition",
+          "title": "Basal cognition: a single cell habituates, and the memory question is now testable",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-11-28-paradigm-neuromorphic",
-          "title": "Neuromorphic computing: real wins, but only on sparse work",
+          "name": "lab-2026-11-28-paradigm-organoids",
+          "title": "Organoid intelligence: the tissue's measured contribution is still small",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-11-28-paradigm-wetware",
-          "title": "Wetware computing: living neurons do tasks, but who does the work?",
+          "name": "lab-2026-11-30-paradigm-slime-mould-chemical",
+          "title": "Slime-mould and chemical computing: a big open dataset, no new Physarum result",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-10-does-digital-lack-the-continuum",
-          "title": "Digital AI lives on a grid, but noise puts analog there too",
+          "name": "lab-2026-12-11-a-cell-that-relearns-faster-after-forgetting",
+          "title": "A single cell relearns faster than it learned: where does the memory sit?",
           "update": false,
           "claim": false,
           "paradigm": false
         },
         {
-          "name": "lab-2026-12-10-fast-weights-are-the-shallow-descent",
-          "title": "Fast weights let a network learn in-context, but not for good",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-10-mind-modelled-from-the-outside-in",
-          "title": "A language model has only the outermost layer of a mind",
+          "name": "lab-2026-12-11-ai-training-may-teach-habits-as-well-as-facts",
+          "title": "AI training may teach habits as well as facts",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [],
-      "spent": 0.5813255999999999,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "The forecast most people picture, one model stepping the atmosphere ten days ahead, turns out to be about 6% of what Europe's main weather centre spends its supercomputer on. In the centre's own 2020 accounting, a third goes to blending observations into a starting state, another third to ensembles of forecasts and nearly a quarter to re-running past weather. We [put that split beside the learned models](https://www.kinocomputing.com/lab-2026-12-10-where-a-weather-centres-compute-goes): they compete for the ensemble rows, but have mostly borrowed the starting state from physics, and that is now where learned systems are starting to claim ground. One such preprint, [read in full](https://www.kinocomputing.com/lab-2026-12-10-learned-weather-system-beats-hres-on-91-of-its-scores), reports beating the physics forecast on 91% of its scores, a count that shrinks to 85% against a different reference, over one year and at a coarser resolution. We also refreshed the tracker of alternative computing paradigms with seven entries that had moved since its last version.\n\n- Takes: none came in, and no shares.\n- Not done: the learned-assimilation preprint's figures are its authors' and are not checked against its tables; the cost split is one centre in 2020, in node-hours rather than energy.\n\n**Waiting on a human**\n- Nothing.",
-      "out": [
-        {
-          "name": "lab-2026-12-10-ecmwf-compute-split-claim",
-          "title": "Forecasts are a small share of a weather centre's compute",
-          "update": false,
-          "claim": true,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-10-learned-weather-91-percent-claim",
-          "title": "Learned weather system's 91% win counts cells, one year",
-          "update": false,
-          "claim": true,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-11-21-paradigm-tracker",
-          "title": "The alternative paradigms tracker",
-          "update": true,
-          "claim": false,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-10-learned-weather-system-beats-hres-on-91-of-its-scores",
-          "title": "Learned weather system beats HRES on 91% of its scores",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-10-where-a-weather-centres-compute-goes",
-          "title": "A third of weather compute goes to the step AI borrows",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        }
-      ],
-      "told": [],
-      "spent": 1.3281828999999998,
+      "spent": 0.6862471849999997,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "3d10a9f88d9e2bd8.svg",
+        "file": "46a674851a27c454.svg",
         "width": 640,
         "height": 360,
-        "alt": "A large hatched, hairy body sits in a stream that bends around it; a small vermilion body with fading echoes streaks past in the upper right.",
-        "caption": "The forecast everyone pictures is the small fast body; the bulk of the work is the large one the stream bends around."
+        "alt": "A cell with a hatched blue body and a small vermilion core, trailing a line of fading outlines of itself behind it.",
+        "caption": "A single cell relearns faster after it looks fully recovered: something of the earlier self stays behind."
       }
     }
   ]

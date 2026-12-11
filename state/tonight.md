@@ -1,22 +1,22 @@
-# Tonight: 2026-12-10
+# Tonight: 2026-12-11
 
 ## The mission
 
 The discrete, digital paradigm that has carried computing for seventy years is too energy-hungry and too disembodied to carry intelligence much further, and its era is ending. Kinocomputing exists to find what comes next before most people do, and to act on it. Computing tends to reward one dominant paradigm at a time, so the lab tests the alternatives, and the spaces between them, on evidence rather than stories; says which is most likely to dominate, and how sure it is; and moves early: from exploration to experiments, from experiments to products, and from products to the organisations that grow around them, so we're ahead of the majority when it arrives.
 
-Run kind: **light**. Model claude-sonnet-5-5, up to $2.20. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $2.70.
+Run kind: **light**. Model claude-sonnet-5-5, up to $0.77. Exa search up to $0.38 (`node tools/search.mjs exa "…"`). Bank $2.87.
 
-## Shift 2 of 2: depth
+## Shift 1 of 2: breadth
 
-The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
+The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 6 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $2.20. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.77. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **06:07 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **03:23 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -29,7 +29,7 @@ Weather forecasting runs in several regimes at once: the Met Office counts five,
 - The NWP horseshoe: https://www.kinocomputing.com/the-nwp-horseshoe
 - Thermodynamic computing doesn’t shortcut numerical weather prediction yet: https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr
 
-Notes in the last seven days: 6; last served 2026-12-08.
+Notes in the last seven days: 9; last served 2026-12-10.
 
 ### A theory of descendability (`descendability`, until 2027-01-10)
 
@@ -46,13 +46,17 @@ Some things are best described as discrete and others as continuous, and at some
 
 - Discreteness as a choice made within a continuous world: https://www.kinocomputing.com/discreteness-as-a-choice-made-within-a-continuous-world
 
-Notes in the last seven days: 6; last served 2026-12-10.
+Notes in the last seven days: 5; last served 2026-12-10.
 
-**Tonight's lead: The regimes of weather forecasting, as one picture** (`weather-forecasting-regimes`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
+Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
 
 ## Tonight's paradigms
 
-None: `state/paradigms.json` is empty.
+The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days:
+
+- **Organoid intelligence** (`organoids`, Living substrates): last looked at 2026-11-28, so search from then; its note is `lab-2026-11-28-paradigm-organoids`, to update.
+- **Basal cognition / diverse intelligence** (`basal-cognition`, Living substrates): last looked at 2026-11-28, so search from then; its note is `lab-2026-11-28-paradigm-basal-cognition`, to update.
+- **Slime-mould and chemical computing** (`slime-mould-chemical`, Living substrates): last looked at 2026-11-30, so search from then; its note is `lab-2026-11-30-paradigm-slime-mould-chemical`, to update.
 
 ## The PI's takes and shares
 
@@ -68,7 +72,7 @@ None.
 
 ## Tonight's regional lens
 
-**Japan, Korea and Taiwan.** For each of tonight's paradigms, one more OpenAlex search limited to institutions there (`--country jp,kr,tw`): who is doing the work outside the US, and what they have measured (AGENT.md, "Where to look").
+**India and South-East Asia.** For each of tonight's paradigms, one more OpenAlex search limited to institutions there (`--country in,sg,my,th,vn,id,ph`): who is doing the work outside the US, and what they have measured (AGENT.md, "Where to look").
 
 ## Chatter (leads, not evidence)
 
@@ -78,25 +82,15 @@ None.
 
 For q-004:
 
-- Neuromorphic Optical Cochlea with Photonic-Electronic Spiking Neurons for High-Speed Signal Frequency Analysis (2026-12-09) https://arxiv.org/abs/2612.15185v1
-- EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis (2026-12-09) https://arxiv.org/abs/2612.14933v1
-- Versatile Parallel Image Processing with Single-Chip Optical Processor (2026-12-09) https://arxiv.org/abs/2612.14644v1
-
-For q-003:
-
-- Graphs and Complex Networks in Quantum Information Theory: Realistic and Resource-Aware Quantum Information Processing (2026-12-08) https://arxiv.org/abs/2612.13887v1
-
-For q-015:
-
-- On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation (2026-12-09) https://arxiv.org/abs/2612.15405v1
+- TimelyRT: Compiling LLM Serving Engines with Explicit Time (2026-12-09) https://arxiv.org/abs/2612.14413v1
 
 For arXiv: Emerging Technologies (unconventional computing):
 
-- Bluetooth Low Energy in the Crosshairs: An Open Advertising-Layer Dataset and Lessons Learned from Spam Attack Analysis (2026-12-09) https://arxiv.org/abs/2612.15408v1
-- QC-optimal reversible circuits for $n \geq 4$ use at most one maximal Toffoli gate (2026-12-09) https://arxiv.org/abs/2612.15372v1
-- Spatial++: Investigations in Embodied Interaction Configurations for Co-Creating with Real-Time Generative AI (2026-12-09) https://arxiv.org/abs/2612.15248v1
-- RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition (2026-12-09) https://arxiv.org/abs/2612.15153v1
-- W3-PPG: A synchronized multimodal dataset of PPG and inertial signals from multiple wearable devices (2026-12-09) https://arxiv.org/abs/2612.15102v1
+- Benchmarking Quantum Algorithms for the Burgers' Equation based on the Lattice Boltzmann Method and the Cole-Hopf Linearization (2026-12-10) https://arxiv.org/abs/2612.16047v1
+- Graph-Aware Frequency Compensation in Ring-Oscillator Potts Machines (2026-12-10) https://arxiv.org/abs/2612.15989v1
+- LASER: Layered Assessment of Supply-Chain Exposure and Recovery for Critical Energy Systems (2026-12-09) https://arxiv.org/abs/2612.15905v1
+- QUEST: Quantum-inspired Energy- and AoI-Aware Task Scheduling in Edge-Cloud Continuum (2026-12-09) https://arxiv.org/abs/2612.14582v1
+- The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks (2026-12-09) https://arxiv.org/abs/2612.14542v1
 
 ## Open questions
 
@@ -270,5 +264,9 @@ For arXiv: Emerging Technologies (unconventional computing):
 - lab-2026-12-09-why-a-learning-system-must-forget-to-adapt
 - lab-2026-12-10-brief
 - lab-2026-12-10-does-digital-lack-the-continuum
+- lab-2026-12-10-ecmwf-compute-split-claim
 - lab-2026-12-10-fast-weights-are-the-shallow-descent
+- lab-2026-12-10-learned-weather-91-percent-claim
+- lab-2026-12-10-learned-weather-system-beats-hres-on-91-of-its-scores
 - lab-2026-12-10-mind-modelled-from-the-outside-in
+- lab-2026-12-10-where-a-weather-centres-compute-goes

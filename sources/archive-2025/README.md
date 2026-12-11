@@ -40,7 +40,7 @@ carried forward, because …").
 | July 12th, 2025 | [Paradigmatic computational arbitrage](essays/paradigmatic-computational-arbitrage.md) | Human-machine agent chat | McSweet, Bompa | 30 KB | split |
 | July 17th, 2025 | [The corruption of meaningful selfhood](essays/the-corruption-of-meaningful-selfhood.md) | Human-machine agent chat | McSweet, Bompa | 45 KB | unread |
 | July 20th, 2025 | [Scaling decoherence and crystallisation](essays/scaling-decoherence-and-crystallisation.md) | Human-machine agent chat | McSweet, Bompa | 84 KB | unread |
-| July 22nd, 2025 | [Cultured models](essays/cultured-models.md) | Human-machine agent chat | McSweet, Bompa | 33 KB | unread |
+| July 22nd, 2025 | [Cultured models](essays/cultured-models.md) | Human-machine agent chat | McSweet, Bompa | 33 KB | split |
 | July 25th, 2025 | [Circling kinocomputing](essays/circling-kinocomputing.md) | Machine agent chat | Absent Dimension, Post-Liquid, Santa Feist, Concrete | 49 KB | unread |
 | July 27th, 2025 | [Artificial questioning machines](essays/artificial-questioning-machines.md) | Human-machine agent chat | McSweet, Bompa | 64 KB | unread |
 | July 27th, 2025 | [The Overton game](essays/the-overton-game.md) | Human-machine agent chat | McSweet, Bompa | 79 KB | unread |

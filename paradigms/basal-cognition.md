@@ -6,3 +6,5 @@ Checked (OpenAlex abstracts only): Pla & Solé 2026 ACS Synth Biol (Barcelona), 
 Scan leads NOT verified: 2026 repeated-maze Physarum study (SSRN 6083287; abstract only, no n); Kiel Physarum maze/phototaxis/conditioning article + data (Zenodo 20592979); bioelectrics simulator (github tlcdv/bioelectrics, MIT); BETSE (Levin lab); swarm-lab/xenobots analysis repo; PhyChip.eu (EU Physarum computing project).
 Founding stories for the ledger: Physarum Tokyo rail network (36 sites; Tero 2010); Physarum quinine habituation (Boisseau 2016) with stimulus specificity; planarian two-headed regeneration as rewritable bioelectric memory; xenobots "goal-directed".
 Open: associative learning in Physarum unresolved; causal role of bioelectric signals unresolved.
+
+Pass 2026-12-11: Stentor habituation (eLife 10.7554/elife.112314, Ramdas/Gershman, abstract) and Prabakaran preprint (10.64898/2026.11.29.770064, abstract): decaying vs gated memory; note published. Leads unchecked: BiofieldSim, Bioelectrics, Cerybra physarum-biocomputer (AGPL). Ledger: Physarum quinine habituation still to audit. India/SE Asia: nothing.
