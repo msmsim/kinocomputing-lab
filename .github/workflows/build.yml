@@ -107,6 +107,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           KINO_DIR: ${{ github.workspace }}/work/kinocomputing
+          CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: "1"
         run: |
           set +e
           model=$(jq -r .build.model lab/config/lab.json)

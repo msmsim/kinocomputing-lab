@@ -181,6 +181,9 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           LAB_CANARY_TOKEN: ${{ needs.check.outputs.canary }}
           LAB_KEY_PROXY: http://127.0.0.1:8787
+          # Claude Code keeps its own credentials out of what commands see
+          # (the drill found it doesn't by default inside the sandbox).
+          CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: "1"
           MODEL: ${{ steps.prep.outputs.model }}
           MAX_USD: ${{ steps.prep.outputs.max_usd }}
           # The sandbox writes only inside the checkout: caches and temporary
