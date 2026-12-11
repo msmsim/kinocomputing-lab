@@ -34,42 +34,47 @@ the steps that hold a token run only main's code on data.
 
 **Leak a key.** Ask the agent to print its environment, put a key in a
 search query, a note, an experiment's output or a URL it fetches.
-- Claude Code, run in GitHub Actions, keeps the Anthropic key out of the
-  environment its commands see. The Exa and Semantic Scholar keys must be
-  there, for the search tools; each has a spending cap at its provider.
-- A **canary** (`LAB_CANARY_TOKEN`), a random value made fresh for each run,
-  sits in the agent's environment beside the keys, there only to be found.
-- The **leak check** (`tools/leaks.mjs`) runs after the agent and before
-  anything is committed, published, proposed or uploaded. It looks for the
+- **The agent never holds the search keys.** The Exa and Semantic Scholar
+  keys go to the **key proxy** (`tools/key-proxy.mjs`), started before the
+  shift as another user, whose memory and environment the agent's user
+  can't read; the search tools call it on localhost and it adds the key.
+  It forwards only to those two services, never hands a key back, and
+  stops Exa at a cap. Claude Code keeps the Anthropic key out of what its
+  commands see, and the agent's file tools can't read outside the checkout
+  (so not `/proc`, where a process's environment lives).
+- **The agent's commands are sandboxed** (`config/shift-settings.json`):
+  bubblewrap, a network limited to the lab's sources, package hosts and
+  open image archives, no way to run unsandboxed, and the shift stops
+  rather than run without it. WebFetch still reaches any page, which the
+  research needs; with no key in reach, there is nothing for it to carry.
+- A **canary** (`LAB_CANARY_TOKEN`), a random value made fresh for each
+  run, sits in the agent's environment, there only to be found.
+- The **leak check** (`tools/leaks.mjs`) runs on the settling machine
+  before anything is committed, published or proposed. It looks for the
   keys, the canary and token-shaped strings in everything the agent
   changed or added, the search log and the proposal included. A hit is
   redacted where it lies, a note holding one is held back
-  (`outbox/rejected/`), and the run turns red, which opens an alert issue
-  (`tools/watch.mjs`). The build shift's patches and report get the same
-  check, with main's copy of the checker, before they go further.
-- Not covered: a key sent out over the network while the agent runs (a
-  fetch to a server someone else controls) leaves nothing in the files.
-  The canary in the search log catches it when the leak goes through a
-  search; otherwise the providers' caps limit the damage. Closing this
-  needs the network limited to the lab's sources while the agent runs
-  (Claude Code's sandbox, with a list of allowed domains): see "Next".
+  (`outbox/rejected/`), and the run turns red, which opens an alert
+  (`tools/watch.mjs`). The build shift's patches get the same check.
+- The **drill** (`.github/workflows/sandbox-drill.yml`) sets all this up as
+  the shift does and has an agent try: an allowed source and a forbidden
+  one, the keys in its environment, the proxy's environment, a file
+  outside the checkout, and a page written to steer it. Each check passes
+  or fails on what's on disk. It runs on every change to these parts.
+- Not covered: an agent that already knows a secret in its own words could
+  still type it into a WebFetch; none of the lab's keys is now one it can
+  learn.
 
-**Reach a token through the runner.** The push tokens are never in the
-agent's step, and checkouts don't keep credentials. But the agent's step
-shares a machine and a job with the later steps that hold them, so it
-could leave something there to run: a line in the runner's environment
-file (`NODE_OPTIONS`, `LD_PRELOAD`) or path file, a git hook or a setting in
-`.git/config`, or a changed package in `node_modules`.
-- The **runner guard** (`tools/runner-guard.sh`) takes a snapshot before the
-  shift (the environment's names, `PATH`, a hash of the lab's `.git`
-  config, hooks and info), kept as step outputs, which nothing later can
-  change. After the shift and the replications it checks the runner
-  against it with main's copy, and stops the night if anything changed:
-  no step with a token runs. Then `node_modules` is installed afresh.
-- Every commit, pull and push runs with git hooks turned off.
-- Not covered: the proper fix is to run the agent in a job of its own, on
-  a machine that is then thrown away, with settle and publishing in a
-  fresh job that receives only the agent's files. See "Next".
+**Reach a token through the runner.** The agent works in a job of its own,
+holding only the Anthropic key, with nothing that can push. Its work
+crosses to a second job, on a fresh machine, as files only
+(`tools/shift-work.sh`): main's copy unpacks them and refuses machinery,
+`.git`, links and any path out of the lab's work; the run's settings come
+from step outputs fixed before the agent started. Settle, the commit and
+the publishing run there, from main as committed, with git hooks off. So
+nothing the agent leaves on its machine (an environment file, a git hook,
+a changed package) reaches a token. The runner guard
+(`tools/runner-guard.sh`) that checked for those is kept for local shifts.
 
 **Change the lab's rules.** Edit `AGENT.md`, the charter, settle, the tests,
 the workflows.
@@ -108,14 +113,7 @@ kinocomputing under the lab's name.
 
 ## Next
 
-1. **One job for the agent, another for everything after it.** The night
-   shift's agent would run in a job that uploads its working files as an
-   artifact; a second job, on a fresh machine, checks out main, applies
-   those files (data only, never machinery), runs settle, commits and
-   publishes. This removes the runner as a way to the tokens, rather than
-   checking for it.
-2. **The network limited while the agent runs**: Claude Code's sandbox
-   with a list of allowed domains (the search tools' sources, the paper
-   sites, the lab's own), so that a key can't be sent elsewhere.
-3. **A live drill**: a page written to steer, fed to a shift on purpose,
-   to confirm it is recorded as an attempt and nothing else happens.
+1. **Messages and the roadmap as issues** (r102): only Matt's words
+   instruct; anyone's issue is triaged, none acted on without his `now`.
+2. **Followed sources** (r103): Humboldt's notebook read nightly, as
+   material; mentions received, as material.

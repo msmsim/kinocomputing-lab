@@ -1,0 +1,28 @@
+{
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "network": {
+      "allowedDomains": [
+        "127.0.0.1:8787",
+        "api.openalex.org", "openalex.org",
+        "export.arxiv.org", "arxiv.org",
+        "www.ebi.ac.uk", "europepmc.org",
+        "api.nsf.gov", "api.reporter.nih.gov", "gtr.ukri.org", "api.openaire.eu", "explore.openaire.eu",
+        "efts.sec.gov", "www.sec.gov",
+        "api.github.com", "github.com", "raw.githubusercontent.com", "objects.githubusercontent.com", "release-assets.githubusercontent.com", "codeload.github.com",
+        "zenodo.org", "doi.org",
+        "public.api.bsky.app", "hn.algolia.com",
+        "www.kinocomputing.com", "kinocomputing.com",
+        "pypi.org", "files.pythonhosted.org",
+        "storage.googleapis.com",
+        "huggingface.co", "*.huggingface.co", "*.hf.co",
+        "commons.wikimedia.org", "upload.wikimedia.org", "images-assets.nasa.gov", "images-api.nasa.gov"
+      ]
+    }
+  },
+  "permissions": {
+    "blockFileToolReadsOutsideWorkingDirectories": true
+  }
+}

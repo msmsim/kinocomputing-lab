@@ -10,3 +10,7 @@ state/settle.log
 **/.cc-writes/
 *.zip
 .proposal/
+.uv-python/
+.mpl/
+.tmp/
+.shift/

@@ -199,6 +199,9 @@ const MUTANTS = [
   ["the fast lane merges a call to a new host", "tools/fast-lane.mjs", "if (fresh.length) return `it calls", "if (false) return `it calls"],
   // Varied pictures (r52).
   ["a repeated picture goes unremarked", "tools/settle.mjs", "if (again) report.push(", "if (false) report.push("],
+  // The agent on a machine of its own (r99).
+  ["the agent's machinery crosses to the settling machine", "tools/shift-work.sh", "    [ \"$path\" = \"$m\" ] && return 1\n", ""],
+  ["the key proxy forwards anywhere", "tools/key-proxy.mjs", "  if (!m) return null;", "  if (!m) return { url: String(url).slice(1), headers: {}, service: \"exa\" };"],
   // The list itself (r86).
   ["a paradigm may vanish from the list", "tools/lib.mjs", "  for (const id of was.keys()) if (!seen.has(id)) problems.push(", "  for (const id of []) if (!seen.has(id)) problems.push("],
   ["a retired paradigm still comes round", "tools/lib.mjs", "const paradigms = all.filter((p) => !p.retired);", "const paradigms = all;"],

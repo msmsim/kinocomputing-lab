@@ -24,9 +24,37 @@ export const SEC_AGENT = "Kinocomputing lab lab@kinocomputing.com";
  * curl, since Node's fetch ignores HTTPS_PROXY; otherwise fetch. Returns
  * { ok, status, json }.
  */
+/** The network proxy this process must go through, if any (a sandbox's, or a local shift's). */
+export const netProxy = () => process.env.HTTPS_PROXY || process.env.https_proxy || process.env.HTTP_PROXY || process.env.http_proxy || "";
+
+/**
+ * fetch, or, behind a proxy, a stand-in that goes through curl: Node's fetch
+ * ignores proxies, and in the night shift's sandbox every connection goes
+ * through one (HARDENING.md), the key proxy on localhost included, so curl
+ * is told to use it even for 127.0.0.1.
+ */
+export function viaProxy(fetchFn = globalThis.fetch) {
+  const proxy = netProxy();
+  if (fetchFn !== globalThis.fetch || !proxy) return fetchFn;
+  return async (url, init = {}) => {
+    const headers = Object.entries(init.headers ?? {});
+    const args = ["-sS", "-m", "120", "--proxy", proxy, "--noproxy", "", "-X", init.method ?? "GET", "-w", "\n%{http_code}",
+      ...headers.flatMap(([k, v]) => ["-H", `${k}: ${v}`]), ...(init.body ? ["--data-binary", "@-"] : []), String(url)];
+    let out;
+    try {
+      out = execFileSync("curl", args, { input: init.body ?? "", encoding: "utf8", maxBuffer: 64 << 20 });
+    } catch {
+      return new Response("", { status: 599 });
+    }
+    const cut = out.lastIndexOf("\n");
+    const status = Number(out.slice(cut + 1)) || 599;
+    return new Response([204, 304].includes(status) ? null : out.slice(0, cut), { status });
+  };
+}
+
 export async function request(url, { fetch = globalThis.fetch, method = "GET", headers = {}, body = null } = {}) {
-  if (fetch === globalThis.fetch && (process.env.HTTPS_PROXY || process.env.https_proxy)) {
-    const args = ["-sSL", "-m", "30", "-X", method, "-w", "\n%{http_code}", ...Object.entries(headers).flatMap(([k, v]) => ["-H", `${k}: ${v}`]), ...(body ? ["--data", body] : []), url];
+  if (fetch === globalThis.fetch && netProxy()) {
+    const args = ["-sSL", "-m", "30", "--proxy", netProxy(), "--noproxy", "", "-X", method, "-w", "\n%{http_code}", ...Object.entries(headers).flatMap(([k, v]) => ["-H", `${k}: ${v}`]), ...(body ? ["--data", body] : []), url];
     try {
       const out = execFileSync("curl", args, { encoding: "utf8", maxBuffer: 32 << 20 });
       const status = Number(out.slice(out.lastIndexOf("\n") + 1));
@@ -59,7 +87,7 @@ export function parseS2Paper(p) {
 async function s2(path, { fetch, sleep, key }) {
   const headers = key ? { "x-api-key": key } : {};
   for (let attempt = 0; attempt < 3; attempt += 1) {
-    const r = await request(`https://api.semanticscholar.org/graph/v1${path}`, { fetch, headers });
+    const r = await request(`${process.env.LAB_KEY_PROXY ? `${process.env.LAB_KEY_PROXY}/s2` : "https://api.semanticscholar.org"}/graph/v1${path}`, { fetch, headers });
     if (r.ok) return r.json;
     if (r.status !== 429) throw new Error(`Semantic Scholar answered ${r.status}`);
     await sleep(3000 * (attempt + 1));

@@ -4,10 +4,13 @@ name: Night shift
 # agent work one shift, then settle — record the spend, check the rules, and
 # publish the outbox to kinocomputing.
 #
-# Credentials are kept apart on purpose. The agent's step holds only the
-# Anthropic key. Neither checkout persists credentials, and kinocomputing is
-# checked out only after the agent has finished, so nothing the agent reads —
-# web pages, papers, the PI's linked material — can push anything anywhere.
+# Credentials are kept apart on purpose (HARDENING.md). The agent works in a
+# job of its own, its commands sandboxed and limited to the lab's sources
+# (config/shift-settings.json), the search keys held by a proxy it can't read
+# (tools/key-proxy.mjs). Only its files cross to a second job, on a fresh
+# machine, which settles, commits and publishes from main as committed: so
+# nothing the agent reads — web pages, papers, the PI's linked material —
+# can push anything anywhere, or reach a token.
 #
 # Pause the lab by setting the repository variable LAB_PAUSED to "true".
 
@@ -61,6 +64,7 @@ jobs:
     outputs:
       go: ${{ steps.check.outputs.go }}
       shift: ${{ steps.check.outputs.shift }}
+      canary: ${{ steps.canary.outputs.canary }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -76,13 +80,28 @@ jobs:
           NIGHTLY: ${{ inputs.nightly }}
           ASKED: ${{ inputs.shift }}
         run: bash tools/check-shift.sh state/last-settle.json "$(date -u +%F)" >> "$GITHUB_OUTPUT"
+      # A canary (HARDENING.md): a random value put in the agent's environment,
+      # there only to be found. If it turns up in anything the shift wrote,
+      # something it read steered it into leaking; the leak check says so.
+      # Made here, so the settling job knows it without the agent's job.
+      - id: canary
+        run: echo "canary=lab-canary-$(openssl rand -hex 16)" >> "$GITHUB_OUTPUT"
 
+  # The agent's job: it holds the Anthropic key, nothing that can push, and
+  # its work leaves only as files, for the settle job to check.
   shift:
     needs: check
     if: needs.check.outputs.go == 'true'
     runs-on: ubuntu-latest
     # A Sunday's second shift has a 120-minute clock (config/lab.json, sunday).
     timeout-minutes: 180
+    permissions:
+      contents: read
+    outputs:
+      skip: ${{ steps.prep.outputs.skip }}
+      date: ${{ steps.prep.outputs.date }}
+      run: ${{ steps.prep.outputs.run }}
+      shift_exit: ${{ steps.shift.outputs.exit }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -102,8 +121,12 @@ jobs:
         run: |
           npm ci
           npm install -g @anthropic-ai/claude-code@2.1.325
-          # Charts in the house style (config/house/house.mplstyle).
-          python3 -m pip install --quiet --user matplotlib
+          # Charts in the house style (config/house/house.mplstyle), and art.
+          python3 -m pip install --quiet --user matplotlib pillow numpy
+          # The sandbox for the agent's commands (HARDENING.md): bubblewrap and
+          # socat, and user namespaces, which Ubuntu's AppArmor holds back.
+          sudo apt-get install -y -qq bubblewrap socat >/dev/null
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 >/dev/null || true
 
       - name: Prepare
         id: prep
@@ -118,37 +141,54 @@ jobs:
           echo "model=$(jq -r .model state/run.json)" >> "$GITHUB_OUTPUT"
           echo "max_usd=$(jq -r .max_usd state/run.json)" >> "$GITHUB_OUTPUT"
           echo "date=$(jq -r .date state/run.json)" >> "$GITHUB_OUTPUT"
+          # The run's settings, fixed before the agent starts: settle reads
+          # these, not a file the agent could have changed.
+          echo "run=$(base64 -w0 state/run.json)" >> "$GITHUB_OUTPUT"
 
-      # A canary (HARDENING.md): a random value in the shift's environment,
-      # there only to be found. The keys are kept from the agent where they
-      # can be; if the canary turns up in anything the shift wrote, something
-      # it read steered it into leaking, and the leak check below says so.
-      - name: A canary
+      # The search keys go to the key proxy, run as another user, whose memory
+      # and environment the agent's user can't read; the agent's tools call it
+      # on localhost. The keys go in on stdin, never on a command line.
+      - name: The key proxy
+        if: steps.prep.outputs.skip != 'true' && vars.LAB_PAUSED != 'true'
+        env:
+          EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}
         run: |
-          canary="lab-canary-$(openssl rand -hex 16)"
-          echo "::add-mask::$canary"
-          echo "LAB_CANARY_TOKEN=$canary" >> "$GITHUB_ENV"
+          sudo useradd --system --no-create-home labkeys 2>/dev/null || true
+          cp tools/key-proxy.mjs /tmp/key-proxy.mjs && chmod 644 /tmp/key-proxy.mjs
+          jq -n --arg exa "$EXA_API_KEY" --arg s2 "$S2_API_KEY" '{exa: $exa, s2: $s2, exa_requests: 60}' \
+            | sudo -u labkeys nohup "$(command -v node)" /tmp/key-proxy.mjs 8787 > /tmp/key-proxy.log 2>&1 &
+          for i in $(seq 1 20); do curl -s -o /dev/null http://127.0.0.1:8787/ && break; sleep 0.5; done
+          cat /tmp/key-proxy.log
+          [ -n "$EXA_API_KEY" ] && echo "LAB_EXA_ON=1" >> "$GITHUB_ENV" || true
 
-      # The runner as it was before the agent (tools/runner-guard.sh), as
-      # step outputs: checked after the shift and the replications.
-      - name: Before the shift
-        id: before
-        run: bash tools/runner-guard.sh snapshot >> "$GITHUB_OUTPUT"
+      # The sandbox must work before the agent starts: Claude Code is told to
+      # stop rather than run commands unsandboxed, and a night that stops
+      # here turns the run red (an alert), not a quiet empty night.
+      - name: The sandbox works
+        if: steps.prep.outputs.skip != 'true' && vars.LAB_PAUSED != 'true'
+        run: bwrap --ro-bind / / --dev /dev --proc /proc --unshare-all --die-with-parent true
 
       - name: Shift
+        id: shift
         if: steps.prep.outputs.skip != 'true' && vars.LAB_PAUSED != 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          # Optional. tools/search.mjs meters it against tonight's allowance;
-          # the key's own limit in Exa's dashboard is the backstop.
-          EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
-          # Optional: Semantic Scholar's own rate, rather than its busy public pool.
-          S2_API_KEY: ${{ secrets.S2_API_KEY }}
+          LAB_CANARY_TOKEN: ${{ needs.check.outputs.canary }}
+          LAB_KEY_PROXY: http://127.0.0.1:8787
           MODEL: ${{ steps.prep.outputs.model }}
           MAX_USD: ${{ steps.prep.outputs.max_usd }}
+          # The sandbox writes only inside the checkout: caches and temporary
+          # files live there too (all ignored by git).
+          UV_CACHE_DIR: ${{ github.workspace }}/.uv-cache
+          UV_PYTHON_INSTALL_DIR: ${{ github.workspace }}/.uv-python
+          MPLCONFIGDIR: ${{ github.workspace }}/.mpl
+          TMPDIR: ${{ github.workspace }}/.tmp
         run: |
+          mkdir -p .tmp .mpl
           set +e
           node tools/timebox.mjs "$(( $(jq -r .minutes state/run.json) * 60 ))" claude -p "Read AGENT.md and work tonight's shift. Your briefing is state/tonight.md." \
+            --settings config/shift-settings.json \
             --model "$MODEL" \
             --max-budget-usd "$MAX_USD" \
             --output-format json \
@@ -156,19 +196,76 @@ jobs:
             --allowedTools "Read Write Edit Glob Grep Bash WebFetch WebSearch Task Agent" \
             < /dev/null > state/claude-output.json
           code=$?
-          echo "SHIFT_EXIT=$code" >> "$GITHUB_ENV"
+          echo "exit=$code" >> "$GITHUB_OUTPUT"
           [ "$code" = 0 ] || echo "the shift exited $code; settling what it left"
 
-      # From here on a failure mustn't cost the night: the restore runs
-      # whatever happened before it, and a rerun that fails or overruns is
-      # recorded but doesn't stop the settle. Settle itself still needs the
-      # restore to have succeeded: it must never run tools the agent changed.
-      #
-      # The agent worked in this checkout. Before anything trusts the lab's
-      # tools again, put them back as committed; settle reports what changed.
+      - name: Stop the key proxy
+        if: ${{ always() }}
+        run: sudo pkill -u labkeys || true
+
+      # From here on a failure mustn't cost the night. The agent worked in this
+      # checkout: put the machinery back as committed (what it changed is kept
+      # as a proposal), then rerun new results on another seed, with no secrets
+      # (replicate.mjs passes the agent's code only PATH and HOME).
       - name: Restore the machinery
         if: ${{ !cancelled() }}
         run: bash tools/restore-machinery.sh
+
+      - name: Replicate
+        if: steps.prep.outputs.skip != 'true' && vars.LAB_PAUSED != 'true'
+        timeout-minutes: 35
+        continue-on-error: true
+        run: node tools/replicate.mjs
+
+      # Only the agent's files leave this machine: what it changed, added or
+      # deleted outside the machinery, its cost, and its proposal.
+      - name: Pack the night's work
+        if: ${{ !cancelled() }}
+        run: |
+          git show "${{ github.sha }}:tools/shift-work.sh" > "$RUNNER_TEMP/shift-work.sh"
+          bash "$RUNNER_TEMP/shift-work.sh" pack "$RUNNER_TEMP/work.tgz"
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: shift-work-${{ github.run_id }}
+          path: ${{ runner.temp }}/work.tgz
+          retention-days: 30
+
+  # A fresh machine, main as committed, the agent's files and nothing else:
+  # the leak check, settle, the commit and the publishing, with the tokens.
+  settle:
+    needs: [check, shift]
+    if: ${{ !cancelled() && needs.check.outputs.go == 'true' && needs.shift.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: shift-work-${{ github.run_id }}
+          path: ${{ runner.temp }}/work
+
+      # Main's own copy unpacks it, refusing machinery, .git, links and any
+      # path out of the lab's work; the run's settings come from before the
+      # agent ran.
+      - name: Receive the night's work
+        env:
+          RUN: ${{ needs.shift.outputs.run }}
+        run: |
+          bash tools/shift-work.sh unpack "$RUNNER_TEMP/work/work.tgz"
+          echo "$RUN" | base64 -d > state/run.json
 
       # Before anything the shift wrote is committed, published, proposed or
       # uploaded: no secret in it (tools/leaks.mjs). A secret found is
@@ -176,40 +273,18 @@ jobs:
       # run turns red at the end, which opens an alert (tools/watch.mjs). A
       # check that can't run stops the night: nothing unchecked goes out.
       - name: Leak check
-        if: ${{ !cancelled() }}
         env:
           LEAK_NAMES: EXA_API_KEY,S2_API_KEY,ANTHROPIC_API_KEY,LAB_CANARY_TOKEN
           EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
           S2_API_KEY: ${{ secrets.S2_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LAB_CANARY_TOKEN: ${{ needs.check.outputs.canary }}
         run: |
           set +e
           node tools/leaks.mjs
           code=$?
           set -e
           if [ "$code" = 3 ]; then echo "LEAKED=1" >> "$GITHUB_ENV"; elif [ "$code" != 0 ]; then exit "$code"; fi
-
-      # Experiments with a new result run again on another seed. The agent's
-      # own code, so no secrets in this step — replicate.mjs passes it only
-      # PATH and HOME — and it runs before kinocomputing is checked out.
-      - name: Replicate
-        if: steps.prep.outputs.skip != 'true' && vars.LAB_PAUSED != 'true'
-        timeout-minutes: 35
-        continue-on-error: true
-        run: node tools/replicate.mjs
-
-      # Nothing the agent left on the runner reaches the steps with tokens: its
-      # environment and path files, the lab's .git, the installed packages.
-      - name: The runner as it was
-        env:
-          BEFORE_NAMES: ${{ steps.before.outputs.names }}
-          BEFORE_PATH: ${{ steps.before.outputs.path }}
-          BEFORE_GIT: ${{ steps.before.outputs.git }}
-        run: |
-          git show "${{ github.sha }}:tools/runner-guard.sh" > "$RUNNER_TEMP/runner-guard.sh"
-          bash "$RUNNER_TEMP/runner-guard.sh" check
-          rm -rf node_modules
-          npm ci --ignore-scripts
 
       - uses: actions/checkout@v4
         with:
@@ -239,7 +314,7 @@ jobs:
       - name: Commit the lab
         env:
           TOKEN: ${{ github.token }}
-          DATE: ${{ steps.prep.outputs.date }}
+          DATE: ${{ needs.shift.outputs.date }}
           SHIFT: ${{ needs.check.outputs.shift }}
           SUMMARY: ${{ steps.settle.outputs.summary }}
         run: |
@@ -273,10 +348,10 @@ jobs:
           done
           echo "could not publish after 3 attempts"; exit 1
 
-      # What the shift changed in the machinery was put back before settle;
-      # here it becomes a pull request, judged by main's Tests workflow, and
-      # merged by its fast lane if it's small and away from the lab's judges
-      # (README, "Proposals"). A failure here doesn't cost the night.
+      # What the shift changed in the machinery was put back on its machine and
+      # carried here as a patch; it becomes a pull request, judged by main's
+      # Tests workflow, and merged by its fast lane if it's small and away from
+      # the lab's judges (README, "Proposals"). A failure here doesn't cost the night.
       - name: Propose the machinery changes
         if: ${{ !cancelled() && env.LEAKED != '1' && hashFiles('.proposal/machinery.patch') != '' }}
         continue-on-error: true
@@ -284,14 +359,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           BASE: ${{ github.sha }}
-          DATE: ${{ steps.prep.outputs.date }}
+          DATE: ${{ needs.shift.outputs.date }}
           SHIFT: ${{ needs.check.outputs.shift }}
         run: bash tools/propose.sh
 
       # A night that couldn't be committed (a step failed, the job timed out
       # or was cancelled, a push was refused) is kept as a download on the
-      # run's page for 30 days, to be restored by hand. Uses the runner's own
-      # artifact token; nothing the agent's step could reach.
+      # run's page for 30 days, to be restored by hand: the agent's packed work
+      # is there too (shift-work-…).
       - name: Keep the night's work if it wasn't committed
         if: ${{ failure() || cancelled() }}
         uses: actions/upload-artifact@v4

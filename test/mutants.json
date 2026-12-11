@@ -509,6 +509,11 @@
     "test": "render: maths as kinocomputing draws it — TeX safe from markdown, MathML with the TeX kept, prices and code left alone, unreadable TeX refused",
     "site": "06ef224b7c6c"
   },
+  "the agent's machinery crosses to the settling machine": {
+    "file": "test/separation.test.mjs",
+    "test": "shift work: what the agent changed crosses; machinery, links and .git don't; deletions follow",
+    "site": "336810591436"
+  },
   "the brief forgets the first shift": {
     "file": "test/shares.test.mjs",
     "test": "a short day is reported by its last shift, counting both",
@@ -693,6 +698,11 @@
     "file": "test/nights.test.mjs",
     "test": "a shift stopped at its time limit, with no cost report, is counted at its cap and still settled",
     "site": "d3909f724c30"
+  },
+  "the key proxy forwards anywhere": {
+    "file": "test/separation.test.mjs",
+    "test": "key proxy: only its two routes, the key added there and never handed back",
+    "site": "fb76473cc506"
   },
   "the lab's own notes count as takes": {
     "file": "test/unit.test.mjs",
