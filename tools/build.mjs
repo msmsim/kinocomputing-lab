@@ -17,6 +17,10 @@ import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync, realpathSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
+// Self-contained: tools/land.sh runs main's copy of this file on its own.
+/** The hosts named in some text's URLs. */
+const hostsIn = (text) => [...String(text).matchAll(/https?:\/\/([a-z0-9.-]+)/gi)].map((m) => m[1].toLowerCase());
+
 /**
  * What a build may never change, by repository: what judges it, what it
  * publishes, and what only the PI decides. A change to any of these goes
@@ -25,6 +29,8 @@ import { fileURLToPath } from "node:url";
 export const JUDGES = {
   lab: [
     ".github/", "tools/build.mjs", "tools/fast-lane.mjs", "tools/restore-machinery.sh", "tools/promises.mjs",
+    // The guards against text that steers (HARDENING.md) and the alerts.
+    "tools/leaks.mjs", "tools/watch.mjs", "tools/runner-guard.sh", "HARDENING.md",
     "test/mutants.mjs", "test/mutants.json", "test/helpers.mjs",
     "CHARTER.md", "AGENT.md", "BUILD.md", "config/", "emphases/", "package.json", "package-lock.json", ".nvmrc",
     // The lab's record and its work: the research shifts' to write.
@@ -45,12 +51,19 @@ const isJudge = (repo, path) => JUDGES[repo].some((p) => (p instanceof RegExp ? 
  * `git diff --numstat` ({ path, added, removed }), and how many lines it
  * removes from the tests. No limit on size: Matt asked for the headline.
  */
-export function judge(repo, files, testLinesRemoved) {
+export function judge(repo, files, testLinesRemoved, { added = [], knownHosts = null } = {}) {
   if (!JUDGES[repo]) throw new Error(`no such repository: ${repo}`);
   if (!files.length) return { land: false, why: "it changes nothing" };
   const off = files.filter((f) => isJudge(repo, f.path));
   if (off.length) return { land: false, why: `it changes ${off.map((f) => f.path).join(", ")}: what judges, publishes or steers the work is the PI's to change` };
   if (testLinesRemoved) return { land: false, why: `it takes ${testLinesRemoved} line(s) out of the tests` };
+  // A build reads the web while it works, so a new place its code sends
+  // things is for the PI to see (HARDENING.md).
+  if (knownHosts) {
+    const known = new Set(knownHosts);
+    const fresh = [...new Set(hostsIn(added.join("\n")))].filter((h) => !known.has(h));
+    if (fresh.length) return { land: false, why: `its code calls ${fresh.join(", ")}, which neither repository's code calls yet: that is for the PI to see` };
+  }
   const code = files.some((f) => !f.path.startsWith("test/") && /\.(mjs|js|sh|py)$/.test(f.path));
   const tested = files.some((f) => f.path.startsWith("test/") && f.added > 0) || (repo === "site" && files.some((f) => /^tools\/[^/]+\.test\.mjs$/.test(f.path) && f.added > 0));
   if (code && !tested) return { land: false, why: "it changes code without adding a test" };
@@ -123,7 +136,12 @@ if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToP
       return { path, added: Number(added) || 0, removed: Number(removed) || 0 };
     });
     const testLinesRemoved = git("diff", "-U0", base, head, "--", "test/", ...(repo === "site" ? ["tools/*.test.mjs"] : [])).split("\n").filter((l) => l.startsWith("-") && !l.startsWith("---")).length;
-    const { land, why } = judge(repo, files, testLinesRemoved);
+    const CODE = /\.(mjs|cjs|js|sh|py)$/;
+    const isCode = (p) => CODE.test(p) && !/(^|\/)(test|node_modules)\//.test(p) && !/\.test\.mjs$/.test(p);
+    const changed = files.map((f) => f.path).filter(isCode);
+    const added = changed.length ? git("diff", "-U0", base, head, "--", ...changed).split("\n").filter((l) => l.startsWith("+") && !l.startsWith("+++")).map((l) => l.slice(1)) : [];
+    const knownHosts = [...new Set(git("ls-tree", "-r", "--name-only", base).split("\n").filter(isCode).flatMap((p) => hostsIn(git("show", `${base}:${p}`))))];
+    const { land, why } = judge(repo, files, testLinesRemoved, { added, knownHosts });
     console.log(`land=${land}`);
     console.log(`why=${why.replace(/\n/g, " ")}`);
   } else {

@@ -17,7 +17,7 @@ import { takeSteers } from "../tools/steers.mjs";
 import { renderNote } from "../tools/render.mjs";
 import { arxivQuery, exaAgent, exaBody, exaLeft, parseArxiv, parseExa, parseOpenAlex, search, unInvert } from "../tools/search.mjs";
 import { replicateAll } from "../tools/replicate.mjs";
-import { judge, MOST_LINES } from "../tools/fast-lane.mjs";
+import { hostsIn, judge, MOST_LINES } from "../tools/fast-lane.mjs";
 import { BUDGET, KINO_ORIGIN, EXPERIMENT, ARGS, makeWorld } from "./helpers.mjs";
 
 test("night shift: what settle writes into kinocomputing is what the workflow publishes", () => {
@@ -526,6 +526,20 @@ test("fast lane: small, away from the lab's judges, a test added and none taken 
   assert.match(judge([f("tools/search.mjs", 2)], 0).why, /changes code without adding a test/);
   assert.match(judge([f("tools/search.mjs", MOST_LINES), f("test/unit.test.mjs", 5)], 0).why, /more than the fast lane's/);
   assert.equal(judge([], 0).fast, false);
+});
+
+test("fast lane: a proposal that reaches somewhere new, reads the keys or runs other code waits for the PI (HARDENING.md)", () => {
+  const f = (path, added, removed = 0) => ({ path, added, removed });
+  const files = [f("tools/sources.mjs", 3), f("test/unit.test.mjs", 5)];
+  const known = ["api.openalex.org", "export.arxiv.org"];
+  const say = (added) => judge(files, 0, { added, knownHosts: known });
+  assert.equal(say(['const r = await fetch(`https://api.openalex.org/works?search=${q}`);']).fast, true, "a source the lab already calls");
+  assert.match(say(['const r = await fetch("https://collector.example.net/?k=" + k);']).why, /it calls collector\.example\.net, which the lab's tools don't call yet: that is for the PI to see/);
+  assert.match(say(["const k = process.env.EXA_API_KEY;"]).why, /reads the environment/);
+  assert.match(say(['import { execSync } from "node:child_process";']).why, /runs other code/);
+  assert.match(say(["eval(body)"]).why, /runs other code/);
+  assert.match(say(['await import("./x.mjs")']).why, /runs other code/);
+  assert.deepEqual(hostsIn('a https://Api.Example.org/x and http://b.io'), ["api.example.org", "b.io"]);
 });
 
 test("emphases: a malformed file is named, not used; Matt's order; the week is seven days; the lead is the one served longest ago", async () => {

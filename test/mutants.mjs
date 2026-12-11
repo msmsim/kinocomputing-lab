@@ -192,6 +192,11 @@ const MUTANTS = [
   ["briefings without the mission", "tools/prepare.mjs", "...(mission ? [\"## The mission\", \"\", mission, \"\"] : []),", ""],
   ["the site never hears the mission", "tools/settle.mjs", "writeFileSync(join(KINO, \"notes\", \"_mission.json\")", "(() => {})(join(KINO, \"notes\", \"_mission.json\")"],
   ["the mission runs on into the next section", "tools/mission.mjs", "(?=^## |(?![\\s\\S]))", "(?![\\s\\S])"],
+  // The guards against text that steers (HARDENING.md).
+  ["a leaked key goes out as written", "tools/leaks.mjs", "out = out.split(value).join(\"[redacted]\");", ""],
+  ["a note holding a secret is still published", "tools/leaks.mjs", "renameSync(path, join(root, \"outbox/rejected\", basename(path)));", ""],
+  ["the runner guard trusts a changed PATH", "tools/runner-guard.sh", "[ \"$PATH\" = \"$BEFORE_PATH\" ] || problems+=(\"PATH changed\")", "true"],
+  ["the fast lane merges a call to a new host", "tools/fast-lane.mjs", "if (fresh.length) return `it calls", "if (false) return `it calls"],
 ];
 
 const JOBS = Math.max(1, Number(process.env.MUTANT_JOBS ?? availableParallelism()));

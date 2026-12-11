@@ -90,6 +90,12 @@ jobs:
           (cd work/kinocomputing && npm ci)
           npm install -g @anthropic-ai/claude-code@2.1.325
 
+      - name: A canary
+        run: |
+          canary="lab-canary-$(openssl rand -hex 16)"
+          echo "::add-mask::$canary"
+          echo "LAB_CANARY_TOKEN=$canary" >> "$GITHUB_ENV"
+
       - name: Build
         working-directory: work
         env:
@@ -119,6 +125,20 @@ jobs:
           done
           touch REPORT.md claude-output.json
           ls -l *.patch
+
+      # Nothing the build wrote goes further with a secret in it (HARDENING.md):
+      # redacted, and the build stops here.
+      - name: Leak check
+        if: ${{ !cancelled() }}
+        working-directory: work
+        env:
+          LEAK_NAMES: ANTHROPIC_API_KEY,LAB_CANARY_TOKEN
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LAB_BASE: ${{ steps.clone.outputs.lab_base }}
+        # main's copy, as the build started from it: the agent worked in lab/.
+        run: |
+          git -C lab show "$LAB_BASE:tools/leaks.mjs" > "$RUNNER_TEMP/leaks.mjs"
+          node "$RUNNER_TEMP/leaks.mjs" lab.patch kinocomputing.patch REPORT.md claude-output.json
 
       - if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4

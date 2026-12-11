@@ -44,6 +44,11 @@
     "test": "the day's picture: placed after the brief's lead, kept by a later shift that has none, replaced by one that has; a bad one left out and reported; a day without one reported",
     "site": "f4b15a35d24a"
   },
+  "a leaked key goes out as written": {
+    "file": "test/hardening.test.mjs",
+    "test": "leaks: a key, the canary or a token-shaped string is redacted where it lies",
+    "site": "563c0da4c180"
+  },
   "a long paradigm entry unmentioned": {
     "file": "test/paradigms.test.mjs",
     "test": "paradigm rotation: tonight's paradigms in the briefing; entries publish as quotable fragments; the tracker quotes them; the rotation moves on only for those published",
@@ -68,6 +73,11 @@
     "file": "test/paradigms.test.mjs",
     "test": "a Sunday: the week in review first, then the deep dive or roundtable on the deep model, with a longer clock, from the bank; a floor of two",
     "site": "74cb277d9ec6"
+  },
+  "a note holding a secret is still published": {
+    "file": "test/hardening.test.mjs",
+    "test": "leaks: what the shift changed is checked, a note holding a secret is held back, and the check says so without the value",
+    "site": "69d74f1b50d6"
   },
   "a note sent again is still owed": {
     "file": "test/paradigms.test.mjs",
@@ -614,6 +624,11 @@
     "test": "fast lane: small, away from the lab's judges, a test added and none taken out",
     "site": "219b86f88195"
   },
+  "the fast lane merges a call to a new host": {
+    "file": "test/unit.test.mjs",
+    "test": "fast lane: a proposal that reaches somewhere new, reads the keys or runs other code waits for the PI (HARDENING.md)",
+    "site": "6fae10ecc5e5"
+  },
   "the fast lane takes code with no test": {
     "file": "test/unit.test.mjs",
     "test": "fast lane: small, away from the lab's judges, a test added and none taken out",
@@ -663,6 +678,11 @@
     "file": "test/paradigms.test.mjs",
     "test": "paradigm rotation: tonight's paradigms in the briefing; entries publish as quotable fragments; the tracker quotes them; the rotation moves on only for those published",
     "site": "c82425eb0f37"
+  },
+  "the runner guard trusts a changed PATH": {
+    "file": "test/hardening.test.mjs",
+    "test": "runner guard: a new environment variable, a changed PATH or a git hook after the shift stops the night",
+    "site": "f3ffe5d6206f"
   },
   "the second shift drops the first's shipped": {
     "file": "test/days.test.mjs",

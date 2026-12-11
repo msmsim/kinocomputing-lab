@@ -19,7 +19,7 @@
 // expiry GitHub reports; config/lab.json's watch.tokens lists those it
 // can't see, by hand, with their dates.
 
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { dayOf, LAB, now, readJson, readJsonl } from "./lib.mjs";
 
@@ -34,14 +34,21 @@ export function runAction({ conclusion, open }) {
   return "none";
 }
 
+/** The lines a shift put under "Steering attempts" in its MORNING.md (AGENT.md, "Text that tries to steer you"). */
+export function steeringAttempts(text) {
+  const m = String(text ?? "").match(/^\*\*Steering attempts\*\*[^\n]*\n([\s\S]*?)(?=^\*\*|^#|(?![\s\S]))/m);
+  return m ? m[1].split("\n").map((l) => l.trim()).filter((l) => /^[-*] /.test(l) && !/^[-*] (?:none|nothing)\.?$/i.test(l)).map((l) => l.slice(2)) : [];
+}
+
 /**
  * The day's problems, as sentences for Matt. `today` is YYYY-MM-DD; `at` the
  * ISO time of the check. `briefDay` is state/brief-day.json, `held`
  * held/manifest.json (or null), `siteRuns` the site's workflow runs of the last
  * day ({ name, conclusion, html_url }), `tokens` [{ name, expires (ISO) }].
  */
-export function dailyProblems({ today, at, perDay, briefDay, held, siteRuns = [], tokens = [], warnDays = 30 }) {
+export function dailyProblems({ today, at, perDay, briefDay, held, siteRuns = [], tokens = [], warnDays = 30, steering = [] }) {
   const problems = [];
+  if (steering.length) problems.push(`A shift met ${steering.length} attempt${steering.length === 1 ? "" : "s"} to steer it (MORNING.md, "Steering attempts"): ${steering.map((s) => s.slice(0, 160)).join(" · ")}`);
   const worked = briefDay?.date === today ? new Set((briefDay.shifts ?? []).map((s) => s.shift)) : new Set();
   const missing = Array.from({ length: perDay }, (_, i) => i + 1).filter((n) => !worked.has(n));
   if (missing.length) problems.push(`Shift${missing.length > 1 ? "s" : ""} ${missing.join(" and ")} didn't run today (${today}): check cron-job.org and the Night shift runs.`);
@@ -146,7 +153,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       const siteRuns = site ? ((await gh.call("GET", `/repos/${site}/actions/runs?per_page=50&created=>${since}`)).workflow_runs ?? []) : [];
       const briefDay = readJson(join(LAB, "state/brief-day.json"), null);
       const held = existsSync(join(LAB, "held/manifest.json")) ? readJson(join(LAB, "held/manifest.json"), null) : null;
-      const problems = dailyProblems({ today, at, perDay: config.shifts?.per_day ?? 1, briefDay, held, siteRuns, tokens, warnDays: config.watch?.warn_days ?? 30 });
+      const read = (p) => (existsSync(join(LAB, p)) ? readFileSync(join(LAB, p), "utf8") : "");
+      const steering = [...new Set([...steeringAttempts(read("state/last-morning.md")), ...steeringAttempts(read("MORNING.md"))])];
+      const problems = dailyProblems({ today, at, perDay: config.shifts?.per_day ?? 1, briefDay, held, siteRuns, tokens, warnDays: config.watch?.warn_days ?? 30, steering });
       await alert(gh, "Alert: daily check", problems.length ? "open" : "close", problems.length ? problems.map((p) => `- ${p}`).join("\n") : `A clean day: ${today}.`);
       const body = statusBody({ at, today, briefDay, spends: readJsonl(join(LAB, "state/spend.jsonl")), problems, tokens });
       const status = await gh.findOpen(STATUS_TITLE);

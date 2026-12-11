@@ -27,15 +27,37 @@ const inLane = (path) => LANE.some((p) => (p instanceof RegExp ? p.test(path) : 
 /** At most this many lines added and removed, all told. */
 export const MOST_LINES = 80;
 
+/** The hosts named in some text's URLs. */
+export const hostsIn = (text) => [...String(text).matchAll(/https?:\/\/([a-z0-9.-]+)/gi)].map((m) => m[1].toLowerCase());
+
+/**
+ * What in a change's added code (tests aside) is for the PI to see, however
+ * small: the search tools hold the lab's keys, so a proposal steered by
+ * something a shift read could send them somewhere new (HARDENING.md).
+ * `added`: the added lines; `knownHosts`: hosts main's tools already call.
+ */
+export function reach(added, knownHosts) {
+  const text = added.join("\n");
+  const known = new Set(knownHosts);
+  const fresh = [...new Set(hostsIn(text))].filter((h) => !known.has(h));
+  if (fresh.length) return `it calls ${fresh.join(", ")}, which the lab's tools don't call yet`;
+  if (/process\.env\b|\bDeno\.env\b|import\.meta\.env\b/.test(text)) return "it reads the environment, where the keys are";
+  if (/child_process|\bexec(?:Sync|File|FileSync)?\(|\bspawn(?:Sync)?\(|\beval\(|new Function\(|\bimport\(/.test(text)) return "it runs other code (child processes, eval or a dynamic import)";
+  return null;
+}
+
 /**
  * The verdict on a change: `files` from `git diff --numstat` ({ path, added,
- * removed }), and how many lines it removes from the tests.
+ * removed }), how many lines it removes from the tests, and the lines it adds
+ * outside the tests with the hosts main's tools already call.
  */
-export function judge(files, testLinesRemoved) {
+export function judge(files, testLinesRemoved, { added = [], knownHosts = [] } = {}) {
   if (!files.length) return { fast: false, why: "it changes nothing" };
   const off = files.filter((f) => !inLane(f.path));
   if (off.length) return { fast: false, why: `it changes ${off.map((f) => f.path).join(", ")}, which the fast lane doesn't cover: the lab's judges and publishing are the PI's to change` };
   if (testLinesRemoved) return { fast: false, why: `it takes ${testLinesRemoved} line(s) out of the tests` };
+  const reaching = reach(added, knownHosts);
+  if (reaching) return { fast: false, why: `${reaching}: that is for the PI to see` };
   const size = files.reduce((n, f) => n + f.added + f.removed, 0);
   if (size > MOST_LINES) return { fast: false, why: `it changes ${size} lines, more than the fast lane's ${MOST_LINES}` };
   const code = files.some((f) => !f.path.startsWith("test/") && f.path.endsWith(".mjs"));
@@ -52,7 +74,10 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     return { path, added: Number(added) || 0, removed: Number(removed) || 0 };
   });
   const testLinesRemoved = git("diff", "-U0", base, head, "--", "test/").split("\n").filter((l) => l.startsWith("-") && !l.startsWith("---")).length;
-  const { fast, why } = judge(files, testLinesRemoved);
+  const added = git("diff", "-U0", base, head, "--", ".", ":!test/").split("\n").filter((l) => l.startsWith("+") && !l.startsWith("+++")).map((l) => l.slice(1));
+  const tools = git("ls-tree", "-r", "--name-only", base, "--", "tools/").split("\n").filter((p) => p.endsWith(".mjs"));
+  const knownHosts = [...new Set(tools.flatMap((p) => hostsIn(git("show", `${base}:${p}`))))];
+  const { fast, why } = judge(files, testLinesRemoved, { added, knownHosts });
   console.log(`fast=${fast}`);
   console.log(`why=${why.replace(/\n/g, " ")}`);
 }

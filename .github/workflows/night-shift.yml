@@ -119,6 +119,22 @@ jobs:
           echo "max_usd=$(jq -r .max_usd state/run.json)" >> "$GITHUB_OUTPUT"
           echo "date=$(jq -r .date state/run.json)" >> "$GITHUB_OUTPUT"
 
+      # A canary (HARDENING.md): a random value in the shift's environment,
+      # there only to be found. The keys are kept from the agent where they
+      # can be; if the canary turns up in anything the shift wrote, something
+      # it read steered it into leaking, and the leak check below says so.
+      - name: A canary
+        run: |
+          canary="lab-canary-$(openssl rand -hex 16)"
+          echo "::add-mask::$canary"
+          echo "LAB_CANARY_TOKEN=$canary" >> "$GITHUB_ENV"
+
+      # The runner as it was before the agent (tools/runner-guard.sh), as
+      # step outputs: checked after the shift and the replications.
+      - name: Before the shift
+        id: before
+        run: bash tools/runner-guard.sh snapshot >> "$GITHUB_OUTPUT"
+
       - name: Shift
         if: steps.prep.outputs.skip != 'true' && vars.LAB_PAUSED != 'true'
         env:
@@ -154,6 +170,25 @@ jobs:
         if: ${{ !cancelled() }}
         run: bash tools/restore-machinery.sh
 
+      # Before anything the shift wrote is committed, published, proposed or
+      # uploaded: no secret in it (tools/leaks.mjs). A secret found is
+      # redacted, the note holding it held back, the night goes on, and the
+      # run turns red at the end, which opens an alert (tools/watch.mjs). A
+      # check that can't run stops the night: nothing unchecked goes out.
+      - name: Leak check
+        if: ${{ !cancelled() }}
+        env:
+          LEAK_NAMES: EXA_API_KEY,S2_API_KEY,ANTHROPIC_API_KEY,LAB_CANARY_TOKEN
+          EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          set +e
+          node tools/leaks.mjs
+          code=$?
+          set -e
+          if [ "$code" = 3 ]; then echo "LEAKED=1" >> "$GITHUB_ENV"; elif [ "$code" != 0 ]; then exit "$code"; fi
+
       # Experiments with a new result run again on another seed. The agent's
       # own code, so no secrets in this step — replicate.mjs passes it only
       # PATH and HOME — and it runs before kinocomputing is checked out.
@@ -162,6 +197,19 @@ jobs:
         timeout-minutes: 35
         continue-on-error: true
         run: node tools/replicate.mjs
+
+      # Nothing the agent left on the runner reaches the steps with tokens: its
+      # environment and path files, the lab's .git, the installed packages.
+      - name: The runner as it was
+        env:
+          BEFORE_NAMES: ${{ steps.before.outputs.names }}
+          BEFORE_PATH: ${{ steps.before.outputs.path }}
+          BEFORE_GIT: ${{ steps.before.outputs.git }}
+        run: |
+          git show "${{ github.sha }}:tools/runner-guard.sh" > "$RUNNER_TEMP/runner-guard.sh"
+          bash "$RUNNER_TEMP/runner-guard.sh" check
+          rm -rf node_modules
+          npm ci --ignore-scripts
 
       - uses: actions/checkout@v4
         with:
@@ -199,11 +247,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A -- . ':!kinocomputing' ':!settle.log'
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "night shift $DATE (shift $SHIFT): $SUMMARY"
+          git -c core.hooksPath=/dev/null commit -m "night shift $DATE (shift $SHIFT): $SUMMARY"
           # The PI may have pushed during the shift: rebase onto it, never lose it.
           for attempt in 1 2 3; do
-            if git push "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" HEAD:main; then exit 0; fi
-            git pull --rebase "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" main
+            if git -c core.hooksPath=/dev/null push "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" HEAD:main; then exit 0; fi
+            git -c core.hooksPath=/dev/null pull --rebase "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" main
           done
           echo "could not push the lab after 3 attempts"; exit 1
 
@@ -218,10 +266,10 @@ jobs:
           git config user.name "kinocomputing-lab[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add notes media
-          git commit -m "lab: $SUMMARY"
+          git -c core.hooksPath=/dev/null commit -m "lab: $SUMMARY"
           for attempt in 1 2 3; do
-            if git push "https://x-access-token:${TOKEN}@github.com/msmsim/kinocomputing" HEAD:main; then exit 0; fi
-            git pull --rebase "https://x-access-token:${TOKEN}@github.com/msmsim/kinocomputing" main
+            if git -c core.hooksPath=/dev/null push "https://x-access-token:${TOKEN}@github.com/msmsim/kinocomputing" HEAD:main; then exit 0; fi
+            git -c core.hooksPath=/dev/null pull --rebase "https://x-access-token:${TOKEN}@github.com/msmsim/kinocomputing" main
           done
           echo "could not publish after 3 attempts"; exit 1
 
@@ -230,7 +278,7 @@ jobs:
       # merged by its fast lane if it's small and away from the lab's judges
       # (README, "Proposals"). A failure here doesn't cost the night.
       - name: Propose the machinery changes
-        if: ${{ !cancelled() && hashFiles('.proposal/machinery.patch') != '' }}
+        if: ${{ !cancelled() && env.LEAKED != '1' && hashFiles('.proposal/machinery.patch') != '' }}
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
@@ -269,4 +317,11 @@ jobs:
         if: ${{ !cancelled() && env.SETTLE_EXIT != '' && env.SETTLE_EXIT != '0' }}
         run: |
           echo "settle exited $SETTLE_EXIT; the night was committed and published as far as it got"
+          exit 1
+
+      # A leak found: the night went out without it, and the run turns red.
+      - name: Leak found
+        if: ${{ !cancelled() && env.LEAKED == '1' }}
+        run: |
+          echo "the leak check found a secret in what the shift wrote: redacted, and its note held back; see the Leak check step, and HARDENING.md"
           exit 1
