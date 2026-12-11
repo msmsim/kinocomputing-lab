@@ -136,7 +136,7 @@ export function readingShares(dir, seen = {}, repoBase = "") {
 
 /**
  * Research steers from GitHub issues (roadmap r102's follow-on): each open
- * issue in the lab's repository labelled `research`, which only a
+ * issue in the lab's repository labelled `steer`, which only a
  * collaborator can add. Matt's words in it (the body, if he opened it, and
  * his comments) are a steer like a take; anyone else's are material, carried
  * along and marked as such. The lab's own replies don't count, so they never
@@ -147,7 +147,7 @@ export function issueSteers(issues, seen = {}) {
   const steers = [];
   for (const issue of issues) {
     if (issue.pull_request || issue.state !== "open") continue;
-    if (!(issue.labels ?? []).some((l) => String(l.name ?? l).toLowerCase() === "research")) continue;
+    if (!(issue.labels ?? []).some((l) => String(l.name ?? l).toLowerCase() === "steer")) continue;
     const mine = (who) => who === "OWNER";
     const matt = [
       ...(mine(issue.author_association) ? [String(issue.body ?? "").trim()] : []),

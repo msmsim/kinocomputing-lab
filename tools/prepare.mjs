@@ -89,7 +89,7 @@ if (!offline) {
 }
 // And what the PI shared to the lab from Subset, waiting in reading/.
 steers.push(...readingShares(join(LAB, "reading"), seen.takes ?? {}, config.lab.evidence_base));
-// And the issues the PI labelled `research` in the lab's repository.
+// And the issues the PI labelled `steer` in the lab's repository.
 if (!offline && process.env.GH_TOKEN) {
   try {
     const api = `https://api.github.com/repos/${config.lab.repo}`;
@@ -98,7 +98,7 @@ if (!offline && process.env.GH_TOKEN) {
       if (!r.ok) throw new Error(`${url} answered ${r.status}`);
       return r.json();
     };
-    const issues = await gh(`${api}/issues?state=open&labels=research&per_page=50`);
+    const issues = await gh(`${api}/issues?state=open&labels=steer&per_page=50`);
     for (const issue of issues) issue.comments_list = issue.comments ? await gh(`${api}/issues/${issue.number}/comments?per_page=100`) : [];
     steers.push(...issueSteers(issues, seen.takes ?? {}));
   } catch (error) {
@@ -384,7 +384,7 @@ const lines = [
     `### ${s.id}`,
     "",
     ...(s.share ? ["A share from Subset: a link the PI sent the lab, with their notes and excerpts. Not published; yours to weigh (AGENT.md, step 2).", ""] : []),
-    ...(s.issue ? [`A research steer: an issue in the lab's repository the PI labelled \`research\`. Weigh it like a take; what you record for it (\`${s.id}\` in state/steers.jsonl) is posted back on the issue.`, ""] : []),
+    ...(s.issue ? [`A research steer: an issue in the lab's repository the PI labelled \`steer\`. Weigh it like a take; what you record for it (\`${s.id}\` in state/steers.jsonl) is posted back on the issue.`, ""] : []),
     `${s.url}${s.version > 1 ? ` (version ${s.version}: an edit to an earlier take)` : ""}${s.answers ? `, answering the lab's ${s.answers}` : ""}.`,
     "",
     quote(s.text),
