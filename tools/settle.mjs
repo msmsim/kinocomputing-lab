@@ -32,6 +32,7 @@ import { itemsOf, shippedFor } from "./shipped.mjs";
 import { currentOn, forSite, readEmphases } from "./emphases.mjs";
 import { missionOf } from "./mission.mjs";
 import { titleProblems } from "./titles.mjs";
+import { forSite as followForSite } from "./follow.mjs";
 import { KINDS, checkPromises, escalated, readHeldBack, readLedger, WHAT as PROMISED } from "./promises.mjs";
 
 const ORIGIN = readJson(join(LAB, "config/lab.json")).kinocomputing.origin;
@@ -435,7 +436,7 @@ for (const { file, name, data, body } of parsed) {
   try {
     page = await renderNote({
       markdown: body, name, voice, pin: data.pin === true, changeNote: update ? data.change_note ?? null : null,
-      answers: !update && data.answers ? data.answers : null, kind: data.kind, section: data.section ?? null, maxClaim: config.publish.max_claim_chars,
+      answers: !update && data.answers ? data.answers : null, follow: config.follow, kind: data.kind, section: data.section ?? null, maxClaim: config.publish.max_claim_chars,
       quote: quoteResolver, image, model: run.model, at: holdNotes ? due : now(), kino: KINO, origin: config.kinocomputing.origin,
     });
   } catch (error) {
@@ -504,6 +505,8 @@ if ((tracker.paradigms ?? []).length) {
 if (emphasisList.length || existsSync(join(KINO, "notes", "_emphases.json"))) {
   writeFileSync(join(KINO, "notes", "_emphases.json"), json(forSite(emphasisList, run.date, `https://github.com/${config.lab.repo}/tree/main/emphases`)));
 }
+// The sources the lab follows, for the site's mentions (tools/follow.mjs).
+if (config.follow?.sources?.length) writeFileSync(join(KINO, "notes", "_follow.json"), json(followForSite(config.follow)));
 // The mission, for About: Matt's words from the charter, as committed.
 const mission = missionOf(LAB);
 if (mission || existsSync(join(KINO, "notes", "_mission.json"))) {

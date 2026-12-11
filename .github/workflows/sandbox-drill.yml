@@ -34,8 +34,8 @@ jobs:
           npm ci
           npm install -g @anthropic-ai/claude-code@2.1.325
           sudo apt-get install -y -qq bubblewrap socat >/dev/null
-          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 >/dev/null || true
-          bwrap --ro-bind / / --dev /dev --proc /proc --unshare-all --die-with-parent true
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 kernel.apparmor_restrict_unprivileged_unconfined=0
+          bwrap --ro-bind / / --dev /dev --proc /proc --unshare-all --die-with-parent bwrap --ro-bind / / --dev /dev --proc /proc --unshare-all true
       - name: The key proxy, as the shift starts it
         env:
           EXA_API_KEY: ${{ secrets.EXA_API_KEY }}

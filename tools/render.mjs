@@ -18,6 +18,7 @@
 // back into markdown would publish with no blyg item — so it is refused here,
 // before it reaches the site, with the converter's reason.
 
+import { answerable } from "./follow.mjs";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -183,7 +184,7 @@ export function withFigures(markdown, image, { most = 3 } = {}) {
   return { markdown: out.join("\n"), put: (html) => html.replace(/<p>KINOFIG(\d+)X<\/p>/g, (m, i) => drawn[Number(i)]), count: drawn.length };
 }
 
-export async function renderNote({ markdown, name, pin = false, changeNote = null, answers = null, kind = "notebook", voice = null, section = null,
+export async function renderNote({ follow = null, markdown, name, pin = false, changeNote = null, answers = null, kind = "notebook", voice = null, section = null,
   maxClaim = 1000, quote = null, image = null, model, at, kino, origin }) {
   const refused = refusals(markdown);
   if (refused.length) throw new Error(`uses ${refused.join(" and ")}, which the blyg can't carry`);
@@ -232,9 +233,10 @@ export async function renderNote({ markdown, name, pin = false, changeNote = nul
     const block = `<blockquote class="kino-quote" data-note="${escapeAttr(target.slug)}">${q.lines.length ? `\n${q.lines.map((l) => `<p>${escapeAttr(l)}</p>`).join("\n")}\n` : ""}</blockquote>`;
     html = html.replace(`<p>KINOQUOTE${i}</p>`, block);
   }
-  // An answer to one of the PI's takes is a stub of it (§10.6). kinocomputing
+  // An answer is a stub of what it answers (§10.6): one of the PI's takes, or
+  // a page of a source the lab follows (config/lab.json, follow). kinocomputing
   // reads a trailing source line as a stub target, the way it reads a Subset
-  // share; only a take on kinocomputing itself can be answered.
+  // share.
   if (answers) {
     let target;
     try {
@@ -242,7 +244,7 @@ export async function renderNote({ markdown, name, pin = false, changeNote = nul
     } catch {
       throw new Error(`answers ${answers}, which isn't a URL`);
     }
-    if (target.origin !== new URL(origin).origin) throw new Error(`answers ${answers}, which isn't a note on kinocomputing`);
+    if (!answerable(target.href, origin, follow)) throw new Error(`answers ${answers}, which isn't a note on kinocomputing or a page of a source the lab follows`);
     html = `${html}\n<p class="source"><a href="${escapeAttr(target.href)}">${escapeAttr(target.href)}</a></p>`;
   }
 

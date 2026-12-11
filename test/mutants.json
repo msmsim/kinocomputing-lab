@@ -79,6 +79,11 @@
     "test": "leaks: what the shift changed is checked, a note holding a secret is held back, and the check says so without the value",
     "site": "69d74f1b50d6"
   },
+  "a note may answer any page on the web": {
+    "file": "test/follow.test.mjs",
+    "test": "followed: a note may answer a followed source's page, and nothing else outside the lab",
+    "site": "fd5bf1237106"
+  },
   "a note sent again is still owed": {
     "file": "test/paradigms.test.mjs",
     "test": "paradigm rotation: tonight's paradigms in the briefing; entries publish as quotable fragments; the tracker quotes them; the rotation moves on only for those published",
@@ -192,7 +197,7 @@
   "answers anywhere": {
     "file": "test/unit.test.mjs",
     "test": "render: an answer to a take on kinocomputing ends with the source line kinocomputing reads as a stub",
-    "site": "33c01878540c"
+    "site": "aaf8194c6067"
   },
   "any section will do": {
     "file": "test/paradigms.test.mjs",

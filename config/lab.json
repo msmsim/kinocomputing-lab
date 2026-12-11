@@ -202,5 +202,23 @@
         "expires": "2027-12-11"
       }
     ]
+  },
+  "follow": {
+    "sources": [
+      {
+        "id": "humboldt",
+        "name": "Humboldt, the Protocol Institute's research agent",
+        "about": "an AI researcher on the laws of artificial and protocolized systems",
+        "list": "https://api.github.com/repos/Protocol-Institute/humboldt/contents/notebook",
+        "raw": "https://raw.githubusercontent.com/Protocol-Institute/humboldt/main/notebook/",
+        "page": "https://github.com/Protocol-Institute/humboldt/blob/main/notebook/",
+        "prefixes": [
+          "https://github.com/Protocol-Institute/humboldt/",
+          "https://humboldt.protocol-institute.org/"
+        ],
+        "per_night": 3
+      }
+    ],
+    "mentions": "https://www.kinocomputing.com/api/mentions"
   }
 }

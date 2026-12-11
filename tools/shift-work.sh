@@ -39,14 +39,20 @@ case "${1:-}" in
     list=$(mktemp)
     mkdir -p .shift
     : > .shift/deleted.txt
-    git ls-files -d -z | while IFS= read -r -d '' f; do carried "$f" && printf '%s\n' "$f" >> .shift/deleted.txt; done
-    { git ls-files -m -o --exclude-standard -z | while IFS= read -r -d '' f; do
-        [ -e "$f" ] && [ ! -L "$f" ] && carried "$f" && printf '%s\0' "$f"; done
-      # Not committed, but settle reads them: the shift's cost, and what the
-      # restore kept as a proposal.
-      for f in state/claude-output.json .shift/deleted.txt; do [ -f "$f" ] && printf '%s\0' "$f"; done
-      [ -d .proposal ] && find .proposal -type f -print0
-    } > "$list"
+    # Plain ifs throughout: under set -e, a test that's false at the end of a
+    # loop or a list would end the script.
+    while IFS= read -r -d '' f; do
+      if carried "$f"; then printf '%s\n' "$f" >> .shift/deleted.txt; fi
+    done < <(git ls-files -d -z)
+    while IFS= read -r -d '' f; do
+      if [ -e "$f" ] && [ ! -L "$f" ] && carried "$f"; then printf '%s\0' "$f" >> "$list"; fi
+    done < <(git ls-files -m -o --exclude-standard -z)
+    # Not committed, but settle reads them: the shift's cost, and what the
+    # restore kept as a proposal.
+    for f in state/claude-output.json .shift/deleted.txt; do
+      if [ -f "$f" ]; then printf '%s\0' "$f" >> "$list"; fi
+    done
+    if [ -d .proposal ]; then find .proposal -type f -print0 >> "$list"; fi
     tar --null -T "$list" -czf "$out"
     echo "shift-work: packed $(tr -cd '\0' < "$list" | wc -c | tr -d ' ') file(s), $(wc -l < .shift/deleted.txt | tr -d ' ') deletion(s)"
     ;;

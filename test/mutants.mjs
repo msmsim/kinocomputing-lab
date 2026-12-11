@@ -49,7 +49,7 @@ const MUTANTS = [
   ["unhandled takes marked seen", "tools/settle.mjs", "if (handled.has(steer.id)) mark(steer.seen);", "mark(steer.seen);"],
   ["claims editable", "tools/settle.mjs", "if (lost.length || valid.length", "if (valid.length"],
   ["writes over the PI's notes", "tools/settle.mjs", "if (!pattern.test(name) && !isPublished(name))", "if (false)"],
-  ["answers anywhere", "tools/render.mjs", "if (target.origin !== new URL(origin).origin)", "if (false)"],
+  ["answers anywhere", "tools/render.mjs", "if (!answerable(target.href, origin, follow))", "if (false)"],
   ["threads before the claims they quote", "tools/settle.mjs", "parsed.sort((a, b) => FRAGMENTS.has(b.data.kind) - FRAGMENTS.has(a.data.kind) || a.file.localeCompare(b.file));", ""],
   ["a note's kind can change", "tools/settle.mjs", "if (update && shape(", "if (false && shape("],
   ["updates without a change note", "tools/settle.mjs", 'if (update && !String(data.change_note ?? "").trim()) {', "if (false) {"],
@@ -199,6 +199,8 @@ const MUTANTS = [
   ["the fast lane merges a call to a new host", "tools/fast-lane.mjs", "if (fresh.length) return `it calls", "if (false) return `it calls"],
   // Varied pictures (r52).
   ["a repeated picture goes unremarked", "tools/settle.mjs", "if (again) report.push(", "if (false) report.push("],
+  // Followed sources (r103).
+  ["a note may answer any page on the web", "tools/follow.mjs", "return u.origin === new URL(origin).origin || (config?.sources", "return true || (config?.sources"],
   // The agent on a machine of its own (r99).
   ["the agent's machinery crosses to the settling machine", "tools/shift-work.sh", "    [ \"$path\" = \"$m\" ] && return 1\n", ""],
   ["the key proxy forwards anywhere", "tools/key-proxy.mjs", "  if (!m) return null;", "  if (!m) return { url: String(url).slice(1), headers: {}, service: \"exa\" };"],
