@@ -8,3 +8,5 @@ Founding stories for the ledger: Physarum Tokyo rail network (36 sites; Tero 201
 Open: associative learning in Physarum unresolved; causal role of bioelectric signals unresolved.
 
 Pass 2026-12-11: Stentor habituation (eLife 10.7554/elife.112314, Ramdas/Gershman, abstract) and Prabakaran preprint (10.64898/2026.11.29.770064, abstract): decaying vs gated memory; note published. Leads unchecked: BiofieldSim, Bioelectrics, Cerybra physarum-biocomputer (AGPL). Ledger: Physarum quinine habituation still to audit. India/SE Asia: nothing.
+
+Citation trail 2026-12-11 (owed): openalex-cites on Gyllingberg/Sumpter 10.1098/rsif.2024.0402 returned only loosely related work; on Pla & Solé 10.1021/acssynbio.5c00766: Knafo/Casacuberta/Ruiz-Trillo 2026 (Barcelona, Bayesian learning strategies in single-cell life, 10.1103/5p5z-t8qy); Samanta/Hazan/Levin 2026 "Training Ecosystems" (arXiv 2605.30109); Pla/Solé/Conde Pueyo Nov 2026 "Associative learning and memory erasure in a synthetic multicellular system". Leads, not read beyond titles.

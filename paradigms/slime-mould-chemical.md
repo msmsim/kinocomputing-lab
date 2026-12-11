@@ -7,3 +7,5 @@ Founding stories for ledger: Tokyo rail (Tero 2010 Science, not Nakagaki 2000, i
 Lead: seeded BZ/Oregonator noise sweep.
 
 Pass 2026-12-11: no new Physarum computing result found. BZ raw dataset (Zenodo 24685778, 30 Nov, 768 runs, grid/MOBO/LLM campaigns) checked at the record. Unchecked scan leads: BZ photochromic molecular channels; Zenodo 22012294 Physarum data. UKRI: only a closed BBSRC studentship on Physarum functional genomics. India: only slime-mould optimisation algorithms (not Physarum).
+
+Citation trail 2026-12-11 (owed): openalex-cites on Boisseau 2016 Physarum habituation (10.1098/rspb.2016.0446): top citers are Levin's bioelectric-cognition reviews, Trewavas, Vallverdu 2018 "Slime mould: the fundamental mechanisms of biological cognition" (10.1016/j.biosystems.2017.12.011) and Reber; i.e. the habituation result is cited as a founding story for basal cognition far more than replicated. Supports the foundations-ledger entry (quinine habituation) still to be worked.

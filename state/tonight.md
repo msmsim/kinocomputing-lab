@@ -4,19 +4,25 @@
 
 The discrete, digital paradigm that has carried computing for seventy years is too energy-hungry and too disembodied to carry intelligence much further, and its era is ending. Kinocomputing exists to find what comes next before most people do, and to act on it. Computing tends to reward one dominant paradigm at a time, so the lab tests the alternatives, and the spaces between them, on evidence rather than stories; says which is most likely to dominate, and how sure it is; and moves early: from exploration to experiments, from experiments to products, and from products to the organisations that grow around them, so we're ahead of the majority when it arrives.
 
-Run kind: **light**. Model claude-sonnet-5-5, up to $0.77. Exa search up to $0.38 (`node tools/search.mjs exa "…"`). Bank $2.87.
+## Owed
 
-## Shift 1 of 2: breadth
+Promises the lab missed (tools/promises.mjs, checked against the record at each settle). Make these up first, before tonight's own work; tonight's settle checks again.
 
-The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
+- **a paradigm pass uses every kind of looking** (missed 2026-12-11, shift 1): Searches the last paradigm pass skipped (a citation trail) for basal-cognition, organoids, slime-mould-chemical (AGENT.md, "Where to look").
+
+Run kind: **light**. Model claude-sonnet-5-5, up to $1.68. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $2.18.
+
+## Shift 2 of 2: depth
+
+The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.77. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 5 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $1.68. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **03:23 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **06:07 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -38,7 +44,7 @@ In bodies, experience at the top writes itself down through every layer below, f
 - Descending to liveness: https://www.kinocomputing.com/descending-to-liveness
 - Grown, not imagined: https://www.kinocomputing.com/grown-not-imagined
 
-Notes in the last seven days: 8; last served 2026-12-10.
+Notes in the last seven days: 10; last served 2026-12-11.
 
 ### Where the discrete meets the continuous (`discrete-continuous-seam`, until 2027-01-10)
 
@@ -48,15 +54,11 @@ Some things are best described as discrete and others as continuous, and at some
 
 Notes in the last seven days: 5; last served 2026-12-10.
 
-Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
+**Tonight's lead: The regimes of weather forecasting, as one picture** (`weather-forecasting-regimes`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
 
 ## Tonight's paradigms
 
-The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days:
-
-- **Organoid intelligence** (`organoids`, Living substrates): last looked at 2026-11-28, so search from then; its note is `lab-2026-11-28-paradigm-organoids`, to update.
-- **Basal cognition / diverse intelligence** (`basal-cognition`, Living substrates): last looked at 2026-11-28, so search from then; its note is `lab-2026-11-28-paradigm-basal-cognition`, to update.
-- **Slime-mould and chemical computing** (`slime-mould-chemical`, Living substrates): last looked at 2026-11-30, so search from then; its note is `lab-2026-11-30-paradigm-slime-mould-chemical`, to update.
+None: `state/paradigms.json` is empty.
 
 ## The PI's takes and shares
 
@@ -64,7 +66,7 @@ None since last night.
 
 ## Write-ups quoting an older version
 
-- the-alternative-paradigms-tracker: thermodynamic-computing-a-digital-chip-sets-the-energy-bar (quoted v3, now v4); physical-reservoir-computing-tiny-energy-figures-thin-compar (quoted v2, now v3); physical-neural-networks-training-is-the-live-problem (quoted v1, now v2); dna-computing-from-kinetic-circuits-to-equilibrium-programs (quoted v2, now v3); neuromorphic-computing-real-wins-but-only-on-sparse-work (quoted v1, now v2); hyperdimensional-computing-robust-and-cheap-to-train-rarely (quoted v1, now v2); wetware-computing-living-neurons-do-tasks-but-who-does-the-w (quoted v1, now v2)
+- the-alternative-paradigms-tracker: thermodynamic-computing-a-digital-chip-sets-the-energy-bar (quoted v3, now v4); physical-reservoir-computing-tiny-energy-figures-thin-compar (quoted v2, now v3); physical-neural-networks-training-is-the-live-problem (quoted v1, now v2); dna-computing-from-kinetic-circuits-to-equilibrium-programs (quoted v2, now v3); neuromorphic-computing-real-wins-but-only-on-sparse-work (quoted v1, now v2); hyperdimensional-computing-robust-and-cheap-to-train-rarely (quoted v1, now v2); wetware-computing-living-neurons-do-tasks-but-who-does-the-w (quoted v1, now v2); organoid-intelligence-the-tissues-measured-contribution-is-s (quoted v1, now v2); basal-cognition-a-single-cell-habituates-and-the-memory-ques (quoted v1, now v2); slime-mould-and-chemical-computing-a-big-open-dataset-no-new (quoted v1, now v2)
 
 ## Replications since the last shift
 
@@ -82,15 +84,22 @@ None.
 
 For q-004:
 
-- TimelyRT: Compiling LLM Serving Engines with Explicit Time (2026-12-09) https://arxiv.org/abs/2612.14413v1
+- Multifunctional Synaptic Learning and Neuromorphic Computing Using Sol-Gel-Derived VO$_2$-Based Memristive Devices (2026-12-10) https://arxiv.org/abs/2612.16514v1
+- ASIQ: Adaptive-Scale Integer Quantization and FeFET-RRAM Computing-in-Memory Co-Design for Accurate Low-Bit Transformer Inference (2026-12-10) https://arxiv.org/abs/2612.16186v1
+
+For q-003:
+
+- All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics (2026-12-10) https://arxiv.org/abs/2612.17082v1
+- Universal physical reservoir computing with dipole-coupled nanoscale magnets (2026-12-10) https://arxiv.org/abs/2612.16975v1
+- What can a reservoir compute? Revealing computational structure from quantum dynamics (2026-12-10) https://arxiv.org/abs/2612.16542v1
 
 For arXiv: Emerging Technologies (unconventional computing):
 
-- Benchmarking Quantum Algorithms for the Burgers' Equation based on the Lattice Boltzmann Method and the Cole-Hopf Linearization (2026-12-10) https://arxiv.org/abs/2612.16047v1
-- Graph-Aware Frequency Compensation in Ring-Oscillator Potts Machines (2026-12-10) https://arxiv.org/abs/2612.15989v1
-- LASER: Layered Assessment of Supply-Chain Exposure and Recovery for Critical Energy Systems (2026-12-09) https://arxiv.org/abs/2612.15905v1
-- QUEST: Quantum-inspired Energy- and AoI-Aware Task Scheduling in Edge-Cloud Continuum (2026-12-09) https://arxiv.org/abs/2612.14582v1
-- The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks (2026-12-09) https://arxiv.org/abs/2612.14542v1
+- Multifunctional Secure Electromagnetic Processing in Dynamic Scattering Array Systems (2026-12-10) https://arxiv.org/abs/2612.17182v1
+- Reinforcement Learning for Memory-Aware Equivalence Checking of Quantum Circuits (2026-12-10) https://arxiv.org/abs/2612.16973v1
+- Reliability Must Be A Protocol-Level Requirement of the Agentic Web (2026-12-10) https://arxiv.org/abs/2612.16953v1
+- Benchmarking of Quantum Linear System Algorithms for Computational Fluid Dynamics in Aerospace Engineering (2026-12-10) https://arxiv.org/abs/2612.16714v1
+- Open Industrial IoT Datasets for Smart Manufacturing Systems (2026-12-10) https://arxiv.org/abs/2612.16578v1
 
 ## Open questions
 
@@ -270,3 +279,6 @@ For arXiv: Emerging Technologies (unconventional computing):
 - lab-2026-12-10-learned-weather-system-beats-hres-on-91-of-its-scores
 - lab-2026-12-10-mind-modelled-from-the-outside-in
 - lab-2026-12-10-where-a-weather-centres-compute-goes
+- lab-2026-12-11-a-cell-that-relearns-faster-after-forgetting
+- lab-2026-12-11-ai-training-may-teach-habits-as-well-as-facts
+- lab-2026-12-11-brief

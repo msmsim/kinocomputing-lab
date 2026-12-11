@@ -1,29 +1,27 @@
 {
   "date": "2026-12-11",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.61",
-    "$0.07 Exa",
-    "updated lab-2026-11-28-paradigm-basal-cognition",
-    "updated lab-2026-11-28-paradigm-organoids",
-    "updated lab-2026-11-30-paradigm-slime-mould-chemical",
-    "published lab-2026-12-11-a-cell-that-relearns-faster-after-forgetting",
-    "published lab-2026-12-11-ai-training-may-teach-habits-as-well-as-facts",
+    "$1.01",
+    "$0.01 Exa",
+    "1 claim(s)",
+    "updated lab-2026-12-10-learned-weather-91-percent-claim",
+    "published lab-2026-12-11-long-delay-test-claim",
+    "updated lab-2026-12-02-forecasting-regimes-stack",
+    "published lab-2026-12-11-how-long-a-delay-tells-decay-from-a-permanent-store",
     "held the brief for 08:45"
   ],
   "report": [
+    "- Replication of e019-stentor-long-delay on seed 2: agrees (cells_per_arm_to_separate_at_7d_tau30d 27.193021883588614, was 26.40791019877249).",
+    "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
     "- share:749-ash-swifts was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
     "- share:749-ash-swifts was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
     "- share:906-plum-crabs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
     "- share:906-plum-crabs was recorded but is neither in the hopper nor disregarded with a reason; offered again.",
-    "- lab-2026-11-28-paradigm-basal-cognition is a paradigm entry of 1899 characters; the guide is 1500. Published as it is.",
-    "- lab-2026-11-28-paradigm-organoids is a paradigm entry of 2016 characters; the guide is 1500. Published as it is.",
-    "- lab-2026-11-30-paradigm-slime-mould-chemical is a paradigm entry of 1870 characters; the guide is 1500. Published as it is.",
-    "- Searches: openalex (regional) 6, europepmc 3, openalex 3, exa-agent 3, arxiv 2, ukri 1, s2 1, github 1.",
-    "- Paradigms were looked at without a citation trail (AGENT.md, \"Where to look\").",
-    "- Promise missed: a paradigm pass uses every kind of looking (skipped a citation trail). Owed next shift."
+    "- Searches: openalex-cites 4, openalex 2, europepmc 1, s2 1, exa 1."
   ]
 }

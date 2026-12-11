@@ -9,3 +9,10 @@ What the preprint says (section numbers as in the paper's text; quotes verbatim)
 - It is a preprint (not peer reviewed as of reading); run is not described as an operational deployment.
 
 Not done: tables/figures were not re-computed; the 91.34% is a count of (variable, lead time) cells, equally weighted, and depends on the choice of each system scoring against its own analysis.
+
+## Training/test overlap check, 2026-12-11 (full text, arXiv:2603.15358v1)
+- Joint (coupled) training data: "June 1, 2018, to June 1, 2023" (hybrid of real observations and simulations from forward models).
+- Assimilation module pre-trained June 2018 to June 2022.
+- Forecast module pre-trained on "37 years of ERA5"; the paper does not state the end year (a 1979 start would end 2015, but the text does not say so).
+- Cold start 20 June 2023; evaluation 1 July 2023 to 30 June 2024. So the stated training windows end before the test year starts; the unstated pre-training end date is the one gap.
+- Caveats that remain: ERA5 targets for the test year exist and the HRES comparison is against each system's own analysis, so the model is partly scored against what it is trained to resemble; in-situ observations before June 2023 are partly simulated.

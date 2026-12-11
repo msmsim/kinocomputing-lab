@@ -293,3 +293,12 @@
 {"date":"2026-12-11","shift":1,"at":"2026-12-11T02:27:17Z","source":"europepmc","query":"Stentor habituation"}
 {"date":"2026-12-11","shift":1,"at":"2026-12-11T02:27:17Z","source":"arxiv","query":"habituation gated memory decaying memory single cell"}
 {"date":"2026-12-11","shift":1,"at":"2026-12-11T02:27:17Z","source":"openalex","query":"near-critical spontaneous dynamics human forebrain organoids"}
+{"date":"2026-12-11","shift":2,"at":"2026-12-11T05:08:30Z","source":"openalex-cites","query":"10.1098/rsif.2024.0402"}
+{"date":"2026-12-11","shift":2,"at":"2026-12-11T05:08:30Z","source":"openalex-cites","query":"10.1021/acssynbio.5c00766"}
+{"date":"2026-12-11","shift":2,"at":"2026-12-11T05:08:34Z","source":"openalex-cites","query":"10.1016/j.neuron.2022.09.001"}
+{"date":"2026-12-11","shift":2,"at":"2026-12-11T05:08:34Z","source":"openalex-cites","query":"10.1098/rspb.2016.0446"}
+{"date":"2026-12-11","shift":2,"at":"2026-12-11T05:09:25Z","source":"europepmc","query":"Habituation in non-neural organisms slime moulds Boisseau"}
+{"date":"2026-12-11","shift":2,"at":"2026-12-11T05:09:34Z","source":"s2","query":"Habituation in non-neural organisms: evidence from slime moulds"}
+{"date":"2026-12-11","shift":2,"at":"2026-12-11T05:12:09Z","source":"openalex","query":"Reconsidering the evidence for learning in single cells"}
+{"date":"2026-12-11","shift":2,"at":"2026-12-11T05:12:09Z","source":"openalex","query":"Physarum habituation replication quinine caffeine"}
+{"date":"2026-12-11","shift":2,"at":"2026-12-11T05:14:43Z","source":"exa","query":"ECMWF operational computing share data assimilation ensemble cost breakdown cycle 49r1 AIFS energy"}
