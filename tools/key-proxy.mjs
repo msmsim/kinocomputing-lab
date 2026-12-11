@@ -5,7 +5,7 @@
 // user (whose memory and environment the agent's user can't read), and the
 // search tools call it on localhost (LAB_KEY_PROXY) instead of the services.
 //
-//   node tools/key-proxy.mjs <port>    reads {"exa": "...", "s2": "...", "exa_requests": 60}
+//   node tools/key-proxy.mjs <socket path | port>    reads {"exa": "...", "s2": "...", "exa_requests": 60}
 //                                      as JSON on stdin, then serves:
 //     /exa/<path>  → https://api.exa.ai/<path>, with the Exa key
 //     /s2/<path>   → https://api.semanticscholar.org/<path>, with the S2 key if there is one
@@ -13,6 +13,7 @@
 // Nothing else is forwarded, the keys are never in a response, and Exa calls
 // stop at `exa_requests` (the key's own limit at Exa is the backstop).
 
+import { chmodSync, rmSync } from "node:fs";
 import { createServer } from "node:http";
 
 export const ROUTES = {
@@ -62,14 +63,19 @@ export function handler(keys, { fetch = globalThis.fetch, exaRequests = 60 } = {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const port = Number(process.argv[2] ?? 8787);
+  const where = process.argv[2] ?? "8787";
   const chunks = [];
   process.stdin.on("data", (c) => chunks.push(c));
   process.stdin.on("end", () => {
     const given = JSON.parse(Buffer.concat(chunks).toString("utf8") || "{}");
     const keys = { exa: given.exa || "", s2: given.s2 || "" };
-    createServer(handler(keys, { exaRequests: Number(given.exa_requests) || 60 })).listen(port, "127.0.0.1", () => {
-      console.log(`key-proxy: on 127.0.0.1:${port}, Exa ${keys.exa ? "on" : "off"}, S2 ${keys.s2 ? "keyed" : "public pool"}`);
-    });
+    const server = createServer(handler(keys, { exaRequests: Number(given.exa_requests) || 60 }));
+    const ready = () => console.log(`key-proxy: on ${where}, Exa ${keys.exa ? "on" : "off"}, S2 ${keys.s2 ? "keyed" : "public pool"}`);
+    // A path is a Unix socket, which the agent's user may connect to but not
+    // replace (its folder is the proxy user's); a number is a local port.
+    if (String(where).startsWith("/")) {
+      rmSync(where, { force: true });
+      server.listen(where, () => { chmodSync(where, 0o666); ready(); });
+    } else server.listen(Number(where), "127.0.0.1", ready);
   });
 }

@@ -18,7 +18,7 @@ import { execFileSync } from "node:child_process";
 import { appendFileSync } from "node:fs";
 import { join } from "node:path";
 import { LAB, now, readJson, readJsonl } from "./lib.mjs";
-import { searchMore, SOURCES, viaProxy } from "./sources.mjs";
+import { keyProxy, keyProxyFetch, searchMore, SOURCES } from "./sources.mjs";
 
 const ABSTRACT = 600;
 const decode = (s) => s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&");
@@ -120,12 +120,11 @@ export function arxivQuery(query) {
 // Exa's categories (its search reference); `company` takes no date filter.
 export const EXA_CATEGORIES = ["news", "publication", "company", "people", "financial report", "personal site"];
 
-// On a night shift the keys are with the key proxy (tools/key-proxy.mjs), not
-// in this process: LAB_KEY_PROXY is its address, and it adds the key itself.
-const PROXY = process.env.LAB_KEY_PROXY ?? "";
-const EXA = PROXY ? `${PROXY}/exa` : "https://api.exa.ai";
+// On a night shift the keys are with the key proxy (tools/key-proxy.mjs,
+// sources.mjs keyProxy), not in this process: it adds the key itself.
+const exaBase = () => { const kp = keyProxy(); return kp ? `${kp.base}/exa` : "https://api.exa.ai"; };
 /** The Exa key, or a stand-in when the proxy holds it (and Exa is on). */
-const exaKey = () => process.env.EXA_API_KEY || (PROXY && process.env.LAB_EXA_ON === "1" ? "held-by-the-key-proxy" : undefined);
+const exaKey = () => process.env.EXA_API_KEY || (keyProxy()?.exa ? "held-by-the-key-proxy" : undefined);
 
 /** The JSON body of an Exa search. `since` is a day, YYYY-MM-DD. */
 export function exaBody(query, { n = 5, category = null, since = null, patents = false } = {}) {
@@ -152,7 +151,7 @@ export function exaBody(query, { n = 5, category = null, since = null, patents =
  * after the run is created, the cost comes back as `usd` — on an error, as
  * `error.usd` — so the caller logs it: the bank must never think it's richer.
  */
-export async function exaAgent(query, { effort = "low", schema = null, prices, run = null, log = [], fetch = viaProxy(), key = exaKey(), sleep = (ms) => new Promise((r) => setTimeout(r, ms)), pollMs = 4000, maxWaitMs = 600_000 } = {}) {
+export async function exaAgent(query, { effort = "low", schema = null, prices, run = null, log = [], fetch = keyProxyFetch(), key = exaKey(), sleep = (ms) => new Promise((r) => setTimeout(r, ms)), pollMs = 4000, maxWaitMs = 600_000 } = {}) {
   if (!key) throw new Error("Exa isn't set up for the lab (no EXA_API_KEY)");
   if (!run) throw new Error("no state/run.json, so no Exa allowance tonight");
   const price = prices?.[effort];
@@ -160,7 +159,7 @@ export async function exaAgent(query, { effort = "low", schema = null, prices, r
   const left = exaLeft(run, log);
   if (left < price) throw new Error(`tonight's Exa allowance has $${left.toFixed(3)} left, and a ${effort} run costs $${price}; search instead, or wait for tomorrow`);
   const headers = { "content-type": "application/json", authorization: `Bearer ${key}` };
-  const created = await fetch(`${EXA}/agent/runs`, {
+  const created = await fetch(`${exaBase()}/agent/runs`, {
     method: "POST", headers, signal: AbortSignal.timeout(30_000),
     body: JSON.stringify({ query, effort, ...(schema ? { outputSchema: schema } : {}), budget: { maxCostDollars: 1 } }),
   });
@@ -171,7 +170,7 @@ export async function exaAgent(query, { effort = "low", schema = null, prices, r
   while (!["completed", "failed", "cancelled"].includes(body.status)) {
     if (Date.now() - started > maxWaitMs) throw fail(`Exa's agent run ${body.id} didn't finish in ${maxWaitMs / 60000} minutes`);
     await sleep(pollMs);
-    const polled = await fetch(`${EXA}/agent/runs/${encodeURIComponent(body.id)}`, { headers, signal: AbortSignal.timeout(30_000) });
+    const polled = await fetch(`${exaBase()}/agent/runs/${encodeURIComponent(body.id)}`, { headers, signal: AbortSignal.timeout(30_000) });
     if (!polled.ok) throw fail(`Exa's agent answered ${polled.status} while running`);
     body = await polled.json();
   }
@@ -184,7 +183,7 @@ export async function exaAgent(query, { effort = "low", schema = null, prices, r
 }
 
 export async function search(source, query, { n = 10, since = null, recent = false, category = null, country = null, patents = false, preprints = false, fetch = globalThis.fetch, sleep, run = null, log = [], key = exaKey() } = {}) {
-  const exaFetch = fetch === globalThis.fetch ? viaProxy() : fetch;
+  const exaFetch = fetch === globalThis.fetch ? keyProxyFetch() : fetch;
   if (source === "arxiv") {
     const url = `https://export.arxiv.org/api/query?search_query=${encodeURIComponent(arxivQuery(query))}&start=0&max_results=${n}&sortBy=${recent ? "submittedDate&sortOrder=descending" : "relevance"}`;
     const response = await get(url, fetch);
@@ -206,7 +205,7 @@ export async function search(source, query, { n = 10, since = null, recent = fal
     if (!run) throw new Error("no state/run.json, so no Exa allowance tonight");
     const left = exaLeft(run, log);
     if (left < 0.01) throw new Error(`tonight's Exa allowance ($${(run.exa_usd ?? 0).toFixed(2)}) is spent; use arxiv or openalex`);
-    const response = await exaFetch(`${EXA}/search`, {
+    const response = await exaFetch(`${exaBase()}/search`, {
       method: "POST",
       signal: AbortSignal.timeout(30_000),
       headers: { "content-type": "application/json", "x-api-key": key },

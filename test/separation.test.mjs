@@ -138,3 +138,31 @@ test("behind a proxy (the sandbox's), the search tools go through it, even to th
     proxy.close();
   }
 });
+
+test("key proxy on a Unix socket, found by its file: the search tools reach it with no address in their environment", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "kp-"));
+  const socket = join(dir, "proxy.sock");
+  const seen = [];
+  const upstream = async (url, init) => { seen.push({ url, init }); return { status: 200, headers: new Map([["content-type", "application/json"]]), arrayBuffer: async () => Buffer.from('{"data":[],"results":[]}') }; };
+  const server = createServer(handler(keys, { fetch: upstream }));
+  await new Promise((r) => server.listen(socket, r));
+  writeFileSync(join(dir, "proxy.json"), JSON.stringify({ socket, exa: true }));
+  try {
+    const run = (code) => new Promise((resolve) => {
+      const child = spawn(process.execPath, ["--input-type=module", "-e", code], { env: { PATH: process.env.PATH, LAB_KEY_PROXY_FILE: join(dir, "proxy.json") } });
+      let stderr = "";
+      child.stderr.on("data", (d) => { stderr += d; });
+      child.on("close", (status) => resolve({ status, stderr }));
+    });
+    const s2 = await run(`import { searchMore } from "${join(LAB, "tools/sources.mjs")}"; await searchMore("s2", "reservoir", { n: 1, sleep: async () => {} });`);
+    assert.equal(s2.status, 0, s2.stderr);
+    assert.match(seen.at(-1).url, /^https:\/\/api\.semanticscholar\.org\/graph\/v1\/paper\/search/);
+    const exa = await run(`import { search } from "${join(LAB, "tools/search.mjs")}"; await search("exa", "reservoir", { n: 1, run: { date: "2026-12-12", exa_usd: 1 }, log: [] });`);
+    assert.equal(exa.status, 0, exa.stderr);
+    assert.equal(seen.at(-1).url, "https://api.exa.ai/search");
+    assert.equal(seen.at(-1).init.headers["x-api-key"], keys.exa, "the key added by the proxy, not the tool");
+  } finally {
+    server.close();
+    rmSync(dir, { recursive: true, force: true });
+  }
+});

@@ -160,12 +160,16 @@ jobs:
           S2_API_KEY: ${{ secrets.S2_API_KEY }}
         run: |
           sudo useradd --system --no-create-home labkeys 2>/dev/null || true
+          # Its folder is the proxy user's: the agent can connect to the socket,
+          # not replace it or the file that names it.
+          sudo install -d -o labkeys -g labkeys -m 755 /run/labkeys
           cp tools/key-proxy.mjs /tmp/key-proxy.mjs && chmod 644 /tmp/key-proxy.mjs
           jq -n --arg exa "$EXA_API_KEY" --arg s2 "$S2_API_KEY" '{exa: $exa, s2: $s2, exa_requests: 60}' \
-            | sudo -u labkeys nohup "$(command -v node)" /tmp/key-proxy.mjs 8787 > /tmp/key-proxy.log 2>&1 &
-          for i in $(seq 1 20); do curl -s -o /dev/null http://127.0.0.1:8787/ && break; sleep 0.5; done
+            | sudo -u labkeys nohup "$(command -v node)" /tmp/key-proxy.mjs /run/labkeys/proxy.sock > /tmp/key-proxy.log 2>&1 &
+          for i in $(seq 1 20); do [ -S /run/labkeys/proxy.sock ] && break; sleep 0.5; done
+          jq -n --arg exa "$EXA_API_KEY" '{socket: "/run/labkeys/proxy.sock", exa: ($exa != "")}' | sudo -u labkeys tee /run/labkeys/proxy.json >/dev/null
           cat /tmp/key-proxy.log
-          [ -n "$EXA_API_KEY" ] && echo "LAB_EXA_ON=1" >> "$GITHUB_ENV" || true
+          curl -s -o /dev/null -w "key proxy answers: %{http_code}\n" --unix-socket /run/labkeys/proxy.sock http://key-proxy/
 
       # The sandbox must work before the agent starts: Claude Code is told to
       # stop rather than run commands unsandboxed, and a night that stops
@@ -180,7 +184,6 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           LAB_CANARY_TOKEN: ${{ needs.check.outputs.canary }}
-          LAB_KEY_PROXY: http://127.0.0.1:8787
           # Claude Code keeps its own credentials out of what commands see
           # (the drill found it doesn't by default inside the sandbox).
           CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: "1"

@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 // More places to look, all free and ungated (AGENT.md, "Where to look"):
 // literature beyond arXiv (Semantic Scholar, Europe PMC with its preprints,
 // OpenAlex by country and by citation), public research money (NSF, NIH,
@@ -36,9 +37,14 @@ export const netProxy = () => process.env.HTTPS_PROXY || process.env.https_proxy
 export function viaProxy(fetchFn = globalThis.fetch) {
   const proxy = netProxy();
   if (fetchFn !== globalThis.fetch || !proxy) return fetchFn;
+  return curlFetch(["--proxy", proxy, "--noproxy", ""]);
+}
+
+/** A fetch made of curl, with `via` saying how it connects. */
+export function curlFetch(via) {
   return async (url, init = {}) => {
     const headers = Object.entries(init.headers ?? {});
-    const args = ["-sS", "-m", "120", "--proxy", proxy, "--noproxy", "", "-X", init.method ?? "GET", "-w", "\n%{http_code}",
+    const args = ["-sS", "-m", "120", ...via, "-X", init.method ?? "GET", "-w", "\n%{http_code}",
       ...headers.flatMap(([k, v]) => ["-H", `${k}: ${v}`]), ...(init.body ? ["--data-binary", "@-"] : []), String(url)];
     let out;
     try {
@@ -50,6 +56,28 @@ export function viaProxy(fetchFn = globalThis.fetch) {
     const status = Number(out.slice(cut + 1)) || 599;
     return new Response([204, 304].includes(status) ? null : out.slice(0, cut), { status });
   };
+}
+
+// The key proxy (tools/key-proxy.mjs), on a night shift: a Unix socket the
+// sandbox allows, named in a file only the proxy's user can write; or, for a
+// local run or a test, an address in LAB_KEY_PROXY.
+const PROXY_FILE = process.env.LAB_KEY_PROXY_FILE ?? "/run/labkeys/proxy.json";
+/** Where the key proxy is: { base, socket, exa }, or null when there's none. */
+export function keyProxy() {
+  if (process.env.LAB_KEY_PROXY) return { base: process.env.LAB_KEY_PROXY, socket: null, exa: process.env.LAB_EXA_ON === "1" };
+  try {
+    const found = JSON.parse(readFileSync(PROXY_FILE, "utf8"));
+    if (found.socket) return { base: "http://key-proxy", socket: found.socket, exa: Boolean(found.exa) };
+  } catch {
+    // No proxy here: the services directly, with any key in the environment.
+  }
+  return null;
+}
+/** fetch for the key proxy: over its socket, or as any other fetch. */
+export function keyProxyFetch(fetchFn = globalThis.fetch) {
+  const kp = keyProxy();
+  if (fetchFn !== globalThis.fetch || !kp?.socket) return viaProxy(fetchFn);
+  return curlFetch(["--unix-socket", kp.socket, "--noproxy", "*"]);
 }
 
 export async function request(url, { fetch = globalThis.fetch, method = "GET", headers = {}, body = null } = {}) {
@@ -87,7 +115,10 @@ export function parseS2Paper(p) {
 async function s2(path, { fetch, sleep, key }) {
   const headers = key ? { "x-api-key": key } : {};
   for (let attempt = 0; attempt < 3; attempt += 1) {
-    const r = await request(`${process.env.LAB_KEY_PROXY ? `${process.env.LAB_KEY_PROXY}/s2` : "https://api.semanticscholar.org"}/graph/v1${path}`, { fetch, headers });
+    const kp = keyProxy();
+    const r = kp
+      ? await (async () => { const res = await keyProxyFetch(fetch)(`${kp.base}/s2/graph/v1${path}`, { headers }); return { ok: res.ok, status: res.status, json: res.ok ? await res.json() : null }; })()
+      : await request(`https://api.semanticscholar.org/graph/v1${path}`, { fetch, headers });
     if (r.ok) return r.json;
     if (r.status !== 429) throw new Error(`Semantic Scholar answered ${r.status}`);
     await sleep(3000 * (attempt + 1));

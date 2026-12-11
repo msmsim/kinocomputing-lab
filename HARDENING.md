@@ -39,7 +39,7 @@ search query, a note, an experiment's output or a URL it fetches.
 - **The agent never holds the search keys.** The Exa and Semantic Scholar
   keys go to the **key proxy** (`tools/key-proxy.mjs`), started before the
   shift as another user, whose memory and environment the agent's user
-  can't read; the search tools call it on localhost and it adds the key.
+  can't read; the search tools call it over a Unix socket in a folder only its user can write (the one socket the sandbox allows), and it adds the key.
   It forwards only to those two services, never hands a key back, and
   stops Exa at a cap. Claude Code keeps the Anthropic key out of what its
   commands see, and the agent's file tools can't read outside the checkout
