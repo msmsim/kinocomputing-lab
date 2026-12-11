@@ -194,11 +194,11 @@
     "warn_days": 30,
     "tokens": [
       {
-        "name": "Claude Code's local push token",
+        "name": "Claude Code's local push (keychain)",
         "expires": "2027-02-22"
       },
       {
-        "name": "cron-job.org dispatch token",
+        "name": "cron-job.org dispatch",
         "expires": null
       }
     ]

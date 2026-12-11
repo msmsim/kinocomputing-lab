@@ -50,9 +50,9 @@ test("watch: the daily check names missing shifts, a held brief, the site's fail
     "Shift 2 didn't run today (2026-12-11): check cron-job.org and the Night shift runs.",
     "The brief due at 2026-12-11T08:45:00Z is still held: check the Release the brief runs.",
     'On the site, "Send mentions" failed: https://github.com/o/site/actions/runs/1',
-    "The push token expires in 19 days, on 2026-12-31: renew it and update the secret.",
-    "The old token expired on 2026-12-01.",
-    "The cron token's expiry isn't known: add it to config/lab.json (watch.tokens).",
+    "The token push expires in 19 days, on 2026-12-31: renew it and update the secret.",
+    "The token old expired on 2026-12-01.",
+    "The expiry of the token cron isn't known: add it to config/lab.json (watch.tokens).",
   ]);
   assert.deepEqual(dailyProblems({ ...base, briefDay: { date: "2026-12-10", shifts: [{ shift: 1 }, { shift: 2 }] } }),
     ["Shifts 1 and 2 didn't run today (2026-12-11): check cron-job.org and the Night shift runs."], "yesterday's shifts don't count");

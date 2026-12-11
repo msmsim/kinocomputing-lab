@@ -50,10 +50,10 @@ export function dailyProblems({ today, at, perDay, briefDay, held, siteRuns = []
     problems.push(`On the site, "${r.name}" failed: ${r.html_url}`);
   }
   for (const t of tokens) {
-    if (!t.expires) { problems.push(`The ${t.name} token's expiry isn't known: add it to config/lab.json (watch.tokens).`); continue; }
+    if (!t.expires) { problems.push(`The expiry of the token ${t.name} isn't known: add it to config/lab.json (watch.tokens).`); continue; }
     const left = Math.floor((Date.parse(t.expires) - Date.parse(at)) / DAY);
-    if (left < 0) problems.push(`The ${t.name} token expired on ${dayOf(t.expires)}.`);
-    else if (left <= warnDays) problems.push(`The ${t.name} token expires in ${left} day${left === 1 ? "" : "s"}, on ${dayOf(t.expires)}: renew it and update the secret.`);
+    if (left < 0) problems.push(`The token ${t.name} expired on ${dayOf(t.expires)}.`);
+    else if (left <= warnDays) problems.push(`The token ${t.name} expires in ${left} day${left === 1 ? "" : "s"}, on ${dayOf(t.expires)}: renew it and update the secret.`);
   }
   return problems;
 }
