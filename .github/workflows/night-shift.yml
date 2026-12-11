@@ -129,6 +129,11 @@ jobs:
           sudo apt-get install -y -qq bubblewrap socat >/dev/null
           printf 'abi <abi/4.0>,\ninclude <tunables/global>\nprofile bwrap /usr/bin/bwrap flags=(unconfined) {\n  userns,\n  include if exists <local/bwrap>\n}\n' | sudo tee /etc/apparmor.d/bwrap >/dev/null
           sudo apparmor_parser -r /etc/apparmor.d/bwrap
+          # On Linux the sandbox can't allow one Unix socket (the key proxy's)
+          # without allowing them all, so the one that could reach root goes:
+          # Docker and containerd stop before the agent starts.
+          sudo systemctl stop docker.socket docker containerd 2>/dev/null || true
+          ! [ -S /var/run/docker.sock ] || { echo "docker's socket is still there"; exit 1; }
 
       - name: Prepare
         id: prep

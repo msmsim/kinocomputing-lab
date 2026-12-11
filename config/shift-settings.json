@@ -41,9 +41,7 @@
         "images-assets.nasa.gov",
         "images-api.nasa.gov"
       ],
-      "allowUnixSockets": [
-        "/run/labkeys/proxy.sock"
-      ]
+      "allowAllUnixSockets": true
     }
   },
   "permissions": {

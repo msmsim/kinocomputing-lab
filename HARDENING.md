@@ -47,7 +47,9 @@ search query, a note, an experiment's output or a URL it fetches.
 - **The agent's commands are sandboxed** (`config/shift-settings.json`):
   bubblewrap, a network limited to the lab's sources, package hosts and
   open image archives, no way to run unsandboxed, and the shift stops
-  rather than run without it. WebFetch still reaches any page, which the
+  rather than run without it. On Linux it can allow the key proxy's Unix
+  socket only by allowing Unix sockets at all, so Docker and containerd,
+  whose sockets could reach root, are stopped before the agent starts. WebFetch still reaches any page, which the
   research needs; with no key in reach, there is nothing for it to carry.
 - A **canary** (`LAB_CANARY_TOKEN`), a random value made fresh for each
   run, sits in the agent's environment, there only to be found.
