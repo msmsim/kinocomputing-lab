@@ -133,6 +133,7 @@ jobs:
           # without allowing them all, so the one that could reach root goes:
           # Docker and containerd stop before the agent starts.
           sudo systemctl stop docker.socket docker containerd 2>/dev/null || true
+          sudo rm -f /var/run/docker.sock /run/docker.sock
           ! [ -S /var/run/docker.sock ] || { echo "docker's socket is still there"; exit 1; }
 
       - name: Prepare
