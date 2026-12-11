@@ -26,7 +26,7 @@ import { appendFileSync, cpSync, existsSync, mkdirSync, readdirSync, readFileSyn
 import { dirname, join } from "node:path";
 import { KINO, LAB, frontMatter, json, now, readJson, readJsonl, sundayPlan } from "./lib.mjs";
 import { labIdIn, renderNote } from "./render.mjs";
-import { checkImage } from "./figure.mjs";
+import { checkImage, plateMarks, repeats } from "./figure.mjs";
 import { dueAt, hold, release } from "./release.mjs";
 import { itemsOf, shippedFor } from "./shipped.mjs";
 import { currentOn, forSite, readEmphases } from "./emphases.mjs";
@@ -328,6 +328,22 @@ const tracker = readJson(paradigmsPath, { paradigms: [] });
 const looked = new Set();
 // Every published note's title, for the title checks (tools/titles.mjs);
 // tonight's join it as they go out.
+// The lab's record of its plates (STYLE.md, "Plates"): what each was drawn
+// with, so a picture that repeats a recent one is named, and the briefing
+// can suggest a different kind.
+const platesPath = join(LAB, "state/plates.jsonl");
+const plateLog = readJsonl(platesPath);
+const plateSeen = new Set(plateLog.map((p) => p.file));
+const recordPlate = (note, file, bytes) => {
+  if (plateSeen.has(file)) return;
+  plateSeen.add(file);
+  const marks = plateMarks(bytes) ?? { forms: null, composition: null };
+  const entry = { date: run.date, note, file, ...marks };
+  const again = repeats(entry, plateLog);
+  if (again) report.push(`- ${note}'s plate ${again}: vary the pictures (STYLE.md, "Plates"; \`figure.mjs compose\`).`);
+  plateLog.push(entry);
+  appendFileSync(platesPath, `${JSON.stringify(entry)}\n`);
+};
 const titled = existsSync(join(LAB, "published")) ? readdirSync(join(LAB, "published")).filter((f) => f.endsWith(".md") && !/-brief\.md$/.test(f)).map((f) => ({ name: f.replace(/\.md$/, ""), title: titleOf(readFileSync(join(LAB, "published", f), "utf8")) ?? "" })) : [];
 for (const { file, name, data, body } of parsed) {
   const claim = data.kind === "claim";
@@ -395,7 +411,7 @@ for (const { file, name, data, body } of parsed) {
     const { kind, width, height, problems } = checkImage(bytes, src);
     if (problems.length) throw new Error(`has an image "${src}" that ${problems.join("; ")} (config/house/STYLE.md)`);
     const file = `${createHash("sha256").update(bytes).digest("hex").slice(0, 16)}${src.slice(src.lastIndexOf(".")).toLowerCase()}`;
-    placed.push({ file, bytes });
+    placed.push({ file, bytes, plate: kind === "plate" });
     return { url: `${config.kinocomputing.origin}media/${file}`, width, height, kind };
   };
   let page;
@@ -409,7 +425,10 @@ for (const { file, name, data, body } of parsed) {
     reject(file, error.message);
     continue;
   }
-  for (const { file: media, bytes } of placed) place(`media/${media}`, bytes, holdNotes);
+  for (const { file: media, bytes, plate } of placed) {
+    place(`media/${media}`, bytes, holdNotes);
+    if (plate) recordPlate(name, media, bytes);
+  }
   if (existsSync(join(outbox, name))) {
     mkdirSync(join(LAB, "published", name), { recursive: true });
     // Copied over what's there, not renamed: a folder can't be renamed onto
@@ -604,6 +623,7 @@ if (existsSync(pictureDir)) {
     if (problems.length) throw new Error(`${problems.join("; ")} (config/house/STYLE.md)`);
     const file = `${createHash("sha256").update(bytes).digest("hex").slice(0, 16)}${meta.file.slice(meta.file.lastIndexOf(".")).toLowerCase()}`;
     place(`media/${file}`, bytes, briefHeld);
+    recordPlate(BRIEF, file, bytes);
     picture = { file, width, height, alt: String(meta.alt).trim().replace(/\s+/g, " "), caption: String(meta.caption).trim().replace(/\s+/g, " ") };
   } catch (error) {
     report.push(`- The day's picture wasn't used: it ${error.message}.`);

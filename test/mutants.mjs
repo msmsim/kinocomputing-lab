@@ -197,6 +197,9 @@ const MUTANTS = [
   ["a note holding a secret is still published", "tools/leaks.mjs", "renameSync(path, join(root, \"outbox/rejected\", basename(path)));", ""],
   ["the runner guard trusts a changed PATH", "tools/runner-guard.sh", "[ \"$PATH\" = \"$BEFORE_PATH\" ] || problems+=(\"PATH changed\")", "true"],
   ["the fast lane merges a call to a new host", "tools/fast-lane.mjs", "if (fresh.length) return `it calls", "if (false) return `it calls"],
+  // Varied pictures (r52).
+  ["a repeated picture goes unremarked", "tools/settle.mjs", "if (again) report.push(", "if (false) report.push("],
+  ["the briefing always suggests the same kind", "tools/figure.mjs", ".sort((a, b) => a.at - b.at || a.i - b.i)[0].k", "[0].k"],
 ];
 
 const JOBS = Math.max(1, Number(process.env.MUTANT_JOBS ?? availableParallelism()));

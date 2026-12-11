@@ -26,12 +26,34 @@ labelled "reservoir"; a computer that settles is a body sinking through
 eddies to rest, not a ball in a ruled valley. Kinocomputing is computing
 that moves: the plates should look it.
 
-Draw them with `figure.mjs sketch` and its organic shapes — `blob` (a grown
-body; `cilia` for hairs, `stretch` and `angle` to lean it into its motion),
-`trail` (a body moving along a path, echoes behind), `flow` (streamlines,
-with `around` for an obstacle), `spiral` — mixed with the plain shapes where
-a little geometry helps, at a low `roughness` (0.5–0.8). `plate-example.json`
-here is one to start from. File names start `plate-`. At most one per note, usually straight after the lead, where it
+Vary them. A reader who sees the same scene every day stops looking, and
+the lab once drew a hatched body in streamlines with a trail of echoes for
+weeks on end, whatever the note said. There are eight kinds of picture,
+each a different arrangement of different forms (`node tools/figure.mjs
+compose` lists them): a **specimen** (one body in the current that moves
+it), a **colony** (many alike, one different), **growth** (a form branching
+as it grows), a **network** (a lattice with a signal spreading), a
+**signal** (oscillations dying, holding, growing), a **swarm** (particles
+drawn to one place), a **ripple** (a disturbance spreading to what's
+around it) and **strata** (layers, something reaching through them). Pick
+the kind whose shape is the note's idea; the briefing suggests the one the
+lab hasn't drawn for longest, and settle names a plate that repeats the
+last one's kind or a recent one's forms.
+
+Start from `node tools/figure.mjs compose <kind> <seed> plate.json`, a
+sound picture in one command, then make it say the idea: what is marked,
+what moves, what is left out, what is added. Then `figure.mjs sketch` it.
+The forms, to add or change: `blob` (a grown body; `cilia` for hairs,
+`stretch` and `angle` to lean it into its motion), `trail` (a body moving
+along a path, echoes behind), `flow` (streamlines, with `around` for an
+obstacle), `spiral`, `branch` (forking growth: `depth`, `spread`, `tips`),
+`cells` (a packed colony: `count`, `r`, `nuclei`, `mark` one), `lattice` (a
+jittered grid of nodes and links: `cols`, `rows`, `missing`, `mark` one),
+`wave` (`amplitude`, `cycles`, `decay` to die away or, below 0, grow),
+`field` (scattered particles, `towards` a point, `mark` one), `rings`
+(ripples from a point) and `strata` (wavy layers, `fills` in turn), mixed
+with the plain shapes where a little geometry helps, at a low `roughness`
+(0.5–0.8). File names start `plate-`. At most one per note, usually straight after the lead, where it
 opens the piece the way a magazine's opener does. A deep dive may have one
 per section.
 

@@ -94,6 +94,11 @@
     "test": "maths: two notes in seven days, as the site would draw it; a price or code isn't maths; not behind before a week has passed",
     "site": "93c866883a46"
   },
+  "a repeated picture goes unremarked": {
+    "file": "test/pictures.test.mjs",
+    "test": "pictures: settle records each plate, names a repeat; the briefing shows the last ones and suggests a kind",
+    "site": "9a9e562e8f80"
+  },
   "a settled shift runs again": {
     "file": "test/unit.test.mjs",
     "test": "a failed settle still counts its shift as worked, says so in MORNING.md, and the run goes on to commit then turns red",
@@ -533,6 +538,11 @@
     "file": "test/nights.test.mjs",
     "test": "three nights, end to end: takes handled or re-offered, claims kept, experiments replicated, notes published, versioned and pinned",
     "site": "ba6ea5c1ff5a"
+  },
+  "the briefing always suggests the same kind": {
+    "file": "test/pictures.test.mjs",
+    "test": "pictures: a plate that repeats the last kind or a recent set of forms is named; the next kind is the one drawn longest ago",
+    "site": "f37e0fdde1fc"
   },
   "the build lands what failed its tests": {
     "file": "test/build.test.mjs",

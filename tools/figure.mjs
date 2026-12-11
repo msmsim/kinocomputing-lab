@@ -146,8 +146,129 @@ function organic(e, random) {
       stroke: e.stroke ?? "ink", fill: e.fill ?? "vermilion", fillStyle: e.fillStyle ?? "solid", weight: e.weight, organic: true });
     return out;
   }
+  if (e.type === "branch") {
+    // Growth: a stem that forks as it goes, each fork thinner and shorter,
+    // bending a little: a dendrite, a mycelium, a river delta, a family tree.
+    const { x, y, length = 120, angle = -Math.PI / 2, depth = 5, spread = 0.55, shrink = 0.72, forks = 2 } = e;
+    const out = [];
+    const grow = (x0, y0, len, a, d) => {
+      const bend = (random() - 0.5) * 0.5;
+      const x1 = x0 + len * Math.cos(a);
+      const y1 = y0 + len * Math.sin(a);
+      const mid = [x0 + len * 0.5 * Math.cos(a + bend), y0 + len * 0.5 * Math.sin(a + bend)];
+      out.push({ type: "path", d: smooth([[x0, y0], mid, [x1, y1]], false), stroke: e.stroke ?? "ink", fill: "none", weight: d >= depth - 1 ? (e.weight ?? "pen") : "fine", organic: true });
+      if (d <= 1) {
+        if (e.tips) out.push({ type: "circle", x: x1, y: y1, d: 5, stroke: e.tips, fill: e.tips, fillStyle: "solid", weight: "fine", organic: true });
+        return;
+      }
+      const n = forks + (random() < 0.25 ? 1 : 0);
+      for (let k = 0; k < n; k += 1) {
+        const off = n === 1 ? 0 : -spread + (2 * spread * k) / (n - 1);
+        grow(x1, y1, len * shrink * (0.85 + 0.3 * random()), a + off + (random() - 0.5) * 0.3, d - 1);
+      }
+    };
+    grow(x, y, length, angle, depth);
+    return out;
+  }
+  if (e.type === "cells") {
+    // A colony: many small bodies packed into a region, each its own shape,
+    // none quite touching: a tissue, a population, a crowd of units. `mark`
+    // picks out one by its index.
+    const { x, y, w, h, count = 24, r = 18 } = e;
+    const placed = [];
+    for (let tries = 0; placed.length < count && tries < count * 60; tries += 1) {
+      const rr = r * (0.7 + 0.5 * random());
+      const cx = x + rr + random() * (w - 2 * rr);
+      const cy = y + rr + random() * (h - 2 * rr);
+      if (placed.every((c) => Math.hypot(c.x - cx, c.y - cy) > (c.r + rr) * 1.08)) placed.push({ x: cx, y: cy, r: rr });
+    }
+    return placed.flatMap((c, i) => {
+      const marked = i === e.mark;
+      const body = { type: "path", d: smooth(blobPoints({ ...c, lobes: 3 + Math.floor(random() * 3), wobble: 0.2, angle: random() * Math.PI }, random), true),
+        stroke: marked ? "ink" : e.stroke ?? "ink", fill: marked ? "vermilion" : e.fill ?? "none", fillStyle: marked ? "solid" : e.fillStyle ?? "hachure", hachureGap: 6, weight: marked ? "pen" : "fine", organic: true };
+      const nucleus = e.nuclei ? [{ type: "path", d: smooth(blobPoints({ x: c.x + (random() - 0.5) * c.r * 0.4, y: c.y + (random() - 0.5) * c.r * 0.4, r: c.r * 0.3, lobes: 3, wobble: 0.15 }, random), true), stroke: e.stroke ?? "ink", fill: "none", weight: "fine", organic: true }] : [];
+      return [body, ...nucleus];
+    });
+  }
+  if (e.type === "lattice") {
+    // A grid that has started to grow: nodes jittered off their places,
+    // joined to their neighbours, some links missing: a chip, a crystal, a
+    // network. `mark` picks out one node by its index.
+    const { x, y, w, h, cols = 7, rows = 5, jitter = 0.18, missing = 0.15 } = e;
+    const dx = w / (cols - 1);
+    const dy = h / (rows - 1);
+    const node = [];
+    for (let j = 0; j < rows; j += 1) for (let i = 0; i < cols; i += 1) node.push([x + i * dx + (random() - 0.5) * dx * jitter * 2, y + j * dy + (random() - 0.5) * dy * jitter * 2]);
+    const out = [];
+    const link = (a, b) => { if (random() >= missing) out.push({ type: "line", x1: node[a][0], y1: node[a][1], x2: node[b][0], y2: node[b][1], stroke: e.stroke ?? "grey", weight: "fine", organic: true }); };
+    for (let j = 0; j < rows; j += 1) for (let i = 0; i < cols; i += 1) {
+      if (i < cols - 1) link(j * cols + i, j * cols + i + 1);
+      if (j < rows - 1) link(j * cols + i, (j + 1) * cols + i);
+    }
+    node.forEach(([nx, ny], k) => out.push({ type: "circle", x: nx, y: ny, d: k === e.mark ? 18 : e.node ?? 9, stroke: "ink", fill: k === e.mark ? "vermilion" : e.fill ?? "blue", fillStyle: "solid", weight: "fine", organic: true }));
+    return out;
+  }
+  if (e.type === "wave") {
+    // An oscillation along a line: a signal, a rhythm. `decay` above 0 dies
+    // away along it, below 0 grows.
+    const { x, y, w, amplitude = 30, cycles = 4, decay = 0, phase = 0 } = e;
+    const k = Math.max(40, cycles * 16);
+    const pts = Array.from({ length: k + 1 }, (_, i) => {
+      const f = i / k;
+      return [x + w * f, y + amplitude * Math.exp(-decay * f * 3) * Math.sin(f * cycles * Math.PI * 2 + phase)];
+    });
+    return [{ ...e, type: "path", d: smooth(pts, false), fill: "none", organic: true }];
+  }
+  if (e.type === "field") {
+    // A scatter of small marks, dense round `towards` (or even): particles,
+    // a population, noise; `mark` picks out one.
+    const { x, y, w, h, count = 120, towards = null, size = 4 } = e;
+    const out = [];
+    for (let i = 0; i < count; i += 1) {
+      let px = x + random() * w;
+      let py = y + random() * h;
+      if (towards) {
+        const pull = random() ** 0.6;
+        px = towards.x + (px - towards.x) * pull;
+        py = towards.y + (py - towards.y) * pull;
+      }
+      const marked = i === e.mark;
+      out.push({ type: "circle", x: px, y: py, d: marked ? size * 3.5 : size * (0.7 + 0.6 * random()), stroke: marked ? "ink" : "none", fill: marked ? "vermilion" : e.stroke ?? "grey", fillStyle: "solid", weight: "fine", organic: true, roughness: 0.2 });
+    }
+    return out;
+  }
+  if (e.type === "rings") {
+    // Ripples spreading from a point, fainter as they go: a disturbance
+    // travelling, a signal broadcast, an influence fading with distance.
+    const { x, y, r = 30, count = 5, gap = 22 } = e;
+    return Array.from({ length: count }, (_, i) => ({
+      type: "path", d: smooth(blobPoints({ x, y, r: r + i * gap, lobes: 6, wobble: 0.04 + 0.01 * i }, random), true),
+      stroke: e.stroke ?? "blue", fill: "none", weight: i === 0 ? "pen" : "fine", opacity: Math.max(0.15, 1 - i / count), organic: true,
+    }));
+  }
+  if (e.type === "strata") {
+    // Layers laid one on another, each a wavy band: sediment, a stack of
+    // abstractions, time. `fills` fills them in turn.
+    const { x, y, w, h, layers = 5, swell = 10 } = e;
+    const lines = Array.from({ length: layers + 1 }, (_, l) => {
+      const y0 = y + (h * l) / layers;
+      const ph = random() * Math.PI * 2;
+      return Array.from({ length: 17 }, (_, i) => [x + (w * i) / 16, y0 + (l === 0 || l === layers ? 0.3 : 1) * swell * Math.sin((i / 16) * Math.PI * 2 * (1 + random() * 0.2) + ph)]);
+    });
+    const out = [];
+    const fills = e.fills ?? [];
+    for (let l = 0; l < layers; l += 1) {
+      const fill = fills[l % Math.max(1, fills.length)];
+      if (fill && fill !== "none") out.push({ type: "polygon", points: [...lines[l], ...[...lines[l + 1]].reverse()], stroke: "none", fill, fillStyle: e.fillStyle ?? "hachure", hachureGap: 7 + l, weight: "fine", organic: true });
+    }
+    for (const pts of lines) out.push({ type: "path", d: smooth(pts, false), stroke: e.stroke ?? "ink", fill: "none", weight: "fine", organic: true });
+    return out;
+  }
   return [e];
 }
+
+/** The organic forms a sketch may use, and the plain shapes. */
+export const FORMS = ["blob", "trail", "flow", "spiral", "branch", "cells", "lattice", "wave", "field", "rings", "strata"];
 
 /**
  * A sketch: { width (640), height, seed, roughness, elements: [...] }, each
@@ -207,12 +328,136 @@ export function sketch(spec) {
     }
     if (e.opacity != null && e.opacity < 1) out.splice(mark, 0, `<g opacity="${Math.max(0, e.opacity)}">`), out.push("</g>");
   }
+  // What it was drawn with, for the lab's record of its pictures (settle,
+  // "Pictures lately"): the organic forms used, and the composition if it
+  // came from one.
+  const forms = [...new Set((spec.elements ?? []).map((e) => e.type).filter((t) => FORMS.includes(t)))].sort();
+  const composition = /^[a-z-]+$/.test(String(spec.composition ?? "")) ? ` data-composition="${spec.composition}"` : "";
   return [
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" font-family="${escape(HOUSE.font.sans)}">`,
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" font-family="${escape(HOUSE.font.sans)}" data-forms="${forms.join(" ")}"${composition}>`,
     ...out,
     "</svg>",
     "",
   ].join("\n");
+}
+
+/**
+ * Compositions (STYLE.md, "Plates"): eight kinds of picture, each a complete
+ * starting plate in a few lines, built from different forms, so that a shift
+ * can always get a sound picture quickly and the lab's pictures don't keep
+ * returning to one scene. The seed moves things about; the shift then makes
+ * it say its note's idea: what is marked, what moves, what is left out.
+ */
+export const COMPOSITIONS = {
+  colony: "many similar bodies packed together, one different: a population, a tissue, an outlier",
+  growth: "a form branching as it grows, one tip marked: search, development, a tree of options",
+  network: "a grid that has started to grow, a signal spreading from one node: a chip, a crystal, connectivity",
+  signal: "oscillations dying, holding and growing, one above the others: rhythm, stability, gain",
+  swarm: "a scatter of particles drawn to one place: convergence, a population, an attractor",
+  ripple: "a disturbance spreading out, reaching what lies around it: influence, a wave, a broadcast",
+  strata: "layers laid one on another, something reaching down through them: history, stacks, depth",
+  specimen: "one body studied up close, in the current that moves it: a single system, a mechanism",
+};
+
+/** A starting plate of one composition: a sketch spec, seeded. */
+export function compose(kind, seed = 1) {
+  if (!COMPOSITIONS[kind]) throw new Error(`no such composition as ${kind}: ${Object.keys(COMPOSITIONS).join(", ")}`);
+  const random = seeded(seed * 7 + 3);
+  const j = (v, by) => Math.round(v + (random() - 0.5) * 2 * by);
+  const W = 640;
+  const base = { width: W, height: 360, seed, roughness: 0.7, composition: kind };
+  if (kind === "specimen") {
+    const cx = j(300, 40);
+    const cy = j(180, 20);
+    return { ...base, elements: [
+      { type: "flow", x: 20, y: 40, w: 600, h: 280, lines: 8, swell: 7, around: { x: cx, y: cy, r: 70 }, stroke: "grey" },
+      { type: "blob", x: cx, y: cy, r: 56, lobes: 5, wobble: 0.26, stroke: "ink", fill: "blue", fillStyle: "hachure", hachureGap: 7, cilia: 16, angle: 3.1 },
+      { type: "blob", x: cx + 30, y: cy - 8, r: 12, lobes: 3, wobble: 0.2, stroke: "ink", fill: "vermilion", fillStyle: "solid" },
+    ] };
+  }
+  if (kind === "colony") {
+    return { ...base, elements: [
+      { type: "blob", x: j(270, 20), y: 180, r: 150, lobes: 4, wobble: 0.12, stretch: 1.35, stroke: "grey", weight: "fine" },
+      { type: "cells", x: 110, y: 70, w: 330, h: 220, count: 26, r: 18, stroke: "ink", fill: "blue", fillStyle: "hachure", nuclei: true, mark: 3 },
+      { type: "trail", points: [[440, 200], [490, 180], [540, 190], [590, j(160, 20)]], size: 22, echoes: 3, fill: "blue", fillStyle: "hachure" },
+    ] };
+  }
+  if (kind === "growth") {
+    const x = j(320, 60);
+    return { ...base, height: 380, elements: [
+      { type: "flow", x: 20, y: 300, w: 600, h: 60, lines: 3, swell: 4, stroke: "grey" },
+      { type: "branch", x, y: 330, length: 90, depth: 6, spread: 0.5, shrink: 0.74, stroke: "ink", tips: "grey" },
+      { type: "blob", x: x + j(60, 40), y: j(70, 15), r: 13, lobes: 3, wobble: 0.2, stroke: "ink", fill: "vermilion", fillStyle: "solid" },
+    ] };
+  }
+  if (kind === "network") {
+    const cols = 8;
+    const rows = 5;
+    const mark = 1 * cols + 2 + Math.floor(random() * 3);
+    const nx = 80 + (mark % cols) * (480 / (cols - 1));
+    const ny = 70 + Math.floor(mark / cols) * (220 / (rows - 1));
+    return { ...base, elements: [
+      { type: "rings", x: nx, y: ny, r: 24, count: 5, gap: 34, stroke: "blue" },
+      { type: "lattice", x: 80, y: 70, w: 480, h: 220, cols, rows, jitter: 0.2, missing: 0.18, stroke: "grey", fill: "blue", mark },
+    ] };
+  }
+  if (kind === "signal") {
+    return { ...base, elements: [
+      { type: "wave", x: 50, y: 90, w: 540, amplitude: 34, cycles: 5, decay: 0.8, stroke: "grey", weight: "fine" },
+      { type: "wave", x: 50, y: 185, w: 540, amplitude: 22, cycles: 5, decay: 0, phase: 1, stroke: "blue", weight: "pen" },
+      { type: "wave", x: 50, y: 270, w: 540, amplitude: 18, cycles: 5, decay: -0.25, phase: 1.3, stroke: "ink", weight: "pen" },
+      // On the growing wave's last crest.
+      { type: "circle", x: 590, y: Math.round(270 + 18 * Math.exp(0.75) * Math.sin(5 * Math.PI * 2 + 1.3)), d: 16, stroke: "ink", fill: "vermilion", fillStyle: "solid" },
+    ] };
+  }
+  if (kind === "swarm") {
+    const at = { x: j(430, 60), y: j(180, 40) };
+    return { ...base, elements: [
+      { type: "spiral", x: at.x, y: at.y, r: 46, turns: 2.4, stroke: "blue", weight: "fine" },
+      { type: "field", x: 30, y: 30, w: 580, h: 300, count: 110, towards: at, size: 5, stroke: "grey", mark: 7 },
+    ] };
+  }
+  if (kind === "ripple") {
+    const at = { x: j(220, 50), y: j(190, 30) };
+    return { ...base, elements: [
+      { type: "rings", x: at.x, y: at.y, r: 22, count: 7, gap: 30, stroke: "blue" },
+      { type: "blob", x: at.x, y: at.y, r: 13, lobes: 3, wobble: 0.2, stroke: "ink", fill: "vermilion", fillStyle: "solid" },
+      { type: "cells", x: 430, y: 60, w: 180, h: 240, count: 7, r: 20, stroke: "ink", fill: "none", nuclei: true },
+    ] };
+  }
+  // strata
+  const x = j(380, 80);
+  return { ...base, elements: [
+    { type: "strata", x: 30, y: 110, w: 580, h: 230, layers: 5, swell: 9, stroke: "ink", fills: ["none", "blue", "none", "grey", "none"] },
+    { type: "branch", x, y: 60, length: 70, angle: Math.PI / 2, depth: 5, spread: 0.45, shrink: 0.8, stroke: "ink" },
+    { type: "blob", x: x + j(0, 30), y: 50, r: 16, lobes: 4, wobble: 0.22, stroke: "ink", fill: "vermilion", fillStyle: "solid" },
+  ] };
+}
+
+/** What a plate was drawn with: { forms: "a b", composition } from its SVG, or null for one drawn otherwise. */
+export function plateMarks(bytes) {
+  const head = String(bytes).slice(0, 2000).match(/<svg\b[^>]*>/i)?.[0] ?? "";
+  const forms = head.match(/\sdata-forms="([a-z ]*)"/)?.[1];
+  if (forms == null) return null;
+  return { forms, composition: head.match(/\sdata-composition="([a-z-]+)"/)?.[1] ?? null };
+}
+
+/**
+ * Plates that repeat a recent one: the same composition as the last, or the
+ * same set of forms as any of the last `window`. `recent`: state/plates.jsonl,
+ * oldest first; `plate`: { note, forms, composition }.
+ */
+export function repeats(plate, recent, window = 6) {
+  const last = recent.slice(-window);
+  if (plate.composition && last.at(-1)?.composition === plate.composition) return `is a ${plate.composition} again, like ${last.at(-1).note}'s`;
+  const same = plate.forms && [...last].reverse().find((r) => r.forms === plate.forms);
+  return same ? `is drawn with the same forms (${plate.forms}) as ${same.note}'s` : null;
+}
+
+/** The composition to suggest next: the one used least recently (never used first), in COMPOSITIONS' order. */
+export function nextComposition(recent) {
+  const lastUse = (k) => recent.map((r) => r.composition).lastIndexOf(k);
+  return Object.keys(COMPOSITIONS).map((k, i) => ({ k, at: lastUse(k), i })).sort((a, b) => a.at - b.at || a.i - b.i)[0].k;
 }
 
 /** A Mermaid diagram, drawn by pele with the house colours and face baked in. */
@@ -346,6 +591,15 @@ export function look(svgText) {
 if (import.meta.url === `file://${process.argv[1]}`) {
   const [command, input, output] = process.argv.slice(2);
   try {
+    if (command === "compose") {
+      // node tools/figure.mjs compose <kind> <seed> <out.json>, or compose to list them
+      const [kind, seed, out] = process.argv.slice(3);
+      if (!kind) { console.log(Object.entries(COMPOSITIONS).map(([k, v]) => `${k}: ${v}`).join("\n")); process.exit(0); }
+      if (!out) throw new Error("usage: compose <kind> <seed> <out.json>");
+      writeFileSync(out, `${JSON.stringify(compose(kind, Number(seed) || 1), null, 1)}\n`);
+      console.log(`${out}: a ${kind} to start from; make it say the note's idea, then sketch and look at it`);
+      process.exit(0);
+    }
     if (command === "sketch" && input && output) writeFileSync(output, sketch(JSON.parse(readFileSync(input, "utf8"))));
     else if (command === "diagram" && input && output) writeFileSync(output, diagram(readFileSync(input, "utf8")));
     else if (command === "look" && input && output) {
@@ -357,7 +611,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       console.log(problems.length ? `${input}: ${problems.join("; ")}` : `${input}: a ${kind}, ${width}×${height}, in the house style`);
       process.exit(problems.length ? 1 : 0);
     } else {
-      console.error("usage: node tools/figure.mjs sketch <spec.json> <out.svg> | diagram <in.mmd> <out.svg> | check <image> | look <image.svg> <out.png>");
+      console.error("usage: node tools/figure.mjs compose [<kind> <seed> <out.json>] | sketch <spec.json> <out.svg> | diagram <in.mmd> <out.svg> | check <image> | look <image.svg> <out.png>");
       process.exit(2);
     }
     if (command !== "check") {

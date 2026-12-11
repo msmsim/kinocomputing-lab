@@ -428,7 +428,9 @@ notebook and not a press release.
   entry. An image that breaks the house rules refuses the note, with the
   reason. Most notebooks, experiments and analyses should have one: the
   numbers as a chart, the mechanism as a diagram, the idea as a plate. The
-  lab promises at least half of them in any seven days carry one. Never
+  lab promises at least half of them in any seven days carry one, and a
+  plate is a few minutes' work: `node tools/figure.mjs compose <kind>`
+  gives a sound one to make the note's own (STYLE.md, "Plates"). Never
   draw one only to decorate: if nothing would carry an idea, that note
   goes without. The brief always has one (below, "The day's picture").
 - **Give numbers a scale.** "An error of 0.96, where 1.0 is what you'd get
@@ -637,8 +639,11 @@ diagram of boxes with labels on them, never decoration.
 1. Pick the idea while you write MORNING.md: what from tonight would you
    put on the cover?
 2. Draw it with `node tools/figure.mjs sketch` as `outbox/brief/plate-….svg`,
-   in the plates' look: alien, organic, moving (STYLE.md, "Plates"; start
-   from `config/house/plate-example.json`). Few or no words in it;
+   in the plates' look: alien, organic, moving (STYLE.md, "Plates"). Start
+   from `node tools/figure.mjs compose <kind> <seed> plate.json`, the kind
+   whose shape is the day's idea; the briefing's "Pictures lately" suggests
+   the one the lab hasn't drawn for longest, and settle names a picture
+   that repeats a recent one. Few or no words in it;
    generous empty space; the vermilion once; no background.
 3. Look at it: `node tools/figure.mjs look outbox/brief/plate-….svg
    /tmp/look.png`, then open the PNG: it shows the light page and the dark.

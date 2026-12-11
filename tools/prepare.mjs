@@ -10,6 +10,7 @@
 
 import { readdirSync, readFileSync, renameSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
+import { COMPOSITIONS, nextComposition } from "./figure.mjs";
 import { LAB, allowance, dayOf, frontMatter, json, now, readJson, readJsonl, regionFor, rotation, sundayPlan, trailPapers } from "./lib.mjs";
 import { weekInReview } from "./week.mjs";
 import { briefingSection, coverage, currentOn, leading, readEmphases } from "./emphases.mjs";
@@ -303,6 +304,20 @@ const lines = [
   `This shift is stopped at **${deadline} UTC** (${MINUTES} minutes), finished or not. Check \`date -u\` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through \`node tools/timebox.mjs ${config.shift.experiment_seconds} uv run run.py\` (the replication gets the same ${config.shift.experiment_seconds / 60} minutes); one that overruns is a result to report, not a wait.`,
   "",
   ...briefingSection(emphases, emphasisCounts, SUNDAY ? 0 : SHIFT),
+  "## Pictures lately",
+  "",
+  ...(() => {
+    // The lab's pictures (STYLE.md, "Plates"): what the last ones were drawn
+    // with, and a kind of picture the lab hasn't drawn for longest.
+    const recent = readJsonl(join(LAB, "state/plates.jsonl")).slice(-6);
+    const next = nextComposition(readJsonl(join(LAB, "state/plates.jsonl")));
+    return [
+      ...(recent.length ? [...recent].reverse().map((p) => `- ${p.date}, ${p.note}: ${p.composition ? `a ${p.composition}` : p.forms ? `drawn with ${p.forms}` : "drawn by hand"}`) : ["None recorded yet."]),
+      "",
+      `For tonight's pictures, start from a kind the lab hasn't drawn lately: \`node tools/figure.mjs compose ${next} <seed> plate.json\` (${COMPOSITIONS[next]}), or another kind if the note's idea fits it better (\`node tools/figure.mjs compose\` lists them). Don't repeat the last picture's kind or forms.`,
+      "",
+    ];
+  })(),
   "## Tonight's paradigms",
   "",
   ...(tonightParadigms.length ? [
