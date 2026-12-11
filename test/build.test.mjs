@@ -271,3 +271,20 @@ test("landing: an alert's fix lands, and the alert hears; no roadmap item moves"
     l.dispose();
   }
 });
+
+test("landing: a roadmap issue's change lands, the issue hears its commits and closes; the site's file isn't touched", () => {
+  const l = landing();
+  try {
+    l.patch("lab", { "tools/settle.mjs": "// settle, with the issue's change\n", "test/days.test.mjs": "// days\n// and a test\n" });
+    writeFileSync(join(l.root, "build/REPORT.md"), "Subject: The issue's change\n\nDone.\n\nDone: yes\n");
+    const out = l.run({ ID: "i31", LAB_OK: "true", SITE_OK: "none" });
+    assert.equal(out.status, 0, out.stderr);
+    assert.match(l.show("lab", "log", "-1", "--format=%b", "HEAD~1"), /Built from the roadmap's issue #31 \(https:\/\/github\.com\/msmsim\/kinocomputing-lab\/issues\/31\)/);
+    const gh = readFileSync(join(l.root, "gh.log"), "utf8");
+    assert.match(gh, /issue comment 31 --repo msmsim\/kinocomputing-lab --body Built by the build shift: https:\/\/github\.com\/msmsim\/kinocomputing-lab\/commit\//);
+    assert.match(gh, /issue close 31 --repo msmsim\/kinocomputing-lab --reason completed/);
+    assert.equal(JSON.parse(l.show("site", "show", "HEAD:notes/_roadmap.json")).items[0].status, "now", "the site's copy follows the issue, not this");
+  } finally {
+    l.dispose();
+  }
+});

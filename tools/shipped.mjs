@@ -16,7 +16,7 @@ export function doneOn(item) {
 
 /** The items a roadmap file holds, or [] for anything that isn't one. */
 export const itemsOf = (data) => (Array.isArray(data?.items) ? data.items : [])
-  .filter((i) => /^r\d+$/.test(String(i?.id ?? "")) && String(i?.headline ?? "").trim());
+  .filter((i) => /^[ri]\d+$/.test(String(i?.id ?? "")) && String(i?.headline ?? "").trim());
 
 /**
  * { record, today }: the record with today's newly done headlines added

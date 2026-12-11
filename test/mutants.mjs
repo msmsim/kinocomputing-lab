@@ -199,6 +199,9 @@ const MUTANTS = [
   ["the fast lane merges a call to a new host", "tools/fast-lane.mjs", "if (fresh.length) return `it calls", "if (false) return `it calls"],
   // Varied pictures (r52).
   ["a repeated picture goes unremarked", "tools/settle.mjs", "if (again) report.push(", "if (false) report.push("],
+  // The roadmap in issues (r102).
+  ["an outsider's issue starts work with its own now label", "tools/roadmap-issues.mjs", "(labels.includes(\"now\") && issue.author_association !== \"OWNER\")", "false"],
+  ["the build doesn't mark an outsider's words", "tools/build.mjs", "...(item.by_matt === false ? [", "...(false ? ["],
   // Followed sources (r103).
   ["a note may answer any page on the web", "tools/follow.mjs", "return u.origin === new URL(origin).origin || (config?.sources", "return true || (config?.sources"],
   // The agent on a machine of its own (r99).

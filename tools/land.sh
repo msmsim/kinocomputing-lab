@@ -53,8 +53,10 @@ fi
 
 # An alert (an id a<issue>) or a roadmap item (r<n>): what the commit,
 # the pull request and the record say it came from.
+issue=""
 case "$ID" in
   a[0-9]*) alert="${ID#a}"; origin="Fixing the lab's alert #$alert (https://github.com/msmsim/kinocomputing-lab/issues/$alert)" ;;
+  i[0-9]*) alert=""; issue="${ID#i}"; origin="Built from the roadmap's issue #$issue (https://github.com/msmsim/kinocomputing-lab/issues/$issue)" ;;
   *) alert=""; origin="Built from the roadmap's $ID (https://www.kinocomputing.com/roadmap#$ID)" ;;
 esac
 
@@ -110,12 +112,19 @@ fi
 
 if [ "$outcome" = landed ] && [ -n "$alert" ]; then
   : # An alert has no roadmap item: the issue hears below, and closes when the workflow next succeeds.
+elif [ "$outcome" = landed ] && [ -n "$issue" ]; then
+  # A roadmap issue: its commits in a comment, and closed as done; the site's
+  # roadmap follows from the issue (the lab's tools/roadmap-issues.mjs).
+  GH_TOKEN="$GH_TOKEN" gh issue comment "$issue" --repo msmsim/kinocomputing-lab --body "Built by the build shift: ${links[*]:-}
+
+$RUN_URL" >/dev/null 2>&1 && GH_TOKEN="$GH_TOKEN" gh issue close "$issue" --repo msmsim/kinocomputing-lab --reason completed >/dev/null 2>&1 \
+    || why="$why; but issue #$issue couldn't be closed: close it by hand"
 elif [ "$outcome" = landed ]; then
   # The item to Done, with its commits, by main's roadmap tool.
   moved=no
   for attempt in 1 2 3; do
     git -C kinocomputing fetch -q origin main && git -C kinocomputing reset -q --hard origin/main
-    (cd kinocomputing && for url in "${links[@]}"; do node "$TOOLS/roadmap.mjs" link "$ID" "$url"; done && node "$TOOLS/roadmap.mjs" move "$ID" done) || break
+    (cd kinocomputing && export ROADMAP_ARCHIVE=1 && for url in "${links[@]}"; do node "$TOOLS/roadmap.mjs" link "$ID" "$url"; done && node "$TOOLS/roadmap.mjs" move "$ID" done) || break
     git -C kinocomputing commit -qam "roadmap: $ID is done, by the build shift" && git -C kinocomputing push -q origin HEAD:main && { moved=yes; break; }
   done
   [ "$moved" = yes ] || why="$why; but the roadmap couldn't be updated: move $ID to Done by hand"

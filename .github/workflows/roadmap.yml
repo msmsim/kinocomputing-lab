@@ -1,0 +1,92 @@
+name: Roadmap
+
+# The roadmap lives in this repository's issues (tools/roadmap-issues.mjs;
+# roadmap r102): a new issue is triaged onto it, and the site's /roadmap is
+# rebuilt from the issues whenever one changes, and daily. Labels place an
+# item (now, next, later, future; internal, external; tags); only `now`,
+# which only a collaborator can add, starts work. Run by hand with
+# `migrate` once, to turn the site's open items into issues.
+on:
+  issues:
+    types: [opened, edited, labeled, unlabeled, closed, reopened, deleted, transferred]
+  issue_comment:
+    types: [created]
+  schedule:
+    - cron: "37 6 * * *"
+  workflow_dispatch:
+    inputs:
+      migrate:
+        description: "Turn the site's open roadmap items into issues first (once)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  # Not cancelled by a later event: every new issue is answered.
+  triage:
+    if: github.event_name == 'issues' && github.event.action == 'opened'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            tools/roadmap-issues.mjs
+            tools/watch.mjs
+            tools/lib.mjs
+          sparse-checkout-cone-mode: false
+      - name: Triage
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node tools/roadmap-issues.mjs triage "$GITHUB_EVENT_PATH"
+
+  sync:
+    needs: [triage]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # A burst of events needs one rebuild, the last.
+    concurrency:
+      group: roadmap-sync
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: msmsim/kinocomputing
+          path: kinocomputing
+          token: ${{ secrets.KINO_PUSH_TOKEN }}
+          persist-credentials: false
+      - name: Migrate
+        if: ${{ inputs.migrate }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node tools/roadmap-issues.mjs migrate kinocomputing/notes/_roadmap.json
+      - name: Rebuild the site's roadmap from the issues
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          node tools/roadmap-issues.mjs sync kinocomputing/notes/_roadmap.json
+          # The site's own rules for its roadmap: a broken one isn't published.
+          (cd kinocomputing && node tools/roadmap.mjs check)
+      - name: Publish it
+        env:
+          TOKEN: ${{ secrets.KINO_PUSH_TOKEN }}
+        working-directory: kinocomputing
+        run: |
+          if git diff --quiet -- notes/_roadmap.json; then echo "the roadmap hasn't changed"; exit 0; fi
+          git config user.name "kinocomputing-lab[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add notes/_roadmap.json
+          git -c core.hooksPath=/dev/null commit -m "roadmap: rebuilt from the lab's issues"
+          for attempt in 1 2 3; do
+            if git -c core.hooksPath=/dev/null push "https://x-access-token:${TOKEN}@github.com/msmsim/kinocomputing" HEAD:main; then exit 0; fi
+            git -c core.hooksPath=/dev/null pull --rebase "https://x-access-token:${TOKEN}@github.com/msmsim/kinocomputing" main
+          done
+          echo "could not publish the roadmap after 3 attempts"; exit 1
