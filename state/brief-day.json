@@ -48,6 +48,30 @@
       ],
       "spent": 0.9043982000000002,
       "model": "Claude Sonnet 5.5",
+      "picture": null
+    },
+    {
+      "shift": 2,
+      "said": "Weather forecasting looks like a menu of methods, from remembered skies to physics supercomputers to neural networks, but tonight's note on it argues it is really a chain: every regime above the oldest is trained, started or calibrated from the output of one below, and a learned model is cheap per forecast because physics paid for its training data first. The newest end-to-end systems are the first serious attempt to cut that chain at the costly link, assimilating the day's observations, and our reading of one of them found physics still present in its training.\n\n- [No weather forecasting regime stands alone](https://www.kinocomputing.com/lab-2026-12-12-no-forecasting-regime-stands-alone): the dependency picture, with a table.\n- Takes: the monster-at-the-threshold share, already a note, now also in the reading list (it had been missed).\n- Also done: the monthly check on the list of tracked paradigms (no change; one lead on engineered learning cells) and the searches the last paradigm pass had skipped (nothing moved an entry).\n- The alternative-paradigms tracker was republished so its 13 moved entries show their current versions.\n- Not done: full-text reads of two evaluations behind paradigm entries.\n\n**Waiting on a human**\n- Sandbox refused blyg.aneeshsathe.com again (the monster share's page), and Europe PMC timed out: add the blyg host if the lab should read shared posts in full.",
+      "out": [
+        {
+          "name": "lab-2026-11-21-paradigm-tracker",
+          "title": "The alternative paradigms tracker",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-12-no-forecasting-regime-stands-alone",
+          "title": "No weather forecasting regime stands alone",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        }
+      ],
+      "told": [],
+      "spent": 0.5840004999999999,
+      "model": "Claude Sonnet 5.5",
       "picture": {
         "file": "fea9a7c8f321ad61.png",
         "kind": "art",

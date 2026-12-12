@@ -318,3 +318,27 @@
 {"date":"2026-12-12","shift":1,"at":"2026-12-12T02:29:04Z","source":"openalex-cites","query":"10.3389/frai.2026.1800219"}
 {"date":"2026-12-12","shift":1,"at":"2026-12-12T02:29:08Z","source":"openalex-cites","query":"10.1021/acssynbio.5c00766"}
 {"date":"2026-12-12","shift":1,"at":"2026-12-12T02:29:17Z","source":"openalex","query":"\"active inference\" robot","country":"au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:08:58Z","source":"s2","query":"active inference agent robustness"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:09:02Z","source":"europepmc","query":"active inference free energy principle test"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:09:15Z","source":"nsf","query":"active inference"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:09:16Z","source":"ukri","query":"world models"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:09:17Z","source":"openaire","query":"liquid neural network"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:09:18Z","source":"github","query":"liquid neural network CfC"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:09:19Z","source":"zenodo","query":"active inference"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:09:20Z","source":"zenodo","query":"world model JEPA"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:09:24Z","source":"arxiv","query":"\"NeuralGCM\""}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:09:25Z","source":"arxiv","query":"\"GraphCast\" \"learning skillful medium-range global weather forecasting\""}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:09:25Z","source":"arxiv","query":"\"Aardvark Weather\" end-to-end"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:09:31Z","source":"arxiv","query":"\"Aardvark weather\" end-to-end"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:09:32Z","source":"openalex","query":"\"Neural general circulation models for weather and climate\""}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:09:32Z","source":"arxiv","query":"\"Neural general circulation models\" weather climate Kochkov"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:10:16Z","source":"europepmc","query":"synthetic multicellular associative learning memory","preprints":true}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:10:46Z","source":"europepmc","query":"organoid language model closed loop reservoir","preprints":true}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:11:10Z","source":"arxiv","query":"\"physical neural network\" \"living\" trained backpropagation hybrid"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:11:10Z","source":"arxiv","query":"\"photonic\" \"reservoir\" \"neuromorphic\" hybrid memristor optical"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:11:15Z","source":"europepmc","query":"synthetic multicellular associative learning memory","preprints":true}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:11:46Z","source":"europepmc","query":"organoid language model closed-loop","preprints":true}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:12:16Z","source":"arxiv","query":"in-materia training physical network living neurons hybrid biohybrid computing"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:12:23Z","source":"openalex","query":"synthetic multicellular system associative learning memory erasure"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:12:23Z","source":"openalex","query":"biohybrid computing neurons language model closed loop"}
+{"date":"2026-12-12","shift":2,"at":"2026-12-12T05:12:24Z","source":"arxiv","query":"biohybrid neural network living neurons silicon training"}
