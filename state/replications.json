@@ -1,13 +1,1 @@
-[
-  {
-    "experiment": "e019-stentor-long-delay",
-    "of": "8b441282",
-    "seed": 2,
-    "at": "2026-12-11T05:16:17Z",
-    "metric": "cells_per_arm_to_separate_at_7d_tau30d",
-    "original": 26.40791019877249,
-    "value": 27.193021883588614,
-    "killed": false,
-    "agrees": true
-  }
-]
+[]

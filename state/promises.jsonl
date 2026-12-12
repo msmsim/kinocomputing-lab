@@ -93,3 +93,5 @@
 {"date":"2026-12-11","shift":2,"id":"images","outcome":"kept","detail":"15 of 22 with an image"}
 {"date":"2026-12-11","shift":2,"id":"maths","outcome":"kept","detail":"7 of 35 with maths"}
 {"date":"2026-12-11","shift":2,"id":"visibility-check","outcome":"kept","detail":"done for 2026-12"}
+{"date":"2026-12-12","shift":1,"id":"regional-lens","outcome":"kept","detail":"4 regional searches (the rest of the world) for 3 paradigms looked at"}
+{"date":"2026-12-12","shift":1,"id":"kinds-of-search","outcome":"missed","detail":"skipped literature beyond OpenAlex and arXiv, money, what an outsider can use","owed":"Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; money; what an outsider can use) for active-inference, world-models, liquid-networks (AGENT.md, \"Where to look\")."}

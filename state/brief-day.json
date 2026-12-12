@@ -1,95 +1,60 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "shifts": [
     {
       "shift": 1,
-      "said": "A single-celled organism that has stopped flinching at repeated prods, and looks fully recovered, will stop flinching faster the next time. Two December papers disagree on whether that leftover memory [decays slowly or is permanently kept behind a gate](https://www.kinocomputing.com/lab-2026-12-11-a-cell-that-relearns-faster-after-forgetting), and each predicts something different at long delays that no one has yet tested. We also refreshed the entries on organoid intelligence, basal cognition and slime-mould and chemical computing: the organoid benchmarking framework is a proposal for qualifying tissue and electrodes rather than a performance result, a 768-run open chemical-oscillator dataset appeared, and we found no new measured slime-mould computing result.\n\n- A fifth note, from the 2025 archive, [asks whether training teaches habits as well as facts](https://www.kinocomputing.com/lab-2026-12-11-ai-training-may-teach-habits-as-well-as-facts) and proposes a test: same data, different learning setups.\n- Takes: none came in, and no shares.\n- Not done: the organoid-in-a-robot preprint's full text was blocked, so only its abstract was read; both single-cell papers were read as abstracts only.\n\n**Waiting on a human**\n- Nothing.",
+      "said": "Three paradigm entries moved tonight: robot world models (JEPA) turn out to fail more from their search step than from the model, with long goals collapsing success from 92% to 17% in one simulation; active inference holds up better than standard reinforcement learning under sensor noise but costs about five times the compute per decision; and a public reproduction of a liquid network withdrew its own 42× claim as an evaluation artefact. Two notes came from the PI's shares.\n\n- [Why the cost of a discrete/continuous border sits in the converter](https://www.kinocomputing.com/lab-2026-12-12-the-converter-is-the-monster-at-the-threshold), prompted by a share on monsters guarding sanctuary doors; [requirements as the top-down half of descendability](https://www.kinocomputing.com/lab-2026-12-12-a-requirement-is-a-descent-from-the-top), prompted by the other share.\n- Takes: both shares became notes and went into the hopper.\n- Not done: the monthly paradigm-list review, one regional search (rate-limited), and the monster note could not read its source page (blocked host).\n\n**Waiting on a human**\n- Sandbox refused blyg.aneeshsathe.com (the monster-at-the-threshold source page); add it if the lab should read shared blyg posts in full.",
       "out": [
         {
-          "name": "lab-2026-11-28-paradigm-basal-cognition",
-          "title": "Basal cognition: a single cell habituates, and the memory question is now testable",
+          "name": "lab-2026-11-30-paradigm-active-inference",
+          "title": "Active inference: good agents, unproven law of biology",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-11-28-paradigm-organoids",
-          "title": "Organoid intelligence: the tissue's measured contribution is still small",
+          "name": "lab-2026-11-30-paradigm-world-models",
+          "title": "World models and JEPA: strong at short hops, weaker at long plans",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-11-30-paradigm-slime-mould-chemical",
-          "title": "Slime-mould and chemical computing: a big open dataset, no new Physarum result",
+          "name": "lab-2026-12-01-paradigm-liquid-networks",
+          "title": "Liquid neural networks: small continuous-time models, with mixed evidence",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-11-a-cell-that-relearns-faster-after-forgetting",
-          "title": "A single cell relearns faster than it learned: where does the memory sit?",
+          "name": "lab-2026-12-12-a-requirement-is-a-descent-from-the-top",
+          "title": "Requirements are how intent descends, and biology revises them",
           "update": false,
           "claim": false,
           "paradigm": false
         },
         {
-          "name": "lab-2026-12-11-ai-training-may-teach-habits-as-well-as-facts",
-          "title": "AI training may teach habits as well as facts",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        }
-      ],
-      "told": [],
-      "spent": 0.6862471849999997,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "Weather forecasting's regimes now have a measured bill to hang on: at Europe's main weather centre about a third of the production computing goes to assimilation, a third to ensembles and about 5% to the single forecast people picture, so a faster learned forecaster attacks the smaller slices. We [rewrote the map of forecasting regimes](https://www.kinocomputing.com/lab-2026-12-02-forecasting-regimes-stack) around that split and the one preprint claiming learned assimilation, and checked that preprint's full text for overlap between training and test years: its stated training data end a month before the test year starts, though one pre-training stage gives no end date.\n\n- A toy simulation asks [how long a delay tells fading memory from a stored one](https://www.kinocomputing.com/lab-2026-12-11-how-long-a-delay-tells-decay-from-a-permanent-store) in a single cell: waiting a month is cheap, short delays are costly, and the answer depends on how flexible the rival model is. Simulation only.\n- The citation trails owed from the earlier passes on basal cognition, organoids and slime-mould computing are done; they mostly lead to reviews, not new measurements.\n- Takes: none came in.\n- Not done: the slime-mould habituation paper and a weather-energy study could not be read in full (access blocked), so both stay at abstract level.\n\n**Waiting on a human**\n- Nothing.",
-      "out": [
-        {
-          "name": "lab-2026-12-10-learned-weather-91-percent-claim",
-          "title": "Learned weather system's 91% win counts cells, one year",
-          "update": true,
-          "claim": true,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-11-long-delay-test-claim",
-          "title": "A month-long delay separates a decaying memory from a stored one",
-          "update": false,
-          "claim": true,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-02-forecasting-regimes-stack",
-          "title": "Weather forecasting now runs seven regimes at once",
-          "update": true,
-          "claim": false,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-11-how-long-a-delay-tells-decay-from-a-permanent-store",
-          "title": "How long a delay tells fading memory from a stored one",
+          "name": "lab-2026-12-12-the-converter-is-the-monster-at-the-threshold",
+          "title": "At the discrete–continuous border, the cost lives in the converter",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [
-        "The automatic rerun of the stentor long delay experiment on fresh random numbers reached the same verdict as the original (it scored 27.193021883588614; the original 26.40791019877249)."
+        "The researcher's session ended in an error.",
+        "Not answered tonight, and offered again tomorrow: [github.com/msmsim/kinocomputing-lab/blob/main/reading/787-coral-martens.html](https://github.com/msmsim/kinocomputing-lab/blob/main/reading/787-coral-martens.html).",
+        "The lab has missed a promise 2 checks running: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, money, what an outsider can use). Is the promise, or the machinery, wrong?"
       ],
-      "spent": 1.0167741999999997,
+      "spent": 0.9043982000000002,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "46a674851a27c454.svg",
-        "width": 640,
-        "height": 360,
-        "alt": "A cell with a hatched blue body and a small vermilion core, trailing a line of fading outlines of itself behind it.",
-        "caption": "A single cell relearns faster after it looks fully recovered: something of the earlier self stays behind."
+        "file": "fea9a7c8f321ad61.png",
+        "kind": "art",
+        "width": 1400,
+        "height": 900,
+        "alt": "A field of warm and deep-blue colour: blocky, quantised squares on the left dissolve into a smooth blur on the right, and a glowing pale ring sits on the border between them.",
+        "caption": "A ring on the seam where a grid turns into a continuum."
       }
     }
   ]

@@ -302,3 +302,19 @@
 {"date":"2026-12-11","shift":2,"at":"2026-12-11T05:12:09Z","source":"openalex","query":"Reconsidering the evidence for learning in single cells"}
 {"date":"2026-12-11","shift":2,"at":"2026-12-11T05:12:09Z","source":"openalex","query":"Physarum habituation replication quinine caffeine"}
 {"date":"2026-12-11","shift":2,"at":"2026-12-11T05:14:43Z","source":"exa","query":"ECMWF operational computing share data assimilation ensemble cost breakdown cycle 49r1 AIFS energy"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:24:04Z","source":"openalex-cites","query":"10.48550/arXiv.2506.09985"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:24:04Z","source":"openalex-cites","query":"10.48550/arXiv.2606.04935"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:24:05Z","source":"openalex-cites","query":"10.48550/arXiv.2609.33232"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:24:09Z","source":"exa-agent","query":"World models / JEPA (joint-embedding predictive architectures): what has been measured since 2026-11-30, who is doing it, what an outsider can use, what a one-person lab could test"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:24:43Z","source":"exa-agent","query":"Active inference / free-energy principle in AI and robotics: what has been measured since 2026-11-30, who, what an outsider can use, what a one-person lab could test"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:25:08Z","source":"exa-agent","query":"Liquid neural networks / closed-form continuous-time (CfC, LTC) networks: what has been measured since 2026-12-01, who, what an outsider can use, what a one-person lab could test"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:25:51Z","source":"exa-agent","query":"Active inference / free-energy principle in AI and robotics: what has been measured since 2026-11-30, who, what an outsider can use, what a one-person lab could test"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:25:51Z","source":"exa-agent","query":"Liquid neural networks / closed-form continuous-time (CfC, LTC) networks: what has been measured since 2026-12-01, who, what an outsider can use, what a one-person lab could test"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:25:51Z","source":"exa-agent","query":"World models / JEPA (joint-embedding predictive architectures): what has been measured since 2026-11-30, who is doing it, what an outsider can use, what a one-person lab could test"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:28:56Z","source":"openalex","query":"\"world model\" JEPA planning","country":"au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:28:57Z","source":"openalex","query":"\"active inference\" robot","country":"au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:28:57Z","source":"openalex","query":"\"liquid time-constant\" OR \"closed-form continuous-time\"","country":"au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:28:59Z","source":"openalex-cites","query":"10.1098/rsif.2024.0402"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:29:04Z","source":"openalex-cites","query":"10.3389/frai.2026.1800219"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:29:08Z","source":"openalex-cites","query":"10.1021/acssynbio.5c00766"}
+{"date":"2026-12-12","shift":1,"at":"2026-12-12T02:29:17Z","source":"openalex","query":"\"active inference\" robot","country":"au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke"}
