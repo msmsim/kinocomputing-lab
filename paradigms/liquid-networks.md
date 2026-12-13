@@ -12,3 +12,8 @@ Not yet done: citation trail, grants, s2/europepmc. Lead: ncps CfC/LTC/GRU/LSTM 
 - Money: UKRI search for liquid neural networks returned only unrelated physics studentships; none found.
 - Outsider: github and OpenAIRE searches returned nothing useful (ncps remains the known library); Zenodo noise. Semantic Scholar was busy.
 - Lab test: e012 (dense CfC vs GRU/LSTM, widening gaps): CfC worse at 70% dropped. See the note.
+
+## Owed searches, 2026-12-13 (shift 2)
+- Literature beyond OpenAlex/arXiv: s2 "liquid time-constant networks": the AAAI 2020 original (604 citations) and applications (EEG seizure prediction, ICBSII 2025; aeromagnetic compensation, arXiv 2401.09631). Applications are small, single-dataset studies.
+- Money: ukri "liquid time-constant networks" and openaire "liquid neural networks": nothing on the paradigm (UKRI hits were liquid physics). Public grant money for liquid networks is not visible; the money is private (Liquid AI).
+- Outsider: github: raminmh/liquid_time_constant_networks (1,872 stars, Apache-2.0, last updated 2024-06), plus small PyTorch reimplementations.

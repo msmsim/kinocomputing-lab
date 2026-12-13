@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "experiment": "e020-refrigerator-in-the-bill",
+    "of": "3ca2b1b6",
+    "seed": 2,
+    "at": "2026-12-13T05:16:04Z",
+    "metric": "median wall-plug AQFP advantage over 12 nm FinFET, small 4 K cryocooler",
+    "original": 0.7737277108462668,
+    "value": 0.7874455500897677,
+    "killed": false,
+    "agrees": true
+  }
+]

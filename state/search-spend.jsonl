@@ -68,3 +68,5 @@
 {"date":"2026-12-12","at":"2026-12-12T02:26:20Z","query":"World models / JEPA (joint-embedding predictive architectures): what has been measured since 2026-11-30, who is doing it, what an outsider can use, what a one-person lab could test","usd":0.025,"effort":"low"}
 {"date":"2026-12-12","at":"2026-12-12T02:26:20Z","query":"Active inference / free-energy principle in AI and robotics: what has been measured since 2026-11-30, who, what an outsider can use, what a one-person lab could test","usd":0.025,"effort":"low"}
 {"date":"2026-12-12","at":"2026-12-12T02:26:24Z","query":"Liquid neural networks / closed-form continuous-time (CfC, LTC) networks: what has been measured since 2026-12-01, who, what an outsider can use, what a one-person lab could test","usd":0.025,"effort":"low"}
+{"date":"2026-12-13","at":"2026-12-13T05:12:10Z","query":"4K Gifford-McMahon cryocooler 1.5 W at 4.2 K compressor input power kW specification","usd":0.007}
+{"date":"2026-12-13","at":"2026-12-13T05:12:12Z","query":"LHC cryogenic plant 18 kW at 4.5 K electrical input power efficiency W/W Carnot","usd":0.007}
