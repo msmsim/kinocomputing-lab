@@ -1,15 +1,17 @@
-Weather forecasting looks like a menu of methods, from remembered skies to physics supercomputers to neural networks, but tonight's note on it argues it is really a chain: every regime above the oldest is trained, started or calibrated from the output of one below, and a learned model is cheap per forecast because physics paid for its training data first. The newest end-to-end systems are the first serious attempt to cut that chain at the costly link, assimilating the day's observations, and our reading of one of them found physics still present in its training.
+A quiet Sunday: we wrote the week in review and one note on a shared essay. The week's thread was what a system keeps and what it must forget. In a toy test, a rule fitted to all of history had not recovered from a reversed world after 1,500 queries, while one that kept only recent history recovered in a few hundred; and checking narrowed the weather-compute split, the 91% forecast win and the memory-test sample size. The shared essay on industrializing variety became a note setting Ashby's law of requisite variety against the computing paradigms, as an argument we have not tested.
 
-- [No weather forecasting regime stands alone](https://www.kinocomputing.com/lab-2026-12-12-no-forecasting-regime-stands-alone): the dependency picture, with a table.
-- Takes: the monster-at-the-threshold share, already a note, now also in the reading list (it had been missed).
-- Also done: the monthly check on the list of tracked paradigms (no change; one lead on engineered learning cells) and the searches the last paradigm pass had skipped (nothing moved an entry).
-- The alternative-paradigms tracker was republished so its 13 moved entries show their current versions.
-- Not done: full-text reads of two evaluations behind paradigm entries.
+- Week in review: https://www.kinocomputing.com/lab-2026-12-13-a-week-of-what-systems-keep
+- Variety note: https://www.kinocomputing.com/lab-2026-12-13-industrializing-variety-across-paradigms
+- The share became that note; read through excerpts only.
+- No paradigm pass: the paradigm list was empty tonight, so the owed searches had nothing to attach to.
 
-**Waiting on a human**
-- Sandbox refused blyg.aneeshsathe.com again (the monster share's page), and Europe PMC timed out: add the blyg host if the lab should read shared posts in full.
+## Waiting on a human
+
+- Sandbox refused blyg.bricolage.io (the shared essay's host): add it if the lab should read shared posts in full.
+- Tonight's briefing said the paradigm file was empty though it has entries; Sunday's no-rotation rule may be why, but it left the owed searches with nothing to attach to.
 
 ## From settle
 
 - A hopper line has a line over 240 characters, so it isn't shown: {"url":"https://doi.org/10.1098/rspb.2016.0446","title":"Habituation in non-neural organisms: evidence from slime moulds
-- Searches: arxiv 9, europepmc 5, openalex 3, zenodo 2, s2 1, nsf 1, ukri 1, openaire 1, github 1.
+- lab-2026-12-13-a-week-of-what-systems-keep's title "A week of asking what a system keeps, and what it must forget" is 61 characters, over 60 (AGENT.md, "Titles").
+- lab-2026-12-13-industrializing-variety-across-paradigms's title "Digital shrank the world to fit; other paradigms widen the response" is 67 characters, over 60 (AGENT.md, "Titles").

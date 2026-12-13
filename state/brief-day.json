@@ -1,84 +1,35 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "shifts": [
     {
       "shift": 1,
-      "said": "Three paradigm entries moved tonight: robot world models (JEPA) turn out to fail more from their search step than from the model, with long goals collapsing success from 92% to 17% in one simulation; active inference holds up better than standard reinforcement learning under sensor noise but costs about five times the compute per decision; and a public reproduction of a liquid network withdrew its own 42× claim as an evaluation artefact. Two notes came from the PI's shares.\n\n- [Why the cost of a discrete/continuous border sits in the converter](https://www.kinocomputing.com/lab-2026-12-12-the-converter-is-the-monster-at-the-threshold), prompted by a share on monsters guarding sanctuary doors; [requirements as the top-down half of descendability](https://www.kinocomputing.com/lab-2026-12-12-a-requirement-is-a-descent-from-the-top), prompted by the other share.\n- Takes: both shares became notes and went into the hopper.\n- Not done: the monthly paradigm-list review, one regional search (rate-limited), and the monster note could not read its source page (blocked host).\n\n**Waiting on a human**\n- Sandbox refused blyg.aneeshsathe.com (the monster-at-the-threshold source page); add it if the lab should read shared blyg posts in full.",
+      "said": "A quiet Sunday: we wrote the week in review and one note on a shared essay. The week's thread was what a system keeps and what it must forget. In a toy test, a rule fitted to all of history had not recovered from a reversed world after 1,500 queries, while one that kept only recent history recovered in a few hundred; and checking narrowed the weather-compute split, the 91% forecast win and the memory-test sample size. The shared essay on industrializing variety became a note setting Ashby's law of requisite variety against the computing paradigms, as an argument we have not tested.\n\n- Week in review: https://www.kinocomputing.com/lab-2026-12-13-a-week-of-what-systems-keep\n- Variety note: https://www.kinocomputing.com/lab-2026-12-13-industrializing-variety-across-paradigms\n- The share became that note; read through excerpts only.\n- No paradigm pass: the paradigm list was empty tonight, so the owed searches had nothing to attach to.\n\n**Waiting on a human**\n\n- Sandbox refused blyg.bricolage.io (the shared essay's host): add it if the lab should read shared posts in full.\n- Tonight's briefing said the paradigm file was empty though it has entries; Sunday's no-rotation rule may be why, but it left the owed searches with nothing to attach to.",
       "out": [
         {
-          "name": "lab-2026-11-30-paradigm-active-inference",
-          "title": "Active inference: good agents, unproven law of biology",
-          "update": true,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-11-30-paradigm-world-models",
-          "title": "World models and JEPA: strong at short hops, weaker at long plans",
-          "update": true,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-12-01-paradigm-liquid-networks",
-          "title": "Liquid neural networks: small continuous-time models, with mixed evidence",
-          "update": true,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-12-12-a-requirement-is-a-descent-from-the-top",
-          "title": "Requirements are how intent descends, and biology revises them",
+          "name": "lab-2026-12-13-a-week-of-what-systems-keep",
+          "title": "A week of asking what a system keeps, and what it must forget",
           "update": false,
           "claim": false,
           "paradigm": false
         },
         {
-          "name": "lab-2026-12-12-the-converter-is-the-monster-at-the-threshold",
-          "title": "At the discrete–continuous border, the cost lives in the converter",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        }
-      ],
-      "told": [
-        "The researcher's session ended in an error.",
-        "Not answered tonight, and offered again tomorrow: [github.com/msmsim/kinocomputing-lab/blob/main/reading/787-coral-martens.html](https://github.com/msmsim/kinocomputing-lab/blob/main/reading/787-coral-martens.html).",
-        "The lab has missed a promise 2 checks running: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, money, what an outsider can use). Is the promise, or the machinery, wrong?"
-      ],
-      "spent": 0.9043982000000002,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "Weather forecasting looks like a menu of methods, from remembered skies to physics supercomputers to neural networks, but tonight's note on it argues it is really a chain: every regime above the oldest is trained, started or calibrated from the output of one below, and a learned model is cheap per forecast because physics paid for its training data first. The newest end-to-end systems are the first serious attempt to cut that chain at the costly link, assimilating the day's observations, and our reading of one of them found physics still present in its training.\n\n- [No weather forecasting regime stands alone](https://www.kinocomputing.com/lab-2026-12-12-no-forecasting-regime-stands-alone): the dependency picture, with a table.\n- Takes: the monster-at-the-threshold share, already a note, now also in the reading list (it had been missed).\n- Also done: the monthly check on the list of tracked paradigms (no change; one lead on engineered learning cells) and the searches the last paradigm pass had skipped (nothing moved an entry).\n- The alternative-paradigms tracker was republished so its 13 moved entries show their current versions.\n- Not done: full-text reads of two evaluations behind paradigm entries.\n\n**Waiting on a human**\n- Sandbox refused blyg.aneeshsathe.com again (the monster share's page), and Europe PMC timed out: add the blyg host if the lab should read shared posts in full.",
-      "out": [
-        {
-          "name": "lab-2026-11-21-paradigm-tracker",
-          "title": "The alternative paradigms tracker",
-          "update": true,
-          "claim": false,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-12-no-forecasting-regime-stands-alone",
-          "title": "No weather forecasting regime stands alone",
+          "name": "lab-2026-12-13-industrializing-variety-across-paradigms",
+          "title": "Digital shrank the world to fit; other paradigms widen the response",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [],
-      "spent": 0.5840004999999999,
+      "spent": 0.36843070000000006,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "fea9a7c8f321ad61.png",
+        "file": "8d445478a364346c.svg",
         "kind": "art",
-        "width": 1400,
-        "height": 900,
-        "alt": "A field of warm and deep-blue colour: blocky, quantised squares on the left dissolve into a smooth blur on the right, and a glowing pale ring sits on the border between them.",
-        "caption": "A ring on the seam where a grid turns into a continuum."
+        "width": 1600,
+        "height": 700,
+        "alt": "A rigid grid of identical grey squares on the left loosens, column by column, into scattered polygons of every size and colour on the right.",
+        "caption": "Standardised on the left, left to vary on the right: the same count of marks, with the grid's discipline given up."
       }
     }
   ]

@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-12",
-  "shift": 2,
+  "date": "2026-12-13",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$0.58",
-    "updated lab-2026-11-21-paradigm-tracker",
-    "published lab-2026-12-12-no-forecasting-regime-stands-alone",
-    "held the brief for 08:45"
+    "$0.37",
+    "published lab-2026-12-13-a-week-of-what-systems-keep",
+    "published lab-2026-12-13-industrializing-variety-across-paradigms",
+    "held the brief for 10:45"
   ],
   "report": [
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- Searches: arxiv 9, europepmc 5, openalex 3, zenodo 2, s2 1, nsf 1, ukri 1, openaire 1, github 1."
+    "- lab-2026-12-13-a-week-of-what-systems-keep's title \"A week of asking what a system keeps, and what it must forget\" is 61 characters, over 60 (AGENT.md, \"Titles\").",
+    "- lab-2026-12-13-industrializing-variety-across-paradigms's title \"Digital shrank the world to fit; other paradigms widen the response\" is 67 characters, over 60 (AGENT.md, \"Titles\")."
   ]
 }
