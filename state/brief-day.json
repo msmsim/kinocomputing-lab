@@ -32,6 +32,58 @@
       ],
       "spent": 0.6520163,
       "model": "Claude Sonnet 5.5",
+      "picture": null
+    },
+    {
+      "shift": 2,
+      "said": "Hurricanes turn out to be the cleanest test of how weather forecasting's methods differ. Trained AI models now steer a storm's path better than the physics-based ensemble, yet independent studies find them underestimating how strong it gets, and the newest system, trained with a database of past storms, reports closing that gap by changing what it was taught rather than adding physics ([the note](https://www.kinocomputing.com/lab-2026-12-14-cyclones-test-the-forecasting-regimes)). We also shortened the entry on mortal computation, the idea of learning that dies with its hardware, which had been held back for length, and added a figure to four older notes (on a single cell's memory, a chip model's converter costs, fast weights and the digital continuum).\n\n- No takes from the PI tonight.\n- Everything on storms is from abstracts: the Nature paper was closed to our fetcher, and arXiv rate-limited the second search.\n\n**Waiting on a human**\n\nNothing.",
+      "out": [
+        {
+          "name": "lab-2026-12-01-paradigm-mortal-computation",
+          "title": "Mortal computation: learning that dies with its hardware",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-10-does-digital-lack-the-continuum",
+          "title": "Digital AI lives on a grid, but noise puts analog there too",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-10-fast-weights-are-the-shallow-descent",
+          "title": "Fast weights let a network learn in-context, but not for good",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-11-a-cell-that-relearns-faster-after-forgetting",
+          "title": "A single cell relearns faster than it learned: where does the memory sit?",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-12-the-converter-is-the-monster-at-the-threshold",
+          "title": "At the discrete–continuous border, the cost lives in the converter",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-14-cyclones-test-the-forecasting-regimes",
+          "title": "AI weather models find the storm but misjudge its strength",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        }
+      ],
+      "told": [],
+      "spent": 0.5438694999999999,
+      "model": "Claude Sonnet 5.5",
       "picture": {
         "file": "861a68f68b1bbc29.png",
         "kind": "art",

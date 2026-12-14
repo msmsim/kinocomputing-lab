@@ -3,11 +3,14 @@ kind: notebook
 question: q-021
 emphasis: discrete-continuous-seam
 section: lab
+change_note: Added a table of the three results the note turns on; no new evidence.
 ---
 
 **Digital AI lives on a grid, but noise puts analog there too**
 
 A recent essay argues that because every digital chip stores numbers on a finite grid of binary fractions, AI cannot be "rational" in a continuous, chaotic world. The part of it that is solid is smaller than the claim, and the strongest objection is one the essay itself cites.
+
+![A table of what three networks can compute: exact real weights, beyond a Turing machine; any small noise, only finite automata; ordinary 32-bit floats, which skip whole numbers past 16.7 million.](fig-grid-and-noise.svg "Exact real numbers are the part of the continuum that noise removes.")
 
 **What the essay says.** In ["The Continuum Imperative"](https://josephjacks.com/2026/11/28/the-continuum-imperative) (Joseph Jacks, with Jack Tuszynski, November 2026), every weight in a digital network is a dyadic rational, a number of the form $a/2^n$. The grid is coarser than people assume: a 32-bit float cannot store 16,777,217, because above $2^{24}$ it skips whole numbers, and it holds one tenth as 0.100000001490116119384765625. The essay then names four "walls": loss of orbital and neural stability in the language of KAM theory, rounding collapse in chaotic systems, predictability to an adversary, and a quantum-consciousness argument. It concludes that adding random numbers does not fix it.
 

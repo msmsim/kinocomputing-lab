@@ -81,3 +81,4 @@
 {"date":"2026-12-13","usd":0.014,"source":"exa"}
 {"date":"2026-12-14","usd":0.5770163,"source":"model","model":"claude-sonnet-5-5","kind":"light","turns":25,"error":false}
 {"date":"2026-12-14","usd":0.075,"source":"exa"}
+{"date":"2026-12-14","usd":0.5438694999999999,"source":"model","model":"claude-sonnet-5-5","kind":"light","turns":24,"error":false}

@@ -3,11 +3,14 @@ kind: notebook
 question: q-008
 emphasis: descendability
 pin: false
+change_note: Added a small table setting the two rival pictures side by side; no new evidence.
 ---
 
 **A single cell relearns faster than it learned: where does the memory sit?**
 
 A trumpet-shaped single cell called *Stentor* contracts when prodded, stops contracting if prodded repeatedly, recovers once left alone, and then stops contracting *faster* the second time. That leftover saving after full recovery means something is remembered that the visible response doesn't show, and two December papers disagree on how little it takes to explain it, which is exactly the question about how a system's lower layers hold on to what happened at the top.
+
+![A table of two pictures of the cell's memory: a decaying cascade, whose savings fade after a long rest, and a permanent store, whose savings persist.](fig-two-pictures.svg "The two pictures fit the same data and split only on what a long rest does.")
 
 **What was measured.** A [study in eLife](https://doi.org/10.7554/elife.112314) (Ramdas, Doan, Theroux and Gershman) put *Stentor coeruleus* through stimulation series at different frequencies and recovery periods. It found that the speed-up on the second series depends on how often the cell was prodded, and that recovery and speed-up are decoupled: a cell can look fully recovered and still relearn faster. The authors read this as a serial cascade of "leaky integrators", fast variables that decay quickly feeding slower ones that decay slowly. That is a decaying memory at several timescales, and it is an inference from the response curves, not a measurement of any molecule.
 

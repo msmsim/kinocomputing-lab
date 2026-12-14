@@ -3,18 +3,17 @@ kind: paradigm
 question: q-004
 paradigm: mortal-computation
 pin: false
+change_note: Added two results the entry missed (a replay of 2,457 measured devices and a tungsten-diselenide array), stated plainly what remains untested, and shortened the entry and its title; the GPU energy numbers are unchanged.
 ---
 
-**Mortal computation: learning that lives and dies with its hardware**
+**Mortal computation: learning that dies with its hardware**
 
-Geoffrey Hinton's proposal: stop copying exact weights between identical digital machines; let a model be learned into one quirky analog device, cheap and low-power, and accept that it dies with it, passing on knowledge by teaching, not copying.
+Geoffrey Hinton's proposal: stop copying exact weights between identical digital machines; learn a model into one quirky, low-power analog device, accept that it dies with it, and pass knowledge on by teaching.
 
-**Where it stands.** No mortal computer exists; the nearest results are on its learning rule. A [memristor experiment](https://arxiv.org/html/2601.09903) (arrays of up to 8,064 devices) trained with forward-only learning reached 89.5% accuracy against 90.0% for backpropagation on a constrained task, and held it for a month. But the multilayer step still emulated its multiplications in software and used a pretrained feature extractor. On GPUs, an [almost-1,000-run benchmark](https://arxiv.org/abs/2511.01061) found Forward-Forward, Hinton's two-pass rule, used 4.1 to 6.3 times backpropagation's energy at matched data passes; a relative, Mono-Forward, used 12.5 to 19.9% less, but needed 3.5 to 4.5 times as many passes. The energy appeal of analog multiplication is a hardware claim, and this work does not yet test it end to end. Figures are from the scan and abstracts, not full texts.
+**Where it stands.** No mortal computer exists: nobody has learned a model into one device, taught a second, and measured energy against conventional training. The evidence is on the learning rule, and it favours analog hardware. A [memristor experiment](https://arxiv.org/html/2601.09903) (up to 8,064 devices) reached 89.5% against 90.0% for backpropagation on a four-class task, though its multilayer step emulated multiplications in software. A [replay of measured trajectories](https://arxiv.org/abs/2610.27910) from 2,457 devices found a local rule matching backpropagation on one type (82.5% vs 82.2%, 59 times fewer write pulses) and beating it on the other (84.9% vs 31.5%): recorded devices, not closed-loop training. A [tungsten-diselenide array](https://scis.scichina.com/en/2026/229406.pdf) with modelled non-uniformity kept Forward-Forward near 78 to 81% on MNIST while backpropagation fell from 84% to 46%. On GPUs it reverses: a [near-1,000-run benchmark](https://arxiv.org/abs/2511.01061) found Forward-Forward used 4.1 to 6.3 times backpropagation's energy. The case rests on analog hardware tolerating its flaws. Figures are from abstracts.
 
-**What an outsider can use.** [PyTorch's Forward-Forward example](https://github.com/pytorch/examples/blob/main/mnist_forward_forward/README.md), the [memristor replay simulator](https://github.com/INTEGNANO/ForwardLearningUnderOneVolt) and Sandia's [CrossSim](https://cross-sim.sandia.gov/).
+**What an outsider can use.** [PyTorch's Forward-Forward example](https://github.com/pytorch/examples/tree/main/mnist_forward_forward), the [device-replay code](https://github.com/INTEGNANO/LL-CwSG), Sandia's [CrossSim](https://github.com/sandialabs/cross-sim).
 
-**Outside the US.** The memristor work is French (Paris-Saclay, CEA-Leti); the GPU benchmark is Polish (AGH Kraków). An India and South-East Asia search found nothing on topic.
+**What the lab could test.** Train on one noisy simulated crossbar, distil into a second with different flaws, compare with copying weights.
 
-**What the lab could test.** Whether a learner can adapt to one noisy crossbar's drift and then teach a second, by distillation rather than weight copying.
-
-Checked 1 December 2026; first pass.
+Checked 14 December 2026.

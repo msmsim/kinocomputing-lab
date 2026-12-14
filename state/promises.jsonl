@@ -113,3 +113,13 @@
 {"date":"2026-12-13","shift":2,"id":"visibility-check","outcome":"kept","detail":"done for 2026-12"}
 {"date":"2026-12-14","shift":1,"id":"regional-lens","outcome":"kept","detail":"8 regional searches (China) for 3 paradigms looked at"}
 {"date":"2026-12-14","shift":1,"id":"kinds-of-search","outcome":"kept","detail":"every kind"}
+{"date":"2026-12-14","shift":2,"id":"regional-lens","outcome":"missed","detail":"0 regional searches (China) for 1 paradigm looked at","owed":"The regional lens for China: an OpenAlex search limited to its institutions (`--country cn,hk,mo`) for each of mortal-computation, and anything it changes in their entries."}
+{"date":"2026-12-14","shift":2,"id":"kinds-of-search","outcome":"missed","detail":"skipped literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use","owed":"Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; a citation trail; the regional lens; money; what an outsider can use) for mortal-computation (AGENT.md, \"Where to look\")."}
+{"date":"2026-12-14","shift":2,"id":"rotation","outcome":"kept","detail":"32 of 32 within 14 days"}
+{"date":"2026-12-14","shift":2,"id":"emphases","outcome":"kept","detail":"weather-forecasting-regimes 7, descendability 10, discrete-continuous-seam 4"}
+{"date":"2026-12-14","shift":2,"id":"daily-floor","outcome":"kept","detail":"9 of 5"}
+{"date":"2026-12-14","shift":2,"id":"images","outcome":"kept","detail":"12 of 18 with an image"}
+{"date":"2026-12-14","shift":2,"id":"figures","outcome":"kept","detail":"5 of 7 with a chart, table or diagram"}
+{"date":"2026-12-14","shift":2,"id":"maths","outcome":"kept","detail":"4 of 31 with maths"}
+{"date":"2026-12-14","shift":2,"id":"paradigm-review","outcome":"kept","detail":"done for 2026-12"}
+{"date":"2026-12-14","shift":2,"id":"visibility-check","outcome":"kept","detail":"done for 2026-12"}

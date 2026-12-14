@@ -3,11 +3,14 @@ kind: notebook
 question: q-008
 emphasis: descendability
 section: lab
+change_note: Added a table of the three rungs the note describes; no new evidence.
 ---
 
 **Fast weights let a network learn in-context, but not for good**
 
 Sakana AI's new "Continuous Memory Machine" and "Plastic Continuous Thought Machine" give a neural network ways to learn from experience while it runs, and one of their findings is a warning: some networks built to adapt their weights do not use that ability at all.
+
+![A table of three kinds of memory in a learning network: fast weights last one task and leave the slow weights alone; the memory machine's store persists but also leaves them alone; a lasting descent would persist and change them.](fig-rungs.svg "Neither design takes the last step, writing the lesson into the slow weights.")
 
 **What was built.** Both extend the Continuous Thought Machine, a 2025 design in which each artificial neuron has its own small model of its recent history and the network reads out the synchronisation between neurons. In [the write-up](https://pub.sakana.ai/cmm), the Memory Machine adds separate short- and long-term memories, which a Transformer jointly reads and rewrites, borrowing from the brain's two-store account of memory. The Plastic version is a "fast-weight" network: its connection strengths change during a task, driven by neural synchronisation, as a stand-in for synaptic plasticity. The authors report that both beat a suite of baselines (21 in all, including LSTMs and memory-augmented networks) on tasks needing memory and adaptation. The memory machine appeared at a workshop and the plasticity study in a journal; we have read the write-up, not the papers.
 

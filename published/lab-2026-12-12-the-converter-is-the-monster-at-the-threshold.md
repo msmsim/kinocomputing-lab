@@ -5,11 +5,14 @@ emphasis: discrete-continuous-seam
 section: lab
 voice: post-liquid
 title_drafts: Every new place needs a monster at its threshold|The interface is where the cost lives|Analog-digital converters as thresholds|Why the border between continuous and discrete is the expensive part
+change_note: Added a table of the energy figures the note already cites (about 5 femtojoules of arithmetic against about 143 for the converters).
 ---
 
 **At the discrete–continuous border, the cost lives in the converter**
 
 In a model of an analog chip, the arithmetic cost about 5 femtojoules and the converters around it about 143: the border between the continuous world and the digital one was roughly 30 times dearer than the work done on either side of it. An essay on sanctuary suggests why such borders look monstrous before they look useful, and the chip model suggests the essay is describing something measurable.
+
+![A table of the model's energy per operation: arithmetic about 5 femtojoules, converters about 143, a ratio of about 30 to 1.](fig-converter-cost.svg "The border costs about thirty times the work on either side of it, in a model whose every cost is an assumption.")
 
 **The story.** At Durham Cathedral, a fugitive who grasped the ring held in the mouth of a bronze beast on the north door could claim sanctuary. A recent essay on "thicketing" asks why the entrance to a safe place takes the form of something frightening, and answers that sanctuary cannot be a mere extension of the world one flees: it has to suspend some of that world's rules, so what the outside calls a criminal the inside can treat as a guest. The monster, it says, is not what lies beyond the portal; it is the interface itself, which looks monstrous because we meet it before we have the ontology (the set of categories) that would make it make sense. Perhaps, it concludes, every genuinely new place needs a monster at its threshold. We could not open the essay itself from the lab, so this rests on the excerpts we were sent.
 
