@@ -363,3 +363,29 @@
 {"date":"2026-12-13","shift":2,"at":"2026-12-13T05:12:09Z","source":"exa","query":"4K Gifford-McMahon cryocooler 1.5 W at 4.2 K compressor input power kW specification"}
 {"date":"2026-12-13","shift":2,"at":"2026-12-13T05:12:10Z","source":"exa","query":"LHC cryogenic plant 18 kW at 4.5 K electrical input power efficiency W/W Carnot"}
 {"date":"2026-12-13","shift":2,"at":"2026-12-13T05:13:24Z","source":"openalex","query":"MANA monolithic adiabatic integration architecture microprocessor unshunted Josephson junction"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:24:56Z","source":"openalex-cites","query":"10.48550/arXiv.2609.02157"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:24:57Z","source":"openalex-cites","query":"10.48550/arXiv.2511.01061"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:24:57Z","source":"openalex-cites","query":"10.1088/1361-6668/aeaeb2"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:25:02Z","source":"openalex","query":"\"morphological computation\" OR \"physical reservoir\" soft robot","country":"cn,hk,mo"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:25:02Z","source":"arxiv","query":"\"morphological computation\""}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:25:18Z","source":"europepmc","query":"embodied morphological computation soft robot"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:25:48Z","source":"ukri","query":"soft robotics embodied intelligence"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:25:49Z","source":"github","query":"morphological computation reservoir soft robot"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:25:49Z","source":"openalex","query":"forward-forward OR \"mortal computation\" analog learning hardware","country":"cn,hk,mo"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:25:49Z","source":"arxiv","query":"\"mortal computation\" OR \"forward-forward\" memristor"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:26:09Z","source":"s2","query":"mortal computation Hinton analog hardware learning"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:26:28Z","source":"openaire","query":"analog in-memory learning hardware backpropagation-free"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:26:31Z","source":"openalex","query":"superconducting digital logic Josephson","country":"cn,hk,mo"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:26:31Z","source":"arxiv","query":"AQFP OR \"single flux quantum\" superconducting logic"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:26:51Z","source":"s2","query":"adiabatic quantum flux parametron energy cryogenic"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:27:04Z","source":"openalex","query":"morphological computation soft robot reservoir","country":"cn,hk,mo"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:27:04Z","source":"openalex","query":"forward-forward learning memristor analog","country":"cn,hk,mo"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:27:05Z","source":"openalex","query":"superconducting single flux quantum logic circuit","country":"cn,hk,mo"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:27:05Z","source":"europepmc","query":"morphological computation soft body"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:27:10Z","source":"nsf","query":"superconducting digital logic"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:27:10Z","source":"github","query":"AQFP OR SFQ superconducting circuit simulation"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:27:26Z","source":"github","query":"AQFP superconducting logic"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:27:26Z","source":"nsf","query":"superconducting digital logic"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:27:31Z","source":"exa-agent","query":"What has been measured since 2026-12-01 in: Mortal computation and forward-forward / backprop-free learning on analog hardware? Who is doing it, what can an outsider use, what could a one-person lab test?"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:27:31Z","source":"exa-agent","query":"What has been measured since 2026-12-01 in: Embodied cognition and morphological computation (soft bodies as reservoir computers)? Who is doing it, what can an outsider use, what could a one-person lab test?"}
+{"date":"2026-12-14","shift":1,"at":"2026-12-14T02:27:31Z","source":"exa-agent","query":"What has been measured since 2026-12-02 in: Superconducting / cryogenic logic (AQFP, SFQ, Josephson)? Who is doing it, what can an outsider use, what could a one-person lab test?"}

@@ -2,6 +2,7 @@
 kind: experiment
 question: q-020
 pin: false
+change_note: Added a table of the median energy advantage at each refrigerator efficiency; no numbers changed.
 voice: concrete
 title_drafts: The refrigerator decides superconducting logic's lead|A zeptojoule chip on a seven-kilowatt fridge|Superconducting logic wins only with a big fridge
 ---
@@ -65,6 +66,8 @@ Then we let three uncertain inputs move, and drew 10,000 combinations:
 - **The small cooler's real figure**, 4,000 to 5,000 W/W, covering the compressor's 50 and 60 hertz ratings.
 
 Median wall-plug advantage of AQFP over CMOS, with the range that holds 90% of the draws:
+
+![Table of AQFP's median wall-plug energy advantage over 12, 28 and 40 nanometre CMOS for four refrigerators: from 48 to 252 times with an ideal one, down to 0.8 to 4 times with a small laboratory cooler.](fig-fridge-advantage.svg "The lead shrinks by a factor of about sixty as the refrigerator goes from ideal to laboratory scale; the ranges are in the text below.")
 
 ```
 vs CMOS     Carnot 70 W/W   LHC 230 W/W   paper 400 W/W   1.5 W cooler ~4,300 W/W

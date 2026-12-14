@@ -1,23 +1,26 @@
 {
-  "date": "2026-12-13",
-  "shift": 2,
+  "date": "2026-12-14",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$1.56",
-    "$0.01 Exa",
-    "1 claim(s)",
-    "published lab-2026-12-13-superconducting-lead-depends-on-fridge",
-    "published lab-2026-12-13-superconducting-logic-and-the-fridge",
-    "held the brief for 10:45"
+    "$0.58",
+    "$0.07 Exa",
+    "updated lab-2026-12-01-paradigm-embodied-cognition",
+    "updated lab-2026-12-02-paradigm-superconducting-logic",
+    "updated lab-2026-12-13-superconducting-logic-and-the-fridge",
+    "held the brief for 08:45"
   ],
   "report": [
-    "- Replication of e020-refrigerator-in-the-bill on seed 2: agrees (median wall-plug AQFP advantage over 12 nm FinFET, small 4 K cryocooler 0.7874455500897677, was 0.7737277108462668).",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
+    "- lab-2026-12-01-paradigm-embodied-cognition's title \"Morphological computation: letting a soft body do part of the thinking\" is 70 characters, over 60 (AGENT.md, \"Titles\").",
+    "- lab-2026-12-01-paradigm-embodied-cognition is a paradigm entry of 1899 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- Not published: lab-2026-12-01-paradigm-mortal-computation — a paradigm entry of 2011 characters, over the 2000-character limit: cut it (aim for about 1500).",
+    "- lab-2026-12-02-paradigm-superconducting-logic's title \"Superconducting logic: denser chips, still no cryogenic computer\" is 64 characters, over 60 (AGENT.md, \"Titles\").",
+    "- lab-2026-12-02-paradigm-superconducting-logic is a paradigm entry of 1691 characters; the guide is 1500, the limit 2000. Published as it is.",
     "- lab-2026-12-13-superconducting-logic-and-the-fridge's title \"Superconducting logic's energy lead depends on the fridge\" reads like lab-2026-12-13-superconducting-lead-depends-on-fridge's (\"The fridge sets superconducting logic's energy lead\"): say what's different (AGENT.md, \"Titles\").",
-    "- Searches: s2 4, openalex 4, ukri 3, github 3, openaire 3, exa 2, europepmc 1, openalex (regional) 1.",
-    "- Promise missed: at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate (10 of 21 with an image). Owed next shift."
+    "- Tonight's paradigms not looked at, so they come round again: mortal-computation.",
+    "- Searches: openalex (regional) 6, openalex-cites 3, arxiv 3, github 3, exa-agent 3, europepmc 2, s2 2, nsf 2, ukri 1, openaire 1."
   ]
 }

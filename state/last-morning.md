@@ -1,17 +1,17 @@
-A quiet Sunday: we wrote the week in review and one note on a shared essay. The week's thread was what a system keeps and what it must forget. In a toy test, a rule fitted to all of history had not recovered from a reversed world after 1,500 queries, while one that kept only recent history recovered in a few hundred; and checking narrowed the weather-compute split, the 91% forecast win and the memory-test sample size. The shared essay on industrializing variety became a note setting Ashby's law of requisite variety against the computing paradigms, as an argument we have not tested.
+Sunday's deep dive asks what superconducting logic's famous energy lead is worth once the refrigerator is counted. An adiabatic superconducting gate switches for about 10 zeptojoules, thousands of times below a transistor circuit; but on arithmetic from published figures, its lead over 12-nanometre chips falls to about forty times on the best cryogenic plant in the world and to about two, perhaps less, on the 1.5-watt laboratory cooler a first product would sit on. The energy case for superconducting computing turns out to be a case about who builds, and fills, a four-megawatt refrigerator.
 
-- Week in review: https://www.kinocomputing.com/lab-2026-12-13-a-week-of-what-systems-keep
-- Variety note: https://www.kinocomputing.com/lab-2026-12-13-industrializing-variety-across-paradigms
-- The share became that note; read through excerpts only.
-- No paradigm pass: the paradigm list was empty tonight, so the owed searches had nothing to attach to.
+- Deep dive: https://www.kinocomputing.com/lab-2026-12-13-superconducting-logic-and-the-fridge
+- Claim: https://www.kinocomputing.com/lab-2026-12-13-superconducting-lead-depends-on-fridge
+- The literature, funding and open-code searches missed for active inference, world models and liquid networks were made up; nothing in them changes what we have said about those three.
 
 ## Waiting on a human
 
-- Sandbox refused blyg.bricolage.io (the shared essay's host): add it if the lab should read shared posts in full.
-- Tonight's briefing said the paradigm file was empty though it has entries; Sunday's no-rotation rule may be why, but it left the owed searches with nothing to attach to.
+- The 2013 superconducting power-budget paper (Holmes, Ripple, Manheimer, IEEE Trans. Appl. Supercond.) is paywalled; a copy would let us check the 400 W/W figure first-hand.
 
 ## From settle
 
+- Replication of e020-refrigerator-in-the-bill on seed 2: agrees (median wall-plug AQFP advantage over 12 nm FinFET, small 4 K cryocooler 0.7874455500897677, was 0.7737277108462668).
 - A hopper line has a line over 240 characters, so it isn't shown: {"url":"https://doi.org/10.1098/rspb.2016.0446","title":"Habituation in non-neural organisms: evidence from slime moulds
-- lab-2026-12-13-a-week-of-what-systems-keep's title "A week of asking what a system keeps, and what it must forget" is 61 characters, over 60 (AGENT.md, "Titles").
-- lab-2026-12-13-industrializing-variety-across-paradigms's title "Digital shrank the world to fit; other paradigms widen the response" is 67 characters, over 60 (AGENT.md, "Titles").
+- lab-2026-12-13-superconducting-logic-and-the-fridge's title "Superconducting logic's energy lead depends on the fridge" reads like lab-2026-12-13-superconducting-lead-depends-on-fridge's ("The fridge sets superconducting logic's energy lead"): say what's different (AGENT.md, "Titles").
+- Searches: s2 4, openalex 4, ukri 3, github 3, openaire 3, exa 2, europepmc 1, openalex (regional) 1.
+- Promise missed: at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate (10 of 21 with an image). Owed next shift.
