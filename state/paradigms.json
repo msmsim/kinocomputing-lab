@@ -149,13 +149,13 @@
       "id": "mortal-computation",
       "name": "Mortal computation",
       "group": "Paradigms of intelligence",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-15"
     },
     {
       "id": "neural-cellular-automata",
       "name": "Neural cellular automata / self-organising systems",
       "group": "Paradigms of intelligence",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-15"
     },
     {
       "id": "superconducting-logic",
@@ -167,13 +167,13 @@
       "id": "spintronic-magnonic",
       "name": "Spintronic and magnonic computing",
       "group": "Speculative frontiers",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-15"
     },
     {
       "id": "memcomputing",
       "name": "Memcomputing",
       "group": "Speculative frontiers",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-15"
     },
     {
       "id": "whole-brain-emulation",

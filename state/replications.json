@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "experiment": "e021-ensemble-averaging-noisy-reservoir",
+    "of": "2cd06b67",
+    "seed": 2,
+    "at": "2026-12-15T02:27:40Z",
+    "metric": "fraction of the noise gap closed by K=64 at sigma=0.1",
+    "original": 0.552771079769171,
+    "value": 0.48960683127351073,
+    "killed": true,
+    "agrees": false
+  }
+]

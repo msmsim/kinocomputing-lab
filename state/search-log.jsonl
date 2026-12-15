@@ -391,3 +391,19 @@
 {"date":"2026-12-14","shift":1,"at":"2026-12-14T02:27:31Z","source":"exa-agent","query":"What has been measured since 2026-12-02 in: Superconducting / cryogenic logic (AQFP, SFQ, Josephson)? Who is doing it, what can an outsider use, what could a one-person lab test?"}
 {"date":"2026-12-14","shift":2,"at":"2026-12-14T05:10:39Z","source":"openalex","query":"\"tropical cyclone\" intensity forecast AI weather models physics comparison"}
 {"date":"2026-12-14","shift":2,"at":"2026-12-14T05:10:40Z","source":"arxiv","query":"\"tropical cyclone\" \"data-driven\" intensity track forecast evaluation"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:24:38Z","source":"openalex-cites","query":"10.1038/s41563-026-02778-1"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:24:38Z","source":"openalex","query":"magnonic reservoir computing","country":"jp,kr,tw"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:24:38Z","source":"openalex-cites","query":"10.48550/arXiv.2609.36126"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:24:39Z","source":"openalex","query":"neural cellular automata","country":"jp,kr,tw"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:24:39Z","source":"openalex-cites","query":"10.1103/f8tv-jv1b"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:24:40Z","source":"openalex","query":"memcomputing","country":"jp,kr,tw"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:24:43Z","source":"openalex","query":"forward-forward learning analog hardware","country":"cn,hk,mo"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:24:44Z","source":"openalex-cites","query":"10.48550/arXiv.2212.13345"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:24:45Z","source":"s2","query":"forward-forward learning in-memory hardware"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:25:03Z","source":"github","query":"forward-forward memristor"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:25:04Z","source":"ukri","query":"neuromorphic analog learning"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:25:04Z","source":"arxiv","query":"magnon reservoir computing"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:25:05Z","source":"arxiv","query":"neural cellular automata"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:25:05Z","source":"arxiv","query":"memcomputing OR \"self-organizing logic gates\""}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:25:11Z","source":"arxiv","query":"\"memcomputing\" spin glasses"}
+{"date":"2026-12-15","shift":1,"at":"2026-12-15T02:25:11Z","source":"arxiv","query":"Ensemble Reservoir Computing for Physical Systems"}

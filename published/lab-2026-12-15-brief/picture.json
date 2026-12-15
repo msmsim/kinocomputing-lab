@@ -1,0 +1,1 @@
+{"file":"art-ensemble.png","alt":"A hundred and forty jittery blue wave traces, each wandering differently, with one smooth bright line through their average.","caption":"Each noisy trace is useless alone; their average is a clean signal.","made_with":"noisy random-walk traces drawn and blurred in numpy and Pillow"}
