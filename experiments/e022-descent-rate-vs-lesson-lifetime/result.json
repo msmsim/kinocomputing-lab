@@ -1,0 +1,23 @@
+{
+ "metric": "best descent rate, permanent world / transient world",
+ "value": [
+  0.1,
+  0
+ ],
+ "mse": {
+  "permanent_d0": 0.9921091316255654,
+  "permanent_d0.001": 0.10222171392062171,
+  "permanent_d0.003": 0.06376305434445897,
+  "permanent_d0.01": 0.04922988775947645,
+  "permanent_d0.03": 0.04437244826298871,
+  "permanent_d0.1": 0.04174884490371118,
+  "transient_d0": 0.07281762048443594,
+  "transient_d0.001": 0.07390772020072836,
+  "transient_d0.003": 0.07579248738208486,
+  "transient_d0.01": 0.08014191800037221,
+  "transient_d0.03": 0.08384535658700902,
+  "transient_d0.1": 0.08251565504827732
+ },
+ "seed": 1,
+ "killed": false
+}

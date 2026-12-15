@@ -1,27 +1,20 @@
 {
   "date": "2026-12-15",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.61",
-    "updated lab-2026-12-01-paradigm-mortal-computation",
-    "updated lab-2026-12-02-paradigm-neural-cellular-automata",
-    "updated lab-2026-12-02-paradigm-spintronic-magnonic",
-    "updated lab-2026-12-03-paradigm-memcomputing",
-    "published lab-2026-12-15-averaging-noisy-reservoirs-helps-slowly",
+    "$0.44",
+    "updated lab-2026-12-15-averaging-noisy-reservoirs-helps-slowly",
+    "published lab-2026-12-15-descend-fast-or-pay-for-it",
     "held the brief for 08:45"
   ],
   "report": [
-    "- Replication of e021-ensemble-averaging-noisy-reservoir on seed 2: disagrees (fraction of the noise gap closed by K=64 at sigma=0.1 0.48960683127351073, was 0.552771079769171).",
+    "- Replication of e022-descent-rate-vs-lesson-lifetime on seed 2: agrees (best descent rate, permanent world / transient world 0.1,0, was 0.1,0).",
+    "- Replication of e023-descent-rate-vs-lifetime-curve on seed 2: agrees (best descent rate at each lifetime 0,0,0,0.1,0.1,0.1, was 0,0,0,0.1,0.1,0.1).",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-12-01-paradigm-mortal-computation is a paradigm entry of 1948 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-12-02-paradigm-neural-cellular-automata's title \"Neural cellular automata: tiny local rules that now solve mazes and Sudoku\" is 74 characters, over 60 (AGENT.md, \"Titles\").",
-    "- lab-2026-12-02-paradigm-neural-cellular-automata is a paradigm entry of 1934 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-12-02-paradigm-spintronic-magnonic's title \"Magnonic computing: spin waves get memory and neurons, in the lab\" is 65 characters, over 60 (AGENT.md, \"Titles\").",
-    "- lab-2026-12-02-paradigm-spintronic-magnonic is a paradigm entry of 1973 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-12-03-paradigm-memcomputing is a paradigm entry of 1976 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- Searches: arxiv 5, openalex-cites 4, openalex (regional) 4, s2 1, github 1, ukri 1."
+    "- lab-2026-12-15-descend-fast-or-pay-for-it's title \"Failing to pass a lesson down costs 24 times more than passing a fleeting one\" is 77 characters, over 60 (AGENT.md, \"Titles\")."
   ]
 }

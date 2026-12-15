@@ -1,0 +1,16 @@
+{
+  "of": "c3ad0372",
+  "seed": 2,
+  "at": "2026-12-15T05:10:52Z",
+  "metric": "best descent rate, permanent world / transient world",
+  "original": [
+    0.1,
+    0
+  ],
+  "value": [
+    0.1,
+    0
+  ],
+  "killed": false,
+  "agrees": true
+}

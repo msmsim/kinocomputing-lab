@@ -1,13 +1,44 @@
 [
   {
-    "experiment": "e021-ensemble-averaging-noisy-reservoir",
-    "of": "2cd06b67",
+    "experiment": "e022-descent-rate-vs-lesson-lifetime",
+    "of": "c3ad0372",
     "seed": 2,
-    "at": "2026-12-15T02:27:40Z",
-    "metric": "fraction of the noise gap closed by K=64 at sigma=0.1",
-    "original": 0.552771079769171,
-    "value": 0.48960683127351073,
-    "killed": true,
-    "agrees": false
+    "at": "2026-12-15T05:10:52Z",
+    "metric": "best descent rate, permanent world / transient world",
+    "original": [
+      0.1,
+      0
+    ],
+    "value": [
+      0.1,
+      0
+    ],
+    "killed": false,
+    "agrees": true
+  },
+  {
+    "experiment": "e023-descent-rate-vs-lifetime-curve",
+    "of": "b245a08f",
+    "seed": 2,
+    "at": "2026-12-15T05:10:52Z",
+    "metric": "best descent rate at each lifetime",
+    "original": [
+      0,
+      0,
+      0,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "value": [
+      0,
+      0,
+      0,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "killed": false,
+    "agrees": true
   }
 ]

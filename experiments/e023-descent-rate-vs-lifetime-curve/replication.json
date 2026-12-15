@@ -1,0 +1,24 @@
+{
+  "of": "b245a08f",
+  "seed": 2,
+  "at": "2026-12-15T05:10:52Z",
+  "metric": "best descent rate at each lifetime",
+  "original": [
+    0,
+    0,
+    0,
+    0.1,
+    0.1,
+    0.1
+  ],
+  "value": [
+    0,
+    0,
+    0,
+    0.1,
+    0.1,
+    0.1
+  ],
+  "killed": false,
+  "agrees": true
+}
