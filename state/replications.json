@@ -1,44 +1,13 @@
 [
   {
-    "experiment": "e022-descent-rate-vs-lesson-lifetime",
-    "of": "c3ad0372",
+    "experiment": "e024-bandwidth-law-on-a-cpu",
+    "of": "ba06b546",
     "seed": 2,
-    "at": "2026-12-15T05:10:52Z",
-    "metric": "best descent rate, permanent world / transient world",
-    "original": [
-      0.1,
-      0
-    ],
-    "value": [
-      0.1,
-      0
-    ],
-    "killed": false,
-    "agrees": true
-  },
-  {
-    "experiment": "e023-descent-rate-vs-lifetime-curve",
-    "of": "b245a08f",
-    "seed": 2,
-    "at": "2026-12-15T05:10:52Z",
-    "metric": "best descent rate at each lifetime",
-    "original": [
-      0,
-      0,
-      0,
-      0.1,
-      0.1,
-      0.1
-    ],
-    "value": [
-      0,
-      0,
-      0,
-      0.1,
-      0.1,
-      0.1
-    ],
-    "killed": false,
+    "at": "2026-12-16T02:31:30Z",
+    "metric": "out-of-cache configs (of 8) with predicted/actual in 0.8-1.25",
+    "original": 0,
+    "value": 0,
+    "killed": true,
     "agrees": true
   }
 ]

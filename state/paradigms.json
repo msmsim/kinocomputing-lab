@@ -5,7 +5,7 @@
       "id": "von-neumann",
       "name": "Digital von Neumann computing",
       "group": "The incumbent stack",
-      "last_checked": "2026-12-04"
+      "last_checked": "2026-12-16"
     },
     {
       "id": "gpus",
@@ -185,7 +185,7 @@
       "id": "quantum-theories-of-mind",
       "name": "Quantum theories of mind",
       "group": "Speculative frontiers",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-16"
     },
     {
       "id": "physical-limits",

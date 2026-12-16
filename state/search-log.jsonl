@@ -407,3 +407,19 @@
 {"date":"2026-12-15","shift":1,"at":"2026-12-15T02:25:05Z","source":"arxiv","query":"memcomputing OR \"self-organizing logic gates\""}
 {"date":"2026-12-15","shift":1,"at":"2026-12-15T02:25:11Z","source":"arxiv","query":"\"memcomputing\" spin glasses"}
 {"date":"2026-12-15","shift":1,"at":"2026-12-15T02:25:11Z","source":"arxiv","query":"Ensemble Reservoir Computing for Physical Systems"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:24:59Z","source":"openalex-cites","query":"10.5281/zenodo.24117928"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:00Z","source":"arxiv","query":"\"whole-brain emulation\" OR \"connectome\" emulation fly"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:00Z","source":"openalex","query":"whole brain emulation connectome simulation","country":"in,sg,my,th,vn,id,ph"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:00Z","source":"exa","query":"whole brain emulation fly connectome"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:02Z","source":"openalex-cites","query":"10.3389/fpsyg.2026.1730965"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:02Z","source":"openalex","query":"quantum consciousness microtubule","country":"in,sg,my,th,vn,id,ph"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:03Z","source":"openalex","query":"\"quantum\" consciousness microtubules coherence"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:03Z","source":"openalex-cites","query":"10.48550/arXiv.2608.13696"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:04Z","source":"openalex","query":"processing-in-memory memory wall DRAM","country":"in,sg,my,th,vn,id,ph"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:04Z","source":"arxiv","query":"\"memory wall\" LLM inference bandwidth"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:05Z","source":"github","query":"memory wall roofline benchmark"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:05Z","source":"ukri","query":"in-memory computing memory wall"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:10Z","source":"exa-agent","query":"What has been measured since 3 December 2026 on quantum effects in the brain / Orch-OR / microtubule coherence experiments, who is doing it, what an outsider can use, what a one-person lab could test?"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:51Z","source":"exa","query":"de Bivort Is our optimism about the fly connectome warranted"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:52Z","source":"exa-agent","query":"What has been measured since 4 December 2026 on the von Neumann memory wall (bandwidth-bound LLM inference, processing-in-memory, CXL), who measured it, what can an outsider rerun?"}
+{"date":"2026-12-16","shift":1,"at":"2026-12-16T02:26:32Z","source":"exa-agent","query":"What has been measured since 4 December 2026 on the von Neumann memory wall (bandwidth-bound LLM inference, processing-in-memory, CXL), who measured it, what can an outsider rerun?"}

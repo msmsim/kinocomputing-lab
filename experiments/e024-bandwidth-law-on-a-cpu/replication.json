@@ -1,0 +1,10 @@
+{
+  "of": "ba06b546",
+  "seed": 2,
+  "at": "2026-12-16T02:31:30Z",
+  "metric": "out-of-cache configs (of 8) with predicted/actual in 0.8-1.25",
+  "original": 0,
+  "value": 0,
+  "killed": true,
+  "agrees": true
+}

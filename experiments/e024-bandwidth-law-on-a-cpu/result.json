@@ -1,0 +1,79 @@
+{
+ "metric": "out-of-cache configs (of 8) with predicted/actual in 0.8-1.25",
+ "value": 0,
+ "seed": 1,
+ "killed": true,
+ "stream_GBps": 12.364446336442123,
+ "rows": [
+  {
+   "dtype": "float32",
+   "mb": 64,
+   "bytes": 67108864,
+   "actual_s": 0.0017053349999969214,
+   "predicted_s": 0.005427567249995491,
+   "ratio_pred_over_actual": 3.182698560696455
+  },
+  {
+   "dtype": "float32",
+   "mb": 128,
+   "bytes": 134189056,
+   "actual_s": 0.004065039000010984,
+   "predicted_s": 0.010852815593084856,
+   "ratio_pred_over_actual": 2.669793719827911
+  },
+  {
+   "dtype": "float32",
+   "mb": 256,
+   "bytes": 268435456,
+   "actual_s": 0.008788471999991998,
+   "predicted_s": 0.021710268999981963,
+   "ratio_pred_over_actual": 2.4703121316198913
+  },
+  {
+   "dtype": "float32",
+   "mb": 512,
+   "bytes": 536848900,
+   "actual_s": 0.019907225999986622,
+   "predicted_s": 0.04341875773424066,
+   "ratio_pred_over_actual": 2.181055147224924
+  },
+  {
+   "dtype": "float64",
+   "mb": 64,
+   "bytes": 67094528,
+   "actual_s": 0.0018001109999659093,
+   "predicted_s": 0.005426407796542428,
+   "ratio_pred_over_actual": 3.014485104888084
+  },
+  {
+   "dtype": "float64",
+   "mb": 128,
+   "bytes": 134217728,
+   "actual_s": 0.0038338439999279217,
+   "predicted_s": 0.010855134499990982,
+   "ratio_pred_over_actual": 2.8313970261166244
+  },
+  {
+   "dtype": "float64",
+   "mb": 256,
+   "bytes": 268378112,
+   "actual_s": 0.008145287000047574,
+   "predicted_s": 0.02170563118616971,
+   "ratio_pred_over_actual": 2.664808641616058
+  },
+  {
+   "dtype": "float64",
+   "mb": 512,
+   "bytes": 536870912,
+   "actual_s": 0.015023872999904597,
+   "predicted_s": 0.043420537999963926,
+   "ratio_pred_over_actual": 2.8901028383453222
+  }
+ ],
+ "in_cache": {
+  "bytes": 1048576,
+  "actual_s": 1.5424697000014474e-05,
+  "predicted_s": 8.480573828117954e-05,
+  "beats_law": true
+ }
+}

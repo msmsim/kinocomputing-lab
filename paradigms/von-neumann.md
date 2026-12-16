@@ -11,3 +11,6 @@ Round-up (PI): stored-program, exact logic on bits; TSMC A16 promised ~15-20% po
 ## 2026-12-04 (shift 2, owed searches)
 - europepmc, openalex-cites (no results for the Nanoscale Advances DOI), nsf (nothing relevant), ukri (memristor in-memory studentship, Southampton MINDS CDT), github (edge-llm-memory-wall: Pi 5 decode roofline, author-reported, under review IEEE IoT-J after TC rejection; not rerun), zenodo (Landauer preprints, non-peer-reviewed, ignored), s2 busy.
 - Added the Pi 5 roofline to the entry. Lead: rerun the one-line law on a laptop CPU.
+
+## 2026-12-16
+Searches: openalex-cites (none), openalex regional (NUS Fong IMC-NoC arXiv 2609.00857, Indian surveys), arxiv recent, ukri, exa-agent low (BitAcc 2612.09494, RIHA 2612.07388, TraCT 2612.13607, a cross-layer cost model 2612.10291: not opened). github 403. Ran e024: law failed pre-registered test on a Xeon runner (ruler too slow, shape roughly held).

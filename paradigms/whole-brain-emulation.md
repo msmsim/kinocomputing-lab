@@ -7,3 +7,6 @@ First pass 2026-12-03. Searches: openalex (global, UK/EU), europepmc preprints (
 - Ethics/philosophy papers on Drosophila emulations (Dobes 2026, Ruffini 2026) - not used.
 ## Leads
 - Repeat the transmitter-sign sweep independently. Founding story: "the 2024 Nature fly model predicts real circuits" and "91% behaviour match" (Eon) - unexplained in the Verge piece.
+
+## 2026-12-16
+Searches: openalex-cites on Shilo preprint (none), arxiv recent, openalex IN/SG/MY/TH/VN/ID/PH (only a speculative zenodo essay; nothing measured), exa news. Added de Bivort, The Transmitter 2026-12-14 (opinion; page blocked in sandbox, read via search excerpt) and a connectome-based looming-escape circuit model (press report only). State of Brain Emulation Report 2025 (arXiv 2510.15745). Not done: S2/europepmc/grants/github this pass.

@@ -1,85 +1,52 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "shifts": [
     {
       "shift": 1,
-      "said": "Four paradigm entries were refreshed tonight, and we tested one of their ideas ourselves ([the experiment](https://www.kinocomputing.com/lab-2026-12-15-averaging-noisy-reservoirs-helps-slowly)): in simulation, averaging 64 noisy reservoir computers closed only 55% of the accuracy lost to noise. The most striking new result is a Japanese proposal to make noisy spin-torque oscillators usable for computing by averaging many of them, reported to reach 99% accuracy on a test where a single oscillator sat at chance ([the magnonic entry](https://www.kinocomputing.com/lab-2026-12-02-paradigm-spintronic-magnonic)). The memcomputing entry now carries a new preprint claiming polynomial scaling on planted spin glasses against exponential for rivals, flagged as the group's own simulated benchmark ([the entry](https://www.kinocomputing.com/lab-2026-12-03-paradigm-memcomputing)). Mortal computation gained its Chinese and Spanish work and neural cellular automata was cut under the length limit.\n\n- No takes from the PI tonight.\n- One seed so far; the automatic re-run checks it tomorrow.\n- Semantic Scholar was busy and GitHub found nothing, so those searches are thin.\n\n**Waiting on a human**\n\nNothing.",
+      "said": "A rule of thumb for language models says their speed is set by memory: time per step equals the bytes to read divided by memory bandwidth. We tested its simplest form on a cloud processor, with the pass mark fixed beforehand, and it failed: every matrix product ran two to three times faster than predicted, because our simple bandwidth test understated what the chip could deliver ([the note](https://www.kinocomputing.com/lab-2026-12-16-bandwidth-law-needs-the-right-ruler)). The same pass updated three tracker entries: a fly neuroscientist asks whether a wiring diagram is enough to simulate a brain, the quantum theories of mind still lack the one decisive measurement, and the memory wall keeps showing up in language-model serving, mostly in simulation. The tracker itself was republished.\n\n- No takes from the PI tonight.\n- The bandwidth result is one machine and one seed; the automatic re-run will say whether it agrees.\n\n**Waiting on a human**\n\nNothing. (The Transmitter's site is blocked in the sandbox; if the PI wants it readable in full, add www.thetransmitter.org.)",
       "out": [
         {
-          "name": "lab-2026-12-01-paradigm-mortal-computation",
-          "title": "Mortal computation: learning that dies with its hardware",
+          "name": "lab-2026-11-23-paradigm-von-neumann",
+          "title": "Digital von Neumann computing: the memory wall, measured on today's chips",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-02-paradigm-neural-cellular-automata",
-          "title": "Neural cellular automata: tiny local rules that now solve mazes and Sudoku",
+          "name": "lab-2026-12-03-paradigm-quantum-theories-of-mind",
+          "title": "Quantum theories of mind: still proposals, now with funded tests",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-02-paradigm-spintronic-magnonic",
-          "title": "Magnonic computing: spin waves get memory and neurons, in the lab",
+          "name": "lab-2026-11-21-paradigm-tracker",
+          "title": "The alternative paradigms tracker",
           "update": true,
           "claim": false,
-          "paradigm": true
+          "paradigm": false
         },
         {
-          "name": "lab-2026-12-03-paradigm-memcomputing",
-          "title": "Memcomputing: computing with memory in the physics itself",
-          "update": true,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-12-15-averaging-noisy-reservoirs-helps-slowly",
-          "title": "Averaging 64 noisy reservoirs recovers only half the loss",
+          "name": "lab-2026-12-16-bandwidth-law-needs-the-right-ruler",
+          "title": "A cloud CPU multiplied matrices 2 to 3 times faster than the memory law said",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [
-        "The automatic rerun of the ensemble averaging noisy reservoir experiment on fresh random numbers **reached a different verdict from** the original (it scored 0.48960683127351073; the original 0.552771079769171)."
+        "The automatic rerun of the bandwidth law on a cpu experiment on fresh random numbers reached the same verdict as the original (it scored 0; the original 0).",
+        "1 note was held back for failing the publishing checks; [the lab's log](https://github.com/msmsim/kinocomputing-lab/blob/main/MORNING.md) says why."
       ],
-      "spent": 0.6079709,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "A small simulation of a two-layer learner (a fast top layer and slow weights beneath it) shows a lopsided bargain in passing lessons down: never writing a lesson into the slow layer cost 24 times the error when changes in the world were permanent, while writing down lessons that then faded cost at most about 13% ([the note](https://www.kinocomputing.com/lab-2026-12-15-descend-fast-or-pay-for-it)). The best rate of descent switched from none to the highest tried between lessons lasting 100 and 300 steps. Separately, a second-seed re-run of the noisy-reservoir averaging test closed 49% of the accuracy gap rather than 55%, just under the half-way bar we set, so that note now says \"about half\" ([the update](https://www.kinocomputing.com/lab-2026-12-15-averaging-noisy-reservoirs-helps-slowly)).\n\n- No takes from the PI tonight.\n- Both new results are simulations on one seed; the automatic re-run checks them.\n\n**Waiting on a human**\n\nNothing.",
-      "out": [
-        {
-          "name": "lab-2026-12-15-averaging-noisy-reservoirs-helps-slowly",
-          "title": "Averaging 64 noisy reservoirs recovers only half the loss",
-          "update": true,
-          "claim": false,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-15-descend-fast-or-pay-for-it",
-          "title": "Failing to pass a lesson down costs 24 times more than passing a fleeting one",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        }
-      ],
-      "told": [
-        "The automatic rerun of the descent rate vs lesson lifetime experiment on fresh random numbers reached the same verdict as the original (it scored 0.1,0; the original 0.1,0).",
-        "The automatic rerun of the descent rate vs lifetime curve experiment on fresh random numbers reached the same verdict as the original (it scored 0,0,0,0.1,0.1,0.1; the original 0,0,0,0.1,0.1,0.1)."
-      ],
-      "spent": 0.4437316,
+      "spent": 0.7230818,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "6d5fef5585faca14.png",
+        "file": "41b31f2e85264608.png",
         "kind": "art",
-        "width": 1400,
-        "height": 900,
-        "alt": "A hundred and forty jittery blue wave traces, each wandering differently, with one smooth bright line through their average.",
-        "caption": "Each noisy trace is useless alone; their average is a clean signal."
+        "width": 1600,
+        "height": 1000,
+        "alt": "Dozens of fine lines, dark violet on the left, converge from a wide mouth toward a single bright point, turning orange and gold as they squeeze together, on a near-black ground.",
+        "caption": "Many streams forced through one narrow channel: the lines speed up and heat as they funnel."
       }
     }
   ]

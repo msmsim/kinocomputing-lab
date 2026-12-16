@@ -2,3 +2,4 @@
 {"date":"2026-12-13","note":"lab-2026-12-13-brief","file":"8d445478a364346c.svg","kind":"art","forms":null,"composition":null,"made_with":"a Python script writing SVG polygons with growing random jitter"}
 {"date":"2026-12-14","note":"lab-2026-12-14-brief","file":"861a68f68b1bbc29.png","kind":"art","forms":null,"composition":null,"made_with":"phase-winding of point vortices in numpy, coloured and written with Pillow"}
 {"date":"2026-12-15","note":"lab-2026-12-15-brief","file":"6d5fef5585faca14.png","kind":"art","forms":null,"composition":null,"made_with":"noisy random-walk traces drawn and blurred in numpy and Pillow"}
+{"date":"2026-12-16","note":"lab-2026-12-16-brief","file":"41b31f2e85264608.png","kind":"art","forms":null,"composition":null,"made_with":"streamlines of a computed flow field, matplotlib"}
