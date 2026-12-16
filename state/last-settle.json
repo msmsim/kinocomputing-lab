@@ -1,30 +1,28 @@
 {
   "date": "2026-12-16",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.63",
-    "$0.09 Exa",
-    "updated lab-2026-11-23-paradigm-von-neumann",
-    "updated lab-2026-12-03-paradigm-quantum-theories-of-mind",
-    "updated lab-2026-11-21-paradigm-tracker",
-    "published lab-2026-12-16-bandwidth-law-needs-the-right-ruler",
+    "$1.00",
+    "3 claim(s)",
+    "updated lab-2026-12-03-paradigm-whole-brain-emulation",
+    "published lab-2026-12-16-reservoir-readout-bits-claim",
+    "published lab-2026-12-16-how-many-bits-a-reservoir-needs",
+    "published lab-2026-12-16-spend-readout-bits-on-precision",
     "held the brief for 08:45"
   ],
   "report": [
-    "- Replication of e024-bandwidth-law-on-a-cpu on seed 2: agrees (out-of-cache configs (of 8) with predicted/actual in 0.8-1.25 0, was 0).",
+    "- Replication of e025-bits-at-the-reservoir-edge on seed 2: agrees (edge-4-bit NMSE / continuous NMSE 2.747043340507994, was 2.7687293632444536).",
+    "- Replication of e026-bits-or-neurons on seed 2: agrees (NMSE(400 neurons, 1-bit dither) / NMSE(50 neurons, 8-bit) 1.943036171316576, was 1.4858763000037678).",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-11-23-paradigm-von-neumann's title \"Digital von Neumann computing: the memory wall, measured on today's chips\" is 73 characters, over 60 (AGENT.md, \"Titles\").",
-    "- lab-2026-11-23-paradigm-von-neumann is a paradigm entry of 1822 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-12-03-paradigm-quantum-theories-of-mind's title \"Quantum theories of mind: still proposals, now with funded tests\" is 64 characters, over 60 (AGENT.md, \"Titles\").",
-    "- lab-2026-12-03-paradigm-quantum-theories-of-mind is a paradigm entry of 1880 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- Not published: lab-2026-12-03-paradigm-whole-brain-emulation — a paradigm entry of 2084 characters, over the 2000-character limit: cut it (aim for about 1500).",
-    "- lab-2026-12-16-bandwidth-law-needs-the-right-ruler's title \"A cloud CPU multiplied matrices 2 to 3 times faster than the memory law said\" is 76 characters, over 60 (AGENT.md, \"Titles\").",
-    "- Tonight's paradigms not looked at, so they come round again: whole-brain-emulation.",
-    "- Searches: openalex-cites 3, openalex (regional) 3, exa-agent 3, arxiv 2, exa 2, openalex 1, github 1, ukri 1.",
-    "- Paradigms were looked at without literature beyond OpenAlex and arXiv (AGENT.md, \"Where to look\").",
-    "- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv). Owed next shift."
+    "- lab-2026-12-03-paradigm-whole-brain-emulation's title \"Whole-brain emulation: a fly's wiring is not yet its behaviour\" is 62 characters, over 60 (AGENT.md, \"Titles\").",
+    "- lab-2026-12-03-paradigm-whole-brain-emulation is a paradigm entry of 1915 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- Searches: s2 2, europepmc 2, arxiv 2, openalex 2.",
+    "- Paradigms were looked at without a citation trail, the regional lens, money, what an outsider can use (AGENT.md, \"Where to look\").",
+    "- Promise missed: every paradigm looked at gets a search in the night's region (0 regional searches (India and South-East Asia) for 1 paradigm looked at). Owed next shift.",
+    "- Promise missed: a paradigm pass uses every kind of looking (skipped a citation trail, the regional lens, money, what an outsider can use). Owed next shift."
   ]
 }

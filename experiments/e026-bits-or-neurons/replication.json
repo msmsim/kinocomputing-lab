@@ -1,0 +1,10 @@
+{
+  "of": "13807925",
+  "seed": 2,
+  "at": "2026-12-16T05:14:18Z",
+  "metric": "NMSE(400 neurons, 1-bit dither) / NMSE(50 neurons, 8-bit)",
+  "original": 1.4858763000037678,
+  "value": 1.943036171316576,
+  "killed": true,
+  "agrees": true
+}

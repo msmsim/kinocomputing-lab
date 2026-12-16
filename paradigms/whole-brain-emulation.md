@@ -10,3 +10,6 @@ First pass 2026-12-03. Searches: openalex (global, UK/EU), europepmc preprints (
 
 ## 2026-12-16
 Searches: openalex-cites on Shilo preprint (none), arxiv recent, openalex IN/SG/MY/TH/VN/ID/PH (only a speculative zenodo essay; nothing measured), exa news. Added de Bivort, The Transmitter 2026-12-14 (opinion; page blocked in sandbox, read via search excerpt) and a connectome-based looming-escape circuit model (press report only). State of Brain Emulation Report 2025 (arXiv 2510.15745). Not done: S2/europepmc/grants/github this pass.
+
+## 2026-12-16 (shift 2, owed)
+Literature beyond OpenAlex/arXiv: Semantic Scholar and Europe PMC searched (S2/EPMC sometimes busy). Nothing that changes the entry; WBE: philosophy of WBE (Mandelbaum 2022) only; QToM: Khatami 2026 (BioSystems) distinguishes seven claims in 'quantum consciousness', evidence for occurrence doesn't give mental status; Orch OR NIRS preprint (Sorli, Preprints.org) low-weight.

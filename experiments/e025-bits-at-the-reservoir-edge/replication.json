@@ -1,0 +1,10 @@
+{
+  "of": "72247b1d",
+  "seed": 2,
+  "at": "2026-12-16T05:14:18Z",
+  "metric": "edge-4-bit NMSE / continuous NMSE",
+  "original": 2.7687293632444536,
+  "value": 2.747043340507994,
+  "killed": true,
+  "agrees": true
+}

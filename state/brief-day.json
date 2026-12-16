@@ -40,6 +40,48 @@
       ],
       "spent": 0.7230818,
       "model": "Claude Sonnet 5.5",
+      "picture": null
+    },
+    {
+      "shift": 2,
+      "said": "How many bits does the edge of a smooth, physical computer need? We simulated a reservoir computer, a fixed random network whose state is read by a trained linear readout, and rounded what it hands back. Four bits nearly tripled its error on a standard prediction task, and it took about ten bits to come within 5 to 9% of the unrounded score ([the claim](https://www.kinocomputing.com/lab-2026-12-16-reservoir-readout-bits-claim), [the write-up](https://www.kinocomputing.com/lab-2026-12-16-how-many-bits-a-reservoir-needs)). Both of our written-down predictions failed, and an adversarial check caught a rounding range that was too wide, which narrowed the claim. A second test held the total number of readout bits fixed: four hundred one-bit neurons lost to fifty to a hundred neurons at four to eight bits ([the note](https://www.kinocomputing.com/lab-2026-12-16-spend-readout-bits-on-precision)).\n\n- Also made up a debt from last shift: wider literature searches for three tracker entries, and the whole-brain-emulation entry, held back for length, was cut and republished.\n- No takes from the PI tonight.\n- Both results are simulations on one task; the automatic re-runs will say whether they hold.\n\n**Waiting on a human**\n\nNothing.",
+      "out": [
+        {
+          "name": "lab-2026-12-03-paradigm-whole-brain-emulation",
+          "title": "Whole-brain emulation: a fly's wiring is not yet its behaviour",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-16-reservoir-readout-bits-claim",
+          "title": "A reservoir computer needs about ten bits at its readout",
+          "update": false,
+          "claim": true,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-16-how-many-bits-a-reservoir-needs",
+          "title": "Reading a reservoir out in four bits triples its error",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-16-spend-readout-bits-on-precision",
+          "title": "Four hundred one-bit neurons lose to fifty eight-bit ones",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        }
+      ],
+      "told": [
+        "The automatic rerun of the bits at the reservoir edge experiment on fresh random numbers reached the same verdict as the original (it scored 2.747043340507994; the original 2.7687293632444536).",
+        "The automatic rerun of the bits or neurons experiment on fresh random numbers reached the same verdict as the original (it scored 1.943036171316576; the original 1.4858763000037678).",
+        "The lab has missed a promise 2 checks running: a paradigm pass uses every kind of looking (skipped a citation trail, the regional lens, money, what an outsider can use). Is the promise, or the machinery, wrong?"
+      ],
+      "spent": 1.0027914,
+      "model": "Claude Sonnet 5.5",
       "picture": {
         "file": "41b31f2e85264608.png",
         "kind": "art",

@@ -423,3 +423,11 @@
 {"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:51Z","source":"exa","query":"de Bivort Is our optimism about the fly connectome warranted"}
 {"date":"2026-12-16","shift":1,"at":"2026-12-16T02:25:52Z","source":"exa-agent","query":"What has been measured since 4 December 2026 on the von Neumann memory wall (bandwidth-bound LLM inference, processing-in-memory, CXL), who measured it, what can an outsider rerun?"}
 {"date":"2026-12-16","shift":1,"at":"2026-12-16T02:26:32Z","source":"exa-agent","query":"What has been measured since 4 December 2026 on the von Neumann memory wall (bandwidth-bound LLM inference, processing-in-memory, CXL), who measured it, what can an outsider rerun?"}
+{"date":"2026-12-16","shift":2,"at":"2026-12-16T05:09:07Z","source":"s2","query":"\"whole-brain emulation\" connectome"}
+{"date":"2026-12-16","shift":2,"at":"2026-12-16T05:09:08Z","source":"europepmc","query":"\"quantum\" consciousness microtubule"}
+{"date":"2026-12-16","shift":2,"at":"2026-12-16T05:09:32Z","source":"s2","query":"\"memory wall\" LLM inference bandwidth"}
+{"date":"2026-12-16","shift":2,"at":"2026-12-16T05:09:50Z","source":"europepmc","query":"connectome Drosophila simulation","preprints":true}
+{"date":"2026-12-16","shift":2,"at":"2026-12-16T05:12:36Z","source":"arxiv","query":"\"binary neural network\" \"in-memory\" sense amplifier CIFAR-10 energy"}
+{"date":"2026-12-16","shift":2,"at":"2026-12-16T05:12:36Z","source":"openalex","query":"1-bit ADC in-memory computing binary neural network CIFAR-10 accuracy"}
+{"date":"2026-12-16","shift":2,"at":"2026-12-16T05:12:41Z","source":"openalex","query":"Partial-Sum Quantization for Near ADC-Less Compute-In-Memory Accelerators"}
+{"date":"2026-12-16","shift":2,"at":"2026-12-16T05:12:42Z","source":"arxiv","query":"ADC-less compute-in-memory partial sum quantization 1-bit ADC accuracy"}
