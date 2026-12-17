@@ -1,0 +1,254 @@
+{
+ "metric": "median-over-10 relative rise in lead-0.6 forecast RMSE at eps=1e-2 vs eps=0",
+ "value": -0.008801445477009562,
+ "seed": 1,
+ "killed": false,
+ "relative_rise_lead12": {
+  "0.0": 0.0,
+  "0.0001": 0.008515986767962724,
+  "0.001": 0.008783837013788487,
+  "0.01": -0.008801445477009562,
+  "0.03": 0.0021519002515852925,
+  "0.1": -0.03166809745790522
+ },
+ "by_eps": {
+  "0.0": {
+   "analysis_rmse": 0.4576044037236423,
+   "diverged_fraction": 0.0,
+   "analysis_rmse_runs": [
+    0.599,
+    0.393,
+    0.441,
+    0.484,
+    0.418,
+    0.665,
+    0.436,
+    0.494,
+    0.451,
+    0.465
+   ],
+   "forecast_rmse_lead4": 0.6822768620338251,
+   "forecast_rmse_lead12": 1.4085706134436606,
+   "forecast_rmse_lead40": 3.9376504838533926
+  },
+  "0.0001": {
+   "analysis_rmse": 0.4577285141095269,
+   "diverged_fraction": 0.0,
+   "analysis_rmse_runs": [
+    0.606,
+    0.393,
+    0.441,
+    0.484,
+    0.418,
+    0.683,
+    0.436,
+    0.494,
+    0.451,
+    0.465
+   ],
+   "forecast_rmse_lead4": 0.6823635985302481,
+   "forecast_rmse_lead12": 1.420565982149488,
+   "forecast_rmse_lead40": 3.945289939981965
+  },
+  "0.001": {
+   "analysis_rmse": 0.4584285939464035,
+   "diverged_fraction": 0.0,
+   "analysis_rmse_runs": [
+    1.423,
+    0.393,
+    0.441,
+    0.484,
+    0.418,
+    0.624,
+    0.436,
+    0.495,
+    0.45,
+    0.466
+   ],
+   "forecast_rmse_lead4": 0.6831024878236114,
+   "forecast_rmse_lead12": 1.420943268134562,
+   "forecast_rmse_lead40": 3.982551914095067
+  },
+  "0.01": {
+   "analysis_rmse": 0.4665348478826735,
+   "diverged_fraction": 0.0,
+   "analysis_rmse_runs": [
+    0.493,
+    0.393,
+    0.442,
+    0.484,
+    0.417,
+    1.278,
+    0.437,
+    0.498,
+    0.449,
+    0.489
+   ],
+   "forecast_rmse_lead4": 0.6876724446737248,
+   "forecast_rmse_lead12": 1.3961731559889183,
+   "forecast_rmse_lead40": 3.9884383883641044
+  },
+  "0.03": {
+   "analysis_rmse": 0.46511083062850855,
+   "diverged_fraction": 0.0,
+   "analysis_rmse_runs": [
+    0.49,
+    0.398,
+    0.443,
+    0.484,
+    0.406,
+    1.558,
+    0.442,
+    0.495,
+    0.447,
+    0.493
+   ],
+   "forecast_rmse_lead4": 0.6908699601840159,
+   "forecast_rmse_lead12": 1.4116017169011057,
+   "forecast_rmse_lead40": 3.984979529801053
+  },
+  "0.1": {
+   "analysis_rmse": 0.4476426134379454,
+   "diverged_fraction": 0.0,
+   "analysis_rmse_runs": [
+    0.452,
+    0.438,
+    0.439,
+    0.473,
+    0.412,
+    0.462,
+    0.445,
+    0.461,
+    0.443,
+    0.45
+   ],
+   "forecast_rmse_lead4": 0.6530607199267702,
+   "forecast_rmse_lead12": 1.3639638619807855,
+   "forecast_rmse_lead40": 3.9135493074825183
+  }
+ },
+ "fixed_relative_rise_lead12": {
+  "0.0": 0.0,
+  "0.0001": 0.008690363647373633,
+  "0.001": 0.010571216112821302,
+  "0.01": 0.017012921517267188,
+  "0.03": 0.1730678112193349,
+  "0.1": 1.2607151983809115
+ },
+ "fixed_by_eps": {
+  "0.0": {
+   "analysis_rmse": 0.4576044037236423,
+   "diverged_fraction": 0.0,
+   "analysis_rmse_runs": [
+    0.599,
+    0.393,
+    0.441,
+    0.484,
+    0.418,
+    0.665,
+    0.436,
+    0.494,
+    0.451,
+    0.465
+   ],
+   "forecast_rmse_lead4": 0.6822768620338251,
+   "forecast_rmse_lead12": 1.4085706134436606,
+   "forecast_rmse_lead40": 3.9376504838533926
+  },
+  "0.0001": {
+   "analysis_rmse": 0.4576550133612496,
+   "diverged_fraction": 0.0,
+   "analysis_rmse_runs": [
+    0.622,
+    0.393,
+    0.442,
+    0.484,
+    0.418,
+    1.421,
+    0.436,
+    0.494,
+    0.45,
+    0.465
+   ],
+   "forecast_rmse_lead4": 0.6824724682646158,
+   "forecast_rmse_lead12": 1.4208116042974903,
+   "forecast_rmse_lead40": 4.000215586224062
+  },
+  "0.001": {
+   "analysis_rmse": 0.4581739929197125,
+   "diverged_fraction": 0.0,
+   "analysis_rmse_runs": [
+    1.105,
+    0.393,
+    0.446,
+    0.484,
+    0.418,
+    1.08,
+    0.436,
+    0.496,
+    0.45,
+    0.466
+   ],
+   "forecast_rmse_lead4": 0.6841927004340138,
+   "forecast_rmse_lead12": 1.423460917808543,
+   "forecast_rmse_lead40": 4.058889754543452
+  },
+  "0.01": {
+   "analysis_rmse": 0.4878116721907828,
+   "diverged_fraction": 0.0,
+   "analysis_rmse_runs": [
+    0.488,
+    0.4,
+    1.236,
+    0.489,
+    0.42,
+    0.776,
+    0.441,
+    0.505,
+    0.453,
+    0.487
+   ],
+   "forecast_rmse_lead4": 0.6936108735088349,
+   "forecast_rmse_lead12": 1.4325345147417066,
+   "forecast_rmse_lead40": 3.991329768531645
+  },
+  "0.03": {
+   "analysis_rmse": 0.5433814152402437,
+   "diverged_fraction": 0.0,
+   "analysis_rmse_runs": [
+    0.594,
+    0.462,
+    0.505,
+    0.854,
+    0.477,
+    1.033,
+    0.485,
+    0.636,
+    0.525,
+    0.562
+   ],
+   "forecast_rmse_lead4": 0.8040051067983038,
+   "forecast_rmse_lead12": 1.652348846460231,
+   "forecast_rmse_lead40": 4.113933904221387
+  },
+  "0.1": {
+   "analysis_rmse": 1.5158279169817375,
+   "diverged_fraction": 0.4,
+   "analysis_rmse_runs": [
+    1.218,
+    2.094,
+    1.575,
+    2.536,
+    1.161,
+    1.117,
+    1.36,
+    2.292,
+    2.076,
+    1.457
+   ],
+   "forecast_rmse_lead4": 1.9700580177145266,
+   "forecast_rmse_lead12": 3.184376993804807,
+   "forecast_rmse_lead40": 4.667743926736068
+  }
+ }
+}

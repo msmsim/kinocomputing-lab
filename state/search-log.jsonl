@@ -456,3 +456,11 @@
 {"date":"2026-12-17","shift":1,"at":"2026-12-17T02:25:23Z","source":"github","query":"LLM inference energy per token benchmark"}
 {"date":"2026-12-17","shift":1,"at":"2026-12-17T02:25:24Z","source":"ukri","query":"Landauer thermodynamic computing"}
 {"date":"2026-12-17","shift":1,"at":"2026-12-17T02:25:38Z","source":"github","query":"gpu-energy-bench"}
+{"date":"2026-12-17","shift":2,"at":"2026-12-17T05:09:19Z","source":"arxiv","query":"\"data assimilation\" analog in-memory computing"}
+{"date":"2026-12-17","shift":2,"at":"2026-12-17T05:09:34Z","source":"arxiv","query":"\"data assimilation\" neuromorphic OR photonic OR FPGA hardware"}
+{"date":"2026-12-17","shift":2,"at":"2026-12-17T05:09:54Z","source":"arxiv","query":"\"ensemble Kalman\" mixed-precision low precision hardware"}
+{"date":"2026-12-17","shift":2,"at":"2026-12-17T05:09:55Z","source":"arxiv","query":"\"4D-Var\" \"reduced precision\" OR \"half precision\""}
+{"date":"2026-12-17","shift":2,"at":"2026-12-17T05:09:55Z","source":"openalex","query":"\"data assimilation\" \"in-memory computing\" OR memristor OR \"analog computing\""}
+{"date":"2026-12-17","shift":2,"at":"2026-12-17T05:09:56Z","source":"openalex","query":"\"weather\" \"reduced precision\" ECMWF single precision speedup"}
+{"date":"2026-12-17","shift":2,"at":"2026-12-17T05:10:01Z","source":"openalex","query":"\"inexact hardware\" weather forecast Düben Palmer"}
+{"date":"2026-12-17","shift":2,"at":"2026-12-17T05:10:01Z","source":"openalex","query":"Hatfield Düben Palmer \"single precision\" OR \"half precision\" data assimilation 4D-Var"}

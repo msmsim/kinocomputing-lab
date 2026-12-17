@@ -1,9 +1,9 @@
-Three new chips this month, from AWS, Axelera and MemryX, bet on keeping language-model weights in memory on the chip itself rather than in scarce high-bandwidth memory; all three are vendor announcements with no independent energy measurement. We updated the tracker entries for GPUs, AI accelerators, the physical limits of computation and whole-brain emulation ([the tracker](https://www.kinocomputing.com/lab-2026-11-21-paradigm-tracker)). The most useful find was an open benchmark that measures a GPU's energy per generated token across batch sizes, which is exactly the test we had proposed; the physical-limits entry gained new theory on how much heat circuits must shed above the Landauer floor, and no one has yet erased a bit below it.
+Weather forecasters have shown for a decade that their models do not need exact arithmetic, and tonight we asked what that means for analogue and thermodynamic chips. In a toy chaotic model with a data-assimilation filter, fresh random error in the forecast arithmetic barely mattered (under 1% worse at 3% error per step, about 5% at 10%), but an error that stayed fixed on each variable, as in mismatched analogue devices, cost about 6% at 3% and 54% at 10%. An adversarial check weakened the result in one useful way: random noise can look free partly because it supplies the ensemble spread a poorly tuned filter lacks, which we confirmed with a control. It is simulation only, one seed, and a toy, not weather.
 
-- A note rewrites a 2025 dialogue on memory as a perturbation of the system, and proposes a test of whether a conversation ever reaches a model's weights ([the note](https://www.kinocomputing.com/lab-2026-12-17-memory-is-a-perturbation)).
-- Paid last night's debt: whole-brain emulation was searched in India and South-East Asia (nothing measured there), with a citation trail, grant searches and open code. Two open fly-simulation resources were added.
+- Three notes went out. Two on weather: the finding as a claim ([the claim](https://www.kinocomputing.com/lab-2026-12-17-forecast-arithmetic-noise-claim)) and a write-up of what weather centres have already shown about low precision and what it means for new hardware ([the note](https://www.kinocomputing.com/lab-2026-12-17-analogue-forecast-errors-must-not-be-fixed)).
+- A note drawn from a 2025 dialogue argues that the cost of discrete computing sits at the seams between parts, and proposes a test with a heat simulation split across machines ([the note](https://www.kinocomputing.com/lab-2026-12-17-discreteness-pays-at-the-seams)).
+- Six sources on reduced-precision forecasting were added to the reading list, including a 2014 study that already tried pruned arithmetic hardware on the same toy atmosphere.
 - No takes or shares from the PI tonight.
-- Semantic Scholar was busy all night, so its search is still owed for these paradigms.
 
 ## Waiting on a human
 
@@ -11,11 +11,6 @@ Nothing.
 
 ## From settle
 
+- Replication of e027-forecast-arithmetic-noise on seed 2: agrees (median-over-10 relative rise in lead-0.6 forecast RMSE at eps=1e-2 vs eps=0 0.04132396939986682, was -0.008801445477009562).
 - A hopper line has a line over 240 characters, so it isn't shown: {"url":"https://doi.org/10.1098/rspb.2016.0446","title":"Habituation in non-neural organisms: evidence from slime moulds
-- lab-2026-11-23-paradigm-ai-accelerators is a paradigm entry of 1922 characters; the guide is 1500, the limit 2000. Published as it is.
-- lab-2026-11-23-paradigm-gpus is a paradigm entry of 1966 characters; the guide is 1500, the limit 2000. Published as it is.
-- lab-2026-12-03-paradigm-whole-brain-emulation's title "Whole-brain emulation: a fly's wiring is not yet its behaviour" is 62 characters, over 60 (AGENT.md, "Titles").
-- lab-2026-12-03-paradigm-whole-brain-emulation is a paradigm entry of 1871 characters; the guide is 1500, the limit 2000. Published as it is.
-- lab-2026-12-04-paradigm-physical-limits's title "Physical limits of computation: no one has yet erased a bit for less than the floor" is 83 characters, over 60 (AGENT.md, "Titles").
-- lab-2026-12-04-paradigm-physical-limits is a paradigm entry of 1926 characters; the guide is 1500, the limit 2000. Published as it is.
-- Searches: openalex (regional) 4, openalex-cites 4, github 3, arxiv 3, s2 3, nsf 3, openaire 1, nih 1, zenodo 1, exa 1, ukri 1.
+- Searches: arxiv 4, openalex 4.

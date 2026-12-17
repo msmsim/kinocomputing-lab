@@ -34,7 +34,7 @@ carried forward, because …").
 | June 23rd, 2025 | [Non-John computing](essays/non-john-computing.md) | Human-machine agent chat | McSweet, Bompa | 76 KB | unread |
 | June 26th, 2025 | [Consensus machines](essays/consensus-machines.md) | Human-machine agent chat | McSweet, Bompa | 16 KB | split |
 | July 1st, 2025 | [Negative attributes of AGI](essays/negative-attributes-of-agi.md) | Human-machine agent chat | McSweet, Bompa | 16 KB | split |
-| July 3rd, 2025 | [The discrete option](essays/the-discrete-option.md) | Human-machine agent chat | McSweet, Bompa | 37 KB | unread |
+| July 3rd, 2025 | [The discrete option](essays/the-discrete-option.md) | Human-machine agent chat | McSweet, Bompa | 37 KB | split |
 | July 4th, 2025 | [A kinetic case study of computation](essays/a-kinetic-case-study-of-computation.md) | Human-machine agent chat | McSweet, Bompa | 41 KB | split |
 | July 9th, 2025 | [Memory as pertubation](essays/memory-as-pertubation.md) | Human-machine agent chat | McSweet, Bompa | 73 KB | split |
 | July 12th, 2025 | [Paradigmatic computational arbitrage](essays/paradigmatic-computational-arbitrage.md) | Human-machine agent chat | McSweet, Bompa | 30 KB | split |

@@ -1,0 +1,52 @@
+{
+ "metric": "relative rise in lead-0.6 forecast RMSE at eps=1e-2 vs eps=0",
+ "value": -0.02138659926070008,
+ "seed": 1,
+ "killed": false,
+ "relative_rise_lead12": {
+  "0.0": 0.0,
+  "0.0001": 0.01014936349686546,
+  "0.001": 0.30916470468526613,
+  "0.01": -0.02138659926070008,
+  "0.03": -0.0057554630461251755,
+  "0.1": -0.007949814429871083
+ },
+ "by_eps": {
+  "0.0": {
+   "analysis_rmse": 0.4777929623186192,
+   "forecast_rmse_lead4": 0.6673713316525633,
+   "forecast_rmse_lead12": 1.3099664508068292,
+   "forecast_rmse_lead40": 3.7739119561177756
+  },
+  "0.0001": {
+   "analysis_rmse": 0.48018684062755207,
+   "forecast_rmse_lead4": 0.6728013582456024,
+   "forecast_rmse_lead12": 1.3232617764847665,
+   "forecast_rmse_lead40": 3.7750043468590015
+  },
+  "0.001": {
+   "analysis_rmse": 0.7526065270272227,
+   "forecast_rmse_lead4": 0.984896333017387,
+   "forecast_rmse_lead12": 1.7149618417181287,
+   "forecast_rmse_lead40": 3.939774151482491
+  },
+  "0.01": {
+   "analysis_rmse": 0.442901637348561,
+   "forecast_rmse_lead4": 0.6349905141885652,
+   "forecast_rmse_lead12": 1.281950723278462,
+   "forecast_rmse_lead40": 3.7618732498719916
+  },
+  "0.03": {
+   "analysis_rmse": 0.443542267612975,
+   "forecast_rmse_lead4": 0.6380465749437877,
+   "forecast_rmse_lead12": 1.3024269873075467,
+   "forecast_rmse_lead40": 3.776612579186954
+  },
+  "0.1": {
+   "analysis_rmse": 0.44313905245341195,
+   "forecast_rmse_lead4": 0.635142597443771,
+   "forecast_rmse_lead12": 1.299552460613558,
+   "forecast_rmse_lead40": 3.846479028200562
+  }
+ }
+}
