@@ -1,4 +1,4 @@
-# Tonight: 2026-12-16
+# Tonight: 2026-12-17
 
 ## The mission
 
@@ -8,25 +8,22 @@ The discrete, digital paradigm that has carried computing for seventy years is t
 
 Promises the lab missed (tools/promises.mjs, checked against the record at each settle). Make these up first, before tonight's own work; tonight's settle checks again.
 
-- **a paradigm pass uses every kind of looking** (missed 2026-12-16, shift 1): Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv) for von-neumann, quantum-theories-of-mind, whole-brain-emulation (AGENT.md, "Where to look").
+- **every paradigm looked at gets a search in the night's region** (missed 2026-12-16, shift 2): The regional lens for India and South-East Asia: an OpenAlex search limited to its institutions (`--country in,sg,my,th,vn,id,ph`) for each of whole-brain-emulation, and anything it changes in their entries.
+- **a paradigm pass uses every kind of looking** (missed 2026-12-16, shift 2; 2 checks running, so Matt has been told): Searches the last paradigm pass skipped (a citation trail; the regional lens; money; what an outsider can use) for whole-brain-emulation (AGENT.md, "Where to look").
 
-Notes settle held back. Fix each and move it from outbox/rejected/ to the outbox, or delete it if it isn't worth sending:
+Run kind: **light**. Model claude-sonnet-5-5, up to $0.74. Exa search up to $0.36 (`node tools/search.mjs exa "…"`). Bank $2.76.
 
-- `outbox/rejected/lab-2026-12-03-paradigm-whole-brain-emulation.md` (2026-12-16): a paradigm entry of 2084 characters, over the 2000-character limit: cut it (aim for about 1500)
+## Shift 1 of 2: breadth
 
-Run kind: **light**. Model claude-sonnet-5-5, up to $1.77. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $2.27.
-
-## Shift 2 of 2: depth
-
-The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
+The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 4 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $1.77. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.74. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **06:08 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **03:23 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -39,7 +36,7 @@ Weather forecasting runs in several regimes at once: the Met Office counts five,
 - The NWP horseshoe: https://www.kinocomputing.com/the-nwp-horseshoe
 - Thermodynamic computing doesn’t shortcut numerical weather prediction yet: https://www.kinocomputing.com/thermodynamic-computing-doesnt-shortcut-numerical-weather-pr
 
-Notes in the last seven days: 6; last served 2026-12-14.
+Notes in the last seven days: 2; last served 2026-12-14.
 
 ### A theory of descendability (`descendability`, until 2027-01-10)
 
@@ -48,7 +45,7 @@ In bodies, experience at the top writes itself down through every layer below, f
 - Descending to liveness: https://www.kinocomputing.com/descending-to-liveness
 - Grown, not imagined: https://www.kinocomputing.com/grown-not-imagined
 
-Notes in the last seven days: 8; last served 2026-12-15.
+Notes in the last seven days: 7; last served 2026-12-15.
 
 ### Where the discrete meets the continuous (`discrete-continuous-seam`, until 2027-01-10)
 
@@ -56,9 +53,9 @@ Some things are best described as discrete and others as continuous, and at some
 
 - Discreteness as a choice made within a continuous world: https://www.kinocomputing.com/discreteness-as-a-choice-made-within-a-continuous-world
 
-Notes in the last seven days: 4; last served 2026-12-13.
+Notes in the last seven days: 5; last served 2026-12-16.
 
-**Tonight's lead: Where the discrete meets the continuous** (`discrete-continuous-seam`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
+Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
 
 ## Pictures lately
 
@@ -74,7 +71,14 @@ Charts and tables first wherever a note has numbers (`node tools/figure.mjs tabl
 
 ## Tonight's paradigms
 
-None: `state/paradigms.json` is empty.
+The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days. Each pass owes one search of every kind (AGENT.md, "Where to look"). The citation trail is the one most often skipped, so run it first: the command under each paradigm follows a paper its entry already cites.
+
+- **GPUs and massively parallel acceleration** (`gpus`, The incumbent stack): last looked at 2026-12-04, so search from then; its note is `lab-2026-11-23-paradigm-gpus`, to update.
+  Citation trail: `node tools/search.mjs openalex-cites 10.1145/3857370 --since 2026-12-04`.
+- **The physical limits of computation** (`physical-limits`, Speculative frontiers): last looked at 2026-12-04, so search from then; its note is `lab-2026-12-04-paradigm-physical-limits`, to update.
+  Citation trail: `node tools/search.mjs openalex-cites 10.1039/d5na01057h --since 2026-12-04`.
+- **Domain-specific AI accelerators** (`ai-accelerators`, The incumbent stack): last looked at 2026-12-05, so search from then; its note is `lab-2026-11-23-paradigm-ai-accelerators`, to update.
+  Citation trail: `node tools/search.mjs openalex-cites 10.48550/arXiv.2612.04439 --since 2026-12-05`.
 
 ## The PI's takes and shares
 
@@ -82,37 +86,29 @@ None since last night.
 
 ## Write-ups quoting an older version
 
-None.
+- the-alternative-paradigms-tracker: whole-brain-emulation-a-flys-wiring-is-not-yet-its-behaviour (quoted v1, now v2)
 
 ## Replications since the last shift
 
-- e024-bandwidth-law-on-a-cpu: seed 2, out-of-cache configs (of 8) with predicted/actual in 0.8-1.25 0 (was 0), agrees
+- e025-bits-at-the-reservoir-edge: seed 2, edge-4-bit NMSE / continuous NMSE 2.747043340507994 (was 2.7687293632444536), agrees
+- e026-bits-or-neurons: seed 2, NMSE(400 neurons, 1-bit dither) / NMSE(50 neurons, 8-bit) 1.943036171316576 (was 1.4858763000037678), agrees
 
 ## Tonight's regional lens
 
-**India and South-East Asia.** For each of tonight's paradigms, one more OpenAlex search limited to institutions there (`--country in,sg,my,th,vn,id,ph`): who is doing the work outside the US, and what they have measured (AGENT.md, "Where to look").
+**the rest of the world.** For each of tonight's paradigms, one more OpenAlex search limited to institutions there (`--country au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke`): who is doing the work outside the US, and what they have measured (AGENT.md, "Where to look").
 
 ## Chatter (leads, not evidence)
 
-None.
+- #neuromorphic, 2026-12-16: In Hypersleep.ai we compute with time, and so save power. Let's decrease the environmental footprint of the data centers with asynchronous,  https://rukii.net/@tero/117795471042502978 (links to https://youtu.be/Ju8ytYRDpyg?is=P8D8TlAQdxBNav5L)
+- #unconventionalcomputing, 2026-12-16: Funded PhD opportunity in my lab (UK / Home applicants for this one). Amorphous Computation for BioProgrammable Materials - full details in  https://mstdn.science/@the4thdomain/117795065174039444 (links to https://www.ncl.ac.uk/postgraduate/fees-funding/search-funding/?code=IDLA272)
 
 ## New reading
 
-For q-004:
-
-- Factorized Fast Memories for Linearizing Vision Transformers (2026-12-15) https://arxiv.org/abs/2612.23861v1
-
-For q-017:
-
-- Stimulus-Evoked Network Dynamics in Human Cortical Organoids: An Invariant Synchronous Response, Frequency-Dependent Bidirectional Plasticity, and the Reproducibility of Organoid Intelligence (2026-12-15) https://arxiv.org/abs/2612.24080v1
-
 For arXiv: Emerging Technologies (unconventional computing):
 
-- QCAForge: An open, validated framework for the design, simulation and robustness analysis of binary and multi-valued quantum-dot cellular automata (2026-12-15) https://arxiv.org/abs/2612.24907v1
-- Dynamic Asynchronous Controller for Integrated Photonic Networks: Introducing CLAP (2026-12-15) https://arxiv.org/abs/2612.24792v1
-- Spatial Multiplexing for Scalable Parallel Inference on a Shared Photonic Processor (2026-12-15) https://arxiv.org/abs/2612.24788v1
-- Chemical-Timer: An Enabler of Early Tumor Localization in Complex Vascular Networks (2026-12-15) https://arxiv.org/abs/2612.24380v1
-- CNMSearch: Residency-Preserving Whole-Program Compilation for Compute-Near-Memory Systems (2026-12-15) https://arxiv.org/abs/2612.24197v1
+- Solving Large-Scale Production Scheduling Tasks with a Coherent Ising Machine (2026-12-15) https://arxiv.org/abs/2612.25595v1
+- STAR-3D: AI-Assisted Discovery of Post-Detailed-Placement Cell Reassignment Algorithms for 3D IC (2026-12-15) https://arxiv.org/abs/2612.23895v1
+- An Area-Efficient CIM-Based Ising Annealer with Folded Mapping and Cooling-Scheduled Parallel Swaps Strategy for Large-Scale Traveling Salesman Problem (2026-12-15) https://arxiv.org/abs/2612.23749v1
 
 ## Open questions
 
@@ -313,3 +309,6 @@ For arXiv: Emerging Technologies (unconventional computing):
 - lab-2026-12-15-descend-fast-or-pay-for-it
 - lab-2026-12-16-bandwidth-law-needs-the-right-ruler
 - lab-2026-12-16-brief
+- lab-2026-12-16-how-many-bits-a-reservoir-needs
+- lab-2026-12-16-reservoir-readout-bits-claim
+- lab-2026-12-16-spend-readout-bits-on-precision

@@ -8,3 +8,6 @@ Round-up: TPU 8t/8i April 2026, claimed 2x perf/W.
 ## 2026-12-05
 - Scan (exa-agent low). Checked: Cerebras blog (5x tokens/MW, vendor, no method). Zenodo review of 92 energy-measurement studies (abstract). EMLUT arXiv 2612.04439 (Korea, abstract). JP/KR/TW openalex: PREBA (KAIST, MIG servers), EMLUT. Not verified: Groq up-to-10x, Google Ironwood CCI 3.7x (chip/fleet metrics, not joules/token), 3090 benchmarks repo.
 - Lead: whole-system joules/token protocol; same-model laptop 8 vs 4 bit.
+
+## 2026-12-17
+Trail on EMLUT 2612.04439: no new citers. Regional: openalex hits trivial (Al-Azhar student project). Exa news: Trainium3 SR (SRAM decode), Axelera Titania, MemryX MX3+, Google TPU 8tx/8i Max (source dates inconsistent). All vendor claims. Chimera FPGA 2611.21677 not used.

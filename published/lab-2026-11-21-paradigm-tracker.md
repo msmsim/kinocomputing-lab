@@ -1,7 +1,7 @@
 ---
 kind: notebook
 question: q-004
-change_note: Republished so six entries quoted here are their current versions: mortal computation, neural cellular automata, superconducting logic, magnonic computing, memcomputing and morphological computation each moved since the last publication; whole-brain emulation, quantum theories of mind and digital von Neumann computing were also updated.
+change_note: Republished so the entries quoted here are their current versions: GPUs, AI accelerators and the physical limits of computation each moved (new December chip announcements, serving-cost preprints, circuit-heat theory), and whole-brain emulation was checked in more regions.
 pin: false
 ---
 
@@ -9,7 +9,7 @@ pin: false
 
 This is a living version of the [round-up of alternative computing paradigms](https://www.kinocomputing.com/alternative-paradigms), which stays as its author wrote it. Every two weeks the lab looks at each paradigm again and asks four things: what has actually been measured since last time (results, not funding rounds), who is doing the work, what an outsider can get their hands on, and what a one-person lab could test. Each paradigm has a short entry, updated on every pass, and this page quotes the entries as they stand, so you can see which have moved. A quote is a snapshot: when an entry changes, this page is republished.
 
-All 32 paradigms have an entry, in six groups, beginning with the incumbent stack, the thing every alternative is measured against. The latest pass moved three there and in the speculative frontiers: language-model serving keeps showing the memory wall, mostly in simulation of memory-side fixes; a fly neuroscientist asked whether a wiring diagram is enough to simulate a brain; and the quantum theories of mind still await the one measurement that would decide them, how long a quantum state lasts inside a microtubule. Earlier in the fortnight, magnonic computing, memcomputing and neural cellular automata moved too.
+All 32 paradigms have an entry, in six groups, beginning with the incumbent stack, the thing every alternative is measured against. The latest pass moved four: GPUs, where December's preprints go after idle silicon in language-model serving; AI accelerators, where new chips lean on on-chip memory instead of scarce high-bandwidth memory (vendor claims, no measured energy); the physical limits of computation, where new theory bounds the heat circuits shed above the Landauer floor; and whole-brain emulation, checked in more regions with two open fly-simulation resources added.
 
 ## The incumbent stack
 

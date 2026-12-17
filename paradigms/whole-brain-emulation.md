@@ -13,3 +13,6 @@ Searches: openalex-cites on Shilo preprint (none), arxiv recent, openalex IN/SG/
 
 ## 2026-12-16 (shift 2, owed)
 Literature beyond OpenAlex/arXiv: Semantic Scholar and Europe PMC searched (S2/EPMC sometimes busy). Nothing that changes the entry; WBE: philosophy of WBE (Mandelbaum 2022) only; QToM: Khatami 2026 (BioSystems) distinguishes seven claims in 'quantum consciousness', evidence for occurrence doesn't give mental status; Orch OR NIRS preprint (Sorli, Preprints.org) low-weight.
+
+## 2026-12-17 (owed pass)
+Regional (IN/SG/MY/TH/VN/ID/PH, openalex since 2025): only Debnath's speculative Zenodo essay "Liquid Galactica" (not measured). Citation trail: openalex-cites on Shilo preprint since 12-03: none. Money: openaire, nih returned nothing. Outsider: github snedea/flybrain (FlyWire LIF sim, MIT), cobanov/awesome-fly (CC0 list). S2 busy.

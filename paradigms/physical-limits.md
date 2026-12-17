@@ -7,3 +7,6 @@
 ## 2026-12-04 (shift 2, owed searches)
 - europepmc: Torres-Martinez, BioSystems 2026 (doi 10.1016/j.biosystems.2026.105921) replaces the "2 bits per synapse" convention; a corrigendum (105996) followed 2026-10-23. Abstract only: check the corrigendum before citing. Possible ledger item.
 - zenodo Landauer preprints (Hall; Walker): non-peer-reviewed, ignored. openalex-cites on the MTJ paper: no citing works indexed. nsf/ukri: nothing relevant. s2 busy.
+
+## 2026-12-17
+Trail on Hubei STT-MTJ paper: no new citers. Regional search returned Condon/Doty et al. thermodynamic complexity of circuits (2610.33193) and Lockwood et al. blueprint (2607.16183); abstracts only. UKRI: many-body quantum engines (irrelevant). S2 busy.

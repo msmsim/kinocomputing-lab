@@ -431,3 +431,28 @@
 {"date":"2026-12-16","shift":2,"at":"2026-12-16T05:12:36Z","source":"openalex","query":"1-bit ADC in-memory computing binary neural network CIFAR-10 accuracy"}
 {"date":"2026-12-16","shift":2,"at":"2026-12-16T05:12:41Z","source":"openalex","query":"Partial-Sum Quantization for Near ADC-Less Compute-In-Memory Accelerators"}
 {"date":"2026-12-16","shift":2,"at":"2026-12-16T05:12:42Z","source":"arxiv","query":"ADC-less compute-in-memory partial sum quantization 1-bit ADC accuracy"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:06Z","source":"openalex","query":"whole brain emulation connectome","country":"in,sg,my,th,vn,id,ph"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:06Z","source":"openalex-cites","query":"10.5281/zenodo.24117928"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:07Z","source":"openaire","query":"connectome emulation"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:08Z","source":"nih","query":"whole brain emulation connectome"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:08Z","source":"github","query":"drosophila connectome simulation"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:09Z","source":"zenodo","query":"whole brain emulation"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:10Z","source":"openalex-cites","query":"10.1145/3857370"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:11Z","source":"openalex-cites","query":"10.1039/d5na01057h"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:11Z","source":"openalex-cites","query":"10.48550/arXiv.2612.04439"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:11Z","source":"openalex","query":"GPU memory bandwidth accelerator","country":"au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:12Z","source":"openalex","query":"Landauer limit thermodynamic computing energy","country":"au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:12Z","source":"openalex","query":"AI accelerator inference chip","country":"au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:16Z","source":"arxiv","query":"\"GPU\" \"memory bandwidth\" LLM inference"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:17Z","source":"arxiv","query":"\"Landauer\" computation energy bound"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:17Z","source":"arxiv","query":"inference accelerator chip LLM energy per token"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:18Z","source":"exa","query":"AI accelerator inference chip announced"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:26Z","source":"s2","query":"GPU energy per token inference measurement"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:45Z","source":"nsf","query":"GPU energy per token inference measurement"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:24:45Z","source":"s2","query":"Landauer limit erasure experiment"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:25:04Z","source":"nsf","query":"Landauer limit erasure experiment"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:25:04Z","source":"s2","query":"inference accelerator in-memory computing chiplet"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:25:23Z","source":"nsf","query":"inference accelerator in-memory computing chiplet"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:25:23Z","source":"github","query":"LLM inference energy per token benchmark"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:25:24Z","source":"ukri","query":"Landauer thermodynamic computing"}
+{"date":"2026-12-17","shift":1,"at":"2026-12-17T02:25:38Z","source":"github","query":"gpu-energy-bench"}

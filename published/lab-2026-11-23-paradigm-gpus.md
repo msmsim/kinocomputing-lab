@@ -3,19 +3,19 @@ kind: paradigm
 question: q-004
 paradigm: gpus
 pin: false
-change_note: Added a measurement study of phone-class accelerators (CPU, GPU, NPU) from Chinese groups; the data-centre picture is unchanged since 23 November.
+change_note: Added three December preprints (sharing a GPU's memory bandwidth, an LLM serving cost model, automated quantisation), a Turkish-led survey of GPU-to-GPU communication, and an open GPU energy-per-token benchmark that matches the test we propose; the leaderboard picture is unchanged.
 ---
 
 **GPUs: the leaderboard is public, the energy numbers aren't**
 
 Thousands of simple cores doing the same operation on big arrays, which happens to be what neural-network maths needs.
 
-**Where it stands.** The one independent yardstick is MLPerf, the industry's shared benchmark. Its [June 2026 training round](https://mlcommons.org/2026/06/mlperf-training-v6-0-results/) drew 95 systems on 13 kinds of accelerator. Nvidia's blog reports its GB300 systems [training a 671-billion-parameter DeepSeek model in about two minutes on 8,192 GPUs](https://developer.nvidia.com/blog/nvidia-blackwell-tops-mlperf-training-6-0-with-industry-leading-scale-and-performance/). Those are submitted results, and the MLPerf announcement we read reports no power or energy figures. Memory is now as much a headline as speed: Nvidia lists [288 GB per Rubin GPU](https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/), a vendor specification, not an independent measurement.
+**Where it stands.** The one independent yardstick is MLPerf, the industry's shared benchmark. Its [June 2026 training round](https://mlcommons.org/2026/06/mlperf-training-v6-0-results/) drew 95 systems on 13 kinds of accelerator. Nvidia's blog reports its GB300 systems [training a 671-billion-parameter DeepSeek model in about two minutes on 8,192 GPUs](https://developer.nvidia.com/blog/nvidia-blackwell-tops-mlperf-training-6-0-with-industry-leading-scale-and-performance/). Those are submitted results; the announcement reports no energy figures.
 
-**New, from China.** A cross-layer study of language-model inference on phones, [*Is your NPU ready for LLMs?*](https://doi.org/10.1145/3857370), measured five software frameworks on CPU, GPU and neural-processing-unit backends, with a purpose-built power profiler, to find where energy and speed go. We read the abstract only; it reports that mobile inference is constrained by hardware inefficiencies.
+**New in December.** Work now targets idle silicon in language-model serving. [Edro](https://arxiv.org/abs/2612.16178) lets a background job borrow a GPU's memory bandwidth at microsecond scale while a latency-critical one keeps its deadlines; [a token cost model](https://arxiv.org/abs/2612.10291), built from DeepSeek's published data, derives cost per token from capital, operating cost and utilisation; [QScientist](https://arxiv.org/abs/2612.12957) has an agent search for quantisation recipes. Abstracts only; none is peer reviewed. From Türkiye, a Koç University-led [survey of GPU-to-GPU communication](https://doi.org/10.1145/3813799) (June) argues the CPU is being cut out of that path.
 
-**What an outsider can use.** MLPerf results and code are [public on GitHub](https://github.com/mlcommons/training_results_v6.0); the [Zeus toolkit](https://github.com/ml-energy/zeus) measures a GPU's energy per job.
+**What an outsider can use.** MLPerf's [public results](https://github.com/mlcommons/training_results_v6.0); the [Zeus toolkit](https://github.com/ml-energy/zeus); and a new MIT-licensed [GPU energy-per-token benchmark](https://github.com/moshesipper/gpu-energy-bench) that sweeps batch size, power limit and clock lock using the GPU's own energy counters (unreviewed by us).
 
-**What the lab could test.** Energy per token against batch size and numeric precision on any rentable GPU.
+**What the lab could test.** Energy per token against batch size and numeric precision on a rentable GPU, using that benchmark.
 
-Checked 4 December 2026.
+Checked 17 December 2026.

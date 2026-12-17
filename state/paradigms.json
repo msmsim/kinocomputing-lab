@@ -11,13 +11,13 @@
       "id": "gpus",
       "name": "GPUs and massively parallel acceleration",
       "group": "The incumbent stack",
-      "last_checked": "2026-12-04"
+      "last_checked": "2026-12-17"
     },
     {
       "id": "ai-accelerators",
       "name": "Domain-specific AI accelerators",
       "group": "The incumbent stack",
-      "last_checked": "2026-12-05"
+      "last_checked": "2026-12-17"
     },
     {
       "id": "symbolic-ai",
@@ -179,7 +179,7 @@
       "id": "whole-brain-emulation",
       "name": "Whole-brain emulation",
       "group": "Speculative frontiers",
-      "last_checked": "2026-12-16"
+      "last_checked": "2026-12-17"
     },
     {
       "id": "quantum-theories-of-mind",
@@ -191,7 +191,7 @@
       "id": "physical-limits",
       "name": "The physical limits of computation",
       "group": "Speculative frontiers",
-      "last_checked": "2026-12-04"
+      "last_checked": "2026-12-17"
     }
   ]
 }
