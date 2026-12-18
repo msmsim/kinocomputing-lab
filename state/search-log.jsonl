@@ -486,3 +486,20 @@
 {"date":"2026-12-18","shift":1,"at":"2026-12-18T02:27:50Z","source":"arxiv","query":"VERST verified reasoning SMT atomic facts 4B"}
 {"date":"2026-12-18","shift":1,"at":"2026-12-18T02:27:50Z","source":"arxiv","query":"speech-only scaling law capacity compute-optimal"}
 {"date":"2026-12-18","shift":1,"at":"2026-12-18T02:27:50Z","source":"arxiv","query":"matmul-free language model neuromorphic energy"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:09:15Z","source":"s2","query":"\"neurosymbolic\" verifier reinforcement learning small model"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:09:33Z","source":"nsf","query":"neurosymbolic reasoning verification"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:09:34Z","source":"ukri","query":"neurosymbolic"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:09:35Z","source":"github","query":"SMT solver verified reasoning LLM training"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:09:35Z","source":"zenodo","query":"energy LLM theorem proving ATP"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:09:38Z","source":"github","query":"lean prover reinforcement learning"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:09:39Z","source":"openaire","query":"scaling laws language models"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:09:40Z","source":"s2","query":"scaling laws speech language models"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:09:41Z","source":"zenodo","query":"theorem proving energy"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:09:45Z","source":"arxiv","query":"\"data assimilation\" analog OR photonic OR memristor OR \"in-memory\" hardware"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:09:49Z","source":"openalex","query":"\"data assimilation\" \"Kalman filter\" analog in-memory computing"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:09:49Z","source":"openalex","query":"\"4D-Var\" OR \"ensemble Kalman\" accelerator FPGA OR GPU OR \"mixed precision\" energy"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:09:50Z","source":"arxiv","query":"\"data assimilation\" \"mixed precision\" OR \"low precision\" OR \"hardware\""}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:09:57Z","source":"exa-agent","query":"Has analogue, in-memory, photonic or other unconventional hardware been used or proposed to speed up weather data assimilation (4D-Var, ensemble Kalman filter, matrix solves)? Give measured speed/energy figures and sources, and what an outsider can use."}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:10:32Z","source":"openalex","query":"\"data assimilation\" \"quantum annealing\" Lorenz-96 4D-Var"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:10:33Z","source":"arxiv","query":"\"quantum annealing\" \"data assimilation\" 4D-Var"}
+{"date":"2026-12-18","shift":2,"at":"2026-12-18T05:10:33Z","source":"openalex","query":"\"coherent Ising machine\" data assimilation"}

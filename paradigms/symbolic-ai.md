@@ -11,3 +11,8 @@
 - Founding story for ledger: "a proof checker makes AI code safe" overstretched? typecheck != right theorem.
 ## 2026-12-18
 Trail (openalex-cites ProofEvolve since 12-05): none. Regional (UK/EU OpenAlex): AWS-led neurosymbolic NL formalisation paper (Springer, July); nothing new. Scan (exa-agent low). Checked abstracts: VERST 2612.10679 (Nanjing group, NJUNLP; 75.2->86.5%), Lean prover 2612.08936 (36->62%, single runs). Not opened: Zenodo ATP energy data, CanonLeanBridge, SymStep. Leads: Zenodo raw energy/time data for ATP vs LLM proving (doi 10.5281/zenodo.24530338) could feed energy per checked theorem; one-person Lean prover repo (BertilBraun/LLM-Search-Lean-Proofs) for the checker-on/off test.
+
+## 2026-12-18 (shift 2, owed searches)
+- Money: UKRI studentships on neurosymbolic reasoners (gtr.ukri.org project refs 2925505, 2881185, both active); NSF search returned nothing on topic (an OPLSS 2027 summer-school travel award on "Types, Proofs, Verification, and Machine Learning").
+- Outsider-usable code: GitHub has small Lean-4 RL prover repos (e.g. moinnuddinnn/logos, Apache-2.0, 1 star) — hobby scale, nothing measured.
+- Semantic Scholar was busy; no further literature beyond OpenAlex/arXiv.

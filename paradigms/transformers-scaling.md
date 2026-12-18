@@ -9,3 +9,7 @@
 - Lead: refit scaling data with per-layer energy; Hatchery agent-memory cost vs model strength is a cost-scaling data point.
 ## 2026-12-18
 Trail (cites of Depth Delusion since 12-05): none. Regional (UK/EU OpenAlex): Cagnetta/Ganguli/Wyart natural-language scaling theory; a roofline fine-tuning energy model; nothing since 12-05. Scan (exa-agent low). Checked abstract: speech-only scaling 2612.24604 (N*~C^0.70, D*~C^0.34, 0.25% extrapolation error). CLEER-Text 2612.15475 abstract: method only. Not verified: universal-law 2611.35517 (R^2>0.997), A30 DVFS study, Qwen4 H100 study. Outsider tools: TokenPowerBench, LLenergyMeasure, energy-bench (all need a GPU). Lead: CPU analogue of energy per answer; still needs honesty check.
+
+## 2026-12-18 (shift 2, owed searches)
+- Semantic Scholar: found the speech-only scaling study (arXiv 2612.24604, 0 citations) and Aghajanyan et al. mixed-modal scaling laws (2023, 183 citations) as the nearest earlier work.
+- Money: OpenAIRE search for scaling laws returned nothing. Code: no new open scaling-law code checked.

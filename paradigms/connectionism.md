@@ -13,3 +13,6 @@ Entry rejected 24 Nov for "A100" (undefined jargon); republished as lab-2026-11-
 Scan (exa-agent low) + abstract check: Wattribution (arXiv 2611.40821) confirmed in abstract: 20 ms NVML buffer, ~34M per-layer values, 11 models, prefill ~2/3 of energy on long prompts, 4.8%/13.1%/16.9% MAPE. Entry updated. Tools: Zeus, CodeCarbon, ML.ENERGY, MLPerf Training. Not searched in depth: regional lens (rest of world) — spent on the other two. Lead: Zeus on CPU for energy per correct answer.
 ## 2026-12-18
 Trail (Wattribution cites since 12-07): none. Regional (UK/EU OpenAlex): del Rey et al. training-energy estimation from architecture (Spanish/Dutch, CSI, May); nothing new. Scan (exa-agent low). Checked abstract only: Gannet FPGA GCN training 2612.12701. Not verified: EcoCode per-process energy tool, matmul-free LM on Loihi 2 (Abreu et al., 2503.18002, older). Lead: Zeus/EcoCode on CPU for energy per correct answer.
+
+## 2026-12-18 (shift 2, owed searches)
+- Money and code: UKRI/NSF/OpenAIRE/GitHub checked for neurosymbolic work only; nothing for connectionism proper. Zenodo "theorem proving energy" gave no energy dataset (lead from shift 1, DOI 10.5281/zenodo.24530338, not re-checked).

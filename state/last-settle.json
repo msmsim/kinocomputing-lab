@@ -1,27 +1,23 @@
 {
   "date": "2026-12-18",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.54",
-    "$0.07 Exa",
-    "updated lab-2026-11-24-paradigm-symbolic-ai",
-    "updated lab-2026-11-24-paradigm-transformers-scaling",
-    "updated lab-2026-11-25-paradigm-connectionism",
-    "published lab-2026-12-18-a-checker-lets-a-small-model-pass-a-big-one",
-    "published lab-2026-12-18-speech-models-want-size-more-than-data",
+    "$0.66",
+    "$0.03 Exa",
+    "1 claim(s)",
+    "published lab-2026-12-18-assimilation-bits-claim",
+    "published lab-2026-12-18-assimilation-on-ising-machines-toy-scale",
     "held the brief for 08:45"
   ],
   "report": [
+    "- Replication of e028-assimilation-bits on seed 2: agrees (undefined undefined, was undefined).",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-11-24-paradigm-symbolic-ai is a paradigm entry of 1684 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-11-24-paradigm-transformers-scaling's title \"Scaling laws: bigger still helps, but shape and energy matter\" is 61 characters, over 60 (AGENT.md, \"Titles\").",
-    "- lab-2026-11-24-paradigm-transformers-scaling is a paradigm entry of 1747 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-11-25-paradigm-connectionism is a paradigm entry of 1896 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- Searches: arxiv 10, openalex (regional) 6, openalex-cites 3, exa-agent 3.",
-    "- Paradigms were looked at without literature beyond OpenAlex and arXiv, money, what an outsider can use (AGENT.md, \"Where to look\").",
-    "- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, money, what an outsider can use). Owed next shift."
+    "- lab-2026-12-18-assimilation-bits-claim's title \"Binary weather assimilation needs more bits as observations improve\" is 67 characters, over 60 (AGENT.md, \"Titles\").",
+    "- lab-2026-12-18-assimilation-on-ising-machines-toy-scale's title \"Quantum and optical chips have tried weather assimilation, at toy size\" is 70 characters, over 60 (AGENT.md, \"Titles\").",
+    "- Searches: openalex 4, arxiv 3, s2 2, github 2, zenodo 2, nsf 1, ukri 1, openaire 1, exa-agent 1."
   ]
 }
