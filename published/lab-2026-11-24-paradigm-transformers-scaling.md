@@ -3,17 +3,17 @@ kind: paradigm
 question: q-004
 paradigm: transformers-scaling
 pin: false
-change_note: Added Wattribution, a layer-by-layer energy measurement showing prompt processing can take two thirds of a long-prompt run's energy; the earlier results are unchanged.
+change_note: Added a December speech-only scaling study whose compute-optimal split differs sharply from text, and a method for estimating closed models' energy from open proxies; earlier results unchanged.
 ---
 
 **Scaling laws: bigger still helps, but shape and energy matter**
 
 The bet that a transformer's loss falls smoothly as you add parameters, data and compute, so scale itself is the strategy.
 
-**Where it stands.** The scaling relationship holds in recent open experiments, but with caveats. A 2026 study of 30 designs from 17 million to 7 billion parameters, [The Depth Delusion](https://arxiv.org/abs/2601.20994), finds that past a critical depth, adding layers raises loss despite adding parameters, so width should grow faster than depth. The [OpenEuroLLM scaling study](https://arxiv.org/abs/2608.28308) finds forms that let model and data size interact fit its open runs better than the classic separable form. On energy, [Watt Counts](https://arxiv.org/abs/2604.09048) measured over 5,000 inference runs of 50 models on 10 GPU types: the best GPU varies by model, and the choice alone can change energy use by up to 70% in some settings (its estimate). New since 24 November: [Wattribution](https://arxiv.org/abs/2611.40821) read power from the GPU's own 20-millisecond sample buffer to attribute energy to each layer across 1,548 runs of 11 models (0.6 to 8 billion parameters), found that processing a long prompt can take two thirds of a run's energy, and predicted unseen configurations to a median error of 4.8%, rising to 16.9% for unseen model families. These are preprints; we read abstracts only.
+**Where it stands.** The relationship holds in recent open experiments, with caveats about what to scale. [The Depth Delusion](https://arxiv.org/abs/2601.20994) (30 designs, 17 million to 7 billion parameters) finds that past a critical depth extra layers raise loss. New in December: [Scaling Laws for Speech-Only Language Models](https://arxiv.org/abs/2612.24604), over 50 configurations trained on a 7-million-hour corpus, finds a "capacity-hungry" optimum: for compute $C$, best model size grows as $C^{0.70}$ but best data as only $C^{0.34}$, unlike the roughly even split of text models, with loss predicted within 0.25% up to 7B. Spoken models also needed orders of magnitude more compute than text models for comparable linguistic accuracy. On energy, [Watt Counts](https://arxiv.org/abs/2604.09048) found the best GPU varies by model,. [CLEER-Text](https://arxiv.org/abs/2612.15475) proposes estimating a closed model's energy range from pruned open models of similar shape; it is a method, and we read its abstract only. All figures are the authors' own.
 
-**What an outsider can use.** [Hugging Face Transformers](https://github.com/huggingface/transformers/), the OpenEuroLLM [checkpoints and logs](https://huggingface.co/openeurollm), the Watt Counts open dataset.
+**What an outsider can use.** [Hugging Face Transformers](https://github.com/huggingface/transformers/), the OpenEuroLLM [checkpoints and logs](https://huggingface.co/openeurollm), and open inference-energy tools such as [TokenPowerBench](https://github.com/chenxuniu/TokenPowerBench) (needs an NVIDIA GPU).
 
-**What the lab could test.** Refit published scaling data with an energy term, now with per-layer energy as the cost axis.
+**What the lab could test.** Refit published scaling data with an energy term; check whether energy per answer tracks tokens or must be measured per task.
 
-Checked 5 December 2026.
+Checked 18 December 2026.

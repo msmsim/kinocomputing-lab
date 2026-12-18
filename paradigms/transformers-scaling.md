@@ -7,3 +7,5 @@
 ## 2026-12-05
 - Scan (exa-agent low). Checked: Wattribution arXiv 2611.40821 abstract (34M per-layer values, 11 models, 4.8%/13.1%/16.9% MAPE, prefill ~2/3). JP/KR/TW openalex: only Takemoto moral-machine scaling (Japan), weak. Not verified: PhysicsLM4 Canon layers, ArchScale, NextTransformer, "batching cuts energy two orders of magnitude".
 - Lead: refit scaling data with per-layer energy; Hatchery agent-memory cost vs model strength is a cost-scaling data point.
+## 2026-12-18
+Trail (cites of Depth Delusion since 12-05): none. Regional (UK/EU OpenAlex): Cagnetta/Ganguli/Wyart natural-language scaling theory; a roofline fine-tuning energy model; nothing since 12-05. Scan (exa-agent low). Checked abstract: speech-only scaling 2612.24604 (N*~C^0.70, D*~C^0.34, 0.25% extrapolation error). CLEER-Text 2612.15475 abstract: method only. Not verified: universal-law 2611.35517 (R^2>0.997), A30 DVFS study, Qwen4 H100 study. Outsider tools: TokenPowerBench, LLenergyMeasure, energy-bench (all need a GPU). Lead: CPU analogue of energy per answer; still needs honesty check.

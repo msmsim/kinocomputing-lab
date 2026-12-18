@@ -4,3 +4,4 @@
 {"date":"2026-12-15","note":"lab-2026-12-15-brief","file":"6d5fef5585faca14.png","kind":"art","forms":null,"composition":null,"made_with":"noisy random-walk traces drawn and blurred in numpy and Pillow"}
 {"date":"2026-12-16","note":"lab-2026-12-16-brief","file":"41b31f2e85264608.png","kind":"art","forms":null,"composition":null,"made_with":"streamlines of a computed flow field, matplotlib"}
 {"date":"2026-12-17","note":"lab-2026-12-17-brief","file":"f079fcf673926fbb.png","kind":"art","forms":null,"composition":null,"made_with":"an elementary cellular automaton (rule 110) in numpy, with a region updated at a quarter of the rate, coloured in Pillow"}
+{"date":"2026-12-18","note":"lab-2026-12-18-brief","file":"470d88a3aab72241.png","kind":"art","forms":null,"composition":null,"made_with":"Gray-Scott reaction-diffusion in numpy, feed rate swept left to right, coloured in Pillow"}

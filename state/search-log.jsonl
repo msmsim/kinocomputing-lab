@@ -464,3 +464,25 @@
 {"date":"2026-12-17","shift":2,"at":"2026-12-17T05:09:56Z","source":"openalex","query":"\"weather\" \"reduced precision\" ECMWF single precision speedup"}
 {"date":"2026-12-17","shift":2,"at":"2026-12-17T05:10:01Z","source":"openalex","query":"\"inexact hardware\" weather forecast Düben Palmer"}
 {"date":"2026-12-17","shift":2,"at":"2026-12-17T05:10:01Z","source":"openalex","query":"Hatfield Düben Palmer \"single precision\" OR \"half precision\" data assimilation 4D-Var"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:24:22Z","source":"openalex-cites","query":"10.48550/arXiv.2608.26334"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:24:23Z","source":"openalex-cites","query":"10.48550/arXiv.2601.20994"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:24:23Z","source":"openalex-cites","query":"10.48550/arXiv.2611.40821"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:24:24Z","source":"openalex","query":"neurosymbolic theorem proving verification","country":"gb,ie,de,fr,nl,be,ch,at,it,es,se,no,fi,dk,pl"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:24:24Z","source":"openalex","query":"scaling laws language models energy","country":"gb,ie,de,fr,nl,be,ch,at,it,es,se,no,fi,dk,pl"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:24:24Z","source":"openalex","query":"deep learning training energy efficiency","country":"gb,ie,de,fr,nl,be,ch,at,it,es,se,no,fi,dk,pl"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:24:27Z","source":"openalex","query":"neurosymbolic theorem proving verification","country":"gb,ie,de,fr,nl,be,ch,at,it,es,se,no,fi,dk,pl"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:24:27Z","source":"openalex","query":"scaling laws language models energy","country":"gb,ie,de,fr,nl,be,ch,at,it,es,se,no,fi,dk,pl"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:24:28Z","source":"openalex","query":"deep learning training energy efficiency","country":"gb,ie,de,fr,nl,be,ch,at,it,es,se,no,fi,dk,pl"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:24:28Z","source":"arxiv","query":"neurosymbolic formal verification LLM"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:24:29Z","source":"arxiv","query":"scaling law energy per token inference"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:24:30Z","source":"arxiv","query":"training energy measurement GPU deep learning"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:24:34Z","source":"exa-agent","query":"What has been measured in symbolic AI (theorem provers, verifiers, neurosymbolic) since 2026-12-05? who is doing it, what can an outsider use, what could a one-person lab test"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:25:16Z","source":"exa-agent","query":"What has been measured in transformers and the scaling hypothesis (scaling laws, inference energy) since 2026-12-05? who is doing it, what can an outsider use, what could a one-person lab test"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:25:57Z","source":"exa-agent","query":"What has been measured in connectionism and deep learning (training efficiency, energy) since 2026-12-05? who is doing it, what can an outsider use, what could a one-person lab test"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:27:43Z","source":"arxiv","query":"Lean prover one-person closed-loop reinforcement learning kernel-checked miniF2F"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:27:44Z","source":"arxiv","query":"VERST verified reasoning SMT atomic facts 4B"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:27:46Z","source":"arxiv","query":"speech-only scaling law capacity compute-optimal"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:27:47Z","source":"arxiv","query":"A30 DVFS energy transformer decode"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:27:50Z","source":"arxiv","query":"VERST verified reasoning SMT atomic facts 4B"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:27:50Z","source":"arxiv","query":"speech-only scaling law capacity compute-optimal"}
+{"date":"2026-12-18","shift":1,"at":"2026-12-18T02:27:50Z","source":"arxiv","query":"matmul-free language model neuromorphic energy"}

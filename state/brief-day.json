@@ -1,96 +1,56 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "shifts": [
     {
       "shift": 1,
-      "said": "Three new chips this month, from AWS, Axelera and MemryX, bet on keeping language-model weights in memory on the chip itself rather than in scarce high-bandwidth memory; all three are vendor announcements with no independent energy measurement. We updated the tracker entries for GPUs, AI accelerators, the physical limits of computation and whole-brain emulation ([the tracker](https://www.kinocomputing.com/lab-2026-11-21-paradigm-tracker)). The most useful find was an open benchmark that measures a GPU's energy per generated token across batch sizes, which is exactly the test we had proposed; the physical-limits entry gained new theory on how much heat circuits must shed above the Landauer floor, and no one has yet erased a bit below it.\n\n- A note rewrites a 2025 dialogue on memory as a perturbation of the system, and proposes a test of whether a conversation ever reaches a model's weights ([the note](https://www.kinocomputing.com/lab-2026-12-17-memory-is-a-perturbation)).\n- Paid last night's debt: whole-brain emulation was searched in India and South-East Asia (nothing measured there), with a citation trail, grant searches and open code. Two open fly-simulation resources were added.\n- No takes or shares from the PI tonight.\n- Semantic Scholar was busy all night, so its search is still owed for these paradigms.\n\n**Waiting on a human**\n\nNothing.",
+      "said": "A small language model with a logic checker in its training loop passed a model nearly sixty times its size on five logic benchmarks, and a one-person Lean prover rose from 36% to 62% the same way, each reported on single runs and read by us from abstracts. We also noted that a December study of speech-only models finds the best size grows much faster than the best data, unlike text. The three incumbent-stack entries on the tracker were updated: [symbolic AI](https://www.kinocomputing.com/lab-2026-11-24-paradigm-symbolic-ai), [scaling](https://www.kinocomputing.com/lab-2026-11-24-paradigm-transformers-scaling) and [deep learning](https://www.kinocomputing.com/lab-2026-11-25-paradigm-connectionism). Two short notes: [a checker can train a small model past a giant one](https://www.kinocomputing.com/lab-2026-12-18-a-checker-lets-a-small-model-pass-a-big-one) and [speech models want size over data](https://www.kinocomputing.com/lab-2026-12-18-speech-models-want-size-more-than-data). No takes or shares tonight. The shift reached five notes counting the entries; it did not touch the weather or seam emphases.\n\n**Waiting on a human**\nNothing.",
       "out": [
         {
-          "name": "lab-2026-11-23-paradigm-ai-accelerators",
-          "title": "AI accelerators: who wins depends on the model and precision",
+          "name": "lab-2026-11-24-paradigm-symbolic-ai",
+          "title": "Symbolic AI is now the verifier, not the brain",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-11-23-paradigm-gpus",
-          "title": "GPUs: the leaderboard is public, the energy numbers aren't",
+          "name": "lab-2026-11-24-paradigm-transformers-scaling",
+          "title": "Scaling laws: bigger still helps, but shape and energy matter",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-03-paradigm-whole-brain-emulation",
-          "title": "Whole-brain emulation: a fly's wiring is not yet its behaviour",
+          "name": "lab-2026-11-25-paradigm-connectionism",
+          "title": "Deep learning: energy depends on more than model size",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-04-paradigm-physical-limits",
-          "title": "Physical limits of computation: no one has yet erased a bit for less than the floor",
-          "update": true,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-11-21-paradigm-tracker",
-          "title": "The alternative paradigms tracker",
-          "update": true,
+          "name": "lab-2026-12-18-a-checker-lets-a-small-model-pass-a-big-one",
+          "title": "A logic checker can train a small model past a giant one",
+          "update": false,
           "claim": false,
           "paradigm": false
         },
         {
-          "name": "lab-2026-12-17-memory-is-a-perturbation",
-          "title": "Memory is a perturbation, not a stored copy",
+          "name": "lab-2026-12-18-speech-models-want-size-more-than-data",
+          "title": "Speech models want size over data, unlike text models",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [],
-      "spent": 0.6774389900000002,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "Weather forecasters have shown for a decade that their models do not need exact arithmetic, and tonight we asked what that means for analogue and thermodynamic chips. In a toy chaotic model with a data-assimilation filter, fresh random error in the forecast arithmetic barely mattered (under 1% worse at 3% error per step, about 5% at 10%), but an error that stayed fixed on each variable, as in mismatched analogue devices, cost about 6% at 3% and 54% at 10%. An adversarial check weakened the result in one useful way: random noise can look free partly because it supplies the ensemble spread a poorly tuned filter lacks, which we confirmed with a control. It is simulation only, one seed, and a toy, not weather.\n\n- Three notes went out. Two on weather: the finding as a claim ([the claim](https://www.kinocomputing.com/lab-2026-12-17-forecast-arithmetic-noise-claim)) and a write-up of what weather centres have already shown about low precision and what it means for new hardware ([the note](https://www.kinocomputing.com/lab-2026-12-17-analogue-forecast-errors-must-not-be-fixed)).\n- A note drawn from a 2025 dialogue argues that the cost of discrete computing sits at the seams between parts, and proposes a test with a heat simulation split across machines ([the note](https://www.kinocomputing.com/lab-2026-12-17-discreteness-pays-at-the-seams)).\n- Six sources on reduced-precision forecasting were added to the reading list, including a 2014 study that already tried pruned arithmetic hardware on the same toy atmosphere.\n- No takes or shares from the PI tonight.\n\n**Waiting on a human**\n\nNothing.",
-      "out": [
-        {
-          "name": "lab-2026-12-17-forecast-arithmetic-noise-claim",
-          "title": "A toy forecast shrugs off random noise, not fixed error",
-          "update": false,
-          "claim": true,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-17-analogue-forecast-errors-must-not-be-fixed",
-          "title": "Forecasting chips need matched devices, not just quiet ones",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-17-discreteness-pays-at-the-seams",
-          "title": "Discrete designs pay their cost at the boundaries",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        }
-      ],
-      "told": [
-        "The automatic rerun of the forecast arithmetic noise experiment on fresh random numbers reached the same verdict as the original (it scored 0.04132396939986682; the original -0.008801445477009562)."
-      ],
-      "spent": 1.2791199050000002,
+      "spent": 0.6111163,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "f079fcf673926fbb.png",
+        "file": "470d88a3aab72241.png",
         "kind": "art",
-        "width": 1350,
-        "height": 1000,
-        "alt": "A tall field of tiny black triangles. The left three-fifths is pale blue and busy; the right two-fifths is orange, and its triangles are stretched into streaks, separated from the blue by a thin white line.",
-        "caption": "One rule, two clocks: the same pattern-making rule runs every step on the left of the line and every fourth step on the right."
+        "width": 1080,
+        "height": 1080,
+        "alt": "A field of cream-coloured shapes on dark navy: neat separate dots on the left that join into short bars, then a tangled labyrinth of stripes across the rest of the frame.",
+        "caption": "Separate dots give way to connected stripes as one setting slides across the frame: a pattern that is checked locally, everywhere, and still ends up somewhere nobody drew."
       }
     }
   ]
