@@ -1,0 +1,44 @@
+{
+ "metric": "max |sim/kramers - 1| for barrier/noise in 4..7",
+ "value": 0.10699999999999998,
+ "seed": 1,
+ "killed": false,
+ "low_barrier_ratio": 1.126,
+ "rows": [
+  {
+   "barrier_over_noise": 2,
+   "kramers": 32.83,
+   "simulated": 36.95,
+   "escapes": 2990,
+   "ratio_sim_over_kramers": 1.126
+  },
+  {
+   "barrier_over_noise": 4,
+   "kramers": 242.57,
+   "simulated": 265.28,
+   "escapes": 2988,
+   "ratio_sim_over_kramers": 1.094
+  },
+  {
+   "barrier_over_noise": 5,
+   "kramers": 659.38,
+   "simulated": 696.23,
+   "escapes": 2988,
+   "ratio_sim_over_kramers": 1.056
+  },
+  {
+   "barrier_over_noise": 6,
+   "kramers": 1792.39,
+   "simulated": 1983.67,
+   "escapes": 1495,
+   "ratio_sim_over_kramers": 1.107
+  },
+  {
+   "barrier_over_noise": 7,
+   "kramers": 4872.21,
+   "simulated": 5247.37,
+   "escapes": 1492,
+   "ratio_sim_over_kramers": 1.077
+  }
+ ]
+}

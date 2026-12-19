@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "file": "lab-2026-12-19-how-high-a-barrier-makes-a-bit-claim.md",
+    "date": "2026-12-19",
+    "why": "is a claim of 1001 characters; a claim is at most 1000"
+  },
+  {
+    "file": "lab-2026-12-19-how-high-a-barrier-makes-a-bit.md",
+    "date": "2026-12-19",
+    "why": "quotes lab-2026-12-19-how-high-a-barrier-makes-a-bit-claim, which isn't a note on kinocomputing"
+  }
+]

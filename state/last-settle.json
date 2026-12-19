@@ -1,23 +1,19 @@
 {
   "date": "2026-12-19",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.52",
-    "updated lab-2026-11-25-paradigm-analog-in-memory",
-    "updated lab-2026-11-25-paradigm-photonic",
-    "updated lab-2026-11-26-paradigm-reversible",
-    "published lab-2026-12-19-a-mind-needs-a-world-that-pushes-back",
-    "published lab-2026-12-19-ai-models-raised-in-company",
+    "$0.85",
+    "1 claim(s)",
     "held the brief for 08:45"
   ],
   "report": [
+    "- Replication of e029-barrier-makes-a-bit on seed 2: agrees (max |sim/kramers - 1| for barrier/noise in 4..7 0.1080000000000001, was 0.10699999999999998).",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-11-25-paradigm-analog-in-memory is a paradigm entry of 1882 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-11-25-paradigm-photonic is a paradigm entry of 1848 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-11-26-paradigm-reversible is a paradigm entry of 1744 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- Searches: s2 6, github 4, openalex-cites 3, openalex (regional) 3, nsf 3, ukri 1, zenodo 1, openaire 1."
+    "- Not published: lab-2026-12-19-how-high-a-barrier-makes-a-bit-claim is a claim of 1001 characters; a claim is at most 1000.",
+    "- Not published: lab-2026-12-19-how-high-a-barrier-makes-a-bit quotes lab-2026-12-19-how-high-a-barrier-makes-a-bit-claim, which isn't a note on kinocomputing."
   ]
 }
