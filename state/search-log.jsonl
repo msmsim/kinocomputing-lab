@@ -503,3 +503,25 @@
 {"date":"2026-12-18","shift":2,"at":"2026-12-18T05:10:32Z","source":"openalex","query":"\"data assimilation\" \"quantum annealing\" Lorenz-96 4D-Var"}
 {"date":"2026-12-18","shift":2,"at":"2026-12-18T05:10:33Z","source":"arxiv","query":"\"quantum annealing\" \"data assimilation\" 4D-Var"}
 {"date":"2026-12-18","shift":2,"at":"2026-12-18T05:10:33Z","source":"openalex","query":"\"coherent Ising machine\" data assimilation"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:24:23Z","source":"openalex-cites","query":"10.48550/arXiv.2611.32223"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:24:23Z","source":"openalex-cites","query":"10.1515/nanoph-2024-0593"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:24:23Z","source":"openalex-cites","query":"10.48550/arXiv.2609.19999"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:24:24Z","source":"openalex","query":"\"analog in-memory\" computing","country":"cn,hk,mo"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:24:24Z","source":"openalex","query":"photonic computing chip","country":"cn,hk,mo"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:24:24Z","source":"openalex","query":"reversible adiabatic computing","country":"cn,hk,mo"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:24:27Z","source":"s2","query":"analog in-memory computing 2026"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:24:46Z","source":"github","query":"analog in-memory computing simulator"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:24:47Z","source":"nsf","query":"photonic computing"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:24:47Z","source":"ukri","query":"reversible computing"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:24:47Z","source":"s2","query":"photonic neural network energy measured"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:25:06Z","source":"s2","query":"adiabatic reversible logic energy"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:25:25Z","source":"zenodo","query":"reversible computing"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:25:26Z","source":"s2","query":"neurosymbolic verifier LLM"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:25:44Z","source":"nsf","query":"neurosymbolic"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:25:45Z","source":"github","query":"neurosymbolic"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:25:45Z","source":"s2","query":"scaling laws inference compute"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:26:04Z","source":"openaire","query":"foundation model scaling"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:26:04Z","source":"github","query":"scaling laws"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:26:05Z","source":"s2","query":"connectionism neural network cognition"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:26:23Z","source":"nsf","query":"connectionist"}
+{"date":"2026-12-19","shift":1,"at":"2026-12-19T02:26:24Z","source":"github","query":"connectionist"}

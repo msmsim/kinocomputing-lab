@@ -41,13 +41,13 @@
       "id": "analog-in-memory",
       "name": "Analog in-memory computing",
       "group": "Let physics compute",
-      "last_checked": "2026-12-07"
+      "last_checked": "2026-12-19"
     },
     {
       "id": "photonic",
       "name": "Photonic / optical computing",
       "group": "Let physics compute",
-      "last_checked": "2026-12-07"
+      "last_checked": "2026-12-19"
     },
     {
       "id": "thermodynamic",
@@ -59,7 +59,7 @@
       "id": "reversible",
       "name": "Reversible / adiabatic computing",
       "group": "Let physics compute",
-      "last_checked": "2026-12-08"
+      "last_checked": "2026-12-19"
     },
     {
       "id": "quantum",

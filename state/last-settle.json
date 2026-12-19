@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-18",
-  "shift": 2,
+  "date": "2026-12-19",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$0.66",
-    "$0.03 Exa",
-    "1 claim(s)",
-    "published lab-2026-12-18-assimilation-bits-claim",
-    "published lab-2026-12-18-assimilation-on-ising-machines-toy-scale",
+    "$0.52",
+    "updated lab-2026-11-25-paradigm-analog-in-memory",
+    "updated lab-2026-11-25-paradigm-photonic",
+    "updated lab-2026-11-26-paradigm-reversible",
+    "published lab-2026-12-19-a-mind-needs-a-world-that-pushes-back",
+    "published lab-2026-12-19-ai-models-raised-in-company",
     "held the brief for 08:45"
   ],
   "report": [
-    "- Replication of e028-assimilation-bits on seed 2: agrees (undefined undefined, was undefined).",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-12-18-assimilation-bits-claim's title \"Binary weather assimilation needs more bits as observations improve\" is 67 characters, over 60 (AGENT.md, \"Titles\").",
-    "- lab-2026-12-18-assimilation-on-ising-machines-toy-scale's title \"Quantum and optical chips have tried weather assimilation, at toy size\" is 70 characters, over 60 (AGENT.md, \"Titles\").",
-    "- Searches: openalex 4, arxiv 3, s2 2, github 2, zenodo 2, nsf 1, ukri 1, openaire 1, exa-agent 1."
+    "- lab-2026-11-25-paradigm-analog-in-memory is a paradigm entry of 1882 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-11-25-paradigm-photonic is a paradigm entry of 1848 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-11-26-paradigm-reversible is a paradigm entry of 1744 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- Searches: s2 6, github 4, openalex-cites 3, openalex (regional) 3, nsf 3, ukri 1, zenodo 1, openaire 1."
   ]
 }
