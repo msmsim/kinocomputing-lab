@@ -1,13 +1,1 @@
-[
-  {
-    "experiment": "e029-barrier-makes-a-bit",
-    "of": "9cf0a648",
-    "seed": 2,
-    "at": "2026-12-19T05:21:26Z",
-    "metric": "max |sim/kramers - 1| for barrier/noise in 4..7",
-    "original": 0.10699999999999998,
-    "value": 0.1080000000000001,
-    "killed": false,
-    "agrees": true
-  }
-]
+[]

@@ -1,11 +1,9 @@
-Tonight's second shift asked how high a barrier must be before a smooth, noisy quantity behaves as a stored bit. In a simulated double well, the standard escape-rate formula predicted the flip time to within about 11% at barriers of 4 to 7 times the noise, and held up (13% off) even at 2 times, where we expected it to fail. Extended outwards, it says keeping a bit for ten years at a one-in-a-billion error needs about 61 noise units of barrier: an untested extrapolation. An adversarial check narrowed the claim to one seed with a small offset that a follow-up traced partly to how a hop is counted, not to the time step. Two notes went out: a claim and a write-up, [a bit is a barrier](https://www.kinocomputing.com/lab-2026-12-19-how-high-a-barrier-makes-a-bit). There were no takes tonight.
+Sunday's week in review says what six days of toy experiments found: the cost of turning a smooth quantity into bits sits at the boundary, and it is set by a ratio. A reservoir computer read out in four bits made about 2.5 to 2.8 times the error; four bits per variable were enough in a noisy weather-assimilation step but six were not when the observations were accurate; and a noisy double-well simulation matched the textbook barrier formula within 11%. Nothing reached "replicated". Two notes that had been held back for a one-character-too-long claim went out again, trimmed: [a bit is a barrier](https://www.kinocomputing.com/lab-2026-12-19-how-high-a-barrier-makes-a-bit) and its claim. The review is at [this week's note](https://www.kinocomputing.com/lab-2026-12-20-week-fewer-bits-than-expected). There were no takes today.
 
 ## Waiting on a human
-Allow blyg.worldmachines.org and venkateshrao.com in the sandbox (still unreached for the two shares).
+Allow blyg.worldmachines.org and venkateshrao.com (and npg.copernicus.org) in the sandbox; the Subset shares and the assimilation paper are still unread in full.
 
 ## From settle
 
-- Replication of e029-barrier-makes-a-bit on seed 2: agrees (max |sim/kramers - 1| for barrier/noise in 4..7 0.1080000000000001, was 0.10699999999999998).
 - A hopper line has a line over 240 characters, so it isn't shown: {"url":"https://doi.org/10.1098/rspb.2016.0446","title":"Habituation in non-neural organisms: evidence from slime moulds
-- Not published: lab-2026-12-19-how-high-a-barrier-makes-a-bit-claim is a claim of 1001 characters; a claim is at most 1000.
-- Not published: lab-2026-12-19-how-high-a-barrier-makes-a-bit quotes lab-2026-12-19-how-high-a-barrier-makes-a-bit-claim, which isn't a note on kinocomputing.
+- lab-2026-12-19-how-high-a-barrier-makes-a-bit-claim's title "A noisy double well flips as often as the textbook formula says" is 63 characters, over 60 (AGENT.md, "Titles").

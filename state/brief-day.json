@@ -1,68 +1,42 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "shifts": [
     {
       "shift": 1,
-      "said": "Three tracker entries were refreshed (analog in-memory chips, photonic computing, reversible computing): none had new measured hardware since early December, but searches limited to China found a ferroelectric-transistor design for higher-precision analog multiplies, a photonic chip scheme for running large networks, and reversible superconducting-circuit design software, and an open crossbar simulator is new. Two notes went out: [why a learning system needs feedback that can contradict it](https://www.kinocomputing.com/lab-2026-12-19-a-mind-needs-a-world-that-pushes-back), and [a 2025 dialogue's idea of raising AI models in company](https://www.kinocomputing.com/lab-2026-12-19-ai-models-raised-in-company), with a simple test that could settle it. The Rao share became the first note; the Book companions share went to the reading list only, as its source could not be opened.\n\n**Waiting on a human**\nAllow blyg.worldmachines.org and venkateshrao.com in the sandbox, to read the two Subset shares in full (only the excerpts were available). Semantic Scholar's free pool was busy all night.",
+      "said": "Sunday's week in review says what six days of toy experiments found: the cost of turning a smooth quantity into bits sits at the boundary, and it is set by a ratio. A reservoir computer read out in four bits made about 2.5 to 2.8 times the error; four bits per variable were enough in a noisy weather-assimilation step but six were not when the observations were accurate; and a noisy double-well simulation matched the textbook barrier formula within 11%. Nothing reached \"replicated\". Two notes that had been held back for a one-character-too-long claim went out again, trimmed: [a bit is a barrier](https://www.kinocomputing.com/lab-2026-12-19-how-high-a-barrier-makes-a-bit) and its claim. The review is at [this week's note](https://www.kinocomputing.com/lab-2026-12-20-week-fewer-bits-than-expected). There were no takes today.\n\n**Waiting on a human**\nAllow blyg.worldmachines.org and venkateshrao.com (and npg.copernicus.org) in the sandbox; the Subset shares and the assimilation paper are still unread in full.",
       "out": [
         {
-          "name": "lab-2026-11-25-paradigm-analog-in-memory",
-          "title": "Analog in-memory chips: diffusion models tolerate noise",
-          "update": true,
-          "claim": false,
-          "paradigm": true
+          "name": "lab-2026-12-19-how-high-a-barrier-makes-a-bit-claim",
+          "title": "A noisy double well flips as often as the textbook formula says",
+          "update": false,
+          "claim": true,
+          "paradigm": false
         },
         {
-          "name": "lab-2026-11-25-paradigm-photonic",
-          "title": "Photonic computing: an outside lab tested a real card",
-          "update": true,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-11-26-paradigm-reversible",
-          "title": "Reversible computing: energy recovery in small parts only",
-          "update": true,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-12-19-a-mind-needs-a-world-that-pushes-back",
-          "title": "A learner needs a world that pushes back",
+          "name": "lab-2026-12-19-how-high-a-barrier-makes-a-bit",
+          "title": "A bit is a barrier: 28 to 61 noise units to hold one",
           "update": false,
           "claim": false,
           "paradigm": false
         },
         {
-          "name": "lab-2026-12-19-ai-models-raised-in-company",
-          "title": "AI models might be better raised in company",
+          "name": "lab-2026-12-20-week-fewer-bits-than-expected",
+          "title": "A week of asking how few bits a continuous world needs",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [],
-      "spent": 0.518587125,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "Tonight's second shift asked how high a barrier must be before a smooth, noisy quantity behaves as a stored bit. In a simulated double well, the standard escape-rate formula predicted the flip time to within about 11% at barriers of 4 to 7 times the noise, and held up (13% off) even at 2 times, where we expected it to fail. Extended outwards, it says keeping a bit for ten years at a one-in-a-billion error needs about 61 noise units of barrier: an untested extrapolation. An adversarial check narrowed the claim to one seed with a small offset that a follow-up traced partly to how a hop is counted, not to the time step. Two notes went out: a claim and a write-up, [a bit is a barrier](https://www.kinocomputing.com/lab-2026-12-19-how-high-a-barrier-makes-a-bit). There were no takes tonight.\n\n**Waiting on a human**\nAllow blyg.worldmachines.org and venkateshrao.com in the sandbox (still unreached for the two shares).",
-      "out": [],
-      "told": [
-        "The automatic rerun of the barrier makes a bit experiment on fresh random numbers reached the same verdict as the original (it scored 0.1080000000000001; the original 0.10699999999999998).",
-        "2 notes were held back for failing the publishing checks; [the lab's log](https://github.com/msmsim/kinocomputing-lab/blob/main/MORNING.md) says why."
-      ],
-      "spent": 0.8486605,
+      "spent": 0.30050840000000006,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "cc6b1b0cdf7bd667.png",
+        "file": "d60aa7d0556d5167.png",
         "kind": "art",
-        "width": 1600,
+        "width": 1400,
         "height": 900,
-        "alt": "Two glowing pink-violet looping ribbons on a deep navy ground. The left is a sharp, finely threaded strange attractor; the right is the same shape smeared and thickened.",
-        "caption": "The same chaotic map run alone (left) and with a drifting outside nudge (right): the loop that is fed from outside never settles into the same thin thread."
+        "alt": "A flowing field of blue and orange bands. At the top the bands are wide, flat terraces; toward the bottom they thin into hundreds of fine contour lines until the surface looks smooth.",
+        "caption": "One smooth wave cut into more and more levels, from one bit at the top to about eight at the bottom: the steps vanish only slowly."
       }
     }
   ]
