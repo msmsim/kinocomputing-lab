@@ -175,3 +175,11 @@
 {"date":"2026-12-19","shift":2,"id":"maths","outcome":"kept","detail":"5 of 28 with maths"}
 {"date":"2026-12-19","shift":2,"id":"paradigm-review","outcome":"kept","detail":"done for 2026-12"}
 {"date":"2026-12-19","shift":2,"id":"visibility-check","outcome":"kept","detail":"done for 2026-12"}
+{"date":"2026-12-20","shift":2,"id":"rotation","outcome":"kept","detail":"32 of 32 within 14 days"}
+{"date":"2026-12-20","shift":2,"id":"emphases","outcome":"kept","detail":"weather-forecasting-regimes 5, descendability 5, discrete-continuous-seam 7"}
+{"date":"2026-12-20","shift":2,"id":"daily-floor","outcome":"kept","detail":"4 of 2"}
+{"date":"2026-12-20","shift":2,"id":"images","outcome":"missed","detail":"8 of 17 with an image","owed":"Images: tonight's notebooks, experiments and analyses each with a figure or a plate (AGENT.md, \"Images\"): a chart of the numbers, a diagram of the mechanism, a plate for the idea. This week's without one, any of which can take one in an update (`change_note:`): lab-2026-12-20-roundtable-should-ai-learn-from-chats, lab-2026-12-20-week-fewer-bits-than-expected, lab-2026-12-19-a-mind-needs-a-world-that-pushes-back, lab-2026-12-19-ai-models-raised-in-company, lab-2026-12-18-a-checker-lets-a-small-model-pass-a-big-one, lab-2026-12-18-speech-models-want-size-more-than-data, lab-2026-12-17-discreteness-pays-at-the-seams, lab-2026-12-17-memory-is-a-perturbation and 1 more."}
+{"date":"2026-12-20","shift":2,"id":"figures","outcome":"kept","detail":"8 of 17 with a chart, table or diagram"}
+{"date":"2026-12-20","shift":2,"id":"maths","outcome":"kept","detail":"7 of 28 with maths"}
+{"date":"2026-12-20","shift":2,"id":"paradigm-review","outcome":"kept","detail":"done for 2026-12"}
+{"date":"2026-12-20","shift":2,"id":"visibility-check","outcome":"kept","detail":"done for 2026-12"}

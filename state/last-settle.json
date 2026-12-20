@@ -1,18 +1,18 @@
 {
   "date": "2026-12-20",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.30",
-    "published lab-2026-12-19-how-high-a-barrier-makes-a-bit-claim",
-    "published lab-2026-12-19-how-high-a-barrier-makes-a-bit",
-    "published lab-2026-12-20-week-fewer-bits-than-expected",
+    "$1.46",
+    "published lab-2026-12-20-roundtable-should-ai-learn-from-chats",
     "held the brief for 10:45"
   ],
   "report": [
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-12-19-how-high-a-barrier-makes-a-bit-claim's title \"A noisy double well flips as often as the textbook formula says\" is 63 characters, over 60 (AGENT.md, \"Titles\")."
+    "- lab-2026-12-20-roundtable-should-ai-learn-from-chats's title \"Is retraining every few months real learning for AI?\" is a question: if the note has an answer, the title should say it (AGENT.md, \"Titles\").",
+    "- Promise missed: at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate (8 of 17 with an image). Owed next shift."
   ]
 }

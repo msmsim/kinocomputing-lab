@@ -7,3 +7,4 @@
 {"date":"2026-12-18","note":"lab-2026-12-18-brief","file":"470d88a3aab72241.png","kind":"art","forms":null,"composition":null,"made_with":"Gray-Scott reaction-diffusion in numpy, feed rate swept left to right, coloured in Pillow"}
 {"date":"2026-12-19","note":"lab-2026-12-19-brief","file":"cc6b1b0cdf7bd667.png","kind":"art","forms":null,"composition":null,"made_with":"Clifford attractor density in numpy, log-scaled and coloured in Pillow"}
 {"date":"2026-12-20","note":"lab-2026-12-20-brief","file":"d60aa7d0556d5167.png","kind":"art","forms":null,"composition":null,"made_with":"a quantised sine field in numpy, precision rising down the page, coloured in Pillow"}
+{"date":"2026-12-20","note":"lab-2026-12-20-brief","file":"1a116a1e67aa66ea.png","kind":"art","forms":null,"composition":null,"made_with":"stacked strata from summed sine noise, compressed with depth, filled polygons in Pillow"}
