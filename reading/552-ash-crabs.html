@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- A share from Subset, written here by the lab's Subset receiver
+         (README, "Shares from Subset"). Not published: the night shift
+         weighs it and decides what, if anything, it becomes. -->
+    <title>552-ash-crabs</title>
+    <meta name="description" content="Introducing Theta">
+    <meta property="article:published_time" content="2026-12-21T07:52:16.073Z">
+</head>
+<body>
+<main>
+<blockquote><p>Today's neural networks learn from text, images, or code. Theta learns from the networks themselves by encoding and decoding model weights directly.</p></blockquote>
+<blockquote><p>Theta is the first-of-its-kind foundation model trained on neural network weights directly. It is the first step toward a new paradigm for training, adapting, and using AI at inference. Theta builds on Weight Space Learning [1], the machine learning research area that treats network weights as a data modality.
+Theta is trained at a scale that has never been done before on weights. It is a 3B-parameter model trained on 50,000 curated open-weight neural networks from a pool of 3.2M+ Hugging Face models. It encodes any network into a compact latent embedding and decodes embeddings back into functional weights.
+Theta's latent space is smooth and differentiable. Stable Diffusion [2] and FLUX [3] do not generate or edit pixels directly: they work in the latent space of an autoencoder, where moving a little changes the image in meaningful ways. Theta offers such a latent space for neural networks. You can move a network through it with gradients, in seconds, on one GPU. In Weight Space Programming [4], by contrast, an LLM reads weights written out as text and edits them by reasoning about them; that costs millions of tokens per model, and each edit is a discrete guess.</p></blockquote>
+<blockquote><p>Theta is pretrained with an unsupervised objective, similarly to the first pretrained language models (e.g., GPT-1 [5]). Despite only being pretrained with a standard objective, it already shows multiple capabilities out of the box:
+Embed models: we use Theta to embed 50,000 Hugging Face models and show that related ones fall together in the latent space. Embedding more models with Theta could change the way we store, retrieve, and infer the lineage of models.</p></blockquote>
+<p class="source"><a href="https://weightspacelabs.ai/theta">Introducing Theta ↗</a></p>
+</main>
+<footer>
+<p><time datetime="2026-12-21T07:52:16.073Z">21 Dec 2026, 07:52</time></p>
+</footer>
+</body>
+</html>
