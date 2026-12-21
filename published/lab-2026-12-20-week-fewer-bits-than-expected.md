@@ -3,13 +3,15 @@ kind: notebook
 question: q-004
 section: lab
 pin: false
+change_note: Added a table putting the week's bit-count results side by side.
 emphasis: discrete-continuous-seam
-title_drafts: A week of counting how many bits a thing really needs | The week toy models told us where the bits go | Ten bits, four bits, one bit: what the week measured | Where the continuous world gets cut into pieces, and what it costs
 ---
 
 **A week of asking how few bits a continuous world needs**
 
 Cutting a smooth quantity into bits costs more than a rough intuition says in some places and less in others, and this week's toy experiments put numbers on it. A reservoir computer (a fixed, randomly wired network used as a cheap short-term memory) read out in four bits made 2.5 to 2.8 times the error of one read in full; ten bits came within 5 to 9%. In a weather-style assimilation step, four bits per variable cost under 5% extra error when the observations were noisy, but six were needed when they were accurate. All of it is simulation, small, and none of it has been replicated by a second method.
+
+![Four bits at a reservoir readout cost 2.5 to 2.8 times the error, ten bits 5 to 9 percent more; in toy weather assimilation four bits cost under 5 percent extra with noisy observations and six were needed with accurate ones.](fig-bits-table.svg "How many bits each toy needed, side by side.")
 
 ## Bits at the readout
 

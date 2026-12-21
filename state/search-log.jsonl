@@ -525,3 +525,12 @@
 {"date":"2026-12-19","shift":1,"at":"2026-12-19T02:26:05Z","source":"s2","query":"connectionism neural network cognition"}
 {"date":"2026-12-19","shift":1,"at":"2026-12-19T02:26:23Z","source":"nsf","query":"connectionist"}
 {"date":"2026-12-19","shift":1,"at":"2026-12-19T02:26:24Z","source":"github","query":"connectionist"}
+{"date":"2026-12-21","shift":1,"at":"2026-12-21T02:24:32Z","source":"openalex-cites","query":"10.48550/arXiv.2611.40935"}
+{"date":"2026-12-21","shift":1,"at":"2026-12-21T02:24:32Z","source":"openalex-cites","query":"10.48550/arXiv.2609.07907"}
+{"date":"2026-12-21","shift":1,"at":"2026-12-21T02:24:33Z","source":"openalex-cites","query":"10.48550/arXiv.2601.02617"}
+{"date":"2026-12-21","shift":1,"at":"2026-12-21T02:24:33Z","source":"openalex","query":"\"quantum error correction\"","country":"in,sg,my,th,vn,id,ph"}
+{"date":"2026-12-21","shift":1,"at":"2026-12-21T02:24:33Z","source":"openalex","query":"\"probabilistic computing\" OR \"thermodynamic computing\"","country":"in,sg,my,th,vn,id,ph"}
+{"date":"2026-12-21","shift":1,"at":"2026-12-21T02:24:34Z","source":"openalex","query":"\"reservoir computing\"","country":"in,sg,my,th,vn,id,ph"}
+{"date":"2026-12-21","shift":1,"at":"2026-12-21T02:24:38Z","source":"exa-agent","query":"What has been measured in quantum computing (error correction, logical qubits) since 2026-12-08, who is doing it, what can an outsider use, and what could a one-person lab test?"}
+{"date":"2026-12-21","shift":1,"at":"2026-12-21T02:25:08Z","source":"exa-agent","query":"What has been measured in thermodynamic and probabilistic computing (p-bits, Extropic, Normal Computing) since 2026-12-09, who is doing it, what can an outsider use, and what could a one-person lab test?"}
+{"date":"2026-12-21","shift":1,"at":"2026-12-21T02:25:29Z","source":"exa-agent","query":"What has been measured in physical reservoir computing since 2026-12-09, who is doing it, what can an outsider use, and what could a one-person lab test?"}

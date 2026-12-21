@@ -1,18 +1,26 @@
 {
-  "date": "2026-12-20",
-  "shift": 2,
+  "date": "2026-12-21",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$1.46",
-    "published lab-2026-12-20-roundtable-should-ai-learn-from-chats",
-    "held the brief for 10:45"
+    "$0.42",
+    "$0.07 Exa",
+    "updated lab-2026-11-26-paradigm-quantum",
+    "updated lab-2026-11-26-paradigm-thermodynamic",
+    "updated lab-2026-11-27-paradigm-physical-reservoir",
+    "updated lab-2026-12-20-week-fewer-bits-than-expected",
+    "held the brief for 08:45"
   ],
   "report": [
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-12-20-roundtable-should-ai-learn-from-chats's title \"Is retraining every few months real learning for AI?\" is a question: if the note has an answer, the title should say it (AGENT.md, \"Titles\").",
-    "- Promise missed: at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate (8 of 17 with an image). Owed next shift."
+    "- lab-2026-11-26-paradigm-quantum is a paradigm entry of 1884 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-11-26-paradigm-thermodynamic is a paradigm entry of 1713 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-11-27-paradigm-physical-reservoir's title \"Physical reservoir computing: tiny energy figures, thin comparisons\" is 67 characters, over 60 (AGENT.md, \"Titles\").",
+    "- lab-2026-11-27-paradigm-physical-reservoir is a paradigm entry of 1734 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- Searches: openalex-cites 3, openalex (regional) 3, exa-agent 3.",
+    "- Paradigms were looked at without literature beyond OpenAlex and arXiv, money, what an outsider can use (AGENT.md, \"Where to look\").",
+    "- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, money, what an outsider can use). Owed next shift."
   ]
 }

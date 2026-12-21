@@ -8,3 +8,4 @@
 {"date":"2026-12-19","note":"lab-2026-12-19-brief","file":"cc6b1b0cdf7bd667.png","kind":"art","forms":null,"composition":null,"made_with":"Clifford attractor density in numpy, log-scaled and coloured in Pillow"}
 {"date":"2026-12-20","note":"lab-2026-12-20-brief","file":"d60aa7d0556d5167.png","kind":"art","forms":null,"composition":null,"made_with":"a quantised sine field in numpy, precision rising down the page, coloured in Pillow"}
 {"date":"2026-12-20","note":"lab-2026-12-20-brief","file":"1a116a1e67aa66ea.png","kind":"art","forms":null,"composition":null,"made_with":"stacked strata from summed sine noise, compressed with depth, filled polygons in Pillow"}
+{"date":"2026-12-21","note":"lab-2026-12-21-brief","file":"3c77e6e880a4ca49.png","kind":"art","forms":null,"composition":null,"made_with":"Metropolis sampling of a 2D Ising model in numpy, temperature swept across the page, coloured in Pillow"}

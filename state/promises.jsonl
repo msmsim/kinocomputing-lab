@@ -183,3 +183,5 @@
 {"date":"2026-12-20","shift":2,"id":"maths","outcome":"kept","detail":"7 of 28 with maths"}
 {"date":"2026-12-20","shift":2,"id":"paradigm-review","outcome":"kept","detail":"done for 2026-12"}
 {"date":"2026-12-20","shift":2,"id":"visibility-check","outcome":"kept","detail":"done for 2026-12"}
+{"date":"2026-12-21","shift":1,"id":"regional-lens","outcome":"kept","detail":"3 regional searches (India and South-East Asia) for 3 paradigms looked at"}
+{"date":"2026-12-21","shift":1,"id":"kinds-of-search","outcome":"missed","detail":"skipped literature beyond OpenAlex and arXiv, money, what an outsider can use","owed":"Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; money; what an outsider can use) for quantum, thermodynamic, physical-reservoir (AGENT.md, \"Where to look\")."}
