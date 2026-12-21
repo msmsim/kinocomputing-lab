@@ -1,5 +1,6 @@
 ---
 kind: notebook
+change_note: Added a table of the reported scores; no change to the findings.
 question: q-004
 emphasis: descendability
 title_drafts: Symbolic checking rewards a 4B model past a 235B one | A logic checker is a teacher that cannot be bluffed | Formal checks as the training signal | What a proof checker does to the model underneath
@@ -8,6 +9,8 @@ title_drafts: Symbolic checking rewards a 4B model past a 235B one | A logic che
 **A logic checker can train a small model past a giant one**
 
 A 4-billion-parameter language model, trained with a logic solver checking each step of its reasoning, scored 86.5% on five logic benchmarks, ahead of a model nearly sixty times its size at 84.2%. The result, reported in December, is a small one, but it shows something general: when a cheap exact check sits at the top of a learning loop, it can reshape the layers below.
+
+![A table of logic scores: a 4B model 75.2% before and 86.5% with the checker, a 235B-class model 84.2%, frontier models 86.8 to 87.8%.](fig-scores.svg "The small model with a checker passes the giant and nears the frontier.")
 
 The method, [VERST](https://arxiv.org/abs/2612.10679), has the model write each reasoning step as atomic facts and explicit inferences, in a format an SMT solver (a program that decides whether logical formulas hold) can verify. Training then rewards steps that verify, not only final answers that happen to be right. The model began at 75.2% and ended at 86.5%, close to two frontier models (86.8% and 87.8%). These are the authors' figures from the abstract; we have not rerun them, and logic benchmarks are a narrow arena.
 

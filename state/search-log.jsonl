@@ -534,3 +534,13 @@
 {"date":"2026-12-21","shift":1,"at":"2026-12-21T02:24:38Z","source":"exa-agent","query":"What has been measured in quantum computing (error correction, logical qubits) since 2026-12-08, who is doing it, what can an outsider use, and what could a one-person lab test?"}
 {"date":"2026-12-21","shift":1,"at":"2026-12-21T02:25:08Z","source":"exa-agent","query":"What has been measured in thermodynamic and probabilistic computing (p-bits, Extropic, Normal Computing) since 2026-12-09, who is doing it, what can an outsider use, and what could a one-person lab test?"}
 {"date":"2026-12-21","shift":1,"at":"2026-12-21T02:25:29Z","source":"exa-agent","query":"What has been measured in physical reservoir computing since 2026-12-09, who is doing it, what can an outsider use, and what could a one-person lab test?"}
+{"date":"2026-12-21","shift":2,"at":"2026-12-21T05:08:14Z","source":"nsf","query":"quantum error correction decoder"}
+{"date":"2026-12-21","shift":2,"at":"2026-12-21T05:08:15Z","source":"github","query":"thermodynamic computing simulator"}
+{"date":"2026-12-21","shift":2,"at":"2026-12-21T05:08:15Z","source":"zenodo","query":"physical reservoir computing dataset"}
+{"date":"2026-12-21","shift":2,"at":"2026-12-21T05:08:17Z","source":"s2","query":"physical reservoir computing energy"}
+{"date":"2026-12-21","shift":2,"at":"2026-12-21T05:08:21Z","source":"ukri","query":"thermodynamic computing"}
+{"date":"2026-12-21","shift":2,"at":"2026-12-21T05:08:25Z","source":"openaire","query":"thermodynamic computing probabilistic bits"}
+{"date":"2026-12-21","shift":2,"at":"2026-12-21T05:08:26Z","source":"github","query":"thrml probabilistic computing"}
+{"date":"2026-12-21","shift":2,"at":"2026-12-21T05:08:26Z","source":"nsf","query":"thermodynamic computing"}
+{"date":"2026-12-21","shift":2,"at":"2026-12-21T05:08:26Z","source":"github","query":"quantum error correction decoder"}
+{"date":"2026-12-21","shift":2,"at":"2026-12-21T05:08:32Z","source":"arxiv","query":"weather forecasting"}

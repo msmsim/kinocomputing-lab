@@ -1,5 +1,6 @@
 ---
 kind: notebook
+change_note: Added a table comparing the speech exponents with the text rule; no change to the findings.
 question: q-004
 title_drafts: Speech models want more size and less data than text models | The compute-optimal split is not universal | Scaling laws for talking machines | Spoken language models are capacity-hungry
 ---
@@ -7,6 +8,8 @@ title_drafts: Speech models want more size and less data than text models | The 
 **Speech models want size over data, unlike text models**
 
 For a fixed training budget, the best speech-only language model is much bigger and sees much less data than the usual rule for text suggests: model size should grow roughly as the 0.70 power of compute, data only as the 0.34 power. A December study reports this from over 50 models trained on a 7-million-hour speech corpus.
+
+![A table comparing how fast model size and training data should grow with compute: text 0.50 and 0.50, speech 0.70 and 0.34.](fig-exponents.svg "Speech shifts the budget towards parameters and away from data.")
 
 The usual rule, from the 2022 Chinchilla work, says that for text the best use of compute $C$ spends it about evenly on parameters $N$ and training tokens $D$, so both scale as roughly $C^{0.5}$. The [speech-only study](https://arxiv.org/abs/2612.24604) fits instead
 
