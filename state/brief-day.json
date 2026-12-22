@@ -12,6 +12,19 @@
       "spent": 0,
       "model": "Claude Sonnet 5.5",
       "picture": null
+    },
+    {
+      "shift": 2,
+      "said": "",
+      "out": [],
+      "told": [
+        "The researcher's session ended in an error.",
+        "Not answered tonight, and offered again tomorrow: [github.com/msmsim/kinocomputing-lab/blob/main/reading/552-ash-crabs.html](https://github.com/msmsim/kinocomputing-lab/blob/main/reading/552-ash-crabs.html).",
+        "Nothing was published today, short of the lab's daily 5."
+      ],
+      "spent": 0,
+      "model": "Claude Sonnet 5.5",
+      "picture": null
     }
   ]
 }
