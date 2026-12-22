@@ -1,22 +1,18 @@
 {
-  "date": "2026-12-21",
-  "shift": 2,
+  "date": "2026-12-22",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$0.47",
-    "updated lab-2026-12-18-a-checker-lets-a-small-model-pass-a-big-one",
-    "updated lab-2026-12-18-speech-models-want-size-more-than-data",
-    "published lab-2026-12-21-ai-weather-models-share-part-of-a-picture",
-    "published lab-2026-12-21-ml-lightning-guidance-erases-the-convection-gap",
+    "$0.00",
     "held the brief for 08:45"
   ],
   "report": [
+    "- The shift ended in an error (success).",
+    "- No journal entry was written tonight.",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-12-21-ai-weather-models-share-part-of-a-picture's title \"AI weather models trained apart end up with partly shared insides\" is 65 characters, over 60 (AGENT.md, \"Titles\").",
-    "- lab-2026-12-21-ml-lightning-guidance-erases-the-convection-gap's title \"After 18 hours, a learned correction makes a cheap storm forecast as good as a costly one\" is 89 characters, over 60 (AGENT.md, \"Titles\").",
-    "- Searches: github 3, nsf 2, zenodo 1, s2 1, ukri 1, openaire 1, arxiv 1."
+    "- Takes not handled, offered again tomorrow: share:552-ash-crabs",
+    "- Tonight's paradigms not looked at, so they come round again: physical-neural-networks, dna-molecular, neuromorphic."
   ]
 }
