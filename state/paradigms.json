@@ -77,19 +77,19 @@
       "id": "physical-neural-networks",
       "name": "Physical neural networks",
       "group": "Let physics compute",
-      "last_checked": "2026-12-09"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "dna-molecular",
       "name": "DNA / molecular computing",
       "group": "Let physics compute",
-      "last_checked": "2026-12-09"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "neuromorphic",
       "name": "Neuromorphic / spiking computing",
       "group": "Brain-inspired silicon",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "hyperdimensional",

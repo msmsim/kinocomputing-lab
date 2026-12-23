@@ -12,3 +12,6 @@ Second pass 2026-12-09: China lens (OpenAlex cn,hk,mo): Physical Information Bot
 
 ## 2026-12-09 (shift 2): citation trail
 Owed pass. Trail run from the entry's best paper (s2-cites / openalex-cites): nothing new that changes the entry. Thermodynamic: the Ising ASIC paper (arXiv 2609.07907) is cited by one paper, a distributed digital Ising machine (arXiv 2611.23883, already in the entry's list). Reservoir: s2 trail on the metacircuit paper returned an off-topic origami paper. PNN: OpenAlex citers of the Nature paper are language-model papers plus a reservoir tutorial (Stepney 2024). DNA: citers of the Nature 2026 paper are the equilibrium-programs paper (in the entry) and a far-from-equilibrium multimer-templating preprint (bioRxiv, UK; lead, not read).
+
+## 2026-12-23 pass
+Searched from last check: openalex-cites (trail), regional (EU) openalex, openaire, ukri (410 error), github, zenodo, europepmc; s2 busy. Leads in the published update. Money: nothing found for PNN/DNA; openaire only unrelated projects. Neuromorphic: no new measured chip result; SpikeAD (Sorbonne) sim only.

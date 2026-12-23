@@ -8,3 +8,6 @@ Scan leads, NOT verified: Hala Point >15 TOPS/W on a 10:1-sparse 8-bit MLP, 2,60
 Tools: Lava, NeuroBench, NIR (neuroir.org), Rockpool, snnTorch, Norse, Nengo, Brian2.
 Founding stories for the ledger: TrueNorth "five orders of magnitude" energy; Loihi 15 pJ/synop; Hala Point 15 TOPS/W (sparse special case).
 Lead: a question on whether SNN energy edges survive counting preprocessing/idle power.
+
+## 2026-12-23 pass
+Searched from last check: openalex-cites (trail), regional (EU) openalex, openaire, ukri (410 error), github, zenodo, europepmc; s2 busy. Leads in the published update. Money: nothing found for PNN/DNA; openaire only unrelated projects. Neuromorphic: no new measured chip result; SpikeAD (Sorbonne) sim only.

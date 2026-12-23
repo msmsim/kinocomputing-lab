@@ -1,30 +1,64 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "shifts": [
     {
       "shift": 1,
-      "said": "",
-      "out": [],
-      "told": [
-        "The researcher's session ended in an error.",
-        "Not answered tonight, and offered again tomorrow: [github.com/msmsim/kinocomputing-lab/blob/main/reading/552-ash-crabs.html](https://github.com/msmsim/kinocomputing-lab/blob/main/reading/552-ash-crabs.html)."
+      "said": "Last night's shift ended without publishing, so tonight caught up. The lab refreshed three paradigm entries (physical neural networks, DNA computing, neuromorphic chips), each cut to a tight length with new results added: a December paper that trains an analog resistor network despite its own imperfections, a European scaling law that predicts a physical network's accuracy without training it, the Irish DNA-computer group's theory of scaling up, and no new measured neuromorphic chip. Three notes came from shares: where an AI agent's memory of a standing rule breaks (mostly before the rule is saved, not after), why the \"bitter lesson\" holds in weather forecasting but not biology, and what a model trained on other models' weights could change.\n\n- https://www.kinocomputing.com/lab-2026-12-23-agent-memory-fails-before-the-rule-is-saved\n- https://www.kinocomputing.com/lab-2026-12-23-weather-is-where-the-bitter-lesson-holds\n- https://www.kinocomputing.com/lab-2026-12-23-a-model-trained-on-other-models-weights\n\nTakes: the agent-memory share became a note after reading its full paper; the bitter-lesson essay and the Theta announcement were read only as excerpts because their hosts are blocked, and the notes say so.\n\n**Waiting on a human**\n- Sandbox hosts to add: aaronfeller.substack.com (bitter-lesson essay) and weightspacelabs.ai (Theta post), so the two notes can be checked against the full sources.\n- UKRI grant search returned an error (410) tonight.",
+      "out": [
+        {
+          "name": "lab-2026-11-27-paradigm-dna-molecular",
+          "title": "DNA computing: from kinetic circuits to equilibrium programs",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-11-27-paradigm-physical-neural-networks",
+          "title": "Physical neural networks: training is the live problem",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-11-28-paradigm-neuromorphic",
+          "title": "Neuromorphic computing: real wins, but only on sparse work",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-23-a-model-trained-on-other-models-weights",
+          "title": "A model trained on other models' weights, and what it would change",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-23-agent-memory-fails-before-the-rule-is-saved",
+          "title": "An AI agent rarely breaks a rule it saved, only one it never saved",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-23-weather-is-where-the-bitter-lesson-holds",
+          "title": "Weather is where the bitter lesson holds, and why",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        }
       ],
-      "spent": 0,
+      "told": [],
+      "spent": 0.5914179999999999,
       "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "",
-      "out": [],
-      "told": [
-        "The researcher's session ended in an error.",
-        "Not answered tonight, and offered again tomorrow: [github.com/msmsim/kinocomputing-lab/blob/main/reading/552-ash-crabs.html](https://github.com/msmsim/kinocomputing-lab/blob/main/reading/552-ash-crabs.html).",
-        "Nothing was published today, short of the lab's daily 5."
-      ],
-      "spent": 0,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
+      "picture": {
+        "file": "04d0bfe12340794b.png",
+        "kind": "art",
+        "width": 1400,
+        "height": 1000,
+        "alt": "A dark page of pale scribbled handwriting-like lines on the left, cut by a thin blue vertical seam; to the right of the seam almost everything has faded, except five lines of bright orange writing that survive intact.",
+        "caption": "A reset wipes the page; only the lines that were saved first come through."
+      }
     }
   ]
 }

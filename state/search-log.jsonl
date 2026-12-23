@@ -544,3 +544,19 @@
 {"date":"2026-12-21","shift":2,"at":"2026-12-21T05:08:26Z","source":"nsf","query":"thermodynamic computing"}
 {"date":"2026-12-21","shift":2,"at":"2026-12-21T05:08:26Z","source":"github","query":"quantum error correction decoder"}
 {"date":"2026-12-21","shift":2,"at":"2026-12-21T05:08:32Z","source":"arxiv","query":"weather forecasting"}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:24:36Z","source":"openalex-cites","query":"10.1038/s41586-025-09384-2"}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:24:37Z","source":"openalex-cites","query":"10.1038/s41586-026-10996-5"}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:24:38Z","source":"openalex-cites","query":"10.1038/s41586-024-08253-8"}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:24:42Z","source":"openalex","query":"physical neural network training","country":"gb,ie,de,fr,nl,be,lu,ch,at,it,es,pt,dk,se,no,fi,is,pl,cz,sk,hu,si,hr,ro,bg,gr,ee,lv,lt"}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:24:43Z","source":"openalex","query":"DNA computing","country":"gb,ie,de,fr,nl,be,lu,ch,at,it,es,pt,dk,se,no,fi,is,pl,cz,sk,hu,si,hr,ro,bg,gr,ee,lv,lt"}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:24:43Z","source":"openalex","query":"neuromorphic spiking energy","country":"gb,ie,de,fr,nl,be,lu,ch,at,it,es,pt,dk,se,no,fi,is,pl,cz,sk,hu,si,hr,ro,bg,gr,ee,lv,lt"}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:24:44Z","source":"ukri","query":"neuromorphic computing"}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:24:44Z","source":"openaire","query":"DNA computing"}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:24:45Z","source":"s2","query":"physical neural networks imperfection training hardware"}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:25:04Z","source":"europepmc","query":"DNA strand displacement computation"}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:25:05Z","source":"github","query":"spiking neural network energy simulator"}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:25:05Z","source":"zenodo","query":"DNA computing"}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:25:12Z","source":"openalex","query":"\"Understanding and Embracing Imperfection in Physical Learning Networks\""}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:25:12Z","source":"openalex","query":"\"A scaling law for classification accuracy in physical neural networks\""}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:25:12Z","source":"s2","query":"scaffolded DNA computing"}
+{"date":"2026-12-23","shift":1,"at":"2026-12-23T02:25:31Z","source":"openaire","query":"neuromorphic"}
