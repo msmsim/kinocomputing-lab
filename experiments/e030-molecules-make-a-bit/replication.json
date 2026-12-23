@@ -1,0 +1,10 @@
+{
+  "of": "2d4f64b3",
+  "seed": 2,
+  "at": "2026-12-23T05:16:02Z",
+  "metric": "slope of ln(lifetime) vs omega, relative to dphi",
+  "original": 1.0026165246097403,
+  "value": 1.0026165246097403,
+  "killed": false,
+  "agrees": true
+}

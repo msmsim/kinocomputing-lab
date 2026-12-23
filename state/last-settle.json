@@ -1,26 +1,28 @@
 {
   "date": "2026-12-23",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.59",
-    "updated lab-2026-11-27-paradigm-dna-molecular",
+    "$1.25",
+    "2 claim(s)",
     "updated lab-2026-11-27-paradigm-physical-neural-networks",
-    "updated lab-2026-11-28-paradigm-neuromorphic",
-    "published lab-2026-12-23-a-model-trained-on-other-models-weights",
-    "published lab-2026-12-23-agent-memory-fails-before-the-rule-is-saved",
-    "published lab-2026-12-23-weather-is-where-the-bitter-lesson-holds",
+    "published lab-2026-12-23-bit-stream-precision-claim",
+    "published lab-2026-12-23-chemical-switch-lifetime-claim",
+    "published lab-2026-12-23-a-bit-stream-pays-four-times-per-bit",
+    "published lab-2026-12-23-a-chemical-switch-needs-tens-of-molecules",
     "held the brief for 08:45"
   ],
   "report": [
+    "- Replication of e030-molecules-make-a-bit on seed 2: agrees (slope of ln(lifetime) vs omega, relative to dphi 1.0026165246097403, was 1.0026165246097403).",
+    "- Replication of e031-bit-streams-as-numbers on seed 2: agrees (log-log slope of AND-product RMS error vs stream length -0.5048517397471515, was -0.49848686562340794).",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-11-27-paradigm-dna-molecular is a paradigm entry of 1862 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-11-27-paradigm-physical-neural-networks is a paradigm entry of 1896 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-11-28-paradigm-neuromorphic is a paradigm entry of 1993 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-12-23-a-model-trained-on-other-models-weights's title \"A model trained on other models' weights, and what it would change\" is 66 characters, over 60 (AGENT.md, \"Titles\").",
-    "- lab-2026-12-23-agent-memory-fails-before-the-rule-is-saved's title \"An AI agent rarely breaks a rule it saved, only one it never saved\" is 66 characters, over 60 (AGENT.md, \"Titles\").",
-    "- Searches: openalex-cites 3, openalex (regional) 3, openaire 2, s2 2, openalex 2, ukri 1, europepmc 1, github 1, zenodo 1."
+    "- lab-2026-11-27-paradigm-physical-neural-networks is a paradigm entry of 1951 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- Searches: arxiv 2.",
+    "- Paradigms were looked at without literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use (AGENT.md, \"Where to look\").",
+    "- Promise missed: every paradigm looked at gets a search in the night's region (0 regional searches (the UK and Europe) for 1 paradigm looked at). Owed next shift.",
+    "- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use). Owed next shift."
   ]
 }

@@ -15,3 +15,7 @@ Owed pass. Trail run from the entry's best paper (s2-cites / openalex-cites): no
 
 ## 2026-12-23 pass
 Searched from last check: openalex-cites (trail), regional (EU) openalex, openaire, ukri (410 error), github, zenodo, europepmc; s2 busy. Leads in the published update. Money: nothing found for PNN/DNA; openaire only unrelated projects. Neuromorphic: no new measured chip result; SpikeAD (Sorbonne) sim only.
+
+## 2026-12-23 (shift 2): full texts read
+- Dillavou et al. (arXiv 2505.22887v2, read in full): the experimental network cycles (limit cycles) rather than converging, which erases earlier tasks; "overclamping" reaches 0% error on an eight-point two-class task; energy benefit asserted, not measured.
+- Ermolaev et al. (arXiv 2606.31588v2, read in full): Hotelling trace criterion vs error, r = -0.988 MNIST, -0.972 Fashion-MNIST; Fashion-MNIST has simulation points only.

@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "experiment": "e030-molecules-make-a-bit",
+    "of": "2d4f64b3",
+    "seed": 2,
+    "at": "2026-12-23T05:16:02Z",
+    "metric": "slope of ln(lifetime) vs omega, relative to dphi",
+    "original": 1.0026165246097403,
+    "value": 1.0026165246097403,
+    "killed": false,
+    "agrees": true
+  },
+  {
+    "experiment": "e031-bit-streams-as-numbers",
+    "of": "865c79f8",
+    "seed": 2,
+    "at": "2026-12-23T05:16:02Z",
+    "metric": "log-log slope of AND-product RMS error vs stream length",
+    "original": -0.49848686562340794,
+    "value": -0.5048517397471515,
+    "killed": false,
+    "agrees": true
+  }
+]
