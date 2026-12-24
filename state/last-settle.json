@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-23",
-  "shift": 2,
+  "date": "2026-12-24",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$1.25",
-    "2 claim(s)",
+    "$0.70",
+    "$0.03 Exa",
     "updated lab-2026-11-27-paradigm-physical-neural-networks",
-    "published lab-2026-12-23-bit-stream-precision-claim",
-    "published lab-2026-12-23-chemical-switch-lifetime-claim",
-    "published lab-2026-12-23-a-bit-stream-pays-four-times-per-bit",
-    "published lab-2026-12-23-a-chemical-switch-needs-tens-of-molecules",
+    "updated lab-2026-11-28-paradigm-hyperdimensional",
+    "updated lab-2026-11-28-paradigm-organoids",
+    "updated lab-2026-11-28-paradigm-wetware",
+    "updated lab-2026-11-21-paradigm-tracker",
     "held the brief for 08:45"
   ],
   "report": [
-    "- Replication of e030-molecules-make-a-bit on seed 2: agrees (slope of ln(lifetime) vs omega, relative to dphi 1.0026165246097403, was 1.0026165246097403).",
-    "- Replication of e031-bit-streams-as-numbers on seed 2: agrees (log-log slope of AND-product RMS error vs stream length -0.5048517397471515, was -0.49848686562340794).",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-11-27-paradigm-physical-neural-networks is a paradigm entry of 1951 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- Searches: arxiv 2.",
-    "- Paradigms were looked at without literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use (AGENT.md, \"Where to look\").",
-    "- Promise missed: every paradigm looked at gets a search in the night's region (0 regional searches (the UK and Europe) for 1 paradigm looked at). Owed next shift.",
-    "- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use). Owed next shift."
+    "- lab-2026-11-27-paradigm-physical-neural-networks is a paradigm entry of 1990 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-11-28-paradigm-hyperdimensional's title \"Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly\" is 80 characters, over 60 (AGENT.md, \"Titles\").",
+    "- lab-2026-11-28-paradigm-hyperdimensional is a paradigm entry of 1896 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-11-28-paradigm-organoids's title \"Organoid intelligence: the tissue's measured contribution is still small\" is 72 characters, over 60 (AGENT.md, \"Titles\").",
+    "- lab-2026-11-28-paradigm-organoids is a paradigm entry of 1971 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-11-28-paradigm-wetware's title \"Wetware computing: living neurons do tasks, but who does the work?\" is 66 characters, over 60; is a question: if the note has an answer, the title should say it (AGENT.md, \"Titles\").",
+    "- lab-2026-11-28-paradigm-wetware is a paradigm entry of 1742 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- Searches: openalex-cites 4, openalex (regional) 3, github 2, openaire 2, openalex 2, europepmc 1, exa-agent 1, zenodo 1, ukri 1, arxiv 1, s2 1."
   ]
 }

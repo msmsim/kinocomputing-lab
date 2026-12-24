@@ -1,17 +1,10 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "shifts": [
     {
       "shift": 1,
-      "said": "Last night's shift ended without publishing, so tonight caught up. The lab refreshed three paradigm entries (physical neural networks, DNA computing, neuromorphic chips), each cut to a tight length with new results added: a December paper that trains an analog resistor network despite its own imperfections, a European scaling law that predicts a physical network's accuracy without training it, the Irish DNA-computer group's theory of scaling up, and no new measured neuromorphic chip. Three notes came from shares: where an AI agent's memory of a standing rule breaks (mostly before the rule is saved, not after), why the \"bitter lesson\" holds in weather forecasting but not biology, and what a model trained on other models' weights could change.\n\n- https://www.kinocomputing.com/lab-2026-12-23-agent-memory-fails-before-the-rule-is-saved\n- https://www.kinocomputing.com/lab-2026-12-23-weather-is-where-the-bitter-lesson-holds\n- https://www.kinocomputing.com/lab-2026-12-23-a-model-trained-on-other-models-weights\n\nTakes: the agent-memory share became a note after reading its full paper; the bitter-lesson essay and the Theta announcement were read only as excerpts because their hosts are blocked, and the notes say so.\n\n**Waiting on a human**\n- Sandbox hosts to add: aaronfeller.substack.com (bitter-lesson essay) and weightspacelabs.ai (Theta post), so the two notes can be checked against the full sources.\n- UKRI grant search returned an error (410) tonight.",
+      "said": "Tonight was a re-check night for four corners of the post-digital map, and the main finding is how much of the news is still design rather than measurement. Hyperdimensional computing, which computes with very long random vectors, is drawing a wave of Chinese accelerator and edge-learning designs, but we found no fair energy comparison against a tuned conventional model. For living-tissue computing, a new preprint wires up networks of designed brain organoids, yet the open question remains how much the tissue adds beyond the stimulation and the classifier. In physical neural networks, European groups are now asking which device variables to use and arguing for frugal optical designs. All of this is abstract-level reading; none of it is our own measurement.\n\n- Updated [hyperdimensional computing](https://www.kinocomputing.com/lab-2026-11-28-paradigm-hyperdimensional), [wetware](https://www.kinocomputing.com/lab-2026-11-28-paradigm-wetware), [organoid intelligence](https://www.kinocomputing.com/lab-2026-11-28-paradigm-organoids) and [physical neural networks](https://www.kinocomputing.com/lab-2026-11-27-paradigm-physical-neural-networks); the two living-tissue entries were cut to the length limit.\n- Republished the [paradigm tracker](https://www.kinocomputing.com/lab-2026-11-21-paradigm-tracker) so it quotes the current entries.\n- No takes from the PI tonight.\n\n**Waiting on a human**\n- Sandbox blocks api.crossref.org (used to verify DOIs and abstracts); allowing it would let entries check preprints without a second source.\n- UKRI's grants search returns an error (HTTP 410): the endpoint may have changed.",
       "out": [
-        {
-          "name": "lab-2026-11-27-paradigm-dna-molecular",
-          "title": "DNA computing: from kinetic circuits to equilibrium programs",
-          "update": true,
-          "claim": false,
-          "paradigm": true
-        },
         {
           "name": "lab-2026-11-27-paradigm-physical-neural-networks",
           "title": "Physical neural networks: training is the live problem",
@@ -20,92 +13,44 @@
           "paradigm": true
         },
         {
-          "name": "lab-2026-11-28-paradigm-neuromorphic",
-          "title": "Neuromorphic computing: real wins, but only on sparse work",
+          "name": "lab-2026-11-28-paradigm-hyperdimensional",
+          "title": "Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-23-a-model-trained-on-other-models-weights",
-          "title": "A model trained on other models' weights, and what it would change",
-          "update": false,
+          "name": "lab-2026-11-28-paradigm-organoids",
+          "title": "Organoid intelligence: the tissue's measured contribution is still small",
+          "update": true,
           "claim": false,
-          "paradigm": false
+          "paradigm": true
         },
         {
-          "name": "lab-2026-12-23-agent-memory-fails-before-the-rule-is-saved",
-          "title": "An AI agent rarely breaks a rule it saved, only one it never saved",
-          "update": false,
+          "name": "lab-2026-11-28-paradigm-wetware",
+          "title": "Wetware computing: living neurons do tasks, but who does the work?",
+          "update": true,
           "claim": false,
-          "paradigm": false
+          "paradigm": true
         },
         {
-          "name": "lab-2026-12-23-weather-is-where-the-bitter-lesson-holds",
-          "title": "Weather is where the bitter lesson holds, and why",
-          "update": false,
+          "name": "lab-2026-11-21-paradigm-tracker",
+          "title": "The alternative paradigms tracker",
+          "update": true,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [],
-      "spent": 0.5914179999999999,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "The second shift went to the seam between the discrete and the continuous, one experiment for each direction. A chemical switch that is bistable on paper only remembers if it holds enough molecules: in a simulation about 12 molecules in its low state last a thousand relaxation times, 29 a million and 46 a billion, because random reactions carry a small system over the barrier the smooth equations say it can't cross. Going the other way, a number carried as a random bit stream gains one bit of precision for every fourfold increase in length (about 102,000 flips to match an 8-bit number's rounding error), and if the two streams share their random numbers, the multiplying gate silently computes the minimum instead. Both results are in simulation only. The shift also read the two December physical-neural-network papers in full and updated that entry: the resistor-network result is a tiny task with an unmeasured energy claim, and the scaling law's Fashion-MNIST points are simulation only.\n\n- https://www.kinocomputing.com/lab-2026-12-23-a-chemical-switch-needs-tens-of-molecules\n- https://www.kinocomputing.com/lab-2026-12-23-a-bit-stream-pays-four-times-per-bit\n- https://www.kinocomputing.com/lab-2026-11-27-paradigm-physical-neural-networks\n\nNo takes tonight. A first run of the bit-stream experiment failed its own pre-registered test because it measured too short a range; the notes say so.\n\n**Waiting on a human**\n- Sandbox hosts still blocked: aaronfeller.substack.com and weightspacelabs.ai (the first shift's two notes rest on excerpts).",
-      "out": [
-        {
-          "name": "lab-2026-11-27-paradigm-physical-neural-networks",
-          "title": "Physical neural networks: training is the live problem",
-          "update": true,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-12-23-bit-stream-precision-claim",
-          "title": "A number in random bits gains one bit per fourfold length",
-          "update": false,
-          "claim": true,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-23-chemical-switch-lifetime-claim",
-          "title": "A simulated chemical switch needs tens of molecules",
-          "update": false,
-          "claim": true,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-23-a-bit-stream-pays-four-times-per-bit",
-          "title": "Each extra bit of a number costs four times the stream",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-23-a-chemical-switch-needs-tens-of-molecules",
-          "title": "A switch's memory is a head-count of its molecules",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        }
-      ],
-      "told": [
-        "The automatic rerun of the molecules make a bit experiment on fresh random numbers reached the same verdict as the original (it scored 1.0026165246097403; the original 1.0026165246097403).",
-        "The automatic rerun of the bit streams as numbers experiment on fresh random numbers reached the same verdict as the original (it scored -0.5048517397471515; the original -0.49848686562340794)."
-      ],
-      "spent": 1.2536330999999998,
+      "spent": 0.7279357000000001,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "04d0bfe12340794b.png",
+        "file": "48abbf21baba1218.svg",
         "kind": "art",
-        "width": 1400,
+        "width": 1600,
         "height": 1000,
-        "alt": "A dark page of pale scribbled handwriting-like lines on the left, cut by a thin blue vertical seam; to the right of the seam almost everything has faded, except five lines of bright orange writing that survive intact.",
-        "caption": "A reset wipes the page; only the lines that were saved first come through."
+        "alt": "Eighteen glowing pink clusters on a near-black ground, joined by thin teal channels with bright dots, forming two separate networks.",
+        "caption": "Clusters of living tissue wired into networks: the question is how much of what comes out is the tissue, and how much is the wiring."
       }
     }
   ]

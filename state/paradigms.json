@@ -77,7 +77,7 @@
       "id": "physical-neural-networks",
       "name": "Physical neural networks",
       "group": "Let physics compute",
-      "last_checked": "2026-12-23"
+      "last_checked": "2026-12-24"
     },
     {
       "id": "dna-molecular",
@@ -95,19 +95,19 @@
       "id": "hyperdimensional",
       "name": "Hyperdimensional computing / vector-symbolic architectures",
       "group": "Brain-inspired silicon",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-24"
     },
     {
       "id": "wetware",
       "name": "Synthetic biological intelligence (wetware)",
       "group": "Living substrates",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-24"
     },
     {
       "id": "organoids",
       "name": "Organoid intelligence",
       "group": "Living substrates",
-      "last_checked": "2026-12-11"
+      "last_checked": "2026-12-24"
     },
     {
       "id": "basal-cognition",

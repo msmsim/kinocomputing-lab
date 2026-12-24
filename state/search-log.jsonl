@@ -562,3 +562,22 @@
 {"date":"2026-12-23","shift":1,"at":"2026-12-23T02:25:31Z","source":"openaire","query":"neuromorphic"}
 {"date":"2026-12-23","shift":2,"at":"2026-12-23T05:12:06Z","source":"arxiv","query":"Dillavou Durian resistor network contrastive local learning"}
 {"date":"2026-12-23","shift":2,"at":"2026-12-23T05:12:22Z","source":"arxiv","query":"scaling law physical neural network separability predict error without training"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:25:50Z","source":"openalex-cites","query":"10.1007/s10462-025-11181-2"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:25:50Z","source":"openalex","query":"\"hyperdimensional computing\"","country":"cn,hk,mo"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:25:50Z","source":"github","query":"hyperdimensional computing"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:27:56Z","source":"europepmc","query":"\"organoid\" \"reservoir computing\"","preprints":true}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:27:56Z","source":"openalex","query":"\"organoid intelligence\" OR \"organoid computing\" OR \"biocomputing\"","country":"cn,hk,mo"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:27:56Z","source":"openalex-cites","query":"10.48550/arXiv.2508.20850"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:27:56Z","source":"openaire","query":"hyperdimensional computing"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:30:00Z","source":"exa-agent","query":"Organoid intelligence and synthetic biological intelligence (wetware computing): what has been measured since 2026-12-10, who is doing it, what an outsider can use, what a one-person lab could test"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:30:00Z","source":"openalex","query":"\"physical neural networks\" OR \"physical neural network\"","country":"gb,ie,de,fr,nl,be,ch,at,it,es,dk,se,no,fi,pl"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:30:00Z","source":"zenodo","query":"physical neural network"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:30:00Z","source":"ukri","query":"physical neural network"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:30:00Z","source":"openalex-cites","query":"10.1038/s41586-021-04223-6"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:32:09Z","source":"openalex","query":"\"organoid\" networks \"interconnected\" decoding stimulation sites superadditive"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:32:09Z","source":"arxiv","query":"\"organoid\" stimulation high-density MEA evoked burst 1 kHz"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:32:09Z","source":"openalex","query":"\"living neural microcircuits\" logic gates"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:34:48Z","source":"s2","query":"physical neural networks training"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:34:48Z","source":"openalex-cites","query":"10.1038/s41586-021-04223-6"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:34:48Z","source":"openaire","query":"physical neural network"}
+{"date":"2026-12-24","shift":1,"at":"2026-12-24T02:34:48Z","source":"github","query":"physical neural network training"}
