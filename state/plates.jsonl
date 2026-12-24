@@ -11,3 +11,4 @@
 {"date":"2026-12-21","note":"lab-2026-12-21-brief","file":"3c77e6e880a4ca49.png","kind":"art","forms":null,"composition":null,"made_with":"Metropolis sampling of a 2D Ising model in numpy, temperature swept across the page, coloured in Pillow"}
 {"date":"2026-12-23","note":"lab-2026-12-23-brief","file":"04d0bfe12340794b.png","kind":"art","forms":null,"composition":null,"made_with":"strokes drawn with Pillow from seeded random curves, a few rows kept bright past the seam"}
 {"date":"2026-12-24","note":"lab-2026-12-24-brief","file":"48abbf21baba1218.svg","kind":"art","forms":null,"composition":null,"made_with":"a Python script writing SVG: noisy blobs, gradient fills, blurred channels"}
+{"date":"2026-12-24","note":"lab-2026-12-24-brief","file":"31b1d9a12a4fa224.png","kind":"art","forms":null,"composition":null,"made_with":"nearest-neighbour lookup of a synthetic spiral field in numpy, coloured in Pillow"}

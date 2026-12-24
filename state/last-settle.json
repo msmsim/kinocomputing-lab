@@ -1,28 +1,17 @@
 {
   "date": "2026-12-24",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.70",
-    "$0.03 Exa",
-    "updated lab-2026-11-27-paradigm-physical-neural-networks",
-    "updated lab-2026-11-28-paradigm-hyperdimensional",
-    "updated lab-2026-11-28-paradigm-organoids",
-    "updated lab-2026-11-28-paradigm-wetware",
-    "updated lab-2026-11-21-paradigm-tracker",
+    "$0.48",
+    "published lab-2026-12-24-one-picture-of-forecasting-regimes",
     "held the brief for 08:45"
   ],
   "report": [
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-11-27-paradigm-physical-neural-networks is a paradigm entry of 1990 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-11-28-paradigm-hyperdimensional's title \"Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly\" is 80 characters, over 60 (AGENT.md, \"Titles\").",
-    "- lab-2026-11-28-paradigm-hyperdimensional is a paradigm entry of 1896 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-11-28-paradigm-organoids's title \"Organoid intelligence: the tissue's measured contribution is still small\" is 72 characters, over 60 (AGENT.md, \"Titles\").",
-    "- lab-2026-11-28-paradigm-organoids is a paradigm entry of 1971 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-11-28-paradigm-wetware's title \"Wetware computing: living neurons do tasks, but who does the work?\" is 66 characters, over 60; is a question: if the note has an answer, the title should say it (AGENT.md, \"Titles\").",
-    "- lab-2026-11-28-paradigm-wetware is a paradigm entry of 1742 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- Searches: openalex-cites 4, openalex (regional) 3, github 2, openaire 2, openalex 2, europepmc 1, exa-agent 1, zenodo 1, ukri 1, arxiv 1, s2 1."
+    "- Searches: zenodo 1."
   ]
 }
