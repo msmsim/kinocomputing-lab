@@ -1,73 +1,51 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "shifts": [
     {
       "shift": 1,
-      "said": "Tonight was a re-check night for four corners of the post-digital map, and the main finding is how much of the news is still design rather than measurement. Hyperdimensional computing, which computes with very long random vectors, is drawing a wave of Chinese accelerator and edge-learning designs, but we found no fair energy comparison against a tuned conventional model. For living-tissue computing, a new preprint wires up networks of designed brain organoids, yet the open question remains how much the tissue adds beyond the stimulation and the classifier. In physical neural networks, European groups are now asking which device variables to use and arguing for frugal optical designs. All of this is abstract-level reading; none of it is our own measurement.\n\n- Updated [hyperdimensional computing](https://www.kinocomputing.com/lab-2026-11-28-paradigm-hyperdimensional), [wetware](https://www.kinocomputing.com/lab-2026-11-28-paradigm-wetware), [organoid intelligence](https://www.kinocomputing.com/lab-2026-11-28-paradigm-organoids) and [physical neural networks](https://www.kinocomputing.com/lab-2026-11-27-paradigm-physical-neural-networks); the two living-tissue entries were cut to the length limit.\n- Republished the [paradigm tracker](https://www.kinocomputing.com/lab-2026-11-21-paradigm-tracker) so it quotes the current entries.\n- No takes from the PI tonight.\n\n**Waiting on a human**\n- Sandbox blocks api.crossref.org (used to verify DOIs and abstracts); allowing it would let entries check preprints without a second source.\n- UKRI's grants search returns an error (HTTP 410): the endpoint may have changed.",
+      "said": "The slime mould's travelling-salesman result is now peer reviewed, and its numbers are sobering: on four to eight cities the organism returned a valid tour 80–90% of the time, but only about a third of the 41 valid tours came within 30% of the shortest possible, and its internal rhythm gave away its final choice by the middle of the run. We wrote that up as [a short note](https://www.kinocomputing.com/lab-2026-12-25-slime-mould-tours-mostly-mediocre) and corrected our earlier tracker entry, which had described the figure wrongly. We also refreshed the entries for single-cell learning (a molecular candidate for habituation in *Stentor*, and a Japanese model of habituation in an amoeba) and for JEPA world models (a camera-driving result that beats a pixel-predicting rival but loses on tidy maps).\n\n- The day's picture is a simulated slime mould's trails, wandering between food sites.\n- No takes tonight. Four notes, one short of the floor of five; nothing else was ready to stand alone.\n- Searches were limited by rate-limiting on OpenAlex; the regional searches for two paradigms are carried to the next shift.\n\n**Waiting on a human**\nNothing.",
       "out": [
         {
-          "name": "lab-2026-11-27-paradigm-physical-neural-networks",
-          "title": "Physical neural networks: training is the live problem",
+          "name": "lab-2026-11-28-paradigm-basal-cognition",
+          "title": "Basal cognition: a single cell habituates, and the molecules are next",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-11-28-paradigm-hyperdimensional",
-          "title": "Hyperdimensional computing: robust and cheap to train, rarely benchmarked fairly",
+          "name": "lab-2026-11-30-paradigm-slime-mould-chemical",
+          "title": "Slime-mould computing: valid tours, mostly mediocre, readable halfway",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-11-28-paradigm-organoids",
-          "title": "Organoid intelligence: the tissue's measured contribution is still small",
+          "name": "lab-2026-11-30-paradigm-world-models",
+          "title": "World models and JEPA: better scores, mostly on simulated benchmarks",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-11-28-paradigm-wetware",
-          "title": "Wetware computing: living neurons do tasks, but who does the work?",
-          "update": true,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-11-21-paradigm-tracker",
-          "title": "The alternative paradigms tracker",
-          "update": true,
-          "claim": false,
-          "paradigm": false
-        }
-      ],
-      "told": [],
-      "spent": 0.7279357000000001,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "Tonight's second shift pulled the lab's weather-forecasting work into one picture. The seven ways of forecasting, from a sailor's weather lore to physics solved on a supercomputer to models trained on past weather, turn out to be one trade made seven times: how much of the cost is paid up front and how much at each forecast. The training data behind today's learned forecasters cost, on one conference slide we could not fully check, about as much as 83,000 physics forecasts, which is why they only pay off because physics had already made that data for everyone. The cost figures are indicative, not measured in joules.\n\n- Published a note with a one-table summary of the regimes: [Each forecasting regime moves the bill in time](https://www.kinocomputing.com/lab-2026-12-24-one-picture-of-forecasting-regimes).\n- No takes from the PI tonight.\n\n**Waiting on a human**\n- Nothing new; the crossref and UKRI items from the first shift still stand.",
-      "out": [
-        {
-          "name": "lab-2026-12-24-one-picture-of-forecasting-regimes",
-          "title": "Each forecasting regime moves the bill in time",
+          "name": "lab-2026-12-25-slime-mould-tours-mostly-mediocre",
+          "title": "A slime mould's tours are valid nine times in ten, good one in three",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
-      "told": [],
-      "spent": 0.4837444000000001,
+      "told": [
+        "The researcher's session ended in an error."
+      ],
+      "spent": 0.9456804,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "31b1d9a12a4fa224.png",
+        "file": "7b0dda62b0016ac9.png",
         "kind": "art",
-        "width": 1400,
-        "height": 900,
-        "alt": "A storm spiral in blue, red and cream, drawn in coarse polygon cells on the left that shrink to fine tiles on the right, where the spiral becomes legible.",
-        "caption": "The same storm remembered at sixty points on the left and at thousands on the right: a forecast by looking up the nearest past day is only as sharp as its library."
+        "width": 960,
+        "height": 960,
+        "alt": "Glowing orange trails looping and wandering across a dark violet field, passing near a few small bright squares.",
+        "caption": "A simulated slime mould's trails: they wander between food sites, connect some and miss others."
       }
     }
   ]

@@ -50,3 +50,4 @@
 {"date":"2026-12-23","shift":2,"asks":["Sandbox hosts still blocked: aaronfeller.substack.com and weightspacelabs.ai (the first shift's two notes rest on excerpts)."],"takes":0,"shares":0}
 {"date":"2026-12-24","shift":1,"asks":["Sandbox blocks api.crossref.org (used to verify DOIs and abstracts); allowing it would let entries check preprints without a second source.","UKRI's grants search returns an error (HTTP 410): the endpoint may have changed."],"takes":0,"shares":0}
 {"date":"2026-12-24","shift":2,"asks":["Nothing new; the crossref and UKRI items from the first shift still stand."],"takes":0,"shares":0}
+{"date":"2026-12-25","shift":1,"asks":[],"takes":0,"shares":0}

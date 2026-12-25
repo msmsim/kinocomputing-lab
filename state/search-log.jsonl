@@ -582,3 +582,30 @@
 {"date":"2026-12-24","shift":1,"at":"2026-12-24T02:34:48Z","source":"openaire","query":"physical neural network"}
 {"date":"2026-12-24","shift":1,"at":"2026-12-24T02:34:48Z","source":"github","query":"physical neural network training"}
 {"date":"2026-12-24","shift":2,"at":"2026-12-24T05:10:51Z","source":"zenodo","query":"BrainDance organoid"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:24:36Z","source":"openalex-cites","query":"10.7554/elife.112314"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:24:36Z","source":"openalex-cites","query":"10.48550/arXiv.2611.41001"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:24:36Z","source":"openalex","query":"basal cognition habituation single cell","country":"jp,kr,tw"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:24:36Z","source":"arxiv","query":"Physarum"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:24:37Z","source":"openalex","query":"Physarum polycephalum computing"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:24:37Z","source":"openalex","query":"slime mould Physarum Belousov-Zhabotinsky computing","country":"jp,kr,tw"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:24:37Z","source":"openalex","query":"JEPA world model latent prediction","country":"jp,kr,tw"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:24:37Z","source":"arxiv","query":"world model JEPA"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:24:45Z","source":"openalex","query":"basal cognition habituation single cell","country":"jp,kr,tw"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:24:50Z","source":"openalex","query":"Physarum slime mould computing","country":"jp,kr,tw"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:24:54Z","source":"openalex","query":"JEPA world model latent prediction","country":"jp,kr,tw"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:24:54Z","source":"europepmc","query":"Stentor habituation OR Physarum learning","preprints":true}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:25:10Z","source":"s2","query":"world model joint embedding predictive planning"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:25:41Z","source":"openalex","query":"Physarum slime mould computing","country":"jp,kr,tw"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:25:47Z","source":"openalex","query":"JEPA world model latent prediction","country":"jp,kr,tw"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:25:47Z","source":"github","query":"world model jepa"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:25:47Z","source":"openaire","query":"Physarum"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:25:48Z","source":"zenodo","query":"Stentor habituation"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:25:55Z","source":"exa-agent","query":"Slime-mould (Physarum) and chemical (Belousov-Zhabotinsky) computing: what has been measured since 2026-12-11, who is doing it, what can an outsider use, what could a one-person lab test?"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:25:55Z","source":"exa-agent","query":"World models / JEPA (joint-embedding predictive architectures): what has been measured since 2026-12-12, who is doing it, what can an outsider use, what could a one-person lab test?"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:25:55Z","source":"exa-agent","query":"Basal cognition / diverse intelligence (learning-like behaviour in cells, slime moulds, ciliates): what has been measured since 2026-12-11, who is doing it, what can an outsider use, what could a one-person lab test?"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:28:07Z","source":"openalex","query":"Physarum slime mould computing","country":"jp,kr,tw"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:28:08Z","source":"openalex-cites","query":"10.1098/rspb.2016.0446"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:28:26Z","source":"arxiv","query":"Res-JEPA goal-conditioned planning"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:28:26Z","source":"arxiv","query":"post-training JEPA world models for planning"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:28:26Z","source":"arxiv","query":"latent prediction error weak proxy planning quality JEPA"}
+{"date":"2026-12-25","shift":1,"at":"2026-12-25T02:28:32Z","source":"openalex","query":"Physarum travelling salesman synchronization solution prediction"}

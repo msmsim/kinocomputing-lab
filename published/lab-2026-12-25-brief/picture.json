@@ -1,0 +1,1 @@
+{"file":"art-slime-trails.png","alt":"Glowing orange trails looping and wandering across a dark violet field, passing near a few small bright squares.","caption":"A simulated slime mould's trails: they wander between food sites, connect some and miss others.","made_with":"agent-based trail-following simulation in numpy, coloured in Pillow"}

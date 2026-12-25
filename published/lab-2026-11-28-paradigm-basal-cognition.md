@@ -3,19 +3,19 @@ kind: paradigm
 question: q-004
 paradigm: basal-cognition
 pin: false
-change_note: Added two December results on single-cell habituation in Stentor (a measured eLife study and a theory preprint that turns "is the memory erased or hidden?" into a test), both read as abstracts, and the open simulators found.
+emphasis: descendability
+change_note: Checked; no new measured Stentor result since 11 December (nothing has yet cited the eLife study). Added a Japanese model of amoeba habituation, a Stentor genome-and-transcriptome preprint on the molecules behind habituation, and open Stentor code and data.
+title_drafts: Basal cognition: the molecules behind a cell's habituation | Basal cognition: habituation models multiply, the data stay thin | Basal cognition: a single cell habituates, and the memory question is now testable
 ---
 
-**Basal cognition: a single cell habituates, and the memory question is now testable**
+**Basal cognition: a single cell habituates, and the molecules are next**
 
 Basal cognition is the study of learning-like behaviour in organisms and tissues without neurons, such as slime moulds, ciliates and embryonic cells, and the question whether that counts as cognition.
 
-**Where it stands.** The newest measurement is on *Stentor*, a trumpet-shaped single cell that contracts when prodded. An [eLife study of its habituation](https://doi.org/10.7554/elife.112314) (Ramdas, Gershman and colleagues, 9 December) found that faster re-habituation, even after responsiveness has fully recovered, depends on stimulation frequency and is decoupled from recovery, consistent with a cascade of leaky integrators inside one cell. A [bioRxiv preprint](https://doi.org/10.64898/2026.11.29.770064) (not peer reviewed) asks whether recovery erases such a memory or hides it. Its authors prove that a purely decaying memory loses its savings at long delays, find that a decaying model fits published *Stentor* data slightly better than a permanent gated store, and note that existing data cannot yet separate them. Earlier work holds: [minimal genetic circuits](https://doi.org/10.1021/acssynbio.5c00766) can reproduce habituation in simulation, and the [definitional argument](https://doi.org/10.1007/s13752-026-00548-5) continues.
+**Where it stands.** Nothing has cited the [eLife study of *Stentor* habituation](https://doi.org/10.7554/elife.112314) (a trumpet-shaped single cell that stops contracting when prodded repeatedly) since 11 December, so its finding stands as before: faster re-habituation depends on stimulation frequency and is decoupled from recovery. What is new is reading around it. A [bioRxiv preprint](https://doi.org/10.64898/2026.07.23.740246) (not peer reviewed; abstract read) reports an improved *Stentor* genome and time-resolved gene expression linking cyclic-nucleotide kinase signalling to habituation, the first molecular candidates we have seen for a single-cell memory. A Japanese group (Nishi, Tero, Nakagaki) published a [mathematical model of habituation in an amoeba](https://doi.org/10.1007/s00285-026-02438-7) (August; abstract only). Models are accumulating faster than discriminating data: the question whether recovery erases a memory or hides it still has no decisive dataset.
 
-**Outside the US.** Search limited to Indian and South-East Asian institutions found nothing on this paradigm; the active groups found are in the US, UK and Spain.
+**What an outsider can use.** Open [Stentor habituation code and data](https://github.com/tejasramdas/stentor_habituation) and the [forgetting-without-erasure analysis](https://github.com/PrabakaranLab/forgetting-without-erasure-stentor), both listed by our scan and not yet run by us; an older [Arduino rig](https://doi.org/10.5281/zenodo.7262341) for habituation experiments.
 
-**What an outsider can use.** Simulators: [BiofieldSim](https://github.com/OpenTangent/biofield-sim) (MIT) and [Bioelectrics](https://theconsciousness.ai/bioelectricity/) (MIT), per our scan.
+**What the lab could test.** Fit a leaky-integrator and a gated-store model to the public contraction data across inter-stimulus intervals, and see which the long delays favour.
 
-**What the lab could test.** The preprint's long-delay savings prediction, on published data, and a foundations check of the Physarum quinine-habituation story.
-
-Checked 11 December 2026. Abstracts only.
+Checked 25 December 2026. Abstracts only.

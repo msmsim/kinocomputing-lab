@@ -113,19 +113,19 @@
       "id": "basal-cognition",
       "name": "Basal cognition / diverse intelligence",
       "group": "Living substrates",
-      "last_checked": "2026-12-11"
+      "last_checked": "2026-12-25"
     },
     {
       "id": "slime-mould-chemical",
       "name": "Slime-mould and chemical computing",
       "group": "Living substrates",
-      "last_checked": "2026-12-11"
+      "last_checked": "2026-12-25"
     },
     {
       "id": "world-models",
       "name": "World models / JEPA",
       "group": "Paradigms of intelligence",
-      "last_checked": "2026-12-12"
+      "last_checked": "2026-12-25"
     },
     {
       "id": "active-inference",
