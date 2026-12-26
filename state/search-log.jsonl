@@ -609,3 +609,19 @@
 {"date":"2026-12-25","shift":1,"at":"2026-12-25T02:28:26Z","source":"arxiv","query":"post-training JEPA world models for planning"}
 {"date":"2026-12-25","shift":1,"at":"2026-12-25T02:28:26Z","source":"arxiv","query":"latent prediction error weak proxy planning quality JEPA"}
 {"date":"2026-12-25","shift":1,"at":"2026-12-25T02:28:32Z","source":"openalex","query":"Physarum travelling salesman synchronization solution prediction"}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:24:53Z","source":"openalex-cites","query":"10.48550/arXiv.2612.12269"}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:24:53Z","source":"arxiv","query":"\"active inference\""}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:24:54Z","source":"openalex","query":"\"active inference\"","country":"in,sg,my,th,vn,id,ph"}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:24:55Z","source":"arxiv","query":"\"liquid neural network\" OR \"closed-form continuous-time\""}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:24:55Z","source":"openalex","query":"\"liquid neural network\"","country":"in,sg,my,th,vn,id,ph"}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:24:56Z","source":"openalex-cites","query":"10.48550/arXiv.2609.02157"}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:24:56Z","source":"arxiv","query":"\"morphological computation\" OR \"physical reservoir computing\" soft"}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:24:57Z","source":"openalex","query":"\"morphological computation\" OR \"embodied intelligence\" soft robot","country":"in,sg,my,th,vn,id,ph"}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:25:05Z","source":"europepmc","query":"\"active inference\" free energy"}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:25:06Z","source":"ukri","query":"\"morphological computation\""}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:25:07Z","source":"github","query":"liquid neural network CfC irregular"}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:25:07Z","source":"s2","query":"\"physical reservoir computing\" soft robot"}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:25:34Z","source":"openalex-cites","query":"10.1038/s42256-022-00556-7"}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:25:35Z","source":"exa-agent","query":"What has been measured in active inference / free-energy principle since 2026-12-12, who is doing it, what can an outsider use, what could a one-person lab test?"}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:25:56Z","source":"exa-agent","query":"What has been measured in liquid neural networks (LTC/CfC) since 2026-12-12, who is doing it, what can an outsider use, what could a one-person lab test?"}
+{"date":"2026-12-26","shift":1,"at":"2026-12-26T02:26:21Z","source":"exa-agent","query":"What has been measured in morphological computation / embodied physical reservoir computing since 2026-12-12, who is doing it, what can an outsider use, what could a one-person lab test?"}

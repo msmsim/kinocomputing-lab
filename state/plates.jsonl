@@ -13,3 +13,4 @@
 {"date":"2026-12-24","note":"lab-2026-12-24-brief","file":"48abbf21baba1218.svg","kind":"art","forms":null,"composition":null,"made_with":"a Python script writing SVG: noisy blobs, gradient fills, blurred channels"}
 {"date":"2026-12-24","note":"lab-2026-12-24-brief","file":"31b1d9a12a4fa224.png","kind":"art","forms":null,"composition":null,"made_with":"nearest-neighbour lookup of a synthetic spiral field in numpy, coloured in Pillow"}
 {"date":"2026-12-25","note":"lab-2026-12-25-brief","file":"7b0dda62b0016ac9.png","kind":"art","forms":null,"composition":null,"made_with":"agent-based trail-following simulation in numpy, coloured in Pillow"}
+{"date":"2026-12-26","note":"lab-2026-12-26-brief","file":"c8583ef70852dc56.png","kind":"art","forms":null,"composition":null,"made_with":"Laplace-relaxed displacement field on a lattice in numpy, drawn as coloured line segments in Pillow"}

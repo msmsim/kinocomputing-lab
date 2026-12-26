@@ -17,3 +17,6 @@ Not yet done: citation trail, grants, s2/europepmc. Lead: ncps CfC/LTC/GRU/LSTM 
 - Literature beyond OpenAlex/arXiv: s2 "liquid time-constant networks": the AAAI 2020 original (604 citations) and applications (EEG seizure prediction, ICBSII 2025; aeromagnetic compensation, arXiv 2401.09631). Applications are small, single-dataset studies.
 - Money: ukri "liquid time-constant networks" and openaire "liquid neural networks": nothing on the paradigm (UKRI hits were liquid physics). Public grant money for liquid networks is not visible; the money is private (Liquid AI).
 - Outsider: github: raminmh/liquid_time_constant_networks (1,872 stars, Apache-2.0, last updated 2024-06), plus small PyTorch reimplementations.
+
+## 2026-12-26 (shift 1)
+Citation trail (CfC paper, 10.1038/s42256-022-00556-7, since 12-12): mostly Indian applied papers (BrainMD low-resource neurodiagnostics, no baselines seen). New: LiquidMPPI 2611.40124 (19% lower sine error than LSTM on hardware), CLiC-Net 2612.29750 (AUC 0.789 vs 0.766 n.s.; contraction signal ablation changed nothing). Public data CTU-UHB. Scan lead unchecked: MIT 220x-faster CfC claim and Loihi-2 91.3% CIFAR-10 / 213 uJ claim (founding stories to ledger). Missing control: GRU on CTU-UHB.

@@ -131,19 +131,19 @@
       "id": "active-inference",
       "name": "Active inference / free-energy principle",
       "group": "Paradigms of intelligence",
-      "last_checked": "2026-12-12"
+      "last_checked": "2026-12-26"
     },
     {
       "id": "liquid-networks",
       "name": "Liquid / continuous-time networks",
       "group": "Paradigms of intelligence",
-      "last_checked": "2026-12-12"
+      "last_checked": "2026-12-26"
     },
     {
       "id": "embodied-cognition",
       "name": "Embodied cognition / morphological computation",
       "group": "Paradigms of intelligence",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-26"
     },
     {
       "id": "mortal-computation",

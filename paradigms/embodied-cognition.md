@@ -11,3 +11,6 @@ Not yet done: citation trail, grants, s2. Lead: spring-chain shake test.
 - Literature beyond OpenAlex/arXiv (Europe PMC): Ohad, Porat & Meroz, "Embodied mechanical sensing through self-generated motion in climbing plants", Science Advances, 2026-11-27, doi 10.1126/sciadv.aej2582 (abstract only seen; a possible entry update). Jiang & Xu, connectomes as priors for embodied control (Biomimetics, 2026-11).
 - Money: UKRI hits are old EPSRC studentships on soft robotics and sensory-motor coupling; OpenAIRE and GitHub returned nothing useful.
 - Citation trail not run (no single anchor paper chosen).
+
+## 2026-12-26 (shift 1)
+Citation trail on 2609.02157: nothing citing it since 12-14. New: metamaterial robot with analog readout (2612.33876); Bonsignorio et al. passive-walker information metrics (2611.13779, models only). Regional (IN/SG/...): nothing measured in soft-robot computing; only roadmap/benchmark papers. Scan leads unchecked: PHRESCO 2026 crumpled-paper reservoir challenge (github wurui1991/PHRESCO_2026), PRCpy, morphic-hub.

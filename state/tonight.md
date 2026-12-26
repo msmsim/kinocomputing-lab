@@ -1,22 +1,22 @@
-# Tonight: 2026-12-25
+# Tonight: 2026-12-26
 
 ## The mission
 
 The discrete, digital paradigm that has carried computing for seventy years is too energy-hungry and too disembodied to carry intelligence much further, and its era is ending. Kinocomputing exists to find what comes next before most people do, and to act on it. Computing tends to reward one dominant paradigm at a time, so the lab tests the alternatives, and the spaces between them, on evidence rather than stories; says which is most likely to dominate, and how sure it is; and moves early: from exploration to experiments, from experiments to products, and from products to the organisations that grow around them, so we're ahead of the majority when it arrives.
 
-Run kind: **light**. Model claude-sonnet-5-5, up to $2.50. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $3.43.
+Run kind: **light**. Model claude-sonnet-5-5, up to $0.80. Exa search up to $0.40 (`node tools/search.mjs exa "…"`). Bank $4.21.
 
-## Shift 2 of 2: depth
+## Shift 1 of 2: breadth
 
-The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
+The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 4 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $2.50. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.80. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **06:08 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **03:24 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -38,7 +38,7 @@ In bodies, experience at the top writes itself down through every layer below, f
 - Descending to liveness: https://www.kinocomputing.com/descending-to-liveness
 - Grown, not imagined: https://www.kinocomputing.com/grown-not-imagined
 
-Notes in the last seven days: 4; last served 2026-12-23.
+Notes in the last seven days: 5; last served 2026-12-25.
 
 ### Where the discrete meets the continuous (`discrete-continuous-seam`, until 2027-01-10)
 
@@ -46,9 +46,9 @@ Some things are best described as discrete and others as continuous, and at some
 
 - Discreteness as a choice made within a continuous world: https://www.kinocomputing.com/discreteness-as-a-choice-made-within-a-continuous-world
 
-Notes in the last seven days: 7; last served 2026-12-23.
+Notes in the last seven days: 5; last served 2026-12-23.
 
-**Tonight's lead: A theory of descendability** (`descendability`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
+Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
 
 ## Pictures lately
 
@@ -65,7 +65,14 @@ Charts and tables first wherever a note has numbers (`node tools/figure.mjs tabl
 
 ## Tonight's paradigms
 
-None: `state/paradigms.json` is empty.
+The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days. Each pass owes one search of every kind (AGENT.md, "Where to look"). The citation trail is the one most often skipped, so run it first: the command under each paradigm follows a paper its entry already cites.
+
+- **Active inference / free-energy principle** (`active-inference`, Paradigms of intelligence): last looked at 2026-12-12, so search from then; its note is `lab-2026-11-30-paradigm-active-inference`, to update.
+  Citation trail: `node tools/search.mjs openalex-cites 10.48550/arXiv.2612.12269 --since 2026-12-12`.
+- **Liquid / continuous-time networks** (`liquid-networks`, Paradigms of intelligence): last looked at 2026-12-12, so search from then; its note is `lab-2026-12-01-paradigm-liquid-networks`, to update.
+  Citation trail: from the best paper your first search finds (`openalex-cites` or `s2-cites`).
+- **Embodied cognition / morphological computation** (`embodied-cognition`, Paradigms of intelligence): last looked at 2026-12-14, so search from then; its note is `lab-2026-12-01-paradigm-embodied-cognition`, to update.
+  Citation trail: `node tools/search.mjs openalex-cites 10.48550/arXiv.2609.02157 --since 2026-12-14` (or from `10.48550/arXiv.2609.20970`).
 
 ## The PI's takes and shares
 
@@ -77,11 +84,11 @@ None since last night.
 
 ## Replications since the last shift
 
-None.
+- e032-retrain-vs-continuous-descent: seed 2, mean squared error per learner and permanent share [object Object] (was [object Object]), agrees
 
 ## Tonight's regional lens
 
-**Japan, Korea and Taiwan.** For each of tonight's paradigms, one more OpenAlex search limited to institutions there (`--country jp,kr,tw`): who is doing the work outside the US, and what they have measured (AGENT.md, "Where to look").
+**India and South-East Asia.** For each of tonight's paradigms, one more OpenAlex search limited to institutions there (`--country in,sg,my,th,vn,id,ph`): who is doing the work outside the US, and what they have measured (AGENT.md, "Where to look").
 
 ## Chatter (leads, not evidence)
 
@@ -89,7 +96,18 @@ None.
 
 ## New reading
 
-None.
+For q-004:
+
+- GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents (2026-12-24) https://arxiv.org/abs/2612.41331v1
+- ASAP: A Fused Computation-Communication Collective for Irregular Distributed-Memory Computations (2026-12-21) https://arxiv.org/abs/2612.39428v1
+
+For arXiv: Emerging Technologies (unconventional computing):
+
+- Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Processes (2026-12-24) https://arxiv.org/abs/2612.41289v1
+- When does aligning journeys by bearing improve cross-city prediction of bus transfer locations? (2026-12-24) https://arxiv.org/abs/2612.40609v1
+- A Simulated Single-Qubit Quantum Random Number Generator with Closed-Loop Calibration and Toeplitz Extraction under Gate Over-Rotation, Drift and Readout Memory (2026-12-24) https://arxiv.org/abs/2612.40449v1
+- One Nervous System, Two Bodies: A Controlled Comparison of Inertial and Oscillatory Motion Kernels in Neurodynamics-Inspired Adaptive-Drift Swarm Optimization (2026-12-22) https://arxiv.org/abs/2612.36591v1
+- One Nervous Kernel, One Body: A Neural Regime Switching Optimizer with State-Variable Dynamical Order (2026-12-22) https://arxiv.org/abs/2612.36578v1
 
 ## Open questions
 
@@ -326,4 +344,6 @@ None.
 - lab-2026-12-24-brief
 - lab-2026-12-24-one-picture-of-forecasting-regimes
 - lab-2026-12-25-brief
+- lab-2026-12-25-retraining-loses-to-steady-descent
 - lab-2026-12-25-slime-mould-tours-mostly-mediocre
+- lab-2026-12-25-steady-descent-beats-retraining-claim
