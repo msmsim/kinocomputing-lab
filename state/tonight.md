@@ -4,19 +4,19 @@
 
 The discrete, digital paradigm that has carried computing for seventy years is too energy-hungry and too disembodied to carry intelligence much further, and its era is ending. Kinocomputing exists to find what comes next before most people do, and to act on it. Computing tends to reward one dominant paradigm at a time, so the lab tests the alternatives, and the spaces between them, on evidence rather than stories; says which is most likely to dominate, and how sure it is; and moves early: from exploration to experiments, from experiments to products, and from products to the organisations that grow around them, so we're ahead of the majority when it arrives.
 
-Run kind: **light**. Model claude-sonnet-5-5, up to $0.80. Exa search up to $0.40 (`node tools/search.mjs exa "…"`). Bank $4.21.
+Run kind: **light**. Model claude-sonnet-5-5, up to $2.50. Exa search up to $0.50 (`node tools/search.mjs exa "…"`). Bank $3.62.
 
-## Shift 1 of 2: breadth
+## Shift 2 of 2: depth
 
-The day's first shift: tonight's paradigms, units from the archive, takes, and the day's floor of notes. A second, deeper shift follows; end your journal entry with what it should take up (AGENT.md, "Two shifts a day").
+The day's second shift, for depth (AGENT.md, "Two shifts a day"): start from what the first shift asked of you at the end of today's journal and in `state/last-morning.md`. No rotation tonight.
 
 ## Tonight's output
 
-The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). Reach the 5 yourself. Use the money: aim to spend most of the $0.80. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
+The day publishes **5 to 15 notes** across its shifts, claims included (settle holds back any past 15). 5 went out in today's earlier shift; add what depth earns, not to make up numbers. Use the money: aim to spend most of the $2.50. Each note stands on its own and is worth a stranger's five minutes; AGENT.md, step 3, says how to fill a night.
 
 ## Time
 
-This shift is stopped at **03:24 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
+This shift is stopped at **06:07 UTC** (60 minutes), finished or not. Check `date -u` as you go. Publish as you go (AGENT.md, step 7): a finished note goes into the outbox at once, with its line in the journal and MORNING.md, so a stop loses only the piece in hand. Stop starting new pieces 10 minutes before the deadline. Run experiments through `node tools/timebox.mjs 600 uv run run.py` (the replication gets the same 10 minutes); one that overruns is a result to report, not a wait.
 
 ## The emphases
 
@@ -46,18 +46,18 @@ Some things are best described as discrete and others as continuous, and at some
 
 - Discreteness as a choice made within a continuous world: https://www.kinocomputing.com/discreteness-as-a-choice-made-within-a-continuous-world
 
-Notes in the last seven days: 5; last served 2026-12-23.
+Notes in the last seven days: 6; last served 2026-12-26.
 
-Lean towards them: where tonight's paradigms or reading touch an emphasis, take that angle.
+**Tonight's lead: The regimes of weather forecasting, as one picture** (`weather-forecasting-regimes`), the one served least recently. Make it this shift's main piece of work, after the PI's takes.
 
 ## Pictures lately
 
+- 2026-12-26, lab-2026-12-26-brief: art, made with Laplace-relaxed displacement field on a lattice in numpy, drawn as coloured line segments in Pillow
 - 2026-12-25, lab-2026-12-25-brief: art, made with agent-based trail-following simulation in numpy, coloured in Pillow
 - 2026-12-24, lab-2026-12-24-brief: art, made with nearest-neighbour lookup of a synthetic spiral field in numpy, coloured in Pillow
 - 2026-12-24, lab-2026-12-24-brief: art, made with a Python script writing SVG: noisy blobs, gradient fills, blurred channels
 - 2026-12-23, lab-2026-12-23-brief: art, made with strokes drawn with Pillow from seeded random curves, a few rows kept bright past the seam
 - 2026-12-21, lab-2026-12-21-brief: art, made with Metropolis sampling of a 2D Ising model in numpy, temperature swept across the page, coloured in Pillow
-- 2026-12-20, lab-2026-12-20-brief: art, made with stacked strata from summed sine noise, compressed with depth, filled polygons in Pillow
 
 Tonight's art (the brief's cover, and any note that opens with art): made a different way from the last (STYLE.md, "Art").
 For a gist drawn with the sketch tool, a composition the lab hasn't drawn lately: `node tools/figure.mjs compose colony <seed> spec.json` (many similar bodies packed together, one different: a population, a tissue, an outlier), or any other, or none: a gist is yours to draw however carries the idea.
@@ -65,14 +65,7 @@ Charts and tables first wherever a note has numbers (`node tools/figure.mjs tabl
 
 ## Tonight's paradigms
 
-The rotation (AGENT.md, "The paradigm rotation") brings these round tonight, so that every paradigm on the tracker is looked at every 14 days. Each pass owes one search of every kind (AGENT.md, "Where to look"). The citation trail is the one most often skipped, so run it first: the command under each paradigm follows a paper its entry already cites.
-
-- **Active inference / free-energy principle** (`active-inference`, Paradigms of intelligence): last looked at 2026-12-12, so search from then; its note is `lab-2026-11-30-paradigm-active-inference`, to update.
-  Citation trail: `node tools/search.mjs openalex-cites 10.48550/arXiv.2612.12269 --since 2026-12-12`.
-- **Liquid / continuous-time networks** (`liquid-networks`, Paradigms of intelligence): last looked at 2026-12-12, so search from then; its note is `lab-2026-12-01-paradigm-liquid-networks`, to update.
-  Citation trail: from the best paper your first search finds (`openalex-cites` or `s2-cites`).
-- **Embodied cognition / morphological computation** (`embodied-cognition`, Paradigms of intelligence): last looked at 2026-12-14, so search from then; its note is `lab-2026-12-01-paradigm-embodied-cognition`, to update.
-  Citation trail: `node tools/search.mjs openalex-cites 10.48550/arXiv.2609.02157 --since 2026-12-14` (or from `10.48550/arXiv.2609.20970`).
+None: `state/paradigms.json` is empty.
 
 ## The PI's takes and shares
 
@@ -80,11 +73,11 @@ None since last night.
 
 ## Write-ups quoting an older version
 
-- the-alternative-paradigms-tracker: basal-cognition-a-single-cell-habituates-and-the-molecules-a (quoted v2, now v3); slime-mould-computing-valid-tours-mostly-mediocre-readable-h (quoted v2, now v3); world-models-and-jepa-better-scores-mostly-on-simulated-benc (quoted v2, now v3)
+- the-alternative-paradigms-tracker: basal-cognition-a-single-cell-habituates-and-the-molecules-a (quoted v2, now v3); slime-mould-computing-valid-tours-mostly-mediocre-readable-h (quoted v2, now v3); world-models-and-jepa-better-scores-mostly-on-simulated-benc (quoted v2, now v3); active-inference-good-agents-unproven-law-of-biology (quoted v2, now v3); liquid-neural-networks-small-continuous-time-models-with-mix (quoted v2, now v3); morphological-computation-letting-a-soft-body-do-part-of-the (quoted v2, now v3)
 
 ## Replications since the last shift
 
-- e032-retrain-vs-continuous-descent: seed 2, mean squared error per learner and permanent share [object Object] (was [object Object]), agrees
+None.
 
 ## Tonight's regional lens
 
@@ -96,18 +89,7 @@ None.
 
 ## New reading
 
-For q-004:
-
-- GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents (2026-12-24) https://arxiv.org/abs/2612.41331v1
-- ASAP: A Fused Computation-Communication Collective for Irregular Distributed-Memory Computations (2026-12-21) https://arxiv.org/abs/2612.39428v1
-
-For arXiv: Emerging Technologies (unconventional computing):
-
-- Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Processes (2026-12-24) https://arxiv.org/abs/2612.41289v1
-- When does aligning journeys by bearing improve cross-city prediction of bus transfer locations? (2026-12-24) https://arxiv.org/abs/2612.40609v1
-- A Simulated Single-Qubit Quantum Random Number Generator with Closed-Loop Calibration and Toeplitz Extraction under Gate Over-Rotation, Drift and Readout Memory (2026-12-24) https://arxiv.org/abs/2612.40449v1
-- One Nervous System, Two Bodies: A Controlled Comparison of Inertial and Oscillatory Motion Kernels in Neurodynamics-Inspired Adaptive-Drift Swarm Optimization (2026-12-22) https://arxiv.org/abs/2612.36591v1
-- One Nervous Kernel, One Body: A Neural Regime Switching Optimizer with State-Variable Dynamical Order (2026-12-22) https://arxiv.org/abs/2612.36578v1
+None.
 
 ## Open questions
 
@@ -347,3 +329,6 @@ For arXiv: Emerging Technologies (unconventional computing):
 - lab-2026-12-25-retraining-loses-to-steady-descent
 - lab-2026-12-25-slime-mould-tours-mostly-mediocre
 - lab-2026-12-25-steady-descent-beats-retraining-claim
+- lab-2026-12-26-a-robot-steered-by-resistors-and-a-lattice
+- lab-2026-12-26-brief
+- lab-2026-12-26-liquid-forecaster-ignored-its-contraction-input

@@ -1,0 +1,10 @@
+{
+  "of": "9b4d9179",
+  "seed": 2,
+  "at": "2026-12-26T05:13:54Z",
+  "metric": "hybrid RMSE / physics RMSE at lead 0.5, N=1000",
+  "original": 0.23396458439282952,
+  "value": 0.25172813970083807,
+  "killed": false,
+  "agrees": true
+}

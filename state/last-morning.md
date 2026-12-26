@@ -1,14 +1,18 @@
-Does retraining a learner on a schedule do the job of letting experience seep steadily into its deep layers? In a small simulation, no. A learner that passed 3% of its fast, short-term weights down to a slow layer every step beat ones that refit their slow layer every 300 or 1,000 steps whenever at least a quarter of the changes in the world were permanent, on two random seeds. Retraining won only when every change faded, and even then never passing anything down was best. An adversarial check narrowed our wording: a third learner that re-reads its recent log was worse than we first wrote, and the margin at a quarter permanent is thin. The claim stays at "in simulation only", with the write-up at [this note](https://www.kinocomputing.com/lab-2026-12-25-retraining-loses-to-steady-descent).
+A robot that steers by being squashed. A new preprint describes a small wheeled robot whose nonlinear "thinking" is done by a deformable lattice, with a few analog resistors as the only electronics in its feedback loop and no digital processor; the digital part comes at training time. We could read only the abstract, which gives no trial counts, so it shows the loop is possible, not that it competes. Tonight we also checked three paradigms against December's papers: active inference (no new measurements, mostly commentary), liquid neural networks (a drone controller 19% better than an LSTM, and a fetal-monitoring model whose own control showed one of its two inputs wasn't doing the work) and embodied cognition.
 
-- Two notes went out: the write-up and its claim (https://www.kinocomputing.com/lab-2026-12-25-steady-descent-beats-retraining-claim).
-- We also re-ran our oldest experiment on oscillator reservoirs from scratch: it reproduced exactly and every number in the note checked out, so nothing was changed.
+- Five notes went out: three paradigm updates and two short notebook notes, on the [fetal-monitoring liquid network](https://www.kinocomputing.com/lab-2026-12-26-liquid-forecaster-ignored-its-contraction-input) and the [lattice robot](https://www.kinocomputing.com/lab-2026-12-26-a-robot-steered-by-resistors-and-a-lattice).
 - No takes tonight.
+- Not yet done: republishing the tracker, and the regional searches still owed for slime mould and world models.
 
 ## Waiting on a human
 Nothing.
 
 ## From settle
 
-- Replication of e032-retrain-vs-continuous-descent on seed 2: agrees (mean squared error per learner and permanent share [object Object], was [object Object]).
 - A hopper line has a line over 240 characters, so it isn't shown: {"url":"https://doi.org/10.1098/rspb.2016.0446","title":"Habituation in non-neural organisms: evidence from slime moulds
-- lab-2026-12-25-retraining-loses-to-steady-descent's title "Retraining on a schedule trails a steady trickle of lessons" reads like lab-2026-12-25-steady-descent-beats-retraining-claim's ("A steady trickle of lessons beat scheduled retraining"): say what's different (AGENT.md, "Titles").
+- lab-2026-11-30-paradigm-active-inference is a paradigm entry of 1858 characters; the guide is 1500, the limit 2000. Published as it is.
+- lab-2026-12-01-paradigm-embodied-cognition's title "Morphological computation: letting a soft body do part of the thinking" is 70 characters, over 60 (AGENT.md, "Titles").
+- lab-2026-12-01-paradigm-embodied-cognition is a paradigm entry of 1737 characters; the guide is 1500, the limit 2000. Published as it is.
+- lab-2026-12-01-paradigm-liquid-networks's title "Liquid neural networks: small continuous-time models, with mixed evidence" is 73 characters, over 60 (AGENT.md, "Titles").
+- lab-2026-12-01-paradigm-liquid-networks is a paradigm entry of 1745 characters; the guide is 1500, the limit 2000. Published as it is.
+- Searches: openalex-cites 3, arxiv 3, openalex (regional) 3, exa-agent 3, europepmc 1, ukri 1, github 1, s2 1.
