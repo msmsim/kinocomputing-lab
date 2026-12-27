@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "experiment": "e034-shaken-not-taught",
+    "of": "637968fd",
+    "seed": 2,
+    "at": "2026-12-27T05:19:47Z",
+    "metric": "stimulus-condition rally length T2/T1",
+    "original": 0.6938217906945247,
+    "value": 1.329842975965883,
+    "killed": true,
+    "agrees": true
+  }
+]

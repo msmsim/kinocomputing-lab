@@ -1,0 +1,77 @@
+{
+  "metric": "stimulus-condition rally length T2/T1",
+  "value": 0.6938217906945247,
+  "seed": 1,
+  "killed": true,
+  "diff_of_diffs_stim_minus_nf_ci": [
+    -34.80781933865434,
+    2.4767454085123846
+  ],
+  "silent_minus_nofeedback_T2": -9.601281190786128,
+  "conditions": {
+    "stimulus": {
+      "rally_T1": 4.1250213242646385,
+      "rally_T2": 2.862029681854391,
+      "ratio_T2_T1": 0.6938217906945247,
+      "aces_T1": 0.7414880128187993,
+      "aces_T2": 0.7412478677425056,
+      "rallies_per_culture_T1": 41.575,
+      "rallies_per_culture_T2": 97.125,
+      "diff_ci": [
+        -7.701991448945294,
+        3.3189522949625285
+      ],
+      "median_rally_T1": 0.42874999999999996,
+      "median_rally_T2": 1.196078431372549,
+      "cultures_improved": 29
+    },
+    "silent": {
+      "rally_T1": 0.985812190255633,
+      "rally_T2": 0.832064189606951,
+      "ratio_T2_T1": 0.8440392580164653,
+      "aces_T1": 0.7368012237795281,
+      "aces_T2": 0.7715186631150206,
+      "rallies_per_culture_T1": 45.175,
+      "rallies_per_culture_T2": 136.7,
+      "diff_ci": [
+        -0.8765318000505102,
+        0.36360920074059444
+      ],
+      "median_rally_T1": 0.33666666666666667,
+      "median_rally_T2": 0.30637254901960786,
+      "cultures_improved": 19
+    },
+    "nofeedback": {
+      "rally_T1": 0.3530892444923979,
+      "rally_T2": 10.43334538039308,
+      "ratio_T2_T1": 29.548748774242856,
+      "aces_T1": 0.8112890823145797,
+      "aces_T2": 0.7918788629197865,
+      "rallies_per_culture_T1": 159.275,
+      "rallies_per_culture_T2": 438.575,
+      "diff_ci": [
+        -0.04945949381617389,
+        30.20243397653224
+      ],
+      "median_rally_T1": 0.26392043499208484,
+      "median_rally_T2": 0.310838445807771,
+      "cultures_improved": 24
+    },
+    "random": {
+      "rally_T1": 0.27677445412838286,
+      "rally_T2": 0.2501263523865981,
+      "ratio_T2_T1": 0.903719070368308,
+      "aces_T1": 0.7803464800809989,
+      "aces_T2": 0.802589636027584,
+      "rallies_per_culture_T1": 168.175,
+      "rallies_per_culture_T2": 524.975,
+      "diff_ci": [
+        -0.042516680062734805,
+        -0.011140002206942334
+      ],
+      "median_rally_T1": 0.27659102668342084,
+      "median_rally_T2": 0.2511805828012983,
+      "cultures_improved": 13
+    }
+  }
+}

@@ -1,15 +1,21 @@
 {
   "date": "2026-12-27",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.29",
-    "published lab-2026-12-27-a-week-of-toys-that-priced-the-seam",
+    "$3.09",
+    "$0.01 Exa",
+    "1 claim(s)",
+    "published lab-2026-12-27-dishbrain-pong-claim",
+    "published lab-2026-12-27-dishbrain-pong-fits-an-older-story",
     "held the brief for 10:45"
   ],
   "report": [
-    "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds"
+    "- Replication of e034-shaken-not-taught on seed 2: agrees (stimulus-condition rally length T2/T1 1.329842975965883, was 0.6938217906945247).",
+    "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
+    "- Searches: openalex 6, europepmc 2, openalex-cites 1, exa 1."
   ]
 }

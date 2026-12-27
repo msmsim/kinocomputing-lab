@@ -625,3 +625,13 @@
 {"date":"2026-12-26","shift":1,"at":"2026-12-26T02:25:35Z","source":"exa-agent","query":"What has been measured in active inference / free-energy principle since 2026-12-12, who is doing it, what can an outsider use, what could a one-person lab test?"}
 {"date":"2026-12-26","shift":1,"at":"2026-12-26T02:25:56Z","source":"exa-agent","query":"What has been measured in liquid neural networks (LTC/CfC) since 2026-12-12, who is doing it, what can an outsider use, what could a one-person lab test?"}
 {"date":"2026-12-26","shift":1,"at":"2026-12-26T02:26:21Z","source":"exa-agent","query":"What has been measured in morphological computation / embodied physical reservoir computing since 2026-12-12, who is doing it, what can an outsider use, what could a one-person lab test?"}
+{"date":"2026-12-27","shift":2,"at":"2026-12-27T05:08:45Z","source":"openalex","query":"\"in vitro neurons learn\" game-world"}
+{"date":"2026-12-27","shift":2,"at":"2026-12-27T05:08:46Z","source":"openalex","query":"Balci response claims emergent intelligence sentience dish"}
+{"date":"2026-12-27","shift":2,"at":"2026-12-27T05:08:46Z","source":"openalex-cites","query":"10.1016/j.neuron.2022.09.001"}
+{"date":"2026-12-27","shift":2,"at":"2026-12-27T05:08:51Z","source":"europepmc","query":"Kagan DishBrain \"simulated game-world\""}
+{"date":"2026-12-27","shift":2,"at":"2026-12-27T05:08:52Z","source":"europepmc","query":"Khajehnejad \"sample efficiency\" biological neurons deep reinforcement learning"}
+{"date":"2026-12-27","shift":2,"at":"2026-12-27T05:09:33Z","source":"openalex","query":"DishBrain Pong learning critique reanalysis neural culture closed-loop"}
+{"date":"2026-12-27","shift":2,"at":"2026-12-27T05:09:33Z","source":"exa","query":"Balci response to claims of emergent intelligence and sentience in a dish DishBrain critique"}
+{"date":"2026-12-27","shift":2,"at":"2026-12-27T05:10:04Z","source":"openalex","query":"\"Learning in networks of cortical neurons\" Shahaf Marom"}
+{"date":"2026-12-27","shift":2,"at":"2026-12-27T05:10:09Z","source":"openalex","query":"\"The effect of training of cultured neuronal networks, can they learn\""}
+{"date":"2026-12-27","shift":2,"at":"2026-12-27T05:10:10Z","source":"openalex","query":"le Feber slow electrical stimuli learning cultured networks rat cortical neurons"}
