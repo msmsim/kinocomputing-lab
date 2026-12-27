@@ -1,19 +1,15 @@
 {
-  "date": "2026-12-26",
-  "shift": 2,
+  "date": "2026-12-27",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$0.72",
-    "1 claim(s)",
-    "published lab-2026-12-26-hybrid-forecast-claim",
-    "published lab-2026-12-26-a-wrong-physics-model-plus-a-learned-patch",
-    "held the brief for 08:45"
+    "$0.29",
+    "published lab-2026-12-27-a-week-of-toys-that-priced-the-seam",
+    "held the brief for 10:45"
   ],
   "report": [
-    "- Replication of e033-hybrid-forecast-regimes on seed 2: agrees (hybrid RMSE / physics RMSE at lead 0.5, N=1000 0.25172813970083807, was 0.23396458439282952).",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds"
   ]
 }

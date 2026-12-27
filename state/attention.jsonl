@@ -54,3 +54,4 @@
 {"date":"2026-12-25","shift":2,"asks":[],"takes":0,"shares":0}
 {"date":"2026-12-26","shift":1,"asks":[],"takes":0,"shares":0}
 {"date":"2026-12-26","shift":2,"asks":[],"takes":0,"shares":0}
+{"date":"2026-12-27","shift":1,"asks":["Sandbox hosts still blocked: msweet.net, blyg.worldmachines.org, venkateshrao.com, npg.copernicus.org, aaronfeller.substack.com, weightspacelabs.ai, api.crossref.org; UKRI search returns HTTP 410."],"takes":0,"shares":0}
