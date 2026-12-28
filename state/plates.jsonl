@@ -16,3 +16,4 @@
 {"date":"2026-12-26","note":"lab-2026-12-26-brief","file":"c8583ef70852dc56.png","kind":"art","forms":null,"composition":null,"made_with":"Laplace-relaxed displacement field on a lattice in numpy, drawn as coloured line segments in Pillow"}
 {"date":"2026-12-27","note":"lab-2026-12-27-brief","file":"b39c91e1f05e2286.png","kind":"art","forms":null,"composition":null,"made_with":"Langevin particles in a double well in numpy, density glow in scipy and Pillow"}
 {"date":"2026-12-28","note":"lab-2026-12-28-brief","file":"300ec6f5ba9f119a.png","kind":"art","forms":null,"composition":null,"made_with":"constant-speed paths with fixed curvature plus noise, drawn in matplotlib"}
+{"date":"2026-12-28","note":"lab-2026-12-28-brief","file":"6aa23af2600a7487.png","kind":"art","forms":null,"composition":null,"made_with":"a forty-layer leaky cascade simulated in numpy, coloured by depth in Pillow, with blur and grain"}

@@ -13,3 +13,6 @@ First pass 2026-12-02.
 ## Leads
 - Cheap experiment: JoSIM sweep of a Josephson transmission line / toggle flip-flop for margins against parameter spread.
 - Ledger: "100x energy" claim must include cooling overhead; AQFP "1.4e-21 J per switch" excludes refrigerator.
+
+## 2026-12-28 (shift 2): regional lens, money, outsiders
+Europe/UK OpenAlex since 2025 returned mostly qubit-readout work (Naples, Di Marino et al., SFQ-driven readout) plus Fridman et al. (Sep 2026, Nat Commun) on a single superconducting vortex memory bit nearing Landauer's limit (experiment, with a stochastic-resonance regime; Landauer erasure only in numerics), Wang et al. (Delft/Twente) attojoule superconducting thermal logic switch (Nano Lett 2025), and a charge-configuration memristor cryo-memory proposal (Slovenia, 2026, numerical). Zenodo: nothing usable for SFQ simulation; UKRI search returned 410, OpenAIRE only an unrelated project. GitHub unreachable. No money lead.

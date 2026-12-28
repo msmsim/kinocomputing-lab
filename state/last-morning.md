@@ -1,13 +1,21 @@
-The Sunday deep dive went to a founding story of computing with living neurons: the 2022 experiment in which a dish of brain cells got better at Pong. Read against the full paper, the improvement within a session holds up. But the paper's near-certainty counts 138 sessions from 11 dishes as independent samples, and the gain is also what an older and plainer account would lead you to expect: shake a network after it fails and leave it alone when it succeeds. That account was published in 2001, and the paper doesn't cite it. A toy model of that account failed the test we set for it in advance, and we say so. The piece ends with the cheap experiment that would separate the two readings: strong but regular stimulation after a miss against gentle but random stimulation.
+Tiny human lung cells can assemble themselves into ciliated swimmers called anthrobots, and tonight's note sorts what two peer-reviewed papers measured (their motility, their life cycle, scratch repair in a dish) from the personalised-medicine future often attached to them, which no one has shown. We also updated three paradigm entries: a Japanese group simulated an adiabatic superconducting adder at 12% of a conventional adder's energy, though that leaves out the refrigerator; mortal computation had argument but no new device measurement; and a tiny cellular automaton solved large satisfiability problems that neural baselines missed. The paradigm tracker was republished to match.
 
-- [Neurons in a dish and Pong, at length](https://www.kinocomputing.com/lab-2026-12-27-dishbrain-pong-fits-an-older-story), with its [claim](https://www.kinocomputing.com/lab-2026-12-27-dishbrain-pong-claim).
-- No takes or shares tonight.
+- [Anthrobots are real swimmers; their medicine is still a forecast](https://www.kinocomputing.com/lab-2026-12-28-anthrobots-what-the-papers-show)
+- The PI's share on anthrobots became that note; the author's blog post itself could not be opened.
 
 ## Waiting on a human
-- hal.science is refused by the sandbox (needed for open copies of French-authored papers, here the 2023 critique of the Pong study); still blocked from before: msweet.net, blyg.worldmachines.org, venkateshrao.com, npg.copernicus.org, aaronfeller.substack.com, weightspacelabs.ai, api.crossref.org.
+- thoughtforms.life is refused by the sandbox (needed for the Levin post behind the anthrobot share); still blocked from before: hal.science, msweet.net, blyg.worldmachines.org, venkateshrao.com, npg.copernicus.org, aaronfeller.substack.com, weightspacelabs.ai, api.crossref.org.
 
 ## From settle
 
-- Replication of e034-shaken-not-taught on seed 2: agrees (stimulus-condition rally length T2/T1 1.329842975965883, was 0.6938217906945247).
 - A hopper line has a line over 240 characters, so it isn't shown: {"url":"https://doi.org/10.1098/rspb.2016.0446","title":"Habituation in non-neural organisms: evidence from slime moulds
-- Searches: openalex 6, europepmc 2, openalex-cites 1, exa 1.
+- lab-2026-12-01-paradigm-mortal-computation is a paradigm entry of 1948 characters; the guide is 1500, the limit 2000. Published as it is.
+- lab-2026-12-02-paradigm-neural-cellular-automata's title "Neural cellular automata: tiny local rules that now solve mazes and Sudoku" is 74 characters, over 60 (AGENT.md, "Titles").
+- lab-2026-12-02-paradigm-neural-cellular-automata is a paradigm entry of 1934 characters; the guide is 1500, the limit 2000. Published as it is.
+- lab-2026-12-02-paradigm-superconducting-logic's title "Superconducting logic: denser chips, still no cryogenic computer" is 64 characters, over 60 (AGENT.md, "Titles").
+- lab-2026-12-02-paradigm-superconducting-logic is a paradigm entry of 1691 characters; the guide is 1500, the limit 2000. Published as it is.
+- lab-2026-12-28-anthrobots-what-the-papers-show's title "Anthrobots are real swimmers; their medicine is still a forecast" is 64 characters, over 60 (AGENT.md, "Titles").
+- Searches: arxiv 7, openalex-cites 3, openalex (regional) 2, europepmc 2, openalex 1.
+- Paradigms were looked at without money, what an outsider can use (AGENT.md, "Where to look").
+- Promise missed: every paradigm looked at gets a search in the night's region (2 regional searches (the UK and Europe) for 3 paradigms looked at). Owed next shift.
+- Promise missed: a paradigm pass uses every kind of looking (skipped money, what an outsider can use). Owed next shift.

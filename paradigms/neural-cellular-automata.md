@@ -13,3 +13,6 @@ First pass 2026-12-02 (from the round-up entry; no earlier file).
 ## Leads
 - Cheap experiment: retention at 4,096 steps, grow-trained vs persist-trained 32x32 NCA (small enough for a runner).
 - Founding story for the ledger: Distill "Growing CA" (2020) self-repair; later work says repair depends on training with damaged states.
+
+## 2026-12-28 (shift 2): regional lens, money, outsiders
+Europe/UK OpenAlex since 2025 (the earlier 400 on the country list is not repeated): Etcheverry et al., "Reasoning with Neural Cellular Automata" (Sep 2026; arXiv 2609.36126); Béna, Faldor, Goodman, Cully (Imperial), "A Path to Universal NCAs" (GECCO 2025); Kalkhof et al. (Germany), Diff-NCA, 336k-parameter diffusion models for pathology slices; Pajouheshgar et al. "NCA: from cells to pixels" (2026); Stovold (UK), "identity" layer for NCA stability. OpenAIRE found no NCA-specific funded project. GitHub unreachable from the sandbox (api.github.com denied), so open code is unchecked.

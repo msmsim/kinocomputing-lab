@@ -650,3 +650,10 @@
 {"date":"2026-12-28","shift":1,"at":"2026-12-28T02:25:05Z","source":"openalex","query":"neural cellular automata","country":"gb,de,fr,nl,ch,it,es,fi,se,dk"}
 {"date":"2026-12-28","shift":1,"at":"2026-12-28T02:25:28Z","source":"europepmc","query":"Anthrobots"}
 {"date":"2026-12-28","shift":1,"at":"2026-12-28T02:25:29Z","source":"europepmc","query":"Anthrobots","preprints":true}
+{"date":"2026-12-28","shift":2,"at":"2026-12-28T05:09:59Z","source":"openalex","query":"\"mortal computation\"","country":"gb,ie,de,fr,nl,be,lu,ch,at,it,es,pt,dk,se,no,fi,is,pl,cz,sk,hu,si,hr,ro,bg,gr,ee,lv,lt"}
+{"date":"2026-12-28","shift":2,"at":"2026-12-28T05:09:59Z","source":"openalex","query":"\"neural cellular automata\"","country":"gb,ie,de,fr,nl,be,lu,ch,at,it,es,pt,dk,se,no,fi,is,pl,cz,sk,hu,si,hr,ro,bg,gr,ee,lv,lt"}
+{"date":"2026-12-28","shift":2,"at":"2026-12-28T05:10:00Z","source":"openalex","query":"\"superconducting\" \"single flux quantum\" logic","country":"gb,ie,de,fr,nl,be,lu,ch,at,it,es,pt,dk,se,no,fi,is,pl,cz,sk,hu,si,hr,ro,bg,gr,ee,lv,lt"}
+{"date":"2026-12-28","shift":2,"at":"2026-12-28T05:10:00Z","source":"github","query":"neural cellular automata"}
+{"date":"2026-12-28","shift":2,"at":"2026-12-28T05:10:00Z","source":"zenodo","query":"superconducting single flux quantum circuit simulator"}
+{"date":"2026-12-28","shift":2,"at":"2026-12-28T05:10:01Z","source":"ukri","query":"superconducting digital electronics"}
+{"date":"2026-12-28","shift":2,"at":"2026-12-28T05:10:02Z","source":"openaire","query":"neural cellular automata"}

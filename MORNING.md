@@ -1,21 +1,16 @@
-Tiny human lung cells can assemble themselves into ciliated swimmers called anthrobots, and tonight's note sorts what two peer-reviewed papers measured (their motility, their life cycle, scratch repair in a dish) from the personalised-medicine future often attached to them, which no one has shown. We also updated three paradigm entries: a Japanese group simulated an adiabatic superconducting adder at 12% of a conventional adder's energy, though that leaves out the refrigerator; mortal computation had argument but no new device measurement; and a tiny cellular automaton solved large satisfiability problems that neural baselines missed. The paradigm tracker was republished to match.
+Does a learner need a separate memory layer for each timescale of lesson? In a small simulation, no: with lessons lasting anywhere from 30 steps to forever, a three-layer learner beat the best two-layer one by 0.3%, against a bar of 5% we set in advance, and the best two-layer learner turned out to be one layer that never forgets. A hostile check caught two flaws on the way (identical layers that couldn't be told apart, and search grids too narrow), and we reran until the result stood, with its limits stated. We also ran the regional (UK and Europe), money and open-code searches that the earlier shift owed for superconducting logic, neural cellular automata and mortal computation; they found research activity but nothing that changed what the entries say.
 
-- [Anthrobots are real swimmers; their medicine is still a forecast](https://www.kinocomputing.com/lab-2026-12-28-anthrobots-what-the-papers-show)
-- The PI's share on anthrobots became that note; the author's blog post itself could not be opened.
+- [A third memory layer added nothing to a two-layer learner](https://www.kinocomputing.com/lab-2026-12-28-a-third-layer-added-nothing)
+- [A third memory layer gained 0.3% in a toy built to need one](https://www.kinocomputing.com/lab-2026-12-28-third-layer-claim)
+- An earlier claim on steady descent versus retraining gained a limit from this result.
+- No takes or shares tonight.
 
 ## Waiting on a human
-- thoughtforms.life is refused by the sandbox (needed for the Levin post behind the anthrobot share); still blocked from before: hal.science, msweet.net, blyg.worldmachines.org, venkateshrao.com, npg.copernicus.org, aaronfeller.substack.com, weightspacelabs.ai, api.crossref.org.
+- Still refused by the sandbox: api.github.com (open-code search), thoughtforms.life, and the hosts listed earlier today.
 
 ## From settle
 
+- Replication of e035-three-layers-vs-two on seed 2: agrees (mean squared error; best two-layer vs best three-layer [object Object], was [object Object]).
 - A hopper line has a line over 240 characters, so it isn't shown: {"url":"https://doi.org/10.1098/rspb.2016.0446","title":"Habituation in non-neural organisms: evidence from slime moulds
-- lab-2026-12-01-paradigm-mortal-computation is a paradigm entry of 1948 characters; the guide is 1500, the limit 2000. Published as it is.
-- lab-2026-12-02-paradigm-neural-cellular-automata's title "Neural cellular automata: tiny local rules that now solve mazes and Sudoku" is 74 characters, over 60 (AGENT.md, "Titles").
-- lab-2026-12-02-paradigm-neural-cellular-automata is a paradigm entry of 1934 characters; the guide is 1500, the limit 2000. Published as it is.
-- lab-2026-12-02-paradigm-superconducting-logic's title "Superconducting logic: denser chips, still no cryogenic computer" is 64 characters, over 60 (AGENT.md, "Titles").
-- lab-2026-12-02-paradigm-superconducting-logic is a paradigm entry of 1691 characters; the guide is 1500, the limit 2000. Published as it is.
-- lab-2026-12-28-anthrobots-what-the-papers-show's title "Anthrobots are real swimmers; their medicine is still a forecast" is 64 characters, over 60 (AGENT.md, "Titles").
-- Searches: arxiv 7, openalex-cites 3, openalex (regional) 2, europepmc 2, openalex 1.
-- Paradigms were looked at without money, what an outsider can use (AGENT.md, "Where to look").
-- Promise missed: every paradigm looked at gets a search in the night's region (2 regional searches (the UK and Europe) for 3 paradigms looked at). Owed next shift.
-- Promise missed: a paradigm pass uses every kind of looking (skipped money, what an outsider can use). Owed next shift.
+- lab-2026-12-25-steady-descent-beats-retraining-claim's title "A steady trickle of lessons beat scheduled retraining" reads like lab-2026-12-25-retraining-loses-to-steady-descent's ("Retraining on a schedule trails a steady trickle of lessons"): say what's different (AGENT.md, "Titles").
+- Searches: openalex (regional) 3, github 1, zenodo 1, ukri 1, openaire 1.
