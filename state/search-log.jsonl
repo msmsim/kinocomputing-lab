@@ -635,3 +635,18 @@
 {"date":"2026-12-27","shift":2,"at":"2026-12-27T05:10:04Z","source":"openalex","query":"\"Learning in networks of cortical neurons\" Shahaf Marom"}
 {"date":"2026-12-27","shift":2,"at":"2026-12-27T05:10:09Z","source":"openalex","query":"\"The effect of training of cultured neuronal networks, can they learn\""}
 {"date":"2026-12-27","shift":2,"at":"2026-12-27T05:10:10Z","source":"openalex","query":"le Feber slow electrical stimuli learning cultured networks rat cortical neurons"}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:24:51Z","source":"openalex-cites","query":"10.1088/1361-6668/aeaeb2"}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:24:52Z","source":"openalex-cites","query":"10.48550/arXiv.2610.27910"}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:24:52Z","source":"openalex-cites","query":"10.48550/arXiv.2609.36126"}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:24:52Z","source":"arxiv","query":"superconducting logic Josephson"}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:24:53Z","source":"arxiv","query":"mortal computation"}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:24:53Z","source":"arxiv","query":"neural cellular automata"}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:24:58Z","source":"arxiv","query":"\"mortal computation\" OR \"mortal computer\" OR \"hardware-bound\" neuromorphic immortal"}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:24:59Z","source":"openalex","query":"\"mortal computation\""}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:25:03Z","source":"arxiv","query":"\"adiabatic superconducting\" microprocessor quasi-reversible"}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:25:03Z","source":"arxiv","query":"\"SAT Solving with Neural Cellular Automata\""}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:25:04Z","source":"arxiv","query":"\"Morphogenesis as Attractor Dynamics\""}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:25:04Z","source":"openalex","query":"adiabatic superconducting","country":"gb,de,fr,nl,ch,it,es,fi,se"}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:25:05Z","source":"openalex","query":"neural cellular automata","country":"gb,de,fr,nl,ch,it,es,fi,se,dk"}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:25:28Z","source":"europepmc","query":"Anthrobots"}
+{"date":"2026-12-28","shift":1,"at":"2026-12-28T02:25:29Z","source":"europepmc","query":"Anthrobots","preprints":true}

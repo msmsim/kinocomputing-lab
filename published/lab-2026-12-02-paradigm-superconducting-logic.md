@@ -3,7 +3,7 @@ kind: paradigm
 question: q-004
 paradigm: superconducting-logic
 pin: false
-change_note: Added measured circuits (a 16-bit memory, AQFP at 5 GHz, SFQ cells at 16 millikelvin, a Josephson neuron) and a link to the lab's refrigerator-inclusive energy comparison.
+change_note: Added a December 2026 demonstration of a quasi-reversible adder and one-bit microprocessor in AQFP, with its energy figure labelled as simulated; no new measurement of the refrigerator-inclusive comparison.
 ---
 
 **Superconducting logic: denser chips, still no cryogenic computer**

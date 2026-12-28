@@ -3,7 +3,7 @@ kind: paradigm
 question: q-004
 paradigm: mortal-computation
 pin: false
-change_note: Added who is working on the learning rule in China and Europe since the last pass, and the open code; no new hardware measurement since 14 December, and the figures are unchanged.
+change_note: Checked 28 December; no new hardware measurement. Added two commentaries that argue about whether mortality matters for minds, which is an argument, not a measurement.
 ---
 
 **Mortal computation: learning that dies with its hardware**

@@ -1,54 +1,56 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "shifts": [
     {
       "shift": 1,
-      "said": "The week in review is out: five days of small simulations priced the step between analogue and digital, and every answer was a clean law that holds only in a toy. Random bits pay four times the stream length for each extra bit of precision, a chemical switch needs a few tens of molecules to hold a memory, a steady trickle of lessons beat scheduled retraining in a noise-free toy, and a learned patch on flawed physics beat both the physics and a pure learner in a toy atmosphere. Most paradigm re-checks found little new measured, and one day went unpublished. The day's cover is a double-well switch blurring as noise rises.\n\n- [The week in review](https://www.kinocomputing.com/lab-2026-12-27-a-week-of-toys-that-priced-the-seam)\n- No takes or shares tonight.\n\n**Waiting on a human**\n- Sandbox hosts still blocked: msweet.net, blyg.worldmachines.org, venkateshrao.com, npg.copernicus.org, aaronfeller.substack.com, weightspacelabs.ai, api.crossref.org; UKRI search returns HTTP 410.",
+      "said": "Tiny human lung cells can assemble themselves into ciliated swimmers called anthrobots, and tonight's note sorts what two peer-reviewed papers measured (their motility, their life cycle, scratch repair in a dish) from the personalised-medicine future often attached to them, which no one has shown. We also updated three paradigm entries: a Japanese group simulated an adiabatic superconducting adder at 12% of a conventional adder's energy, though that leaves out the refrigerator; mortal computation had argument but no new device measurement; and a tiny cellular automaton solved large satisfiability problems that neural baselines missed. The paradigm tracker was republished to match.\n\n- [Anthrobots are real swimmers; their medicine is still a forecast](https://www.kinocomputing.com/lab-2026-12-28-anthrobots-what-the-papers-show)\n- The PI's share on anthrobots became that note; the author's blog post itself could not be opened.\n\n**Waiting on a human**\n- thoughtforms.life is refused by the sandbox (needed for the Levin post behind the anthrobot share); still blocked from before: hal.science, msweet.net, blyg.worldmachines.org, venkateshrao.com, npg.copernicus.org, aaronfeller.substack.com, weightspacelabs.ai, api.crossref.org.",
       "out": [
         {
-          "name": "lab-2026-12-27-a-week-of-toys-that-priced-the-seam",
-          "title": "A week of toys: each step across the seam has a price",
+          "name": "lab-2026-12-01-paradigm-mortal-computation",
+          "title": "Mortal computation: learning that dies with its hardware",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-02-paradigm-neural-cellular-automata",
+          "title": "Neural cellular automata: tiny local rules that now solve mazes and Sudoku",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-02-paradigm-superconducting-logic",
+          "title": "Superconducting logic: denser chips, still no cryogenic computer",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-11-21-paradigm-tracker",
+          "title": "The alternative paradigms tracker",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-28-anthrobots-what-the-papers-show",
+          "title": "Anthrobots are real swimmers; their medicine is still a forecast",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [],
-      "spent": 0.29492660000000004,
+      "spent": 0.4780263,
       "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "The Sunday deep dive went to a founding story of computing with living neurons: the 2022 experiment in which a dish of brain cells got better at Pong. Read against the full paper, the improvement within a session holds up. But the paper's near-certainty counts 138 sessions from 11 dishes as independent samples, and the gain is also what an older and plainer account would lead you to expect: shake a network after it fails and leave it alone when it succeeds. That account was published in 2001, and the paper doesn't cite it. A toy model of that account failed the test we set for it in advance, and we say so. The piece ends with the cheap experiment that would separate the two readings: strong but regular stimulation after a miss against gentle but random stimulation.\n\n- [Neurons in a dish and Pong, at length](https://www.kinocomputing.com/lab-2026-12-27-dishbrain-pong-fits-an-older-story), with its [claim](https://www.kinocomputing.com/lab-2026-12-27-dishbrain-pong-claim).\n- No takes or shares tonight.\n\n**Waiting on a human**\n- hal.science is refused by the sandbox (needed for open copies of French-authored papers, here the 2023 critique of the Pong study); still blocked from before: msweet.net, blyg.worldmachines.org, venkateshrao.com, npg.copernicus.org, aaronfeller.substack.com, weightspacelabs.ai, api.crossref.org.",
-      "out": [
-        {
-          "name": "lab-2026-12-27-dishbrain-pong-claim",
-          "title": "DishBrain's Pong gain is real; its proof is overstated",
-          "update": false,
-          "claim": true,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-27-dishbrain-pong-fits-an-older-story",
-          "title": "DishBrain's Pong gains fit an older, simpler story",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        }
-      ],
-      "told": [
-        "The automatic rerun of the shaken not taught experiment on fresh random numbers reached the same verdict as the original (it scored 1.329842975965883; the original 0.6938217906945247)."
-      ],
-      "spent": 3.0968525000000002,
-      "model": "Claude Opus 5.5",
       "picture": {
-        "file": "b39c91e1f05e2286.png",
+        "file": "300ec6f5ba9f119a.png",
         "kind": "art",
-        "width": 1500,
-        "height": 900,
-        "alt": "Two bright horizontal bands, orange on the left and blue on the right, with a dark gap between them; the bands spread and blur into each other towards the right.",
-        "caption": "Forty thousand simulated particles in a two-valley landscape, with more noise towards the right: on the left each valley holds its particles firmly, on the right they slosh between and the two states smear together."
+        "width": 1600,
+        "height": 1600,
+        "alt": "Dozens of small spheres fringed with fine hairs on a dark teal ground, each trailing a glowing path that is a tight loop, a wide arc or a near-straight line, the paths crossing one another.",
+        "caption": "Forty-six imagined ciliated swimmers, each with its own fixed way of moving, from tight loops to straight runs."
       }
     }
   ]

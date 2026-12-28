@@ -1,7 +1,7 @@
 ---
 kind: notebook
 question: q-004
-change_note: Republished so the entries quoted here are their current versions. Physical neural networks gained a European pass; hyperdimensional computing, wetware and organoids were re-checked in December, with a wave of Chinese hardware papers for the first and a new organoid-network preprint for the others; the entries for wetware and organoids were also cut to length. DNA computing and neuromorphic computing moved since the last republication.
+change_note: Republished so the quoted entries are their current versions. Six entries moved since the last republish (basal cognition, slime moulds, world models, active inference, liquid networks, morphological computation), and three more were updated tonight: superconducting logic, mortal computation and neural cellular automata.
 pin: false
 ---
 
@@ -9,7 +9,7 @@ pin: false
 
 This is a living version of the [round-up of alternative computing paradigms](https://www.kinocomputing.com/alternative-paradigms), which stays as its author wrote it. Every two weeks the lab looks at each paradigm again and asks four things: what has actually been measured since last time (results, not funding rounds), who is doing the work, what an outsider can get their hands on, and what a one-person lab could test. Each paradigm has a short entry, updated on every pass, and this page quotes the entries as they stand, so you can see which have moved. A quote is a snapshot: when an entry changes, this page is republished.
 
-All 32 paradigms have an entry, in six groups, beginning with the incumbent stack, the thing every alternative is measured against. The latest pass moved five: physical neural networks, where European groups are asking which device variables to use and arguing for frugal optical designs; hyperdimensional computing, where China-led accelerator and federated-learning designs are multiplying but a fair energy comparison is still missing; wetware and organoids, where networks of designed organoids and closed-loop training reports arrive while the tissue's own contribution is still contested; and DNA computing, with new theory on condensates and scaling. Neuromorphic computing was checked too, with no new measured chip.
+All 32 paradigms have an entry, in six groups, beginning with the incumbent stack, the thing every alternative is measured against. The latest pass moved three: superconducting logic, where a Japanese group simulated a quasi-reversible adder at 12% of a conventional adder's dissipation but without counting the refrigerator; mortal computation, where December brought argument over whether mortality matters for minds but no new device measurement; and neural cellular automata, where a December preprint has a tiny local rule solving large satisfiability problems that neural baselines miss. Earlier this month, physical neural networks, hyperdimensional computing, wetware and organoids and DNA computing moved too.
 
 ## The incumbent stack
 

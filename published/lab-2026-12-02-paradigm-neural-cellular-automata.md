@@ -3,7 +3,7 @@ kind: paradigm
 question: q-004
 paradigm: neural-cellular-automata
 pin: false
-change_note: Cut the entry from about 2,700 to under 2,000 characters, keeping the measured results; added Japanese and Korean work on how NCAs relate to other models and what they do inside.
+change_note: Added two December preprints: a cellular automaton that learns to solve large Boolean satisfiability problems from its own failed searches, and one that treats morphogenesis as attractor dynamics.
 ---
 
 **Neural cellular automata: tiny local rules that now solve mazes and Sudoku**
