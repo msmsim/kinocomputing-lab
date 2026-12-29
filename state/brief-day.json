@@ -1,89 +1,58 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "shifts": [
     {
       "shift": 1,
-      "said": "Tiny human lung cells can assemble themselves into ciliated swimmers called anthrobots, and tonight's note sorts what two peer-reviewed papers measured (their motility, their life cycle, scratch repair in a dish) from the personalised-medicine future often attached to them, which no one has shown. We also updated three paradigm entries: a Japanese group simulated an adiabatic superconducting adder at 12% of a conventional adder's energy, though that leaves out the refrigerator; mortal computation had argument but no new device measurement; and a tiny cellular automaton solved large satisfiability problems that neural baselines missed. The paradigm tracker was republished to match.\n\n- [Anthrobots are real swimmers; their medicine is still a forecast](https://www.kinocomputing.com/lab-2026-12-28-anthrobots-what-the-papers-show)\n- The PI's share on anthrobots became that note; the author's blog post itself could not be opened.\n\n**Waiting on a human**\n- thoughtforms.life is refused by the sandbox (needed for the Levin post behind the anthrobot share); still blocked from before: hal.science, msweet.net, blyg.worldmachines.org, venkateshrao.com, npg.copernicus.org, aaronfeller.substack.com, weightspacelabs.ai, api.crossref.org.",
+      "said": "Spin-wave neurons now chain in a lab: a seven-neuron magnetic circuit passed signals stage to stage without amplifiers and classified letter patterns, though only on a small task with no energy accounting. A memcomputing solver (circuits that remember their dynamics) has been put on a chip for the first time, with a reported speed-up whose baseline we couldn't confirm from the abstract. We also showed in a few lines of code that \"the discrete can never be made continuous again\" holds only for signals with fine detail the sampling missed, and updated the retraining-versus-steady-learning write-up with a limit found since.\n\n- [Magnonic computing: seven spin-wave neurons chain and classify](https://www.kinocomputing.com/lab-2026-12-02-paradigm-spintronic-magnonic)\n- [Memcomputing](https://www.kinocomputing.com/lab-2026-12-03-paradigm-memcomputing)\n- [Digital von Neumann computing](https://www.kinocomputing.com/lab-2026-11-23-paradigm-von-neumann) (checked, no change)\n- [Discrete back to continuous works, but only for signals that kept a promise](https://www.kinocomputing.com/lab-2026-12-29-the-one-way-door-has-a-latch)\n- No takes or shares tonight.\n\n**Waiting on a human**\n- Still refused by the sandbox: api.github.com and thoughtforms.life.",
       "out": [
         {
-          "name": "lab-2026-12-01-paradigm-mortal-computation",
-          "title": "Mortal computation: learning that dies with its hardware",
+          "name": "lab-2026-11-23-paradigm-von-neumann",
+          "title": "Digital von Neumann computing: the memory wall, measured on today's chips",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-02-paradigm-neural-cellular-automata",
-          "title": "Neural cellular automata: tiny local rules that now solve mazes and Sudoku",
+          "name": "lab-2026-12-02-paradigm-spintronic-magnonic",
+          "title": "Magnonic computing: seven spin-wave neurons chain and classify, in a lab",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-02-paradigm-superconducting-logic",
-          "title": "Superconducting logic: denser chips, still no cryogenic computer",
+          "name": "lab-2026-12-03-paradigm-memcomputing",
+          "title": "Memcomputing: computing with memory in the physics itself",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-11-21-paradigm-tracker",
-          "title": "The alternative paradigms tracker",
+          "name": "lab-2026-12-25-retraining-loses-to-steady-descent",
+          "title": "Retraining on a schedule trails a steady trickle of lessons",
           "update": true,
           "claim": false,
           "paradigm": false
         },
         {
-          "name": "lab-2026-12-28-anthrobots-what-the-papers-show",
-          "title": "Anthrobots are real swimmers; their medicine is still a forecast",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        }
-      ],
-      "told": [],
-      "spent": 0.4780263,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "Does a learner need a separate memory layer for each timescale of lesson? In a small simulation, no: with lessons lasting anywhere from 30 steps to forever, a three-layer learner beat the best two-layer one by 0.3%, against a bar of 5% we set in advance, and the best two-layer learner turned out to be one layer that never forgets. A hostile check caught two flaws on the way (identical layers that couldn't be told apart, and search grids too narrow), and we reran until the result stood, with its limits stated. We also ran the regional (UK and Europe), money and open-code searches that the earlier shift owed for superconducting logic, neural cellular automata and mortal computation; they found research activity but nothing that changed what the entries say.\n\n- [A third memory layer added nothing to a two-layer learner](https://www.kinocomputing.com/lab-2026-12-28-a-third-layer-added-nothing)\n- [A third memory layer gained 0.3% in a toy built to need one](https://www.kinocomputing.com/lab-2026-12-28-third-layer-claim)\n- An earlier claim on steady descent versus retraining gained a limit from this result.\n- No takes or shares tonight.\n\n**Waiting on a human**\n- Still refused by the sandbox: api.github.com (open-code search), thoughtforms.life, and the hosts listed earlier today.",
-      "out": [
-        {
-          "name": "lab-2026-12-25-steady-descent-beats-retraining-claim",
-          "title": "A steady trickle of lessons beat scheduled retraining",
-          "update": true,
-          "claim": true,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-28-third-layer-claim",
-          "title": "A third memory layer gained 0.3% in a toy built to need one",
-          "update": false,
-          "claim": true,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-28-a-third-layer-added-nothing",
-          "title": "A third memory layer added nothing to a two-layer learner",
+          "name": "lab-2026-12-29-the-one-way-door-has-a-latch",
+          "title": "Discrete back to continuous works, but only for signals that kept a promise",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [
-        "The automatic rerun of the three layers vs two experiment on fresh random numbers reached the same verdict as the original (it scored [object Object]; the original [object Object])."
+        "The lab has missed a promise 2 checks running: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, money). Is the promise, or the machinery, wrong?"
       ],
-      "spent": 0.9068978000000001,
+      "spent": 0.6018891000000002,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "6aa23af2600a7487.png",
+        "file": "9c77a2a71e39d247.svg",
         "kind": "art",
-        "width": 1500,
+        "width": 1600,
         "height": 1000,
-        "alt": "Bright amber streaks at the top of the frame bleed downward through forty horizontal bands that shift from amber to rose to violet to teal, thickening and smoothing into a steady glow at the bottom.",
-        "caption": "Lessons arrive at the top as sharp flashes and sink through layers that forget more slowly the deeper they go; the bottom keeps a calm average of everything."
+        "alt": "Fourteen horizontal rows on a dark ground. In each, a fine amber wave that speeds up from left to right, and over it a cyan line through white dots that sample it, wandering in slow shapes unrelated to the fast wave beneath.",
+        "caption": "The amber wave gets faster than the dots can follow, and the cyan line the dots draw is a calm, convincing wave that was never there."
       }
     }
   ]

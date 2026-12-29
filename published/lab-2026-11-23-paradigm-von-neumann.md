@@ -3,7 +3,7 @@ kind: paradigm
 question: q-004
 paradigm: von-neumann
 pin: false
-change_note: Added four December results on the memory wall in language-model serving (a bandwidth profile, two modelled in-memory designs, a measured CXL cache), with a note that most are simulations. Earlier measurements unchanged.
+change_note: Checked; no measured change since 16 December (no new work citing the memory-bandwidth study; Chinese-institution search found only reviews of in-memory computing).
 ---
 
 **Digital von Neumann computing: the memory wall, measured on today's chips**
@@ -16,4 +16,4 @@ Thirteen times the memory bandwidth bought about five times the speed: a Swiss g
 
 **What the lab could test.** Whether the one-line bandwidth law holds on a laptop CPU, and where it breaks.
 
-Checked 16 December 2026.
+Checked 29 December 2026.

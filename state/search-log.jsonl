@@ -657,3 +657,18 @@
 {"date":"2026-12-28","shift":2,"at":"2026-12-28T05:10:00Z","source":"zenodo","query":"superconducting single flux quantum circuit simulator"}
 {"date":"2026-12-28","shift":2,"at":"2026-12-28T05:10:01Z","source":"ukri","query":"superconducting digital electronics"}
 {"date":"2026-12-28","shift":2,"at":"2026-12-28T05:10:02Z","source":"openaire","query":"neural cellular automata"}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:24:17Z","source":"openalex-cites","query":"10.1038/s41563-026-02778-1"}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:24:18Z","source":"openalex-cites","query":"10.48550/arXiv.2612.04236"}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:24:18Z","source":"openalex-cites","query":"10.48550/arXiv.2608.13696"}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:24:19Z","source":"openalex","query":"spintronic magnonic computing","country":"cn,hk,mo"}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:24:19Z","source":"openalex","query":"memcomputing","country":"cn,hk,mo"}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:24:19Z","source":"openalex","query":"in-memory computing von Neumann bottleneck","country":"cn,hk,mo"}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:24:24Z","source":"openalex","query":"Integrated magnonic neural circuits nonlinear wave neurons"}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:24:25Z","source":"openalex","query":"magnon reservoir computing experiment","country":"cn,hk,mo"}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:24:29Z","source":"exa-agent","query":"Spintronic and magnonic computing: what has been measured since 2026-12-15, who is doing it, what an outsider can use"}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:24:59Z","source":"arxiv","query":"\"memcomputing\" OR \"digital memcomputing machines\""}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:24:59Z","source":"openalex-cites","query":"10.1063/5.0288274"}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:25:00Z","source":"openalex-cites","query":"10.1103/physrevapplied.16.024055"}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:25:03Z","source":"openalex","query":"digital memcomputing","country":"cn,hk,mo"}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:25:03Z","source":"zenodo","query":"memcomputing"}
+{"date":"2026-12-29","shift":1,"at":"2026-12-29T02:25:24Z","source":"arxiv","query":"\"von Neumann bottleneck\" \"processing-in-memory\""}

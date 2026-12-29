@@ -1,22 +1,30 @@
 {
-  "date": "2026-12-28",
-  "shift": 2,
+  "date": "2026-12-29",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$0.91",
-    "1 claim(s)",
-    "updated lab-2026-12-25-steady-descent-beats-retraining-claim",
-    "published lab-2026-12-28-third-layer-claim",
-    "published lab-2026-12-28-a-third-layer-added-nothing",
+    "$0.58",
+    "$0.03 Exa",
+    "updated lab-2026-11-23-paradigm-von-neumann",
+    "updated lab-2026-12-02-paradigm-spintronic-magnonic",
+    "updated lab-2026-12-03-paradigm-memcomputing",
+    "updated lab-2026-12-25-retraining-loses-to-steady-descent",
+    "published lab-2026-12-29-the-one-way-door-has-a-latch",
     "held the brief for 08:45"
   ],
   "report": [
-    "- Replication of e035-three-layers-vs-two on seed 2: agrees (mean squared error; best two-layer vs best three-layer [object Object], was [object Object]).",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-12-25-steady-descent-beats-retraining-claim's title \"A steady trickle of lessons beat scheduled retraining\" reads like lab-2026-12-25-retraining-loses-to-steady-descent's (\"Retraining on a schedule trails a steady trickle of lessons\"): say what's different (AGENT.md, \"Titles\").",
-    "- Searches: openalex (regional) 3, github 1, zenodo 1, ukri 1, openaire 1."
+    "- lab-2026-11-23-paradigm-von-neumann's title \"Digital von Neumann computing: the memory wall, measured on today's chips\" is 73 characters, over 60 (AGENT.md, \"Titles\").",
+    "- lab-2026-11-23-paradigm-von-neumann is a paradigm entry of 1822 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-12-02-paradigm-spintronic-magnonic's title \"Magnonic computing: seven spin-wave neurons chain and classify, in a lab\" is 72 characters, over 60 (AGENT.md, \"Titles\").",
+    "- lab-2026-12-02-paradigm-spintronic-magnonic is a paradigm entry of 1946 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-12-03-paradigm-memcomputing is a paradigm entry of 1898 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-12-25-retraining-loses-to-steady-descent's title \"Retraining on a schedule trails a steady trickle of lessons\" reads like lab-2026-12-25-steady-descent-beats-retraining-claim's (\"A steady trickle of lessons beat scheduled retraining\"): say what's different (AGENT.md, \"Titles\").",
+    "- lab-2026-12-29-the-one-way-door-has-a-latch's title \"Discrete back to continuous works, but only for signals that kept a promise\" is 75 characters, over 60 (AGENT.md, \"Titles\").",
+    "- Searches: openalex-cites 5, openalex (regional) 5, arxiv 2, openalex 1, exa-agent 1, zenodo 1.",
+    "- Paradigms were looked at without literature beyond OpenAlex and arXiv, money (AGENT.md, \"Where to look\").",
+    "- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, money). Owed next shift."
   ]
 }

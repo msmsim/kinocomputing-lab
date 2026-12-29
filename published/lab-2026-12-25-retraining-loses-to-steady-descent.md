@@ -3,6 +3,7 @@ kind: experiment
 question: q-008
 section: lab
 pin: false
+change_note: Added a limit from a later test, now in the quoted claim: a single layer that never leaks did as well as any layered setting in this toy, so the result supports a steady trickle over retraining, not the need for layers.
 emphasis: descendability
 title_drafts: Retraining every so often loses to letting lessons seep down | A learner that retrains in batches trails one that leaks lessons downward | Steady descent beats scheduled retraining when some lessons last | Batch retraining is a worse descent than a slow leak
 ---
@@ -26,6 +27,8 @@ At all-permanent, steady descent had an error of 0.042; redoing every 300 steps,
 ![[lab-2026-12-25-steady-descent-beats-retraining-claim]]
 
 What it doesn't show. The learner sees noise-free targets, the world is a five-dimensional linear toy, the fading lifetime is one fixed value, and the steady rate was tuned in earlier work while the retraining periods were not tuned, which may flatter it. A fourth arm, re-reading the recent log with a recursive least-squares fit, was the worst of the four when few lessons were permanent (0% and 25%), though never descending was worse once half or more were permanent; its memory was only about 100 steps, short and noisy; we read that as a weak arm, not as a verdict on log-reading. An adversarial check also tried retraining every 50, 100 and 150 steps on a third seed; steady descent still won (0.046 against 0.049 at best, all-permanent), though at 25% permanent the margin is small (0.070 against 0.078) with only ten runs a cell. The numbers describe a toy, not language models, whose retraining uses far more than the last few hundred examples.
+
+A later test adds a limit that applies here too. When a third layer was added to a two-layer learner, it gained 0.3%, and the best two-layer setting turned out to be one layer that never forgets. So the learner above beats retraining partly because its fast layer leaks; the toy shows that a trickle beats retraining, not that layers are needed. The [third-layer test](https://www.kinocomputing.com/lab-2026-12-28-a-third-layer-added-nothing) has the details.
 
 The earlier tests in this series: [passing lessons down early costs little, not passing permanent ones costs a lot](https://www.kinocomputing.com/lab-2026-12-15-descend-fast-or-pay-for-it).
 
