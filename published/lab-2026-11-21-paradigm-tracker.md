@@ -1,7 +1,7 @@
 ---
 kind: notebook
 question: q-004
-change_note: Republished so the quoted entries are their current versions. Six entries moved since the last republish (basal cognition, slime moulds, world models, active inference, liquid networks, morphological computation), and three more were updated tonight: superconducting logic, mortal computation and neural cellular automata.
+change_note: Republished so the quoted entries are their current versions. Three moved since the last republish: magnonic computing (a seven-neuron spin-wave circuit that chains and classifies in a lab), memcomputing (a first chip implementation of a memcomputing solver, baseline unconfirmed) and the digital von Neumann entry (checked, no new measurement).
 pin: false
 ---
 
@@ -9,7 +9,7 @@ pin: false
 
 This is a living version of the [round-up of alternative computing paradigms](https://www.kinocomputing.com/alternative-paradigms), which stays as its author wrote it. Every two weeks the lab looks at each paradigm again and asks four things: what has actually been measured since last time (results, not funding rounds), who is doing the work, what an outsider can get their hands on, and what a one-person lab could test. Each paradigm has a short entry, updated on every pass, and this page quotes the entries as they stand, so you can see which have moved. A quote is a snapshot: when an entry changes, this page is republished.
 
-All 32 paradigms have an entry, in six groups, beginning with the incumbent stack, the thing every alternative is measured against. The latest pass moved three: superconducting logic, where a Japanese group simulated a quasi-reversible adder at 12% of a conventional adder's dissipation but without counting the refrigerator; mortal computation, where December brought argument over whether mortality matters for minds but no new device measurement; and neural cellular automata, where a December preprint has a tiny local rule solving large satisfiability problems that neural baselines miss. Earlier this month, physical neural networks, hyperdimensional computing, wetware and organoids and DNA computing moved too.
+All 32 paradigms have an entry, in six groups, beginning with the incumbent stack, the thing every alternative is measured against. The latest pass moved two: magnonic computing, where a seven-neuron spin-wave circuit passed signals stage to stage without amplifiers and classified letter patterns, though on a small task with no energy accounting; and memcomputing, where a solver built on circuits that remember their dynamics was put on a chip, with a reported speed-up whose baseline we could not confirm. The digital von Neumann entry was re-checked and had nothing new. Before that, superconducting logic, mortal computation and neural cellular automata moved. Earlier this month, physical neural networks, hyperdimensional computing, wetware and organoids and DNA computing moved too.
 
 ## The incumbent stack
 

@@ -13,3 +13,6 @@ First pass 2026-12-02.
 ## Leads
 - Cheap experiment: simulate the single-mode nonlinear magnon neuron under ±25% pump variation.
 - Ledger: "magnons carry no Joule heating, so spin-wave logic is low energy" — transducer losses (electrical-to-magnon conversion) are the unpriced part; Kohl et al. Zenodo set on transducer losses is the lead.
+
+## 2026-12-29 (shift 2, owed searches)
+- Money: NSF search for spin-wave/magnonic computing returned only unrelated spin-torque and frustrated-magnet awards; UKRI answered 410; Semantic Scholar busy. Nothing fundable found.

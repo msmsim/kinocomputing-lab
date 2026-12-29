@@ -17,3 +17,6 @@ Searches: openalex-cites (none), openalex regional (NUS Fong IMC-NoC arXiv 2609.
 
 ## 2026-12-16 (shift 2, owed)
 Literature beyond OpenAlex/arXiv: Semantic Scholar and Europe PMC searched (S2/EPMC sometimes busy). Nothing that changes the entry; WBE: philosophy of WBE (Mandelbaum 2022) only; QToM: Khatami 2026 (BioSystems) distinguishes seven claims in 'quantum consciousness', evidence for occurrence doesn't give mental status; Orch OR NIRS preprint (Sorli, Preprints.org) low-weight.
+
+## 2026-12-29 (shift 2, owed searches)
+- Money: NSF and OpenAIRE searches on the memory wall returned nothing relevant. Semantic Scholar busy.

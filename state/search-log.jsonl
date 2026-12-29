@@ -672,3 +672,16 @@
 {"date":"2026-12-29","shift":1,"at":"2026-12-29T02:25:03Z","source":"openalex","query":"digital memcomputing","country":"cn,hk,mo"}
 {"date":"2026-12-29","shift":1,"at":"2026-12-29T02:25:03Z","source":"zenodo","query":"memcomputing"}
 {"date":"2026-12-29","shift":1,"at":"2026-12-29T02:25:24Z","source":"arxiv","query":"\"von Neumann bottleneck\" \"processing-in-memory\""}
+{"date":"2026-12-29","shift":2,"at":"2026-12-29T05:08:32Z","source":"s2","query":"memcomputing digital memcomputing machine solver"}
+{"date":"2026-12-29","shift":2,"at":"2026-12-29T05:08:50Z","source":"nsf","query":"memcomputing"}
+{"date":"2026-12-29","shift":2,"at":"2026-12-29T05:08:51Z","source":"nsf","query":"magnonic computing spin wave"}
+{"date":"2026-12-29","shift":2,"at":"2026-12-29T05:08:51Z","source":"s2","query":"magnonic neural network spin wave reservoir"}
+{"date":"2026-12-29","shift":2,"at":"2026-12-29T05:09:10Z","source":"nsf","query":"memory wall in-memory computing architecture"}
+{"date":"2026-12-29","shift":2,"at":"2026-12-29T05:09:10Z","source":"arxiv","query":"weather forecasting machine learning numerical weather prediction"}
+{"date":"2026-12-29","shift":2,"at":"2026-12-29T05:09:11Z","source":"arxiv","query":"data assimilation end-to-end learned weather"}
+{"date":"2026-12-29","shift":2,"at":"2026-12-29T05:10:30Z","source":"openaire","query":"memcomputing"}
+{"date":"2026-12-29","shift":2,"at":"2026-12-29T05:10:31Z","source":"ukri","query":"spin wave magnonic computing"}
+{"date":"2026-12-29","shift":2,"at":"2026-12-29T05:10:32Z","source":"openaire","query":"in-memory computing memory wall"}
+{"date":"2026-12-29","shift":2,"at":"2026-12-29T05:10:32Z","source":"s2","query":"digital memcomputing machines hardware"}
+{"date":"2026-12-29","shift":2,"at":"2026-12-29T05:11:14Z","source":"openalex","query":"\"automation bias\" radiologists AI suggestions mammography"}
+{"date":"2026-12-29","shift":2,"at":"2026-12-29T05:11:14Z","source":"openalex","query":"\"automation bias\" clinical decision support systematic review"}

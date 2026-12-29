@@ -8,3 +8,6 @@ First pass 2026-12-03 (no earlier file). Searches: openalex (global, UK/EU), nsf
 ## Leads
 - Read full texts; test DMM simulation against a modern SAT solver (question opportunity). No exa-agent scan run (budget).
 - Founding story for ledger: "exponential speedup on hard optimisation" (company claims vs independent benchmarks), not yet traced.
+
+## 2026-12-29 (shift 2, owed searches)
+- Money: NSF award 2229880 (RAISE, "MemComputing: From Software to Hardware", UC San Diego, $883,104, from 2022-08) and 2034558 (EAGER, 2020, $298,501), both the Di Ventra group. OpenAIRE returned nothing; UKRI answered 410. Semantic Scholar busy twice.
