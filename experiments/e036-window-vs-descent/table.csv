@@ -1,0 +1,9 @@
+Learner,All last,Half fade
+Context only,0.288,0.305
+Window of 10,0.793,0.803
+Window of 25,0.494,0.512
+Window of 50,>200,>200
+Window of 100,0.012,0.038
+Window of 200,0.018,0.047
+Window of 400,0.032,0.062
+Descent,0.017,0.038

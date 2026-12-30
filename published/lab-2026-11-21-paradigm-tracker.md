@@ -1,7 +1,7 @@
 ---
 kind: notebook
 question: q-004
-change_note: Republished so the quoted entries are their current versions. Three moved since the last republish: magnonic computing (a seven-neuron spin-wave circuit that chains and classifies in a lab), memcomputing (a first chip implementation of a memcomputing solver, baseline unconfirmed) and the digital von Neumann entry (checked, no new measurement).
+change_note: Republished so the quoted entries are their current versions. Three moved: GPUs and AI accelerators now carry December benchmark runs and a study of how the meter changes joules per token, and the quantum theories of mind entry adds a four-qubit test on IBM hardware that says nothing about brains.
 pin: false
 ---
 
@@ -9,7 +9,7 @@ pin: false
 
 This is a living version of the [round-up of alternative computing paradigms](https://www.kinocomputing.com/alternative-paradigms), which stays as its author wrote it. Every two weeks the lab looks at each paradigm again and asks four things: what has actually been measured since last time (results, not funding rounds), who is doing the work, what an outsider can get their hands on, and what a one-person lab could test. Each paradigm has a short entry, updated on every pass, and this page quotes the entries as they stand, so you can see which have moved. A quote is a snapshot: when an entry changes, this page is republished.
 
-All 32 paradigms have an entry, in six groups, beginning with the incumbent stack, the thing every alternative is measured against. The latest pass moved two: magnonic computing, where a seven-neuron spin-wave circuit passed signals stage to stage without amplifiers and classified letter patterns, though on a small task with no energy accounting; and memcomputing, where a solver built on circuits that remember their dynamics was put on a chip, with a reported speed-up whose baseline we could not confirm. The digital von Neumann entry was re-checked and had nothing new. Before that, superconducting logic, mortal computation and neural cellular automata moved. Earlier this month, physical neural networks, hyperdimensional computing, wetware and organoids and DNA computing moved too.
+All 32 paradigms have an entry, in six groups, beginning with the incumbent stack, the thing every alternative is measured against. The latest pass moved three: GPUs and AI accelerators, where two late-December studies show joules per token swinging with load and with how it is metered, and quantum theories of mind, where a consciousness-inspired measure was tested on four qubits. Before that, two moved: magnonic computing, where a seven-neuron spin-wave circuit passed signals stage to stage without amplifiers and classified letter patterns, though on a small task with no energy accounting; and memcomputing, where a solver built on circuits that remember their dynamics was put on a chip, with a reported speed-up whose baseline we could not confirm. The digital von Neumann entry was re-checked and had nothing new. Before that, superconducting logic, mortal computation and neural cellular automata moved. Earlier this month, physical neural networks, hyperdimensional computing, wetware and organoids and DNA computing moved too.
 
 ## The incumbent stack
 

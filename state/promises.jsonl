@@ -273,3 +273,13 @@
 {"date":"2026-12-29","shift":2,"id":"visibility-check","outcome":"kept","detail":"done for 2026-12"}
 {"date":"2026-12-30","shift":1,"id":"regional-lens","outcome":"kept","detail":"6 regional searches (Japan, Korea and Taiwan) for 3 paradigms looked at"}
 {"date":"2026-12-30","shift":1,"id":"kinds-of-search","outcome":"kept","detail":"every kind"}
+{"date":"2026-12-30","shift":2,"id":"regional-lens","outcome":"missed","detail":"0 regional searches (Japan, Korea and Taiwan) for 1 paradigm looked at","owed":"The regional lens for Japan, Korea and Taiwan: an OpenAlex search limited to its institutions (`--country jp,kr,tw`) for each of ai-accelerators, and anything it changes in their entries."}
+{"date":"2026-12-30","shift":2,"id":"kinds-of-search","outcome":"missed","detail":"skipped literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use","owed":"Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; a citation trail; the regional lens; money; what an outsider can use) for ai-accelerators (AGENT.md, \"Where to look\")."}
+{"date":"2026-12-30","shift":2,"id":"rotation","outcome":"kept","detail":"32 of 32 within 14 days"}
+{"date":"2026-12-30","shift":2,"id":"emphases","outcome":"kept","detail":"weather-forecasting-regimes 4, descendability 6, discrete-continuous-seam 5"}
+{"date":"2026-12-30","shift":2,"id":"daily-floor","outcome":"kept","detail":"9 of 5"}
+{"date":"2026-12-30","shift":2,"id":"images","outcome":"kept","detail":"10 of 16 with an image"}
+{"date":"2026-12-30","shift":2,"id":"figures","outcome":"kept","detail":"10 of 16 with a chart, table or diagram"}
+{"date":"2026-12-30","shift":2,"id":"maths","outcome":"kept","detail":"5 of 28 with maths"}
+{"date":"2026-12-30","shift":2,"id":"paradigm-review","outcome":"kept","detail":"done for 2026-12"}
+{"date":"2026-12-30","shift":2,"id":"visibility-check","outcome":"kept","detail":"done for 2026-12"}
