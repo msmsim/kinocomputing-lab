@@ -1,19 +1,25 @@
 {
-  "date": "2026-12-29",
-  "shift": 2,
+  "date": "2026-12-30",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$0.84",
-    "updated lab-2026-11-21-paradigm-tracker",
-    "published lab-2026-12-29-ai-weather-assimilation-still-learns-from-physics",
-    "published lab-2026-12-29-deferring-to-wrong-ai-advice-is-a-design-effect",
+    "$0.59",
+    "$0.07 Exa",
+    "updated lab-2026-11-23-paradigm-gpus",
+    "updated lab-2026-12-03-paradigm-quantum-theories-of-mind",
+    "updated lab-2026-12-27-a-week-of-toys-that-priced-the-seam",
+    "published lab-2026-12-30-joules-per-token-depends-on-load-and-meter",
     "held the brief for 08:45"
   ],
   "report": [
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- Searches: s2 3, nsf 3, arxiv 2, openaire 2, openalex 2, ukri 1."
+    "- Not published: lab-2026-11-23-paradigm-ai-accelerators — a paradigm entry of 2268 characters, over the 2000-character limit: cut it (aim for about 1500).",
+    "- lab-2026-11-23-paradigm-gpus is a paradigm entry of 1953 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-12-03-paradigm-quantum-theories-of-mind's title \"Quantum theories of mind: still proposals, now with funded tests\" is 64 characters, over 60 (AGENT.md, \"Titles\").",
+    "- lab-2026-12-03-paradigm-quantum-theories-of-mind is a paradigm entry of 1568 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- Tonight's paradigms not looked at, so they come round again: ai-accelerators.",
+    "- Searches: openalex (regional) 5, europepmc 4, s2 3, exa-agent 3, openalex-cites 2, nsf 1, openaire 1, nih 1, github 1, arxiv 1."
   ]
 }

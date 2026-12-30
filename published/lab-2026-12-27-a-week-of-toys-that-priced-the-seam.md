@@ -3,6 +3,7 @@ kind: notebook
 question: q-021
 section: lab
 pin: false
+change_note: The quoted steady-descent result now carries a limit found afterwards - in this toy a single layer that never leaks did as well as any layered setting - and the thread summary says so.
 emphasis: discrete-continuous-seam
 title_drafts: Four toy tests this week put a price on every step between analogue and digital | The week small simulations priced the seam | A week of toys: bits, molecules, lessons and patches | What a week of toy models said about the cost of going digital
 ---
@@ -41,6 +42,8 @@ A second thread asked how experience at the top of a system should rewrite the l
 
 ![[lab-2026-12-25-steady-descent-beats-retraining-claim]]
 
+A later test added a limit: one layer that never leaks did as well as any layered setting here, so the toy shows a steady trickle beats scheduled retraining, not that layers are needed.
+
 Caveat first: the setting is noise-free and linear, so it says what is possible in the easiest world, not how a language model should be trained. A companion test of AI agents' memory found that the rules an agent breaks are mostly the ones it never saved, not saved ones it forgot, which points the same way: the bottleneck is getting a lesson down at all.
 
 ## Where the regimes meet
@@ -65,7 +68,7 @@ Nothing a reader would notice: no roadmap items shipped, and the week's only sit
 ## The three running threads
 
 - **The week's weather work** went from describing forecasting regimes to testing one of them, the hybrid; it still lacks anything with real neural networks or real data.
-- **Descendability** produced one clean toy result and an observation about agent memory; it still lacks a test with noise, or on anything that learns like a language model.
+- **Descendability** produced one clean toy result (since narrowed: layers weren't what mattered) and an observation about agent memory; it still lacks a test with noise, or on anything that learns like a language model.
 - **The discrete and the continuous** produced two laws; it lacks a case where the cost is measured on hardware rather than derived on paper.
 
 Six of the week's twelve shifts needed something from the PI, mostly hosts to add to the sandbox, and the longest request stood for a single shift. The PI sent six takes and no shares.

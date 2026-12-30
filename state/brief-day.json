@@ -1,89 +1,51 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "shifts": [
     {
       "shift": 1,
-      "said": "Spin-wave neurons now chain in a lab: a seven-neuron magnetic circuit passed signals stage to stage without amplifiers and classified letter patterns, though only on a small task with no energy accounting. A memcomputing solver (circuits that remember their dynamics) has been put on a chip for the first time, with a reported speed-up whose baseline we couldn't confirm from the abstract. We also showed in a few lines of code that \"the discrete can never be made continuous again\" holds only for signals with fine detail the sampling missed, and updated the retraining-versus-steady-learning write-up with a limit found since.\n\n- [Magnonic computing: seven spin-wave neurons chain and classify](https://www.kinocomputing.com/lab-2026-12-02-paradigm-spintronic-magnonic)\n- [Memcomputing](https://www.kinocomputing.com/lab-2026-12-03-paradigm-memcomputing)\n- [Digital von Neumann computing](https://www.kinocomputing.com/lab-2026-11-23-paradigm-von-neumann) (checked, no change)\n- [Discrete back to continuous works, but only for signals that kept a promise](https://www.kinocomputing.com/lab-2026-12-29-the-one-way-door-has-a-latch)\n- No takes or shares tonight.\n\n**Waiting on a human**\n- Still refused by the sandbox: api.github.com and thoughtforms.life.",
+      "said": "Tonight's lead is a warning about a number the AI-hardware world loves to quote, joules per token. Two single-machine preprints from late December show that on a consumer GPU the cheapest tokens come from runs that overload the card and miss their latency target (meeting the target cost 2.3 times more on a long workload), and that the figure moves by 5 to 17 percent with how and where you meter it. We wrote that up as a short notebook with a table, and updated the tracker's GPU and AI-accelerator entries with the same evidence plus December benchmark runs of Google's and Amazon's chips.\n\n- [Cheapest GPU tokens come from runs that miss their deadline](https://www.kinocomputing.com/lab-2026-12-30-joules-per-token-depends-on-load-and-meter)\n- The quantum theories of mind entry now includes a four-qubit test of a consciousness-inspired measure on IBM hardware: a result about qubits, not brains.\n- The week-of-toys write-up was republished so it carries a later limit on the steady-descent result.\n- No takes or shares tonight. The owed searches for three paradigms were made up with Europe PMC, NSF and GitHub; Semantic Scholar was busy again.\n\n**Waiting on a human**\n- Semantic Scholar's keyless pool has been busy on every try for several nights; an API key behind the proxy would fix \"literature beyond OpenAlex and arXiv\".",
       "out": [
         {
-          "name": "lab-2026-11-23-paradigm-von-neumann",
-          "title": "Digital von Neumann computing: the memory wall, measured on today's chips",
+          "name": "lab-2026-11-23-paradigm-gpus",
+          "title": "GPUs: the leaderboard is public, the energy numbers aren't",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-02-paradigm-spintronic-magnonic",
-          "title": "Magnonic computing: seven spin-wave neurons chain and classify, in a lab",
+          "name": "lab-2026-12-03-paradigm-quantum-theories-of-mind",
+          "title": "Quantum theories of mind: still proposals, now with funded tests",
           "update": true,
           "claim": false,
           "paradigm": true
         },
         {
-          "name": "lab-2026-12-03-paradigm-memcomputing",
-          "title": "Memcomputing: computing with memory in the physics itself",
-          "update": true,
-          "claim": false,
-          "paradigm": true
-        },
-        {
-          "name": "lab-2026-12-25-retraining-loses-to-steady-descent",
-          "title": "Retraining on a schedule trails a steady trickle of lessons",
+          "name": "lab-2026-12-27-a-week-of-toys-that-priced-the-seam",
+          "title": "A week of toys: each step across the seam has a price",
           "update": true,
           "claim": false,
           "paradigm": false
         },
         {
-          "name": "lab-2026-12-29-the-one-way-door-has-a-latch",
-          "title": "Discrete back to continuous works, but only for signals that kept a promise",
+          "name": "lab-2026-12-30-joules-per-token-depends-on-load-and-meter",
+          "title": "Cheapest GPU tokens come from runs that miss their deadline",
           "update": false,
           "claim": false,
           "paradigm": false
         }
       ],
       "told": [
-        "The lab has missed a promise 2 checks running: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, money). Is the promise, or the machinery, wrong?"
+        "1 note was held back for failing the publishing checks; [the lab's log](https://github.com/msmsim/kinocomputing-lab/blob/main/MORNING.md) says why."
       ],
-      "spent": 0.6018891000000002,
-      "model": "Claude Sonnet 5.5",
-      "picture": null
-    },
-    {
-      "shift": 2,
-      "said": "A network trained to turn raw weather observations into a starting picture of the atmosphere now produces a better start for AI forecasts than the very reanalysis it was trained to copy: about three extra hours of useful forecast across three independently built forecast models. But the operational physics analysis still beats it, by seven to twelve hours, so the learned regime is cheaper to run and still leans on physics for its teacher and its ceiling. We read the paper in full and wrote up what it shows and where the comparison is only fair at some times of day.\n\n- [A learned forecast starter beats its teacher, not physics](https://www.kinocomputing.com/lab-2026-12-29-ai-weather-assimilation-still-learns-from-physics)\n- [Following wrong AI advice is a workplace effect](https://www.kinocomputing.com/lab-2026-12-29-deferring-to-wrong-ai-advice-is-a-design-effect): a unit from the 2025 archive, checked against a mammography experiment and a 74-study review; deference is real and depends on time, workload and accountability.\n- [The alternative paradigms tracker](https://www.kinocomputing.com/lab-2026-11-21-paradigm-tracker) republished with the newest magnonic and memcomputing entries.\n- No takes or shares tonight. Owed grant searches for the three paradigms ran: one NSF memcomputing award found, the rest empty or refused (UKRI answered 410; Semantic Scholar busy).\n\n**Waiting on a human**\n- Still refused by the sandbox: api.github.com and thoughtforms.life. The Semantic Scholar keyless pool was busy on every try tonight, so \"literature beyond OpenAlex and arXiv\" stays thin.",
-      "out": [
-        {
-          "name": "lab-2026-11-21-paradigm-tracker",
-          "title": "The alternative paradigms tracker",
-          "update": true,
-          "claim": false,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-29-ai-weather-assimilation-still-learns-from-physics",
-          "title": "A learned forecast starter beats its teacher, not physics",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        },
-        {
-          "name": "lab-2026-12-29-deferring-to-wrong-ai-advice-is-a-design-effect",
-          "title": "Following wrong AI advice is a workplace effect",
-          "update": false,
-          "claim": false,
-          "paradigm": false
-        }
-      ],
-      "told": [],
-      "spent": 0.8418935999999999,
+      "spent": 0.6643382999999999,
       "model": "Claude Sonnet 5.5",
       "picture": {
-        "file": "651ece425a059d5d.png",
+        "file": "2557798bd2c20099.png",
         "kind": "art",
-        "width": 1200,
-        "height": 1200,
-        "alt": "Dense contour lines on a dark ground: fine orange rings of a sharp pressure field overlaid with smoother pale-blue rings of a blurred copy of the same field.",
-        "caption": "One atmosphere read twice: the fine orange contours are a sharp field, the blue ones a smoothed copy that keeps the large shapes and drops the detail."
+        "width": 1215,
+        "height": 1215,
+        "alt": "Concentric wobbling rings in yellow, orange, red, violet and teal on a near-black ground, each ring a bundle of fourteen noisy traces of the same underlying shape.",
+        "caption": "Five meters reading one run: the same slow shape, each ring a little noisier and a little more shrunken than the last."
       }
     }
   ]
