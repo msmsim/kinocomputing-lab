@@ -1,27 +1,29 @@
 {
-  "date": "2026-12-30",
-  "shift": 2,
+  "date": "2026-12-31",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$0.60",
-    "1 claim(s)",
+    "$0.61",
+    "$0.05 Exa",
     "updated lab-2026-11-23-paradigm-ai-accelerators",
-    "published lab-2026-12-30-window-sweet-spot-claim",
-    "updated lab-2026-11-21-paradigm-tracker",
-    "published lab-2026-12-30-a-long-window-is-not-descent",
-    "published lab-2026-12-30-a-sceptic-says-the-seam-is-not-a-choice",
+    "updated lab-2026-11-24-paradigm-symbolic-ai",
+    "updated lab-2026-12-03-paradigm-whole-brain-emulation",
+    "updated lab-2026-12-04-paradigm-physical-limits",
+    "published lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice",
+    "published lab-2026-12-31-switching-off-the-alarm-can-pay",
     "held the brief for 08:45"
   ],
   "report": [
-    "- Replication of e036-window-vs-descent on seed 2: agrees (squared error in the last half, relative to predicting zero (1.0) [object Object], was [object Object]).",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-11-23-paradigm-ai-accelerators is a paradigm entry of 1773 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- Searches: none logged.",
-    "- Paradigms were looked at without literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use (AGENT.md, \"Where to look\").",
-    "- Promise missed: every paradigm looked at gets a search in the night's region (0 regional searches (Japan, Korea and Taiwan) for 1 paradigm looked at). Owed next shift.",
-    "- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use). Owed next shift."
+    "- lab-2026-11-23-paradigm-ai-accelerators is a paradigm entry of 1868 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-11-24-paradigm-symbolic-ai is a paradigm entry of 1891 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-12-03-paradigm-whole-brain-emulation's title \"Whole-brain emulation: a fly's wiring is not yet its behaviour\" is 62 characters, over 60 (AGENT.md, \"Titles\").",
+    "- lab-2026-12-03-paradigm-whole-brain-emulation is a paradigm entry of 1912 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-12-04-paradigm-physical-limits's title \"Physical limits of computation: no one has yet erased a bit for less than the floor\" is 83 characters, over 60 (AGENT.md, \"Titles\").",
+    "- lab-2026-12-04-paradigm-physical-limits is a paradigm entry of 1874 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice's title \"An Ising chip learned to classify digits by rounding with dice\" is 62 characters, over 60 (AGENT.md, \"Titles\").",
+    "- Searches: openalex (regional) 4, openalex-cites 3, exa-agent 2, arxiv 2, s2 1, nsf 1, github 1, s2-cites 1, openaire 1, zenodo 1."
   ]
 }

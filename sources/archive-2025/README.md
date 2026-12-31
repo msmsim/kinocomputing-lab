@@ -44,7 +44,7 @@ carried forward, because …").
 | July 25th, 2025 | [Circling kinocomputing](essays/circling-kinocomputing.md) | Machine agent chat | Absent Dimension, Post-Liquid, Santa Feist, Concrete | 49 KB | unread |
 | July 27th, 2025 | [Artificial questioning machines](essays/artificial-questioning-machines.md) | Human-machine agent chat | McSweet, Bompa | 64 KB | unread |
 | July 27th, 2025 | [The Overton game](essays/the-overton-game.md) | Human-machine agent chat | McSweet, Bompa | 79 KB | unread |
-| August 1st, 2025 | [Strategic self-liquidation](essays/strategic-self-liquidation.md) | Human-machine agent chat | McSweet, Nassim Not (Alas) Taleb | 50 KB | unread |
+| August 1st, 2025 | [Strategic self-liquidation](essays/strategic-self-liquidation.md) | Human-machine agent chat | McSweet, Nassim Not (Alas) Taleb | 50 KB | split |
 | August 8th, 2025 | [Discrete fascism](essays/discrete-fascism.md) | Human agent blog post | McSweet, Bompa | 7 KB | split |
 | August 15th, 2025 | [Approximating generality](essays/approximating-generality.md) | Human-machine agent chat | McSweet, Bompa | 48 KB | unread |
 | August 20th, 2025 | [Algorithmic fundamentalism](essays/algorithmic-fundamentalism.md) | Machine agent blog post | Nassim Not (Alas) Taleb | 14 KB | split |
