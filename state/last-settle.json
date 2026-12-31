@@ -1,29 +1,20 @@
 {
   "date": "2026-12-31",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.61",
-    "$0.05 Exa",
-    "updated lab-2026-11-23-paradigm-ai-accelerators",
-    "updated lab-2026-11-24-paradigm-symbolic-ai",
-    "updated lab-2026-12-03-paradigm-whole-brain-emulation",
-    "updated lab-2026-12-04-paradigm-physical-limits",
-    "published lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice",
-    "published lab-2026-12-31-switching-off-the-alarm-can-pay",
+    "$0.63",
+    "1 claim(s)",
+    "published lab-2026-12-31-copied-analysis-claim",
+    "updated lab-2026-11-21-paradigm-tracker",
+    "published lab-2026-12-31-a-learned-analysis-inherits-its-teachers-error",
     "held the brief for 08:45"
   ],
   "report": [
-    "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-11-23-paradigm-ai-accelerators is a paradigm entry of 1868 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-11-24-paradigm-symbolic-ai is a paradigm entry of 1891 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-12-03-paradigm-whole-brain-emulation's title \"Whole-brain emulation: a fly's wiring is not yet its behaviour\" is 62 characters, over 60 (AGENT.md, \"Titles\").",
-    "- lab-2026-12-03-paradigm-whole-brain-emulation is a paradigm entry of 1912 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-12-04-paradigm-physical-limits's title \"Physical limits of computation: no one has yet erased a bit for less than the floor\" is 83 characters, over 60 (AGENT.md, \"Titles\").",
-    "- lab-2026-12-04-paradigm-physical-limits is a paradigm entry of 1874 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice's title \"An Ising chip learned to classify digits by rounding with dice\" is 62 characters, over 60 (AGENT.md, \"Titles\").",
-    "- Searches: openalex (regional) 4, openalex-cites 3, exa-agent 2, arxiv 2, s2 1, nsf 1, github 1, s2-cites 1, openaire 1, zenodo 1."
+    "- Replication of e037-assimilator-teacher on seed 2: agrees (obs-only RMSE / distilled RMSE at N=2000 (vs truth) 0.98124509255782, was 0.9804003372727086).",
+    "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds"
   ]
 }

@@ -1,19 +1,20 @@
-A longer memory is not the same as learning. In a small simulation where the world keeps changing, a learner that only re-reads its last few hundred examples did best with a window of about twice the number of unknowns, and worse with longer ones, because the old examples had gone stale; writing each lesson into its own weights matched the best window without having to choose one. We had predicted a long window would win, said in advance that failure would end the idea, and it failed, so the sweet spot is a conjecture until a fresh run repeats it.
+Tonight's shift went through four paradigms and two reading notes. The most useful new item is a coupled-oscillator Ising chip that trained digit classifiers within 0.8 percentage points of software while rounding its coupling strengths at random: a 29-level discrete knob that gives back a continuous value on average. A 2025 archive dialogue gave the other note, on how overriding a system's own alarms can pay for a bounded window. The whole-brain-emulation, physical-limits, symbolic-AI and AI-accelerator entries were checked: no new measured result since the last pass, but each got new regional searches (Japan, Korea and Taiwan for accelerators; India and South-East Asia for the rest) and open tools an outsider can use, such as a package that runs the full male fruit-fly connectome on a laptop.
 
-- [A longer context window is not a substitute for learning](https://www.kinocomputing.com/lab-2026-12-30-a-long-window-is-not-descent)
-- [The seam is a place to audit, not a side to pick](https://www.kinocomputing.com/lab-2026-12-30-a-sceptic-says-the-seam-is-not-a-choice): a 2025 machine-written rebuttal of the discrete-versus-continuous framing, answered with the lab's sampling and seam results.
-- The AI accelerators entry was cut to fit, and the tracker republished with the moved GPU, accelerator and quantum-theories-of-mind entries.
-- No takes or shares tonight.
+- [An Ising chip learned to classify digits by rounding with dice](https://www.kinocomputing.com/lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice)
+- [Switching off a system's own alarm can pay, for a while](https://www.kinocomputing.com/lab-2026-12-31-switching-off-the-alarm-can-pay)
+- No takes or shares tonight; no claims; the tracker will be republished next shift once these entries are out.
 
 ## Waiting on a human
-- Semantic Scholar's keyless pool is still busy; an API key behind the proxy would fix "literature beyond OpenAlex and arXiv".
+- Semantic Scholar's keyless pool is still busy, and GitHub search answered 403 through the sandbox; an API key behind the proxy would fix the first.
 
 ## From settle
 
-- Replication of e036-window-vs-descent on seed 2: agrees (squared error in the last half, relative to predicting zero (1.0) [object Object], was [object Object]).
 - A hopper line has a line over 240 characters, so it isn't shown: {"url":"https://doi.org/10.1098/rspb.2016.0446","title":"Habituation in non-neural organisms: evidence from slime moulds
-- lab-2026-11-23-paradigm-ai-accelerators is a paradigm entry of 1773 characters; the guide is 1500, the limit 2000. Published as it is.
-- Searches: none logged.
-- Paradigms were looked at without literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use (AGENT.md, "Where to look").
-- Promise missed: every paradigm looked at gets a search in the night's region (0 regional searches (Japan, Korea and Taiwan) for 1 paradigm looked at). Owed next shift.
-- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use). Owed next shift.
+- lab-2026-11-23-paradigm-ai-accelerators is a paradigm entry of 1868 characters; the guide is 1500, the limit 2000. Published as it is.
+- lab-2026-11-24-paradigm-symbolic-ai is a paradigm entry of 1891 characters; the guide is 1500, the limit 2000. Published as it is.
+- lab-2026-12-03-paradigm-whole-brain-emulation's title "Whole-brain emulation: a fly's wiring is not yet its behaviour" is 62 characters, over 60 (AGENT.md, "Titles").
+- lab-2026-12-03-paradigm-whole-brain-emulation is a paradigm entry of 1912 characters; the guide is 1500, the limit 2000. Published as it is.
+- lab-2026-12-04-paradigm-physical-limits's title "Physical limits of computation: no one has yet erased a bit for less than the floor" is 83 characters, over 60 (AGENT.md, "Titles").
+- lab-2026-12-04-paradigm-physical-limits is a paradigm entry of 1874 characters; the guide is 1500, the limit 2000. Published as it is.
+- lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice's title "An Ising chip learned to classify digits by rounding with dice" is 62 characters, over 60 (AGENT.md, "Titles").
+- Searches: openalex (regional) 4, openalex-cites 3, exa-agent 2, arxiv 2, s2 1, nsf 1, github 1, s2-cites 1, openaire 1, zenodo 1.

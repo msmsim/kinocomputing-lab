@@ -1,0 +1,37 @@
+{
+ "metric": "obs-only RMSE / distilled RMSE at N=2000 (vs truth)",
+ "value": 0.9804003372727086,
+ "seed": 1,
+ "killed": true,
+ "clim_sd": 3.644993224469478,
+ "reference": {
+  "obs_noise_sd": 2.0,
+  "raw_obs": 1.9960915398953851,
+  "nudging_wrong_F": 0.8199801782797422,
+  "gain_wrong": 0.2,
+  "nudging_right_F": 0.8010727021087746,
+  "gain_right": 0.2
+ },
+ "rmse_vs_truth": {
+  "100": {
+   "distilled_from_wrong_physics": 1.1891536506473577,
+   "obs_only": 1.196806071365143,
+   "oracle_truth": 1.1768429931515831
+  },
+  "500": {
+   "distilled_from_wrong_physics": 1.1864724047295407,
+   "obs_only": 1.1674491812520746,
+   "oracle_truth": 1.1645723252389213
+  },
+  "2000": {
+   "distilled_from_wrong_physics": 1.1879459330295403,
+   "obs_only": 1.1646625934039039,
+   "oracle_truth": 1.1633124451221497
+  },
+  "8000": {
+   "distilled_from_wrong_physics": 1.187644098688063,
+   "obs_only": 1.1633001482300762,
+   "oracle_truth": 1.1630232769592943
+  }
+ }
+}

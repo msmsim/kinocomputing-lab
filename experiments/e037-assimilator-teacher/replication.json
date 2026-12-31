@@ -1,0 +1,10 @@
+{
+  "of": "a410d006",
+  "seed": 2,
+  "at": "2026-12-31T05:13:56Z",
+  "metric": "obs-only RMSE / distilled RMSE at N=2000 (vs truth)",
+  "original": 0.9804003372727086,
+  "value": 0.98124509255782,
+  "killed": true,
+  "agrees": true
+}
