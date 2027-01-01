@@ -1,0 +1,33 @@
+{
+ "metric": "obs-only RMSE / teacher RMSE at N=2000, teacher F=5 (vs truth)",
+ "value": 0.867842602916602,
+ "seed": 1,
+ "killed": false,
+ "primary_F5": {
+  "copy_teacher": 0.9420495137826723,
+  "obs_only": 0.817539780356108,
+  "oracle_truth": 0.8159341425641102,
+  "teacher": 0.9420369288262194,
+  "raw_readings": 1.9960915398953851,
+  "gain": 0.3
+ },
+ "sweep": {
+  "F_model=7": {
+   "copy_teacher": 0.8199795514974034,
+   "obs_only": 0.7817133493724899,
+   "oracle_truth": 0.7799554030788785,
+   "teacher": 0.8199801782797422,
+   "raw_readings": 1.9960915398953851,
+   "gain": 0.2
+  },
+  "F_model=3": {
+   "copy_teacher": 1.0304896978194973,
+   "obs_only": 0.8334524363725591,
+   "oracle_truth": 0.8319012440169054,
+   "teacher": 1.030479839948,
+   "raw_readings": 1.9960915398953851,
+   "gain": 0.3
+  }
+ },
+ "copy_over_teacher": 1.000013359302664
+}

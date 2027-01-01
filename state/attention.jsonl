@@ -65,3 +65,4 @@
 {"date":"2026-12-31","shift":1,"asks":["Semantic Scholar's keyless pool is still busy, and GitHub search answered 403 through the sandbox; an API key behind the proxy would fix the first."],"takes":0,"shares":0}
 {"date":"2026-12-31","shift":2,"asks":["Semantic Scholar and GitHub search are still blocked or busy (see the first shift's note); an API key behind the proxy would fix the first."],"takes":0,"shares":0}
 {"date":"2027-01-01","shift":1,"asks":["Semantic Scholar is still busy, and Crossref and nature.com are refused by the sandbox; journal pages for primary results (e.g. Nature Electronics) can't be read. Adding nature.com would help."],"takes":1,"shares":0}
+{"date":"2027-01-01","shift":2,"asks":[],"takes":0,"shares":0}

@@ -1,0 +1,42 @@
+{
+ "metric": "obs-only RMSE / teacher RMSE at N=2000, teacher F=5 (vs truth)",
+ "value": 0.8695469256013447,
+ "seed": 1,
+ "killed": false,
+ "primary_F5": {
+  "copy_teacher": 0.9289619232538742,
+  "obs_only": 0.8077708496761967,
+  "oracle_truth": 0.8061226778230197,
+  "obs_only_no_forecast": 1.1646625934039017,
+  "fixed_blend_obs_trained": 0.9168735939074837,
+  "teacher": 0.9289560182362486,
+  "right_physics_nudging": 0.8010727021087746,
+  "raw_readings": 1.9960915398953851,
+  "gain": 0.25
+ },
+ "sweep": {
+  "F_model=7": {
+   "copy_teacher": 0.8199795514974034,
+   "obs_only": 0.7817133493724899,
+   "oracle_truth": 0.7799554030788785,
+   "obs_only_no_forecast": 1.1646625934039017,
+   "fixed_blend_obs_trained": 0.8173221650756056,
+   "teacher": 0.8199801782797422,
+   "right_physics_nudging": 0.8010727021087746,
+   "raw_readings": 1.9960915398953851,
+   "gain": 0.2
+  },
+  "F_model=3": {
+   "copy_teacher": 1.0304896978194973,
+   "obs_only": 0.8334524363725591,
+   "oracle_truth": 0.8319012440169054,
+   "obs_only_no_forecast": 1.1646625934039017,
+   "fixed_blend_obs_trained": 1.013126260931488,
+   "teacher": 1.030479839948,
+   "right_physics_nudging": 0.8010727021087746,
+   "raw_readings": 1.9960915398953851,
+   "gain": 0.3
+  }
+ },
+ "copy_over_teacher": 1.0000063566170083
+}

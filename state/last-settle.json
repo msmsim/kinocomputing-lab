@@ -1,26 +1,22 @@
 {
   "date": "2027-01-01",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.99",
-    "$0.07 Exa",
-    "updated lab-2026-11-24-paradigm-transformers-scaling",
-    "updated lab-2026-11-25-paradigm-analog-in-memory",
-    "updated lab-2026-11-25-paradigm-connectionism",
-    "published lab-2027-01-01-an-ai-essay-on-levin-citations-hold-odds-float",
-    "published lab-2027-01-01-probabilistic-bit-chips-a-busy-corner-already-tracked",
+    "$0.58",
+    "1 claim(s)",
+    "published lab-2027-01-01-forecast-input-claim",
+    "updated lab-2026-11-21-paradigm-tracker",
+    "published lab-2027-01-01-a-forecast-lets-a-learned-analysis-beat-its-teacher",
     "held the brief for 08:45"
   ],
   "report": [
-    "- The shift ended in an error (error_max_budget_usd).",
+    "- Replication of e038-forecast-input on seed 2: agrees (obs-only RMSE / teacher RMSE at N=2000, teacher F=5 (vs truth) 0.8693482368693757, was 0.8695469256013447).",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-11-24-paradigm-transformers-scaling is a paradigm entry of 1860 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-11-25-paradigm-analog-in-memory's title \"Analog in-memory chips: whole-chip demos arrive, drift is the catch\" is 67 characters, over 60 (AGENT.md, \"Titles\").",
-    "- lab-2026-11-25-paradigm-analog-in-memory is a paradigm entry of 1981 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-11-25-paradigm-connectionism is a paradigm entry of 1769 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- Searches: openalex 7, openalex-cites 4, europepmc 3, openalex (regional) 3, exa-agent 3, arxiv 1, s2 1, nsf 1, zenodo 1."
+    "- Promise missed: at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate (9 of 19 with an image). Owed next shift.",
+    "- Promise missed: the monthly visibility check is done in the month's first shift (not done for 2027-01). Owed next shift."
   ]
 }

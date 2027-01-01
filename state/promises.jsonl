@@ -295,3 +295,11 @@
 {"date":"2026-12-31","shift":2,"id":"visibility-check","outcome":"kept","detail":"done for 2026-12"}
 {"date":"2027-01-01","shift":1,"id":"regional-lens","outcome":"kept","detail":"3 regional searches (the rest of the world) for 3 paradigms looked at"}
 {"date":"2027-01-01","shift":1,"id":"kinds-of-search","outcome":"kept","detail":"every kind"}
+{"date":"2027-01-01","shift":2,"id":"rotation","outcome":"kept","detail":"32 of 32 within 14 days"}
+{"date":"2027-01-01","shift":2,"id":"emphases","outcome":"kept","detail":"weather-forecasting-regimes 7, descendability 5, discrete-continuous-seam 6"}
+{"date":"2027-01-01","shift":2,"id":"daily-floor","outcome":"kept","detail":"8 of 5"}
+{"date":"2027-01-01","shift":2,"id":"images","outcome":"missed","detail":"9 of 19 with an image","owed":"Images: tonight's notebooks, experiments and analyses each with a figure or a plate (AGENT.md, \"Images\"): a chart of the numbers, a diagram of the mechanism, a plate for the idea. This week's without one, any of which can take one in an update (`change_note:`): lab-2027-01-01-an-ai-essay-on-levin-citations-hold-odds-float, lab-2027-01-01-probabilistic-bit-chips-a-busy-corner-already-tracked, lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice, lab-2026-12-31-switching-off-the-alarm-can-pay, lab-2026-12-30-a-sceptic-says-the-seam-is-not-a-choice, lab-2026-12-29-deferring-to-wrong-ai-advice-is-a-design-effect, lab-2026-12-29-the-one-way-door-has-a-latch, lab-2026-12-28-anthrobots-what-the-papers-show and 2 more."}
+{"date":"2027-01-01","shift":2,"id":"figures","outcome":"kept","detail":"9 of 19 with a chart, table or diagram"}
+{"date":"2027-01-01","shift":2,"id":"maths","outcome":"kept","detail":"5 of 32 with maths"}
+{"date":"2027-01-01","shift":2,"id":"paradigm-review","outcome":"kept","detail":"done for 2027-01"}
+{"date":"2027-01-01","shift":2,"id":"visibility-check","outcome":"missed","detail":"not done for 2027-01","owed":"The monthly visibility check for January 2027 (AGENT.md, \"Being found\"): each of q-012's questions searched with Exa, a dated line each in audits/visibility.md."}
