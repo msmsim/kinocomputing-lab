@@ -29,19 +29,19 @@
       "id": "connectionism",
       "name": "Connectionism and deep learning",
       "group": "The incumbent stack",
-      "last_checked": "2026-12-18"
+      "last_checked": "2027-01-01"
     },
     {
       "id": "transformers-scaling",
       "name": "Transformers and the scaling hypothesis",
       "group": "The incumbent stack",
-      "last_checked": "2026-12-18"
+      "last_checked": "2027-01-01"
     },
     {
       "id": "analog-in-memory",
       "name": "Analog in-memory computing",
       "group": "Let physics compute",
-      "last_checked": "2026-12-19"
+      "last_checked": "2027-01-01"
     },
     {
       "id": "photonic",

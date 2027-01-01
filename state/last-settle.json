@@ -1,20 +1,26 @@
 {
-  "date": "2026-12-31",
-  "shift": 2,
+  "date": "2027-01-01",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$0.63",
-    "1 claim(s)",
-    "published lab-2026-12-31-copied-analysis-claim",
-    "updated lab-2026-11-21-paradigm-tracker",
-    "published lab-2026-12-31-a-learned-analysis-inherits-its-teachers-error",
+    "$0.99",
+    "$0.07 Exa",
+    "updated lab-2026-11-24-paradigm-transformers-scaling",
+    "updated lab-2026-11-25-paradigm-analog-in-memory",
+    "updated lab-2026-11-25-paradigm-connectionism",
+    "published lab-2027-01-01-an-ai-essay-on-levin-citations-hold-odds-float",
+    "published lab-2027-01-01-probabilistic-bit-chips-a-busy-corner-already-tracked",
     "held the brief for 08:45"
   ],
   "report": [
-    "- Replication of e037-assimilator-teacher on seed 2: agrees (obs-only RMSE / distilled RMSE at N=2000 (vs truth) 0.98124509255782, was 0.9804003372727086).",
-    "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds"
+    "- The shift ended in an error (error_max_budget_usd).",
+    "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
+    "- lab-2026-11-24-paradigm-transformers-scaling is a paradigm entry of 1860 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-11-25-paradigm-analog-in-memory's title \"Analog in-memory chips: whole-chip demos arrive, drift is the catch\" is 67 characters, over 60 (AGENT.md, \"Titles\").",
+    "- lab-2026-11-25-paradigm-analog-in-memory is a paradigm entry of 1981 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-11-25-paradigm-connectionism is a paradigm entry of 1769 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- Searches: openalex 7, openalex-cites 4, europepmc 3, openalex (regional) 3, exa-agent 3, arxiv 1, s2 1, nsf 1, zenodo 1."
   ]
 }

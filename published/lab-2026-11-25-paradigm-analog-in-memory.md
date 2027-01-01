@@ -3,19 +3,19 @@ kind: paradigm
 question: q-004
 paradigm: analog-in-memory
 pin: false
-change_note: Cut to the essentials (it was over the length limit). Added a China-limited search and a new open simulator; no new measured hardware since 7 December.
+change_note: Added a Tsinghua memristor chip running retrieval-augmented generation, EnCharge's 3-nanometre test chip, and a December drift-compensation simulation; earlier figures unchanged.
 ---
 
-**Analog in-memory chips: diffusion models tolerate noise**
+**Analog in-memory chips: whole-chip demos arrive, drift is the catch**
 
-Analog in-memory computing does a neural network's multiply-and-add inside the memory array, as electrical current, instead of moving stored weights to a separate processor; its price is noise, and one kind of language model shrugs it off better than the usual kind.
+Analog in-memory computing does a neural network's multiply-and-add inside the memory array, as electrical current, instead of moving stored weights to a separate processor; its price is noise and drift, and the question is now what survives at whole-chip scale.
 
-**Where it stands.** A [study of diffusion language models](https://arxiv.org/abs/2611.32223) (which refine a whole masked sentence over several rounds) reports they degrade more gracefully than same-size autoregressive models under weight noise: on a 16-chip 28 nm flash cluster, hybrid measurements show 1.4 to 3 times larger tolerated noise. The authors' explanation is that a diffusion model can revise an early error. A [1-megabit memristor chip](https://pmc.ncbi.nlm.nih.gov/articles/PMC12217836/) reports 88.51 trillion 1-bit operations per second per watt, and an IBM-linked [3D-NAND prototype](https://arxiv.org/abs/2611.27479) 4.2 TOPS/W at about 3 to 4 effective bits; efficiencies are not comparable across chips. All figures are the authors' own, from abstracts.
+**Where it stands.** A Tsinghua-led team reports a [fully integrated 28 nm, 36-megabit memristor chip](https://www.nature.com/articles/s41928-026-01763-5) (Nature Electronics, 21 December) that runs a retrieval-augmented language system on biomedical questions, matching a full-precision GPU's answer quality with measured 137 times the energy efficiency and 3.1 times the throughput per area (journal figures second-hand). EnCharge AI [says](https://www.businesswire.com/news/home/20261230148191/en/EnCharge-AIs-Analog-Core-Exceeds-300-TOPSW-Over-10-Times-the-Efficiency-of-Digital-Cores) its 3 nm analog test chip exceeds 300 trillion operations per second per watt at 8 bits in the compute core, against 20 to 30 for a comparable digital core (a press release, core only). A [December simulation](https://www.mdpi.com/2073-431x/15/12/979) calibrated on measured phase-change devices finds that rescaling conductance drift before the converter recovers about one effective bit of converter precision compared with correcting afterwards. Figures are the authors' own.
 
-**Outside the US.** A search limited to China, Hong Kong and Macao found a 2026 [ferroelectric-transistor design](https://doi.org/10.1109/tc.2026.3662915) that folds shift-and-add into the array to reach higher-precision multiplies (abstract only, not checked); the diffusion paper is itself from a China-based group.
+**Outside the US.** A Canadian [analog memory for photonic chips](https://doi.org/10.1038/s41467-026-69084-x) cuts converter traffic, and Technion's Roth co-authors [error-correcting codes](https://doi.org/10.48550/arxiv.2603.03723) for crossbars; abstracts only.
 
-**What an outsider can use.** [IBM AIHWKit](https://github.com/ibm/aihwkit), [Sandia CrossSim](https://github.com/sandialabs/cross-sim), [NeuroSim](https://github.com/neurosim/NeuroSim), and, new, the C++ [analog-cim-sim](https://github.com/rpelke/analog-cim-sim) crossbar simulator.
+**What an outsider can use.** [IBM AIHWKit](https://github.com/IBM/aihwkit), [Sandia CrossSim](https://github.com/sandialabs/cross-sim/).
 
-**What the lab could test.** Repeat the noise sweep in a simulator: does a model that revises beat one that commits word by word, at equal noise?
+**What we could test.** Sweep converter bits and tile height on a small network in CrossSim on a CPU, and see where noise overtakes quantisation.
 
-Checked 19 December 2026.
+Checked 1 January 2027.

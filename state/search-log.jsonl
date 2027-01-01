@@ -724,3 +724,27 @@
 {"date":"2026-12-31","shift":1,"at":"2026-12-31T02:25:23Z","source":"openaire","query":"AI accelerator energy efficient inference chip"}
 {"date":"2026-12-31","shift":1,"at":"2026-12-31T02:25:24Z","source":"zenodo","query":"LLM inference energy per token measurement dataset"}
 {"date":"2026-12-31","shift":1,"at":"2026-12-31T02:26:38Z","source":"arxiv","query":"2612.47238"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:24:45Z","source":"openalex","query":"Anthrobots epigenetic age"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:24:46Z","source":"openalex","query":"xenobots transcripts sound hearing"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:24:46Z","source":"openalex","query":"senescent keratinocytes membrane potential hyperpolarization"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:24:46Z","source":"openalex","query":"planarian SSRI bioelectric anatomical bistability"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:24:46Z","source":"openalex","query":"GABA cancer Xenopus bioelectric"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:24:51Z","source":"openalex","query":"Universal multilayer network embedding GABA cancer"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:24:52Z","source":"europepmc","query":"GABA cancer multilayer network embedding Pio-Lopez Levin"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:25:07Z","source":"europepmc","query":"planaria serotonin reuptake inhibitor regeneration bioelectric Levin"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:25:07Z","source":"openalex-cites","query":"10.48550/arXiv.2611.40821"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:25:08Z","source":"openalex-cites","query":"10.48550/arXiv.2601.20994"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:25:08Z","source":"openalex-cites","query":"10.48550/arXiv.2611.32223"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:25:08Z","source":"openalex","query":"analog in-memory computing","country":"au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:25:08Z","source":"openalex","query":"scaling laws transformers efficient training","country":"au,nz,ca,br,mx,ar,cl,il,ae,sa,tr,za,ng,eg,ke"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:25:18Z","source":"exa-agent","query":"Connectionism and deep learning energy efficiency: what has been measured since 2026-12-18, who is doing it, what an outsider can use, what a one-person lab could test"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:25:18Z","source":"exa-agent","query":"Transformers and the scaling hypothesis: what has been measured since 2026-12-18, who is doing it, what an outsider can use, what a one-person lab could test"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:25:18Z","source":"exa-agent","query":"Analog in-memory computing: what has been measured since 2026-12-19, who is doing it, what an outsider can use, what a one-person lab could test"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:27:31Z","source":"europepmc","query":"serotonin planarian regeneration anatomical"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:27:31Z","source":"arxiv","query":"Levin causal emergence unlearning language model"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:28:43Z","source":"openalex","query":"\"probabilistic computing\" p-bit"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:28:43Z","source":"openalex","query":"probabilistic bits hardware sampling","country":"jp,kr,cn,in,de"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:28:44Z","source":"s2","query":"bioelectric computing tissue learning"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:29:02Z","source":"nsf","query":"probabilistic computing"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:29:03Z","source":"zenodo","query":"p-bit simulator probabilistic"}
+{"date":"2027-01-01","shift":1,"at":"2027-01-01T02:29:04Z","source":"openalex-cites","query":"10.1186/s12859-025-06158-5"}
