@@ -303,3 +303,5 @@
 {"date":"2027-01-01","shift":2,"id":"maths","outcome":"kept","detail":"5 of 32 with maths"}
 {"date":"2027-01-01","shift":2,"id":"paradigm-review","outcome":"kept","detail":"done for 2027-01"}
 {"date":"2027-01-01","shift":2,"id":"visibility-check","outcome":"missed","detail":"not done for 2027-01","owed":"The monthly visibility check for January 2027 (AGENT.md, \"Being found\"): each of q-012's questions searched with Exa, a dated line each in audits/visibility.md."}
+{"date":"2027-01-02","shift":1,"id":"regional-lens","outcome":"kept","detail":"16 regional searches (the UK and Europe) for 3 paradigms looked at"}
+{"date":"2027-01-02","shift":1,"id":"kinds-of-search","outcome":"kept","detail":"every kind"}

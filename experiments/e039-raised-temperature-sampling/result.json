@@ -1,0 +1,10 @@
+{
+  "metric": "median best sampling-temperature ratio (1 = target)",
+  "value": 3.0,
+  "seed": 1,
+  "killed": false,
+  "fraction_of_landscapes_best_above_1": 1.0,
+  "fraction_of_landscapes_best_above_2": 0.86,
+  "median_error_gain_best_vs_target": 1.4599612596051745,
+  "n_landscapes": 100
+}

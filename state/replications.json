@@ -1,12 +1,12 @@
 [
   {
-    "experiment": "e038-forecast-input",
-    "of": "1abce8ce",
+    "experiment": "e039-raised-temperature-sampling",
+    "of": "8f7616ea",
     "seed": 2,
-    "at": "2027-01-01T05:17:46Z",
-    "metric": "obs-only RMSE / teacher RMSE at N=2000, teacher F=5 (vs truth)",
-    "original": 0.8695469256013447,
-    "value": 0.8693482368693757,
+    "at": "2027-01-02T02:28:59Z",
+    "metric": "median best sampling-temperature ratio (1 = target)",
+    "original": 3,
+    "value": 3,
     "killed": false,
     "agrees": true
   }

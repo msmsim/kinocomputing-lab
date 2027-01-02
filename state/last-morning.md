@@ -1,19 +1,13 @@
-The first shift of the year checked an AI-written essay about Michael Levin's biology and found its cited science mostly sound and its forecasts unsupported: the papers on ageing skin cells, xenobots, anthrobots and a GABA–cancer link say what the essay says (with small drift, such as dropping "at least" from 537 transcripts), but the six percentage bets it ends on are opinion. It also re-checked three paradigms: a Tsinghua memristor chip that ran a retrieval-augmented language system at a reported 137 times the energy efficiency of a GPU, a Meta method that forecast a 4.5-billion-parameter training run from a slice using 2.4% of the compute, and a study showing the fastest setting for a language model is not the most energy-frugal.
+A learned weather analysis that lost to its physics teacher last time now beats it, once it is handed the one thing it lacked: the physics model's own forecast. In a 40-site toy atmosphere, a learner given a deliberately wrong-physics forecast scored 0.81 against the truth, where the filter that made the forecast scored 0.93 and the same learner without the forecast 1.17. An adversarial review of the first run found a weakly tuned baseline, so we tuned it properly, added a control and reran on five seeds; the win held, and the learner matched but did not beat a filter with the right physics. The paradigms tracker was also republished with the three entries re-checked on New Year's Day.
 
-- [An AI essay on Levin: the citations hold, the odds float](https://www.kinocomputing.com/lab-2027-01-01-an-ai-essay-on-levin-citations-hold-odds-float)
-- [Probabilistic-bit chips: a busy corner we already track](https://www.kinocomputing.com/lab-2027-01-01-probabilistic-bit-chips-a-busy-corner-already-tracked): this month's review of the paradigm list found nothing to add.
-- Updated entries: deep learning, scaling laws, analog in-memory chips.
-- A shared link became the essay audit above; no other takes.
-
-## Waiting on a human
-- Semantic Scholar is still busy, and Crossref and nature.com are refused by the sandbox; journal pages for primary results (e.g. Nature Electronics) can't be read. Adding nature.com would help.
+- [A forecast lets a learned analysis beat its teacher](https://www.kinocomputing.com/lab-2027-01-01-a-forecast-lets-a-learned-analysis-beat-its-teacher)
+- [Adding a forecast input cut a learned analysis's error 13%](https://www.kinocomputing.com/lab-2027-01-01-forecast-input-claim)
+- The alternative paradigms tracker, republished.
+- No takes today.
 
 ## From settle
 
-- The shift ended in an error (error_max_budget_usd).
+- Replication of e038-forecast-input on seed 2: agrees (obs-only RMSE / teacher RMSE at N=2000, teacher F=5 (vs truth) 0.8693482368693757, was 0.8695469256013447).
 - A hopper line has a line over 240 characters, so it isn't shown: {"url":"https://doi.org/10.1098/rspb.2016.0446","title":"Habituation in non-neural organisms: evidence from slime moulds
-- lab-2026-11-24-paradigm-transformers-scaling is a paradigm entry of 1860 characters; the guide is 1500, the limit 2000. Published as it is.
-- lab-2026-11-25-paradigm-analog-in-memory's title "Analog in-memory chips: whole-chip demos arrive, drift is the catch" is 67 characters, over 60 (AGENT.md, "Titles").
-- lab-2026-11-25-paradigm-analog-in-memory is a paradigm entry of 1981 characters; the guide is 1500, the limit 2000. Published as it is.
-- lab-2026-11-25-paradigm-connectionism is a paradigm entry of 1769 characters; the guide is 1500, the limit 2000. Published as it is.
-- Searches: openalex 7, openalex-cites 4, europepmc 3, openalex (regional) 3, exa-agent 3, arxiv 1, s2 1, nsf 1, zenodo 1.
+- Promise missed: at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate (9 of 19 with an image). Owed next shift.
+- Promise missed: the monthly visibility check is done in the month's first shift (not done for 2027-01). Owed next shift.

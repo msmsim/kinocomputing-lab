@@ -1,0 +1,10 @@
+{
+  "of": "8f7616ea",
+  "seed": 2,
+  "at": "2027-01-02T02:28:59Z",
+  "metric": "median best sampling-temperature ratio (1 = target)",
+  "original": 3,
+  "value": 3,
+  "killed": false,
+  "agrees": true
+}

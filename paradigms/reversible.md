@@ -6,3 +6,6 @@
 - Tools: MQT SyReC, Adiabatic Analysis (revcomp.org), theseus.
 - Founding stories to ledger: Landauer 1961; Bennett 1973 uncompute; adiabatic RC/T scaling; "below Landauer" superconducting claim.
 - Leads: q-014 ramp-time sweep.
+
+## 2027-01-02
+Citation trail: no new citers. New: Yamae/Yoshikawa/Takeuchi arXiv 2612.32163 (abstract read; AQFP quasi-reversible 8-bit adder, 1-bit processor; 12% at 1 GHz is simulation). Thumann/Soloveichik arXiv 2610.24435 (abstract). Scan tools: Renesis (mitch-thornton), Bennett.jl, landauer py — listed, not opened. Lead: read Yamae full text for measured speed/energy; founding story "quasi-reversible saves hardware" for ledger.

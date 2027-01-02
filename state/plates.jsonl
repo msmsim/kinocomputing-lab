@@ -23,3 +23,4 @@
 {"date":"2026-12-31","note":"lab-2026-12-31-brief","file":"4d65a6b594a98cdd.png","kind":"art","forms":null,"composition":null,"made_with":"Gray-Scott reaction-diffusion in numpy and scipy, edges inked in red, grain in Pillow"}
 {"date":"2026-12-31","note":"lab-2026-12-31-brief","file":"71043eebf6eadab2.png","kind":"art","forms":null,"composition":null,"made_with":"Lorenz-96 twins at two forcing values, polar warp in numpy, two colour ramps blended by their difference, Pillow grain"}
 {"date":"2027-01-01","note":"lab-2027-01-01-brief","file":"56a5e2cc84aa1882.png","kind":"art","forms":null,"composition":null,"made_with":"Kuramoto oscillators on a ring in numpy, drawn as beads in Pillow, palette-quantised"}
+{"date":"2027-01-02","note":"lab-2027-01-02-brief","file":"9f8c4b6b9ed4455b.png","kind":"art","forms":null,"composition":null,"made_with":"Metropolis sampling of a double-well energy in numpy at two temperatures, drawn as two overprinted halftones in Pillow, "}

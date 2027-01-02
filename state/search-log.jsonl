@@ -748,3 +748,38 @@
 {"date":"2027-01-01","shift":1,"at":"2027-01-01T02:29:02Z","source":"nsf","query":"probabilistic computing"}
 {"date":"2027-01-01","shift":1,"at":"2027-01-01T02:29:03Z","source":"zenodo","query":"p-bit simulator probabilistic"}
 {"date":"2027-01-01","shift":1,"at":"2027-01-01T02:29:04Z","source":"openalex-cites","query":"10.1186/s12859-025-06158-5"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:08Z","source":"exa","query":"Which independent researchers or blogs write about alternative paradigms of computing and intelligence?"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:09Z","source":"exa","query":"Who is doing independent research on energy-efficient, embodied or neuromorphic computing that I can follow online?"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:10Z","source":"exa","query":"best blogs or newsletters covering thermodynamic computing and probabilistic computing research"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:10Z","source":"exa","query":"Which websites publish small open experiments on using thermodynamic chips or physical randomness for weather nowcasting?"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:11Z","source":"exa","query":"best sites tracking progress across unconventional computing paradigms like neuromorphic, analog and thermodynamic"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:19Z","source":"openalex-cites","query":"10.1109/ipat72217.2026.11749198"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:20Z","source":"openalex-cites","query":"10.48550/arXiv.2609.19999"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:20Z","source":"openalex-cites","query":"10.48550/arXiv.2609.07907"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:24Z","source":"openalex","query":"photonic neural network energy","country":"gb,ie,de,fr,nl,be,ch,at,it,es,pt,dk,se,no,fi,pl"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:25Z","source":"openalex","query":"reversible computing adiabatic","country":"gb,ie,de,fr,nl,be,ch,at,it,es,pt,dk,se,no,fi,pl"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:25Z","source":"openalex","query":"probabilistic computing p-bit OR thermodynamic computing","country":"gb,ie,de,fr,nl,be,ch,at,it,es,pt,dk,se,no,fi,pl"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:25Z","source":"arxiv","query":"photonic accelerator energy per MAC"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:25Z","source":"arxiv","query":"adiabatic reversible logic"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:26Z","source":"arxiv","query":"thermodynamic computing"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:26Z","source":"ukri","query":"photonic computing"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:27Z","source":"openaire","query":"reversible computing"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:28Z","source":"github","query":"photonic neural network simulator"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:33Z","source":"openalex","query":"photonic neural network","country":"gb,de,fr,nl,ch,it,es"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:33Z","source":"openalex","query":"thermodynamic computing","country":"gb,de,fr,nl,ch"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:33Z","source":"openalex","query":"reversible computing","country":"gb,de,fr,nl,ch"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:34Z","source":"exa-agent","query":"What has been measured in Photonic / optical computing since 2026-12-19, who is doing it (include non-US groups), what can an outsider use, and what could a one-person lab test?"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:47Z","source":"exa-agent","query":"What has been measured in Reversible / adiabatic computing since 2026-12-19, who is doing it (include non-US groups), what can an outsider use, and what could a one-person lab test?"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:24:59Z","source":"exa-agent","query":"What has been measured in Thermodynamic / probabilistic computing since 2026-12-21, who is doing it (include non-US groups), what can an outsider use, and what could a one-person lab test?"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:25:22Z","source":"openalex","query":"photonic neural network","country":"gb"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:25:23Z","source":"openalex","query":"thermodynamic computing","country":"de"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:25:29Z","source":"openalex","query":"photonic neural network accelerator","country":"de"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:25:29Z","source":"openalex","query":"photonic computing energy","country":"gb"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:25:29Z","source":"openalex","query":"reversible adiabatic computing","country":"de"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:25:30Z","source":"openalex","query":"reversible computing","country":"gb"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:25:30Z","source":"openalex","query":"probabilistic computing p-bit","country":"de"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:25:30Z","source":"openalex","query":"thermodynamic computing hardware","country":"gb"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:25:31Z","source":"s2","query":"adiabatic superconducting quasi-reversible microprocessor"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:25:49Z","source":"arxiv","query":"Yamae quasi-reversible microprocessor adiabatic superconducting"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:25:55Z","source":"arxiv","query":"million p-bit FPGA probabilistic computer spin glass"}
+{"date":"2027-01-02","shift":1,"at":"2027-01-02T02:25:55Z","source":"arxiv","query":"NTT optical chiplet transformer attention"}

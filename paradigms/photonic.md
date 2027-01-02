@@ -9,3 +9,6 @@
 
 ## 2026-12-07
 Scan + report read (executive summary, text search): Leibniz Supercomputing Centre (Germany) evaluation of Q.ANT Gen-1/Gen-2 NPUs, Zenodo 24112408, CC BY 4.0: ~25x (ResNet18 inference) to >50x (matmul) per-card speed-up between generations, lower energy per op (no figure extracted), fixed-point only, projection "competitive within 2-3 generations" is extrapolation. Q.ANT whitepaper (Nov 2026) PDF not read. Country: Germany (LRZ; Q.ANT is German). Lead: pull the report's power tables for an energy-per-op check next shift.
+
+## 2027-01-02
+Citation trail (10.1109/ipat72217.2026.11749198): no new citers. Regional (DE/GB): Münster group review "Probabilistic Photonic Computing" arXiv 2602.19968 (abstract only), Meyer/Pernice Nat Commun 71599 (already in). Scan: Q.ANT toolkit (github, 200), open-photonics lightning-lts (200), Quandela Perceval (quantum photonics, off-topic), NTT chiplet transformer claim (not found on arXiv; unchecked). UKRI search returned 410. Lead: NTT chiplet 100M-param attention.

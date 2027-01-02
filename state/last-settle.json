@@ -1,22 +1,25 @@
 {
-  "date": "2027-01-01",
-  "shift": 2,
+  "date": "2027-01-02",
+  "shift": 1,
   "shifts": [
-    1,
-    2
+    1
   ],
   "summary": [
-    "$0.58",
+    "$0.78",
+    "$0.11 Exa",
     "1 claim(s)",
-    "published lab-2027-01-01-forecast-input-claim",
-    "updated lab-2026-11-21-paradigm-tracker",
-    "published lab-2027-01-01-a-forecast-lets-a-learned-analysis-beat-its-teacher",
+    "updated lab-2026-11-25-paradigm-photonic",
+    "updated lab-2026-11-26-paradigm-reversible",
+    "updated lab-2026-11-26-paradigm-thermodynamic",
+    "published lab-2027-01-02-hotter-sampling-cuts-error",
     "held the brief for 08:45"
   ],
   "report": [
-    "- Replication of e038-forecast-input on seed 2: agrees (obs-only RMSE / teacher RMSE at N=2000, teacher F=5 (vs truth) 0.8693482368693757, was 0.8695469256013447).",
+    "- Replication of e039-raised-temperature-sampling on seed 2: agrees (median best sampling-temperature ratio (1 = target) 3, was 3).",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- Promise missed: at least 50% of the notebooks, experiments and analyses in any seven days carry a figure or a plate (9 of 19 with an image). Owed next shift.",
-    "- Promise missed: the monthly visibility check is done in the month's first shift (not done for 2027-01). Owed next shift."
+    "- lab-2026-11-25-paradigm-photonic is a paradigm entry of 1954 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-11-26-paradigm-reversible is a paradigm entry of 1951 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-11-26-paradigm-thermodynamic is a paradigm entry of 1943 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- Searches: openalex (regional) 14, arxiv 6, exa 5, openalex-cites 3, exa-agent 3, ukri 1, openaire 1, github 1, s2 1."
   ]
 }

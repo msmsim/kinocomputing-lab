@@ -15,3 +15,6 @@
 
 ## 2026-12-09 (shift 2): citation trail
 Owed pass. Trail run from the entry's best paper (s2-cites / openalex-cites): nothing new that changes the entry. Thermodynamic: the Ising ASIC paper (arXiv 2609.07907) is cited by one paper, a distributed digital Ising machine (arXiv 2611.23883, already in the entry's list). Reservoir: s2 trail on the metacircuit paper returned an off-topic origami paper. PNN: OpenAlex citers of the Nature paper are language-model papers plus a reservoir tutorial (Stepney 2024). DNA: citers of the Nature 2026 paper are the equilibrium-programs paper (in the entry) and a far-from-equilibrium multimer-templating preprint (bioRxiv, UK; lead, not read).
+
+## 2027-01-02
+Citation trail: no new citers of 2609.07907. New: polymer p-bit temperature paper arXiv 2612.49745 (abstract read; 30x fewer sweeps, ~500x smaller error). Scan: million-p-bit FPGA at 1e12 updates/s beating GPU on spin glass (not found by arxiv search; unchecked), Hitachi Annealing Cloud free API, ferrotherm, IBM p-kit, OpenIsing (KU Leuven, 200). UK: CN101, Kirsten et al. (already in). UKRI down.
