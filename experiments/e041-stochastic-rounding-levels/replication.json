@@ -1,0 +1,10 @@
+{
+  "of": "c7c24bb0",
+  "seed": 2,
+  "at": "2027-01-02T05:14:26Z",
+  "metric": "held-out accuracy of a 33-model vote minus nearest rounding, at 5 levels",
+  "original": 0.0864,
+  "value": 0.0885,
+  "killed": false,
+  "agrees": true
+}

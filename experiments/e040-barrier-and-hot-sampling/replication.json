@@ -1,0 +1,10 @@
+{
+  "of": "7f0d859a",
+  "seed": 2,
+  "at": "2027-01-02T05:14:26Z",
+  "metric": "error ratio target/best at barrier 8 (higher = hot sampling helps more)",
+  "original": 10.178,
+  "value": 9.499,
+  "killed": false,
+  "agrees": true
+}

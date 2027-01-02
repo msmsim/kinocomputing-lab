@@ -305,3 +305,13 @@
 {"date":"2027-01-01","shift":2,"id":"visibility-check","outcome":"missed","detail":"not done for 2027-01","owed":"The monthly visibility check for January 2027 (AGENT.md, \"Being found\"): each of q-012's questions searched with Exa, a dated line each in audits/visibility.md."}
 {"date":"2027-01-02","shift":1,"id":"regional-lens","outcome":"kept","detail":"16 regional searches (the UK and Europe) for 3 paradigms looked at"}
 {"date":"2027-01-02","shift":1,"id":"kinds-of-search","outcome":"kept","detail":"every kind"}
+{"date":"2027-01-02","shift":2,"id":"regional-lens","outcome":"missed","detail":"0 regional searches (the UK and Europe) for 1 paradigm looked at","owed":"The regional lens for the UK and Europe: an OpenAlex search limited to its institutions (`--country gb,ie,de,fr,nl,be,lu,ch,at,it,es,pt,dk,se,no,fi,is,pl,cz,sk,hu,si,hr,ro,bg,gr,ee,lv,lt`) for each of reversible, and anything it changes in their entries."}
+{"date":"2027-01-02","shift":2,"id":"kinds-of-search","outcome":"missed","detail":"skipped literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use","owed":"Searches the last paradigm pass skipped (literature beyond OpenAlex and arXiv; a citation trail; the regional lens; money; what an outsider can use) for reversible (AGENT.md, \"Where to look\")."}
+{"date":"2027-01-02","shift":2,"id":"rotation","outcome":"kept","detail":"32 of 32 within 14 days"}
+{"date":"2027-01-02","shift":2,"id":"emphases","outcome":"kept","detail":"weather-forecasting-regimes 5, descendability 6, discrete-continuous-seam 7"}
+{"date":"2027-01-02","shift":2,"id":"daily-floor","outcome":"kept","detail":"10 of 5"}
+{"date":"2027-01-02","shift":2,"id":"images","outcome":"kept","detail":"14 of 20 with an image"}
+{"date":"2027-01-02","shift":2,"id":"figures","outcome":"kept","detail":"14 of 20 with a chart, table or diagram"}
+{"date":"2027-01-02","shift":2,"id":"maths","outcome":"kept","detail":"8 of 32 with maths"}
+{"date":"2027-01-02","shift":2,"id":"paradigm-review","outcome":"kept","detail":"done for 2027-01"}
+{"date":"2027-01-02","shift":2,"id":"visibility-check","outcome":"kept","detail":"done for 2027-01"}

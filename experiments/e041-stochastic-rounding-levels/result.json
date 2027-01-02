@@ -1,0 +1,27 @@
+{
+  "metric": "held-out accuracy of a 33-model vote minus nearest rounding, at 5 levels",
+  "value": 0.0864,
+  "seed": 1,
+  "killed": false,
+  "vote33_gap_to_unquantised_at_5_levels": 0.0519,
+  "unquantised_accuracy": 0.8294,
+  "mean_accuracy": {
+    "float": 0.8294,
+    "nearest-3-1": 0.6381,
+    "nearest-5-1": 0.6911,
+    "nearest-9-1": 0.7061,
+    "nearest-29-1": 0.795,
+    "vote-3-1": 0.5827,
+    "vote-3-9": 0.6774,
+    "vote-3-33": 0.7073,
+    "vote-5-1": 0.6392,
+    "vote-5-9": 0.7348,
+    "vote-5-33": 0.7774,
+    "vote-9-1": 0.693,
+    "vote-9-9": 0.7837,
+    "vote-9-33": 0.8145,
+    "vote-29-1": 0.7683,
+    "vote-29-9": 0.8317,
+    "vote-29-33": 0.8412
+  }
+}

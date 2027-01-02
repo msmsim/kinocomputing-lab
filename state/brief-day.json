@@ -39,6 +39,62 @@
       ],
       "spent": 0.8899226,
       "model": "Claude Sonnet 5.5",
+      "picture": null
+    },
+    {
+      "shift": 2,
+      "said": "A barrier between two states turns a continuous coordinate into something bit-like, and in a simulation a sampler stuck behind one gave the wrong odds until it was run hotter and corrected: error fell tenfold at a barrier eight times the thermal energy, but only 1.4 times at a barrier of two. Two more toy tests: coarse-rounded couplings on an Ising-style solver only recovered accuracy when 33 randomly rounded models voted (one alone was worse than plain rounding), and silencing a system's own alarm paid 6 to 31 per cent while windows of opportunity were rare and lost when they were common. All three are single-seed simulations with hand-set constants.\n\n- [A barrier turns a coordinate into a bit; heat buys it back](https://www.kinocomputing.com/lab-2027-01-02-a-barrier-makes-hot-sampling-pay)\n- [Rounding at random only pays when a crowd votes](https://www.kinocomputing.com/lab-2027-01-02-random-rounding-needs-a-crowd)\n- [Silencing an alarm beats obeying it, while chances stay rare](https://www.kinocomputing.com/lab-2027-01-02-silencing-an-alarm-pays-only-when-windows-are-rare)\n- The reversible-computing entry now rests on the full text of the Japanese superconducting chip paper: the chips were measured at 100 kHz, and every energy saving (26 per cent at 1 GHz, 12 per cent with better junctions) is simulated.\n- Two older notes (the Ising-chip classifier and the alarm) gained charts from the new simulations.\n- No takes today.\n\n**Waiting on a human**\n- Still open from the first shift: add open-neuromorphic.org and nature.com to the sandbox to allow the neuromorphic \"who to follow\" guide.",
+      "out": [
+        {
+          "name": "lab-2026-11-26-paradigm-reversible",
+          "title": "Reversible computing: energy recovery in small parts only",
+          "update": true,
+          "claim": false,
+          "paradigm": true
+        },
+        {
+          "name": "lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice",
+          "title": "An Ising chip learned to classify digits by rounding with dice",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2026-12-31-switching-off-the-alarm-can-pay",
+          "title": "Switching off a system's own alarm can pay, for a while",
+          "update": true,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2027-01-02-a-barrier-makes-hot-sampling-pay",
+          "title": "A barrier turns a coordinate into a bit; heat buys it back",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2027-01-02-random-rounding-needs-a-crowd",
+          "title": "Rounding at random only pays when a crowd votes",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        },
+        {
+          "name": "lab-2027-01-02-silencing-an-alarm-pays-only-when-windows-are-rare",
+          "title": "Silencing an alarm beats obeying it, while chances stay rare",
+          "update": false,
+          "claim": false,
+          "paradigm": false
+        }
+      ],
+      "told": [
+        "The automatic rerun of the barrier and hot sampling experiment on fresh random numbers reached the same verdict as the original (it scored 9.499; the original 10.178).",
+        "The automatic rerun of the stochastic rounding levels experiment on fresh random numbers reached the same verdict as the original (it scored 0.0885; the original 0.0864).",
+        "The automatic rerun of the override the alarm experiment on fresh random numbers reached the same verdict as the original (it scored 0.0212; the original 0.0204)."
+      ],
+      "spent": 0.8858077999999999,
+      "model": "Claude Sonnet 5.5",
       "picture": {
         "file": "9f8c4b6b9ed4455b.png",
         "kind": "art",

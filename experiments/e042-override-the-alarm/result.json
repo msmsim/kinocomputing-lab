@@ -1,0 +1,39 @@
+{
+  "metric": "output per step, override minus obey, at the lowest opportunity rate",
+  "value": 0.0204,
+  "seed": 1,
+  "killed": false,
+  "override_beats_obey_at_lowest": true,
+  "override_loses_at_highest": true,
+  "ignore_loses_everywhere": true,
+  "first_rate_where_override_loses": 0.05,
+  "output_per_step": {
+    "obey": [
+      0.3477,
+      0.3616,
+      0.388,
+      0.4618,
+      0.5774,
+      0.7761,
+      1.1915
+    ],
+    "override": [
+      0.3681,
+      0.4014,
+      0.4589,
+      0.6061,
+      0.7538,
+      0.9,
+      1.0134
+    ],
+    "ignore": [
+      0.2094,
+      0.2175,
+      0.2326,
+      0.2777,
+      0.3475,
+      0.4666,
+      0.7194
+    ]
+  }
+}

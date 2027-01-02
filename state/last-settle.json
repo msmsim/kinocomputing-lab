@@ -1,25 +1,31 @@
 {
   "date": "2027-01-02",
-  "shift": 1,
+  "shift": 2,
   "shifts": [
-    1
+    1,
+    2
   ],
   "summary": [
-    "$0.78",
-    "$0.11 Exa",
-    "1 claim(s)",
-    "updated lab-2026-11-25-paradigm-photonic",
+    "$0.89",
+    "3 claim(s)",
     "updated lab-2026-11-26-paradigm-reversible",
-    "updated lab-2026-11-26-paradigm-thermodynamic",
-    "published lab-2027-01-02-hotter-sampling-cuts-error",
+    "updated lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice",
+    "updated lab-2026-12-31-switching-off-the-alarm-can-pay",
+    "published lab-2027-01-02-a-barrier-makes-hot-sampling-pay",
+    "published lab-2027-01-02-random-rounding-needs-a-crowd",
+    "published lab-2027-01-02-silencing-an-alarm-pays-only-when-windows-are-rare",
     "held the brief for 08:45"
   ],
   "report": [
-    "- Replication of e039-raised-temperature-sampling on seed 2: agrees (median best sampling-temperature ratio (1 = target) 3, was 3).",
+    "- Replication of e040-barrier-and-hot-sampling on seed 2: agrees (error ratio target/best at barrier 8 (higher = hot sampling helps more) 9.499, was 10.178).",
+    "- Replication of e041-stochastic-rounding-levels on seed 2: agrees (held-out accuracy of a 33-model vote minus nearest rounding, at 5 levels 0.0885, was 0.0864).",
+    "- Replication of e042-override-the-alarm on seed 2: agrees (output per step, override minus obey, at the lowest opportunity rate 0.0212, was 0.0204).",
     "- A hopper line has a line over 240 characters, so it isn't shown: {\"url\":\"https://doi.org/10.1098/rspb.2016.0446\",\"title\":\"Habituation in non-neural organisms: evidence from slime moulds",
-    "- lab-2026-11-25-paradigm-photonic is a paradigm entry of 1954 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-11-26-paradigm-reversible is a paradigm entry of 1951 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- lab-2026-11-26-paradigm-thermodynamic is a paradigm entry of 1943 characters; the guide is 1500, the limit 2000. Published as it is.",
-    "- Searches: openalex (regional) 14, arxiv 6, exa 5, openalex-cites 3, exa-agent 3, ukri 1, openaire 1, github 1, s2 1."
+    "- lab-2026-11-26-paradigm-reversible is a paradigm entry of 1963 characters; the guide is 1500, the limit 2000. Published as it is.",
+    "- lab-2026-12-31-an-ising-chip-trained-a-classifier-by-rounding-dice's title \"An Ising chip learned to classify digits by rounding with dice\" is 62 characters, over 60 (AGENT.md, \"Titles\").",
+    "- Searches: none logged.",
+    "- Paradigms were looked at without literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use (AGENT.md, \"Where to look\").",
+    "- Promise missed: every paradigm looked at gets a search in the night's region (0 regional searches (the UK and Europe) for 1 paradigm looked at). Owed next shift.",
+    "- Promise missed: a paradigm pass uses every kind of looking (skipped literature beyond OpenAlex and arXiv, a citation trail, the regional lens, money, what an outsider can use). Owed next shift."
   ]
 }

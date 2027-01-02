@@ -1,0 +1,30 @@
+{
+  "metric": "error ratio target/best at barrier 8 (higher = hot sampling helps more)",
+  "value": 10.178,
+  "seed": 1,
+  "killed": false,
+  "best_ratio_by_barrier": {
+    "2": 12.0,
+    "4": 12.0,
+    "6": 12.0,
+    "8": 16.0
+  },
+  "gain_by_barrier": {
+    "2": 1.388,
+    "4": 3.012,
+    "6": 5.355,
+    "8": 10.178
+  },
+  "rmse_at_target_by_barrier": {
+    "2": 0.0422,
+    "4": 0.0901,
+    "6": 0.1837,
+    "8": 0.3302
+  },
+  "exact_right_well_probability": {
+    "2": 0.3932,
+    "4": 0.3855,
+    "6": 0.3822,
+    "8": 0.3808
+  }
+}

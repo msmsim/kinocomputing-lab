@@ -1,6 +1,7 @@
 ---
 kind: notebook
 question: q-007
+change_note: added a simulation of the test this note proposed, with a chart; a bounded override beat obeying at rare opportunities and lost at frequent ones
 pin: false
 title_drafts: Caffeine as telemetry sabotage | A system that ignores its own warnings | When to disconnect the temperature sensor | Overclocking is a bet against your own alarms
 ---
@@ -15,6 +16,10 @@ Then the author pushed back: there may be *surprising utility* in sabotaging you
 
 **What it adds.** Ordinary engineering treats an alarm as always worth heeding. This framing treats it as a *policy*: heed it by default, override it when the upside is large, short and one-off, and know in advance what the override borrows against. That is what overclocking, a burst-mode power budget or an on-call engineer silencing a pager through a launch all are. The sound version has three parts: a bounded window, a record that the alarm was overridden, and a recovery period afterwards, which the conversation called a ritual with natural stopping points. The unsound version is a habit, where the override becomes permanent and the system forgets what its baseline was.
 
-**What it doesn't show.** It is a conversation, not a result. The anecdotes in it are unsourced, the pharmacology is a chat summary, and nothing was measured. It is a design question the lab could test cheaply: in a simulated system whose sensor can be switched off, does a one-off bounded override beat always obeying the alarm, and at what rate of opportunities does the habit lose?
+**A test.** We ran that test in a [toy simulation](https://www.kinocomputing.com/lab-2027-01-02-silencing-an-alarm-pays-only-when-windows-are-rare): a bounded override beat always obeying by 6% to 31% while windows were rare, lost by 15% when they were common, and ignoring the alarm always lost.
+
+![Three curves of output per step against the chance a window opens. The override curve sits above the obey curve at low chances and below it at the highest; the ignore curve is lowest throughout.](fig-override.svg "Our toy simulation: output per step against the chance that a window opens each step. Overriding the alarm inside windows leads obeying until windows are common.")
+
+**What it doesn't show.** It is a conversation, not a result. The anecdotes in it are unsourced, the pharmacology is a chat summary, and nothing was measured. The anecdotes are not evidence; the simulation above is a toy with hand-picked constants.
 
 Source: the [2025 dialogue "Strategic self-liquidation"](https://github.com/msmsim/kinocomputing-lab/blob/main/sources/archive-2025/essays/strategic-self-liquidation.md), read to the point where it turns from coffee to machines; the later sections on liquidating a position deliberately were not processed here.

@@ -1,12 +1,34 @@
 [
   {
-    "experiment": "e039-raised-temperature-sampling",
-    "of": "8f7616ea",
+    "experiment": "e040-barrier-and-hot-sampling",
+    "of": "7f0d859a",
     "seed": 2,
-    "at": "2027-01-02T02:28:59Z",
-    "metric": "median best sampling-temperature ratio (1 = target)",
-    "original": 3,
-    "value": 3,
+    "at": "2027-01-02T05:14:26Z",
+    "metric": "error ratio target/best at barrier 8 (higher = hot sampling helps more)",
+    "original": 10.178,
+    "value": 9.499,
+    "killed": false,
+    "agrees": true
+  },
+  {
+    "experiment": "e041-stochastic-rounding-levels",
+    "of": "c7c24bb0",
+    "seed": 2,
+    "at": "2027-01-02T05:14:26Z",
+    "metric": "held-out accuracy of a 33-model vote minus nearest rounding, at 5 levels",
+    "original": 0.0864,
+    "value": 0.0885,
+    "killed": false,
+    "agrees": true
+  },
+  {
+    "experiment": "e042-override-the-alarm",
+    "of": "f1524d00",
+    "seed": 2,
+    "at": "2027-01-02T05:14:26Z",
+    "metric": "output per step, override minus obey, at the lowest opportunity rate",
+    "original": 0.0204,
+    "value": 0.0212,
     "killed": false,
     "agrees": true
   }

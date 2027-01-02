@@ -1,0 +1,10 @@
+{
+  "of": "f1524d00",
+  "seed": 2,
+  "at": "2027-01-02T05:14:26Z",
+  "metric": "output per step, override minus obey, at the lowest opportunity rate",
+  "original": 0.0204,
+  "value": 0.0212,
+  "killed": false,
+  "agrees": true
+}
